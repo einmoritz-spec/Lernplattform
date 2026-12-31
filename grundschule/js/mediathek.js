@@ -25,9 +25,10 @@ const IC = {
   spiel: '<svg viewBox="0 0 24 24" class="voll" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>', pause: '<svg viewBox="0 0 24 24" class="voll" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>',
 };
 
-const REIHE = ["bilder", "filme", "modelle", "wolken", "verkehrszeichen", "frueher", "weltraum", "tiere", "voegel", "pflanzen", "spuren", "pilze", "klexikon", "wortschatz"];
+const REIHE = ["bilder", "filme", "modelle", "instrumente", "wolken", "verkehrszeichen", "frueher", "weltraum", "tiere", "voegel", "pflanzen", "spuren", "pilze", "klexikon", "wortschatz"];
 /* Themen, bei denen etwas anderes vorn steht, danach folgt REIHE */
 const VORN = {
+  "musik/orchester": ["instrumente"], "musik/band-welt": ["instrumente"], "musik/orff": ["instrumente"], "musik/genau-hoeren": ["instrumente"],
   "sachunterricht/sonnensystem": ["modelle"],
   "sachunterricht/tiere-winter": ["spuren", "tiere", "voegel"], "sachunterricht/voegel": ["voegel"], "sachunterricht/wasservoegel": ["voegel"],
   "sachunterricht/baeume": ["pflanzen"], "sachunterricht/wald": ["pflanzen"], "sachunterricht/obst-gemuese": ["pflanzen"], "sachunterricht/nutzpflanzen": ["pflanzen"], "sachunterricht/saison-region": ["pflanzen"],
@@ -37,7 +38,7 @@ const VORN = {
   "sachunterricht/frueher-heute": ["frueher"], "sachunterricht/ortsgeschichte": ["frueher"], "sachunterricht/lebensgeschichte": ["frueher"], "sachunterricht/erfindungen": ["frueher"],
 };
 /* Wessen Foto und Name die gemeinsame Karte bekommt, wenn mehrere Sammlungen dieselbe Sache haben */
-const RANG = ["tiere", "voegel", "pflanzen", "pilze", "spuren", "wolken", "verkehrszeichen", "frueher", "weltraum", "bilder", "filme", "modelle", "klexikon", "wortschatz"];
+const RANG = ["instrumente", "tiere", "voegel", "pflanzen", "pilze", "spuren", "wolken", "verkehrszeichen", "frueher", "weltraum", "bilder", "filme", "modelle", "klexikon", "wortschatz"];
 const platzIn = (reihe, id) => { const i = reihe.indexOf(id); return i < 0 ? reihe.length : i; };
 
 const alle = new Map();

@@ -65,10 +65,10 @@ function amFels(m, st, W, H) {
 }
 
 /* ---------- Im Wasser ---------- */
-/* m.S bekommt Abschnitte mit nass (Wasserlinie schneidet das Bild ab) und sink (so weit steckt es darin, Bildpunkte). null: gerade untergetaucht */
+/* Seehund und Schweinswal. Biber und Otter schwimmen im Raum, siehe szene-schwimmer.js. m.S bekommt Abschnitte mit nass (Wasserlinie schneidet das Bild ab) und sink (so weit steckt es darin, Bildpunkte). null: gerade untergetaucht */
 function imWasser(m, st, ende, W) {
-  const { r, S, I, id } = m, D = st.hoch - st.wl, wal = id === "schweinswal", robbe = id === "seehund", h = st.meer ? st.held ? [.05, .11] : wal ? [.045, .08] : [.07, .13] : st.schilf ? st.held ? [.34, .52] : [.42, .62] : st.held ? [.15, .30] : [.13, .32];
-  const y = st.wl + D * misch(...h, W.tiefe) + m.i * 5 * st.s, k = W.mass(m, y), [w0, w1] = frei(st, y), lang = I.w * k, haltung = wal ? "atmen" : robbe ? "schauen" : "schwimmen", hoch = q => (I.f[q] || I.f.ruhe)[5] / I.q * k, voll = hoch(haltung) + 3, linie = robbe ? voll - 52 * k : { biber: 26, otter: 21 }[id] * k;
+  const { r, S, I, id } = m; if (window.SzSchwimmer.WESEN[id]) return SzSchwimmer.plane(m, st, { ...W, ende, frei }); const D = st.hoch - st.wl, wal = id === "schweinswal", robbe = id === "seehund", h = st.meer ? st.held ? [.05, .11] : wal ? [.045, .08] : [.07, .13] : st.held ? [.15, .30] : [.13, .32];
+  const y = st.wl + D * misch(...h, W.tiefe) + m.i * 5 * st.s, k = W.mass(m, y), [w0, w1] = frei(st, y), lang = I.w * k, haltung = wal ? "atmen" : robbe ? "schauen" : "schwimmen", hoch = q => (I.f[q] || I.f.ruhe)[5] / I.q * k, voll = hoch(haltung) + 3, linie = voll - 52 * k;
   let t = W.ab, x, re = W.links; const stueck = (d, z) => { S.push({ a: t, d, z }); t += d; }, fort = d => stueck(d, () => null), lo = Math.max(w0, 0) + lang * .8, hi = Math.min(w1, st.breit) - lang * .8;
   if (hi - lo < lang * 1.5) return;
   if (wal) {
@@ -77,19 +77,11 @@ function imWasser(m, st, ende, W) {
     while (t < ende) { for (let i = 0, n = 3 + Math.floor(W.r() * 3); i < n; i++) { const X = x, R = re, d = 1.9, weg = lang * .85, v = R ? 1 : -1; stueck(d, u => { const q = klemm(u / d), b = Math.sin(q * Math.PI) ** .8, z = q < .45 ? "atmen" : "abtauchen"; return { x: X + v * weg * q, y, re: R, b: "atmen", b2: "abtauchen", m: weich(.35, .85, q), nass: 1, sink: misch(voll, hoch("ruhe") - 27 * k, b), neig: v * misch(-.20, .26, q), welle: b }; }); x += v * weg; const p = 3.2 + W.r() * 3; x += v * lang * .28 * p; fort(p); if (x < lo && !re || x > hi && re) break; } if (x < lo + (hi - lo) * .2) re = true; else if (x > hi - (hi - lo) * .2) re = false; x = klemm(x, lo, hi); fort(28 + W.r() * 45); }
     return;
   }
-  const auf = (d, runter) => { const X = x, R = re, v = R ? 1 : -1; stueck(d, u => { const q = runter ? klemm(u / d) : 1 - klemm(u / d), e = weich(0, 1, q); return { x: X + v * (runter ? 1 : -1) * e * lang * (robbe ? 0 : .22), y, re: R, b: haltung, nass: 1, sink: misch(linie, voll + 2, e), neig: robbe ? 0 : v * .42 * Math.sin(q * Math.PI * .8) * (runter ? 1 : -.7), ring: u }; }); if (!robbe) x += v * (runter ? 1 : 0) * lang * .22; };
+  const auf = (d, runter) => { const X = x, R = re; stueck(d, u => { const q = runter ? klemm(u / d) : 1 - klemm(u / d), e = weich(0, 1, q); return { x: X, y, re: R, b: haltung, nass: 1, sink: misch(linie, voll + 2, e), neig: 0, ring: u }; }); };
   if (robbe) {
     /* Nur der Kopf schaut heraus, dreht sich nach einer Pause woanders wieder herauf */
     fort(4 + r() * 12); while (t < ende - 30) { x = misch(lo, hi, r()); re = r() < .5; auf(1.8, false); const X = x, R = re, d = 9 + r() * 20, p = r() * 6; stueck(d, u => ({ x: X + Math.sin(u * .23) * 2, y, re: R, b: haltung, nass: 1, sink: linie + Math.sin(u * 1.5 + p) * 1.2 * k * Math.min(1, u, d - u), ruht: 1 })); auf(1.6, true); fort(14 + r() * 34); } return;
   }
-  /* Biber und Otter schwimmen hinter dem Ufer hervor, tauchen, kommen woanders hoch und verschwinden wieder hinter dem Ufer */
-  const schnell = (id === "otter" ? 34 : 25) * (k / .5) ** .5, draussen = l => { let q = l ? lo : hi; const v = l ? -1 : 1; while (q > -lang * 2 && q < st.breit + lang * 2 && !(st.ufer(q - v * lang * .6) < y - lang * .32)) q += v * 6; return q; };   // so weit, dass das Ufer davor alles verdeckt
-  const fahre = (zx, sanft) => { const X = x, dx = zx - x, R = dx > 0, p = r() * 6, d = Math.abs(dx) / schnell + sanft * .8; re = R; stueck(d, u => { const q = klemm(u / d), a = Math.min(.45, 1.6 / d), f = q < a ? q * q / (2 * a) : q > 1 - a ? 1 - a - (1 - q) ** 2 / (2 * a) : q - a / 2, v = klemm(Math.min(u, d - u) / 1.6); return { x: X + dx * f / (1 - a), y, re: R, b: haltung, nass: 1, sink: linie + Math.sin(u * 1.9 + p) * .7 * k, fahrt: v, a: u }; }); x = zx; };
-  const treibe = d => { const X = x, R = re, p = r() * 6; stueck(d, u => ({ x: X, y, re: R, b: haltung, nass: 1, sink: linie + Math.sin(u * 1.5 + p) * .9 * k * Math.min(1, u, d - u), ruht: 1 })); };
-  x = draussen(W.links); while (t < ende - 40) {
-    let v = x < (lo + hi) / 2 ? 1 : -1, n = 2 + Math.floor(r() * 3); fahre(misch(lo, hi, v > 0 ? .25 + r() * .25 : .5 + r() * .25), 1);
-    for (let i = 0; i < n && t < ende - 40; i++) { if (r() < .4) treibe(4 + r() * 9); auf(1.5, true); fort((id === "otter" ? 7 : 11) + r() * 18); x = misch(lo, hi, .15 + .7 * r()); re = r() < .5; auf(1.5, false); if (re ? x < hi - lang : x > lo + lang) fahre(re ? misch(x, hi, .4 + .4 * r()) : misch(x, lo, .4 + .4 * r()), 1); }
-    treibe(1 + r() * 4); fahre(draussen(!re), 1); fort(12 + r() * 40); }
 }
 
 /* ---------- Am Fluss ---------- */
@@ -112,20 +104,11 @@ function flussplan(st, r, id, wo, DAUER, A) {
   let t = 30 + r() * 20; W.zeiten = W.P.map(() => { const q = t; t += (W.ende - 60) / n * (.75 + .5 * r()); return q; }).map(z => z * Math.min(1, (W.ende - 50) / t)); if (wo === "hinten" && r() < .8) W.trink = 1 + Math.floor(r() * (n - 1)); return W;
 }
 const watet = (st, m, x) => { const F = window.SzFlussOrte, p = F.punkt(st, F.u(st, x), m.fluss.Y); return p.nass == null || m.fluss.Y < 3 ? 0 : Math.min(p.y - p.nass, m.A.cm * m.fluss.cm * .16); };
-/* Schwimmen in der Mitte (taucht auf und wieder ab) und vorn an der Scheibe (kommt aus dem Trüben, taucht durch, holt oft Luft) */
+/* In der Mitte schwimmen sie im Raum (szene-schwimmer.js), vorn an der Scheibe sieht man auch unter Wasser (kommt aus dem Trüben, taucht durch, holt oft Luft) */
 const SCHNELL = { otter: 55, biber: 42, nutria: 40, schermaus: 24, wasserspitzmaus: 20 };   // cm je Sekunde
 function flussWasser(m, st, W) {
-  const { r, S, I, id } = m, { cm, wl, Y } = m.fluss, { ende } = W, lang = I.w * cm, mitte = (W.lo + W.hi) / 2, halb = Math.max(W.hi - W.lo, W.scheibe ? lang * 2.4 : 0) / 2, U = W.scheibe ? window.SzFlussOrte.ufer(st, 3.02).map((u, i) => st.fluss.ort(u, 3).x + (i ? -.22 : .22) * lang) : [-1e9, 1e9],   // an der Scheibe nicht über das Ufer hinaus
+  if (!W.scheibe) return SzSchwimmer.plane(m, st, { ...W, ab: m.r() * 8 }); const { r, S, I, id } = m, { cm, wl, Y } = m.fluss, { ende } = W, lang = I.w * cm, mitte = (W.lo + W.hi) / 2, halb = Math.max(W.hi - W.lo, lang * 2.4) / 2, U = window.SzFlussOrte.ufer(st, 3.02).map((u, i) => st.fluss.ort(u, 3).x + (i ? -.22 : .22) * lang),   // an der Scheibe nicht über das Ufer hinaus
     eng = U[1] - U[0] < lang * .5, lo = eng ? mitte - lang * .3 : Math.max(mitte - halb, U[0]), hi = eng ? mitte + lang * .3 : Math.min(mitte + halb, U[1]), v0 = SCHNELL[id] * cm, linie = I.l * cm; let t = 5 + r() * 25; const stueck = (d, z) => { S.push({ a: t, d, z }); t += d; }, pause = d => stueck(d, () => null);
-  if (!W.scheibe) {
-    const voll = I.f.schwimmen[5] / I.q * cm + 3, bild = "schwimmen"; let x, re;
-    const auf = (d, runter) => { const X = x, R = re, v = R ? 1 : -1; stueck(d, u => { const q = runter ? klemm(u / d) : 1 - klemm(u / d), e = weich(0, 1, q); return { x: X + v * (runter ? 1 : -1) * e * lang * .22, y: wl, re: R, b: bild, nass: 1, sink: misch(linie, voll + 2, e), neig: v * .42 * Math.sin(q * Math.PI * .8) * (runter ? 1 : -.7), ring: u }; }); if (runter) x += v * lang * .22; };
-    while (t < ende - 40) { x = misch(lo, hi, .1 + .8 * r()); re = x < (lo + hi) / 2 ? r() < .85 : r() < .15; auf(1.5, false);
-      for (let i = 0, n = 1 + Math.floor(r() * 3); i < n; i++) { const X = x, ziel = re ? misch(x, hi, .5 + .5 * r()) : misch(x, lo, .5 + .5 * r()), dx = ziel - X, d = Math.abs(dx) / (v0 * .7) + .8, R = re, p = r() * 6; if (Math.abs(dx) > lang * .6) { stueck(d, u => { const q = klemm(u / d), a = Math.min(.45, 1.4 / d), f = q < a ? q * q / (2 * a) : q > 1 - a ? 1 - a - (1 - q) ** 2 / (2 * a) : q - a / 2; return { x: X + dx * f / (1 - a), y: wl, re: R, b: bild, nass: 1, sink: linie + Math.sin(u * 1.9 + p) * .7 * cm * Math.min(1, u, d - u), fahrt: klemm(Math.min(u, d - u) / 1.4), a: u }; }); x = ziel; }
-        const X2 = x, e = 2 + r() * 6; stueck(e, u => ({ x: X2, y: wl, re: R, b: bild, nass: 1, sink: linie + Math.sin(u * 1.5) * .9 * cm * Math.min(1, u, e - u), ruht: 1 })); }
-      auf(1.5, true); pause(9 + r() * 26); }
-    return;
-  }
   const F = window.SzFlussOrte, [nz, , tz] = I.gang.zug, [nt, , tt] = I.gang.tauchen, hoch = I.f.tauchen0[3] / I.q * cm, oben = wl + linie, grund = x => Math.min(F.punkt(st, F.u(st, x), Y).y, st.hoch - 4) - hoch * .5, tiefe = x => Math.max(oben + 1, grund(x)), lauf = (n, um, u, w) => { const f = u / um % 1 * n, i = Math.floor(f); return { b: w + i, b2: w + (i + 1) % n, m: f - i }; };
   /* Ein Durchgang: tief herein, vielleicht herauf zum Atmen, wieder hinab und im Trüben verschwinden */
   while (t < ende - 40) {
@@ -168,13 +151,13 @@ function amStrand(m, st, W, H) {
 /* ---------- Wasser und Bau zeichnen ---------- */
 /* Spiegelbild und Linie am Wasser. bild(c) malt das Tier an seinen Platz, geschnitten an der Wasserlinie y */
 function wasser(c, st, z, lang, h, ein, bild) {
-  const li = (st.tl || st.h.licht), hell = a => `rgba(${[235, 243, 248].map((v, i) => Math.round(v * Math.min(1, li[i] * .85 + .12)))},${a})`, dunkel = a => `rgba(${[22, 42, 54].map((v, i) => Math.round(v * li[i]))},${a})`, t = z.a || 0, v = z.re ? 1 : -1, { x, y } = z, g = st.fluss ? Math.min(1, lang * .008) : Math.max(.6, lang * .011), da = klemm(h / (lang * .06)) * (st.fluss ? .6 : 1);
+  const li = (st.tl || st.h.licht), hell = a => `rgba(${[235, 243, 248].map((v, i) => Math.round(v * Math.min(1, li[i] * .85 + .12)))},${a})`, dunkel = a => `rgba(${[22, 42, 54].map((v, i) => Math.round(v * li[i]))},${a})`, t = z.a || 0, v = z.re ? 1 : -1, G0 = (z.gier || 0) * Math.PI / 180, quer = Math.cos(G0), laengs = -Math.sin(G0) * .10, { x, y } = z, g = st.fluss ? Math.min(1, lang * .008) : Math.max(.6, lang * .011), da = klemm(h / (lang * .06)) * (st.fluss ? .6 : 1);
   if (!st.meer && h > 1) { c.save(); c.beginPath(); c.rect(x - lang * 1.6, y, lang * 3.2, h * .8); c.clip(); c.translate(0, 2 * y); c.scale(1, -1); c.globalAlpha = ein * .30; c.translate(0, y * .3); c.scale(1, .7); bild(c); c.restore(); }
+  /* Kielwasser: zwei Linien, die hinter dem Tier auseinanderlaufen, das Tier liegt darüber */
+  if (z.fahrt > .02) { c.save(); c.globalAlpha = ein * da; c.lineCap = "round"; for (const s of [-1, 1]) for (let i = 0; i < 2; i++) { const L = lang * (1.5 + i * .9) * z.fahrt, a = lang * .40 * (1 - i * .5), P = u => { const l = a - (L + a) * u, b = s * u * lang * (1 + i * .5) + Math.sin(u * 9 - t * 2.4) * g * .5 * u; return [x + v * quer * l - v * laengs * b * 1.2, y + .5 - laengs * l + b * quer * (s > 0 ? .17 : .10)]; }, [x0, y0] = P(0), [x1, y1] = P(1), G = c.createLinearGradient(x0, y0, x1, y1 + .01); G.addColorStop(0, hell((.5 - i * .2) * (.3 + .7 * quer))); G.addColorStop(1, hell(0)); c.strokeStyle = G; c.lineWidth = g * (.9 - i * .25); c.beginPath(); for (let q = 0; q <= 8; q++) c.lineTo(...P(q / 8)); c.stroke(); } c.restore(); }
   c.save(); c.beginPath(); c.rect(x - lang * 1.8, y - h - lang, lang * 3.6, h + lang + .3); c.clip(); c.globalAlpha = ein; bild(c); c.restore();
-  c.save(); c.globalAlpha = ein * da; c.lineCap = "round"; const w = lang * (z.b === "schauen" ? .17 : .40);
+  c.save(); c.globalAlpha = ein * da; c.lineCap = "round"; const w = lang * (z.b === "schauen" ? .17 : misch(.13, .40, quer));   // quer, laengs: so liegt der Weg im Bild, von der Seite 1 und 0
   c.strokeStyle = hell(.55); c.lineWidth = g; c.beginPath(); c.moveTo(x - w, y + .4); c.quadraticCurveTo(x, y + g * 1.4, x + w * 1.05, y + .3); c.stroke(); c.strokeStyle = dunkel(.28); c.beginPath(); c.moveTo(x - w * .9, y + g * 1.3); c.lineTo(x + w * .9, y + g * 1.3); c.stroke();
-  /* Kielwasser: zwei Linien, die hinter dem Tier auseinanderlaufen */
-  if (z.fahrt > .02) for (const s of [-1, 1]) for (let i = 0; i < 2; i++) { const L = lang * (1.5 + i * .9) * z.fahrt, G = c.createLinearGradient(x + v * w, 0, x - v * L, 0); G.addColorStop(0, hell(.5 - i * .2)); G.addColorStop(1, hell(0)); c.strokeStyle = G; c.lineWidth = g * (.9 - i * .25); c.beginPath(); c.moveTo(x + v * w * (1 - i * .5), y + .5); for (let q = 1; q <= 8; q++) { const u = q / 8; c.lineTo(x + v * w * (1 - i * .5) - v * (L + w) * u, y + s * u * lang * (s > 0 ? .17 : .10) * (1 + i * .5) + Math.sin(u * 9 - t * 2.4) * g * .5 * u); } c.stroke(); }
   c.restore(); if (z.ring != null || z.ruht || z.welle) { c.save(); c.strokeStyle = hell(1); const T = performance.now() / 1000, u = z.ring ?? T; for (let i = 0; i < 3; i++) { const q = z.ring != null ? klemm(u / 1.6 - i * .16) : (u / 3.2 + i / 3) % 1; if (q <= 0) continue; c.globalAlpha = ein * (z.ruht ? .28 : .55) * (1 - q); c.lineWidth = g * .9; c.beginPath(); c.ellipse(x, y + .5, w * (.7 + 1.1 * q), w * (.14 + .24 * q), 0, 0, 7); c.stroke(); } c.restore(); }
 }
 /* Eingang eines Baus: dunkles Loch mit ausgeworfener Erde. Liegt da, solange der Bewohner unterwegs ist */

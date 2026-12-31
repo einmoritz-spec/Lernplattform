@@ -151,7 +151,3 @@ Orff wurde nie Mitglied der NSDAP, gehörte aber berufsbedingt der Reichsmusikka
 - Anton Stingl, „Die Orffschen Instrumente und ihre Verwendung im Kindergarten“ (1960): Bau, Klang und Anschlag, in einzelnen Ansichten zeitgebunden [[mucsting 178–182]]
 - Michael Kugler, „Orff-Instrumente / Orff-Instrumentarium“, Lexikon der Orff-Schulwerk Gesellschaft: Geschichte des Instrumentariums, mit Literaturliste [[mucorff 1]]
 - Siegfried Göllner, Biografie zu Carl Orff für die Stadt Salzburg: vor allem zur NS-Zeit [[mucsalz 1]]
-
-## Bilder
-![Triangel, Anfang 19. Jahrhundert](musik/instrumente/triangel.webp)
-![Schellentrommel aus den USA, 19. Jahrhundert](musik/instrumente/schellentrommel.webp)
