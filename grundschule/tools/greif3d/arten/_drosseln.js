@@ -4,11 +4,11 @@
      Körper   achse (8 Punkte [x, y, oben, unten, seitlich] vom Schwanzansatz zum Hals: oben / unten / seitlich = Halbmesser quer zur Achse; das ist der wichtigste Wert für Form und Haltung),
               breit (1, Faktor auf alle Halbmesser), sk (einzelne Gelenke, etwa KNIE, FERSE, HALS_A), schwanzrichtung ([-.900, -.436]), schenkel (1.55 Dicke)
               Liegt die Achse steiler oder tiefer, müssen bug, flrichtung, schwanzrichtung, sk.SCHWANZ und sk.HALS_A (Punkt auf der Achse etwa bei Punkt 6) mitgehen
-     Kopf     kopf (1.32 Größe), kopfmitte ([9.0, 29.8] Welt), kopfbreit (1), auge (1.22 Halbmesser), augenort ([7.5, 33.4] Kopfmaß), iris, pupille (.62), ring, ringaussen, ringbreit (.36), augeextra {glanz}, mundwinkel (8.75 Kopfmaß x, kleiner = weiter hinten), nacken (1 füllt die Kerbe zwischen Hinterkopf und Rücken, 0 aus)
+     Kopf     kopf (1.32 Größe), kopfmitte ([9.0, 29.8] Welt), kopfbreit (1), auge (1.22 Halbmesser), augenort ([7.5, 33.4] Kopfmaß), iris, pupille (.62), ring, ringaussen, ringbreit (.36), augeextra {glanz}, hoehle ([8.35, 33.3] Mulde ums Auge, mitnehmen, wenn das Auge weiter hinten sitzt), mundwinkel (8.75 Kopfmaß x, kleiner = weiter hinten), nacken (1 füllt die Kerbe zwischen Hinterkopf und Rücken, 0 aus)
      Schnabel schnabelform { lang 4.0, hoch .74, tief .56, dick .64, first 1.6 (kleiner = gleichmäßig spitz, größer = lange hoch, dann rund herab), kinn 1.2, haken .12 }, horn, spitz oder schnabelfarbe(t, hoch, oben) → RGB, lippe, rachen, zunge, borsten (0 keine, sonst Länge), schnabelform.x (9.0 Ansatz, größer = Schnabel schaut weiter heraus), schnabelwurzel (1.55 Dicke des Gesichts am Schnabelansatz)
      Flügel   flz (.76 Länge angelegt), hand (.66 Länge der Handschwingen offen), hand10 / zu10 (zehn Längen offen / angelegt), finger (4), tief (1 Flügeltiefe offen), flrichtung ([-.896, -.443]), bug ([5.4, 22.4] Flügelbug), flbreit (1.2 Hülle, muss zum Körper passen, sonst schwebt der Flügel oder steckt im Körper), huellkurz (.5), spann (40.5 halbe Spannweite = spannweite_cm * 27 / laenge_cm)
      Schwanz  schwanz (16 Länge), schwanzbreit (1.45 halbe Federbreite), stufe (.06, äußere Federn kürzer: stufe * k², k 0 bis 5, negativ = gegabelt), faecher (40 Grad)
-     Beine    fuss (.92 Zehen), lauf (.74 Dicke), beinfarbe       Verhalten vh, gewichte, gleiten
+     Beine    fuss (.92 Zehen), lauf (.74 Dicke), beinfarbe, kralle       Verhalten vh, gewichte, gleiten
      Farben   kopffarbe({p, x, y, z, r, l, q}) x, y vom Auge aus im Kopfmaß (1 = 1.32 Bauplan-cm), p Ort in der Welt; ruecken({p, u, v, z, r, zz}), unten({p, u, v, z, r, zz, h, mitte, L}), hose, steiss, buerzel: je { c, rand, randb, typ, mc, w, franse, breit, heb, kehle }
               z Zufall je Feder 0 bis 1, r weiches Rauschen (für unregelmäßige Grenzen), u Lage auf der Achse: 0 Schwanzansatz, 3 bis 5 Brust und Rücken, 6 bis 8 Hals; v 1 Rücken bis -1 Bauch. haube: so viel höher wird das Sammlungsbild
               typ 1 dunkler Schaftstrich, 3 Tropfen an der Spitze, 0 ohne; mc Farbe des Musters, w Schärfe
@@ -35,7 +35,7 @@ const schmal = l => [l[0], l[1], l[2] * (1 + .75 * auf(7.0, 9.0, l[0]) * auf(33.
 function kopf0(p) { const q = [p[0], p[1], Math.abs(p[2])], b = KB;
   let d = kugel(p, [6.0, 33.45, 0], [3.6, 3.1, 3.42 * b], -.04); d = weich(d, kugel(p, [6.0, 32.0, 0], [3.3, 2.85, 3.55 * b], -.1), 1.2); d = weich(d, kugel(p, [7.8, 32.8, 0], [2.05, 2.0, 1.95 * b], -.3), 1.2);
   d = weich(d, kegel(p, [8.2, 32.65, 0], [Math.min(9.9, SB.x + .28 * SB.lang), 32.35, 0], S.schnabelwurzel || 1.55, 1.0 * SB.dick)[0], .9);
-  d = -weich(-d, kugel(q, [8.35, 33.3, 3.5 * b], [1.5, .8, 1.15], 0), .7); return d; }
+  d = -weich(-d, kugel(q, [...(S.hoehle || [8.35, 33.3]), 3.5 * b], [1.5, .8, 1.15], 0), .7); return d; }
 const kopf = p => KK * kopf0(schmal(L(p)));
 const kopfW = p => { const l = schmal(L(p)); return KK * kopf0(l); };
 const bein = (p, s) => kegel(p, [SK.KNIE[0] - .9, SK.KNIE[1] + .5, SK.KNIE[2] * s * .92 * BR], [SK.FERSE[0] + .25, SK.FERSE[1] + .7, SK.FERSE[2] * s], (S.schenkel || 1.55) * BR, .62);
@@ -149,7 +149,7 @@ const SL = S.schwanz || 16, SCHWANZ = { richtung: [...SR, 0], oben: [SR[1], -SR[
 
 /* ==================== 6. Beine, Rumpfform im Flug, Verhalten ==================== */
 const bf = S.fuss || .92, ld = S.lauf || .74;
-const BEIN = { farbe: S.beinfarbe || [112, 76, 58], kralle: [18, 18, 21], knie: .40 * ld, lauf: [.41 * ld, .08, .10], sohle: .36,
+const BEIN = { farbe: S.beinfarbe || [112, 76, 58], kralle: S.kralle || [18, 18, 21], knie: .40 * ld, lauf: [.41 * ld, .08, .10], sohle: .36,
   zehen: [[.42, 2.7 * bf], [0, 3.5 * bf], [-.42, 2.6 * bf]], zehR: [.34 * ld * 1.05, .22 * ld * 1.05, .06], hinten: [1.7 * bf, 1.5 * bf], krallen: [1.0 * bf, 1.15 * bf, 1.0 * bf], krallR: [.19 * bf, .015], befiedert: null };
 const FORM = { schmal: [[.94, .88, .86], [.90, .80, .84], [.88, .76, .82], [.86, .76, .82], [.86, .78, .84], [.86, .82, .84], [.90, .86, .84], [.96, .94, .88], [1, 1, .96]], beuge: [0, 0, 0, .06, .20, .40, .50, .40, 0], knieFlug: [3.4, 1.6, .42], laufFlug: .42 };
 /* Verhalten: Satz „singvogel“ in js/greif3d-leben.js mit eigenen Grundwerten, hier nur, was am Körperbau hängt */
