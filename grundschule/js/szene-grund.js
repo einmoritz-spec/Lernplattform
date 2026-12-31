@@ -403,9 +403,9 @@ const FARBE = /*FARBE*/{
     winter: [["#c3beb2","#c3beb2"],["#a6a086","#a6a086"],["#c7bea7","#d2cdc5"]],
   },
   wald: {
-    fruehling: [["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#5a7046","#4c5e43"],["#9fa771","#8ea967"],["#778c4f","#617850"]],
-    sommer: [["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#374c2f","#2d3f2f"],["#98a16b","#89a061"],["#657f47","#597048"]],
-    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#5d4d2c","#4d4133"],["#b19f64","#af9d56"],["#867641","#7a7342"]],
+    fruehling: [["#7b9477","#7b9477"],["#6e8964","#6e8964"],["#50623c","#4a5c42"],["#9ba36d","#89a362"],["#768b4d","#5f7750"]],
+    sommer: [["#64856d","#64856d"],["#4c6e4e","#4c6e4e"],["#3a4e33","#36493a"],["#969e68","#889c5d"],["#667f46","#586f48"]],
+    herbst: [["#9c896b","#9c896b"],["#8f6a43","#8f6a43"],["#5d4d2c","#4d4133"],["#af9e63","#ac9b54"],["#867641","#7a7342"]],
     winter: [["#cad4e2","#9aa9b9"],["#8898a0","#8898a0"],["#737867","#636b5f"],["#dce1dc","#d8ded8"],["#dce0d8","#d8ddd6"]],
   },
   alpen: {
@@ -426,7 +426,7 @@ const FLAECHEN = {
   wald: st => { const F = farben("wald", st), W = st.lichtung, S = st.s, D = st.hoch - st.wl, B = st.breit, dicht = x => W.kante(x) - W.hoehe(x) * (.60 + .22 * rausch(x / S / 26, 5));
     return [{ oben: x => st.wl - HUEGEL[1](x, S, B), f: F[0], platz: 0, nr: 0, hoehe: 170 * S, von0: st.wl - 170 * S, dunst: [.36, .82], tiefe: .25 }, { oben: x => st.wl - wald.ferne(x, S, B) - 20 * S, f: F[1], platz: 1, nr: 1, hoehe: 110 * S, von0: st.wl - 110 * S, dunst: [.42, .60], tiefe: .4 },
       { oben: dicht, unten: st.wl + D * .12, f: F[2], platz: 2, nr: 2, hoehe: 300 * S, dunst: [.12, .16], tiefe: .7, baeume: W.hinten.filter(b => b.r === 0).map(b => [b.x, b.y, b.h]) },
-      { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, ...(st.jahr === "winter" ? [] : [{ umriss: spechtkrone(st), f: F[2], hoehe: st.hoch, tiefe: .9 }]), { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
+      { oben: W.kante, unten: st.hoch, f: F[3], platz: 3, nr: 3, hoehe: D, dunst: [.16, 0], tiefe: .85, baeume: W.mitte.filter(b => !b.ding).map(b => [b.x, b.y, b.h]) }, { umriss: st.teich.rand.filter((_, i) => i % 9 === 0).map(p => [p.x, p.y]), f: { fruehling: ["#5f684f", "#788968"], sommer: ["#565e49", "#6f8266"], herbst: ["#676248", "#828366"], winter: ["#999ea1", "#a9aead"] }[st.jahr], hoehe: st.teich.ry * 2, von0: st.teich.y - st.teich.ry, tiefe: .9 }, { oben: st.boden, f: F[4], platz: 4, nr: -1, hoehe: D * .7, tiefe: 1 }, ...(st.jahr === "winter" ? [] : [{ umriss: spechtkrone(st), f: F[2], hoehe: st.hoch, tiefe: .9 }]), { umriss: spechtstamm(st), f: STAMM[st.jahr], hoehe: st.hoch, tiefe: 1 }]; },
   /* Fluss, Farben von Hand abgelesen (gerechnetes Bild ohne Ebenen): ferne Bäume, Wasser, Blick unter Wasser, zuletzt die dunklen Ufer an beiden Rändern */
   fluss: st => { const y = st.fluss.horizont, S = st.s, D = st.hoch - st.wl, W = { fruehling: ["#5f704a", "#6e7760", "#6b7161", "#42443b", "#4b622a", "#373e2d"], sommer: ["#50604a", "#676d5d", "#5a6053", "#3c3f36", "#40522d", "#383e32"], herbst: ["#7a6b4c", "#887f66", "#80775f", "#3f4037", "#92692d", "#4c4031"], winter: ["#7b7f7a", "#6a6d66", "#62655f", "#3c3d36", "#605f54", "#454a44"] }[st.jahr], rand = x => Math.abs(x / st.breit - .5) * 2, wild = x => .85 + .3 * rausch(x / 46 / S, 3);
     const A = y * { breit: .75, tablet: .32, hoch: .42 }[st.fluss.K.id];   // Höhe der Bäume am Rand
