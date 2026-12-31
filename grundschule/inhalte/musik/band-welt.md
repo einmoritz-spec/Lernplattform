@@ -119,3 +119,11 @@ Der **Dudelsack** oder die **Sackpfeife** ist ein Blasinstrument mit einem Winds
 - Deutsches Museum in München, Ausstellung Musikinstrumente, unter anderem mit Vorführungen zur elektronischen Klangerzeugung [[muadmmus 1]]
 - UNESCO, Seiten zum immateriellen Kulturerbe: Oud und Mbira (englisch) [[muaounes 1]] [[muambira 1]]
 - AIATSIS, Seite zum Didjeridu (englisch) [[muaaiats 1]]
+
+## Bilder
+![Akustische Gitarre, um 1835–40](musik/instrumente/gitarre.webp)
+![Oud aus der Türkei, 1916](musik/instrumente/oud.webp)
+![Saz (Bağlama) aus der Türkei, Ende 19. Jahrhundert](musik/instrumente/saz.webp)
+![Sitar aus Indien, Ende 19. Jahrhundert](musik/instrumente/sitar.webp)
+![Dudelsack (Binioù) aus der Bretagne, 19. Jahrhundert](musik/instrumente/dudelsack.webp)
+![Nyonganyonga, ein Instrument mit Metallzungen wie die Mbira, um 1900](musik/instrumente/nyonganyonga.webp)
