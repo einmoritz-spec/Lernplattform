@@ -1,0 +1,414 @@
+{
+ "thema": "musik/orchester",
+ "titel": "Klopfen, zupfen, pusten: Wie machst du einen Klang?",
+ "kurz": "Die Kinder probieren drei Spielweisen an Klanginseln aus, hören mit geschlossenen Augen und begleiten ein Lied.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Klänge verschiedener Spielweisen hörend unterscheiden und beim Singen und Spielen benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "ausgewählte Instrumente verschiedener Instrumentengruppen unterscheiden, benennen (DS) und an ihrem Klang erkennen."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, ob ein Klang geklopft, gezupft oder gepustet ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den drei Klanginseln",
+     "mass": "vorsichtig und nacheinander",
+     "inhalt": "Klänge durch Klopfen, Zupfen und Pusten",
+     "op": "erzeugen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Vormachen durch ein anderes Kind",
+     "erw": "und zu jedem Klang leise und laut spielen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit geschlossenen Augen",
+     "mass": "durch das passende Handzeichen",
+     "inhalt": "geklopfte, gezupfte und gepustete Klänge",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten vor sich",
+     "erw": "und das Ding nennen, das geklungen hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Lied „Backe, backe Kuchen“",
+     "mass": "nur auf das Zeichen der eigenen Gruppenkarte",
+     "inhalt": "mit der eigenen Spielweise das Singen",
+     "op": "begleiten"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Klopfen",
+     "erw": "durch Zupfen oder Pusten im ruhigen Schlag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem selbst gewählten Ding",
+     "mass": "mit den Wörtern klopfen, zupfen oder pusten",
+     "inhalt": "die eigene Spielweise",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Bildkarte",
+     "erw": "mit einem ganzen Satz „Ich habe …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Sack, der klingt",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt verdeckt in einem Beutel eine Trommel klopfen und dann ein Gummiband zupfen.\nFragt: „Was klingt da? Was mache ich mit den Händen?“\nHolt die Dinge heraus, pustet noch über eine Flasche und zeigt drei Bildkarten: klopfen, zupfen, pusten.",
+    "kinder": "Lauschen und vermuten.\nMachen die Handbewegung nach: klopfen, zupfen.\nBlasen in die Luft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Beutel, 1 Handtrommel, 1 Gummiband-Schachtel, 1 Flasche"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spielweisen"
+     }
+    ],
+    "kommentar": "Die Frage nach den Händen lenkt von „Was ist das?“ auf „Wie wird es gespielt?“."
+   },
+   {
+    "phase": "Drei Klanginseln",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt an jeder Insel einmal, wie es geht, und übt das Stillezeichen (zusammen etwa 3 Minuten).\nSagt: „Auf den Gong wandert ihr weiter.“\nFragt an den Inseln: „Was machst du? Zittert etwas?“",
+    "kinder": "Klopfen auf Trommel und Klanghölzer, zupfen Gummibänder, pusten über die eigene Flasche.\nSagen: „Ich zupfe.“\nWechseln beim Gong.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spielweisen"
+     },
+     {
+      "typ": "frei",
+      "name": "Insel 1: Trommeln und Klanghölzer, Insel 2: Gummiband-Schachteln, Insel 3: je Kind 1 Flasche"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     }
+    ],
+    "kommentar": "Jedes Kind handelt an allen drei Inseln. Das Wort kommt zur Bewegung dazu.",
+    "auftrag": [
+     "12 Minuten",
+     "Probiere an jeder Insel, wie es klingt.",
+     "In drei Gruppen",
+     "Bildkarte an der Insel, Vormachen",
+     "Fertig, wenn du an allen drei Inseln warst.",
+     "Sage einem Kind, was du getan hast.",
+     "Klanginseln"
+    ],
+    "teile": [
+     {
+      "n": "Klopfen",
+      "t": "Trommel und Klanghölzer, 3 Minuten."
+     },
+     {
+      "n": "Zupfen",
+      "t": "Gummiband vom Gesicht weg zupfen, 3 Minuten."
+     },
+     {
+      "n": "Pusten",
+      "t": "Über die eigene Flasche pusten, 3 Minuten."
+     }
+    ]
+   },
+   {
+    "phase": "Ohren auf: Wie wurde gespielt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Alle schließen die Augen. Spielt hinter einem Tuch einen Klang.\nSagt: „Zeigt mit den Händen, wie ich es gemacht habe.“\nLässt danach freiwillige Kinder spielen.",
+    "kinder": "Hören und zeigen: Faust klopft, Finger zupfen, Mund pustet.\nÖffnen die Augen und prüfen.\nWer möchte, spielt selbst.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch und je ein Ding von jeder Insel"
+     }
+    ],
+    "kommentar": "Jetzt müssen die Ohren allein entscheiden. Das Handzeichen zeigt jedes Kind, auch ohne Worte."
+   },
+   {
+    "phase": "Unser Lied bekommt drei Klänge",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Singt „Backe, backe Kuchen“ vor, die Kinder singen Zeile für Zeile nach.\nErklärt kurz: „Gehl heißt gelb.“\nTeilt drei Gruppen ein: Klopfen, Zupfen, Pusten.\nHält die Karte der Gruppe hoch, die bei der nächsten Zeile spielt, am Ende alle drei.",
+    "kinder": "Singen oder summen.\nSpielen nur, wenn die eigene Karte oben ist, und warten sonst.\nSpielen den Schluss gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Backe, backe Kuchen“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spielweisen"
+     },
+     {
+      "typ": "frei",
+      "name": "Dinge von den Klanginseln"
+     }
+    ],
+    "kommentar": "Warten und Einsetzen üben das Zuhören aufeinander. So entsteht aus drei Klängen ein gemeinsames Stück."
+   },
+   {
+    "phase": "Reflexion: Mein Lieblingsklang",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Welchen Klang mochtest du? Wie hast du ihn gemacht?“\nSagt: „In einem großen Orchester klopfen, streichen und pusten auch viele Menschen zusammen.“\nDaumenprobe: „Ich höre, ob es geklopft, gezupft oder gepustet ist.“",
+    "kinder": "Zeigen ihr Ding oder die Karte: „Ich habe gepustet.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spielweisen"
+     }
+    ],
+    "kommentar": "Jedes Kind benennt eine eigene Handlung. Der Ausblick auf das Orchester bleibt ohne Fachnamen."
+   }
+  ],
+  "material": "4 Handtrommeln, 8 Paar Klanghölzer\n8 Schachteln mit je 2 Gummibändern\nJe Kind: 1 eigene kleine Flasche\n1 Beutel, 1 Tuch, 1 Gong, Lautsprecher für die App",
+  "notizen": "Plan B\n– Flaschen bleiben stumm: auf den Handrücken pusten und lauschen, oder die Lehrkraft pustet vor.\n– Zu laut: nur eine Insel spielt, die anderen hören zu.\nErwartete Ergebnisse\n– Trommel und Hölzer: klopfen. Gummiband: zupfen. Flasche: pusten.\nSicherheit\n– Gummiband vom Gesicht weg. Jedes Kind pustet nur an seiner Flasche. Schlägel bleiben unten.\nOrganisation\n– Niemand muss allein singen oder vorspielen.",
+  "sachanalyse": "Wie Klänge entstehen\n– Bei Schlaginstrumenten entsteht der Klang durch Schlagen oder Klopfen [[muaschl 1]]\n– Die Harfe hat Saiten und wird gezupft [[muaharfe 1]]\n– Bei den Flöten trifft ein Luftstrom aus einem schmalen Spalt auf eine Kante [[muawid 105]]\n– In Saiten- und Blasinstrumenten entsteht beim Spielen eine stehende Welle, bei den einen schwingt die Saite, bei den anderen die Luftsäule [[muawid 89]]\nWas im Orchester dazugehört\n– Ein Orchester ist eine größere Gemeinschaft von Instrumentalisten, die gemeinsam unter einer Leitung Musik aufführen [[muaorchw 1]]\n– Den Kern bilden die Streicher, dazu kommen Holzbläser, Blechbläser und Schlagwerk [[muaorch 1]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Lieder nachsingen, Klanghölzer halten und auf ein Zeichen still werden. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf ein Zeichen still werden",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Liedzeile nachsingen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "die Wörter klopfen, zupfen, pusten verstehen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Klänge macht man nur durch Schlagen."
+    },
+    {
+     "t": "Lauter ist immer besser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und ein Kind zum Vormachen für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Leise und laut spielen und das Ding benennen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Jedes Verb mit der Handbewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Drei Inseln vor der Stunde aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den drei Klanginseln vorsichtig und nacheinander Klänge durch Klopfen, Zupfen und Pusten erzeugen.",
+   "Die Schülerinnen und Schüler können mit geschlossenen Augen durch das passende Handzeichen geklopfte, gezupfte und gepustete Klänge unterscheiden.",
+   "Die Schülerinnen und Schüler können beim Lied „Backe, backe Kuchen“ nur auf das Zeichen der eigenen Gruppenkarte mit der eigenen Spielweise das Singen begleiten.",
+   "Die Schülerinnen und Schüler können an einem selbst gewählten Ding mit den Wörtern klopfen, zupfen oder pusten die eigene Spielweise benennen."
+  ],
+  "vorher": [
+   {
+    "t": "Jedes Kind bringt eine kleine leere Flasche mit",
+    "tage": 7
+   },
+   {
+    "t": "Gummibänder über offene Schachteln spannen und prüfen",
+    "tage": 1
+   },
+   {
+    "t": "„Backe, backe Kuchen“ in der App anhören und die Karten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Drei Klanginseln aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Spielweisen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "klopfen",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "zupfen",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "pusten",
+      "r": "",
+      "bild": "zeichen:wind"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klang-Echo",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Spielt eine kurze Folge: klopfen, klopfen, pusten. Sagt: „Macht sie mit euren Händen und dem Mund nach.“",
+   "kinder": "Ahmen die Folge mit Klopfen auf die Knie, Zupfbewegung und Pusten nach und erfinden selbst eine.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Spielweisen"
+    }
+   ],
+   "kommentar": "Die drei Spielweisen werden in einer Reihenfolge gehört und behalten. Lohnt sich, wenn die Kinder noch aufmerksam sind. Für das Ziel ist sie nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Klopfen, Zupfen und Pusten stehen für grundlegende Arten, einen Klang hervorzubringen. Darauf baut später die Ordnung der Instrumente auf, ohne dass hier schon deren Gruppennamen nötig sind.",
+   "gegenwart": "Die Kinder klopfen auf Tische, zupfen an Gummis und pusten in Flaschen, oft ohne gezielt hinzuhören. Aus Kindergarten und Musikstunde kennen viele Trommel und Klanghölzer.",
+   "zukunft": "In Klasse 2 werden aus den Spielweisen die Gruppen des Orchesters, und das Streichen kommt als eigene Art dazu. Genaues Hören und Warten auf den Einsatz tragen jedes gemeinsame Musizieren.",
+   "struktur": "Ein Klang braucht eine Handlung an einem Ding. Verschiedene Handlungen führen zu hörbar verschiedenen Klängen, und dieselbe Handlung kann leise oder laut sein.",
+   "zugang": "Der verdeckte Klang weckt Neugier. Jedes Kind handelt an drei Inseln, die Handzeichen machen das Gehörte sichtbar. Lesen und Schreiben sind nicht nötig.",
+   "reduktion": "Nur drei Spielweisen. Streichen bleibt weg, weil kein Streichinstrument vorausgesetzt wird, ebenso alle Fachnamen. Gummiband und Flasche sind einfache Stellvertreter für gezupfte Saite und angeblasene Kante.",
+   "methodik": "Erst Rätsel, dann Ausprobieren, dann Hören ohne Sehen, dann gemeinsames Lied. Stationen statt Vorführen, weil jedes Kind selbst handeln soll. Ein Arbeitsblatt würde Klasse 1 hier nur vom Klang wegführen.",
+   "diff": "Alle erkunden, hören und begleiten. Basis: Bildkarten, Vormachen, Klopfen als Begleitung. Erweitert: laut und leise, Ding benennen, Zupfen oder Pusten im Schlag. Die Lehrkraft beobachtet an den Inseln, wer schon sicher ist.",
+   "schwierig": "Die Flasche klingt nicht: Unterlippe an den Rand, sanft pusten, sonst zählt das Hauchen als Versuch. Alle spielen zugleich: Gong und Ruhehaltung üben. Zupfen und Klopfen werden beim Gummiband vermischt: Bewegung vormachen und benennen."
+  }
+ },
+ "blaetter": []
+}

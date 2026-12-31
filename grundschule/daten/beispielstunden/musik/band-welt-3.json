@@ -1,0 +1,427 @@
+{
+ "thema": "musik/band-welt",
+ "titel": "Holz, Metall oder Fell? Unsere erste Klangband",
+ "kurz": "Die Kinder erraten Instrumente hinter einem Tuch, sortieren sie in drei Klanggruppen und begleiten als Klangband „Alle meine Entchen“.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Orffinstrumente nach Holz, Metall und Fell am Klang unterscheiden und zusammen spielen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "Orffinstrumente in Gruppen einordnen (z. B. Holz-, Metall- und Fellklinger), benennen und ihre besonderen Merkmale beschreiben"
+   }
+  },
+  "kinderziel": "Heute höre ich, ob Holz, Metall oder ein Fell klingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören hinter einem Tuch",
+     "mass": "durch Zeigen auf eine Karte",
+     "inhalt": "den Klang von Holz, Metall und Fell",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Instrument zum Vergleich daneben",
+     "erw": "und dazu sagen, ob der Klang lange oder kurz dauert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Instrumenten im Sitzkreis",
+     "mass": "nach dem Material",
+     "inhalt": "jedes Instrument einem der drei Reifen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Gruppen: Holz und Metall",
+     "erw": "und ein Instrument aus zwei Materialien besprechen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Klangband zum Lied „Alle meine Entchen“",
+     "mass": "nur beim Zeichen der eigenen Gruppe",
+     "inhalt": "das eigene Instrument",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Partnerkind, das den Einsatz antippt",
+     "erw": "indem sie selbst die Karten für die Gruppen hochhalten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer klingt hinter dem Tuch?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spannt ein Tuch auf und spielt dahinter nacheinander Klanghölzer, Triangel und Handtrommel.\nFragt nach jedem Klang: „Was war das? Wie klang es?“\nHolt die Instrumente hervor und spielt jedes noch einmal sichtbar.",
+    "kinder": "Lauschen mit geschlossenen Augen.\nRaten: „Eine Trommel.“ „Etwas Helles.“\nVergleichen ihre Vermutung mit dem Instrument.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch, 1 Paar Klanghölzer, 1 Triangel, 1 Handtrommel"
+     }
+    ],
+    "kommentar": "Ohne Bild müssen die Kinder allein auf den Klang hören. Danach wird sofort aufgelöst, damit jedes Ohr eine Rückmeldung bekommt."
+   },
+   {
+    "phase": "Drei Reifen, drei Klänge",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt drei Reifen mit den Karten Holz, Metall, Fell in die Mitte. Lässt an jeder Materialprobe fühlen.\nGibt reihum Instrumente aus: „Spiel einmal. Was schwingt hier: Holz, Metall oder Fell?“\nFragt beim Tamburin: „Hier hörst du zwei Dinge. Welche?“",
+    "kinder": "Spielen ihr Instrument kurz, fühlen und legen es in einen Reifen.\nSagen: „Das ist Holz, es klingt kurz.“\nEntdecken beim Tamburin Fell und Metall.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Materialkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Reifen und etwa 12 Instrumente"
+     }
+    ],
+    "kommentar": "Sehen, Fühlen und Hören gehören zusammen. Der Grenzfall Tamburin zeigt, dass man genau hinhören muss."
+   },
+   {
+    "phase": "Hörrätsel zu zweit",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Paar ein Kartenset und stellt das Tuch wieder auf.\nSpielt acht Klänge einzeln: „Zeigt zusammen auf eine Karte.“\nLöst jedes Mal auf und lässt zwei Kinder nacheinander selbst hinter dem Tuch spielen.",
+    "kinder": "Hören, flüstern sich zu und zeigen auf Holz, Metall oder Fell.\nZwei Freiwillige spielen hinter dem Tuch, die anderen raten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeigekarten für Paare"
+     },
+     {
+      "typ": "frei",
+      "name": "Tuch und Instrumente"
+     }
+    ],
+    "kommentar": "Jedes Paar entscheidet bei jedem Klang. So ist sichtbar, wer schon sicher unterscheidet.",
+    "auftrag": [
+     "9 Minuten",
+     "Hört und zeigt auf die passende Karte.",
+     "Zu zweit",
+     "Materialprobe auf der Karte",
+     "Fertig, wenn acht Klänge geraten sind.",
+     "Auflösen am Tuch",
+     "Hörrätsel"
+    ]
+   },
+   {
+    "phase": "Unsere Klangband spielt",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet die Gruppen Holz, Metall, Fell und zeigt die Ruhehaltung.\nSingt „Alle meine Entchen“ und wechselt bei jedem neuen Liedteil die hochgehaltene Karte.\nGibt zum Schluss die Karten an Kinder weiter.",
+    "kinder": "Singen und spielen nur, wenn ihre Karte oben ist. Zu jedem Grundschlag ein Schlag.\nEin Kind hält die Karten, alle achten darauf.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Materialkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Instrumente für alle"
+     },
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Alle meine Entchen“"
+     }
+    ],
+    "kommentar": "Wie in einer Band hat jede Gruppe ihren Platz im Ganzen. Das Warten auf die Karte übt das gemeinsame Spielen.",
+    "auftrag": [
+     "11 Minuten",
+     "Spiele nur, wenn deine Karte oben ist.",
+     "In drei Klanggruppen",
+     "Karte und Partnerkind",
+     "Fertig, wenn das Lied zweimal gespielt ist.",
+     "Die anderen Gruppen hören zu",
+     "Klangband"
+    ],
+    "teile": [
+     {
+      "n": "Holz",
+      "t": "Klanghölzer und Holzblocktrommel spielen bei den Worten „Alle meine Entchen“ und „Schwänzchen in die Höh“."
+     },
+     {
+      "n": "Metall",
+      "t": "Triangeln und Glockenspiele spielen bei „schwimmen auf dem See“. Die Glockenspiele schlagen dabei nur den Ton D."
+     },
+     {
+      "n": "Fell",
+      "t": "Handtrommeln spielen bei „Köpfchen unter’s Wasser“."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welcher Klang war das?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Spielt drei letzte Klänge hinter dem Tuch.\nFragt: „Woran hast du Metall erkannt?“\nFragt: „Eine Band ist eine Gruppe, die zusammen Musik macht. Was mussten wir dafür tun?“\nDaumenprobe: „Ich höre Holz, Metall und Fell heraus.“",
+    "kinder": "Zeigen auf die Karten und erklären: „Metall klingt lange nach.“\nSagen: „Warten.“ „Aufeinander hören.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Materialkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tuch und 3 Instrumente"
+     }
+    ],
+    "kommentar": "Das Rätsel vom Anfang kehrt wieder. Die Kinder merken, was sie jetzt sicherer hören."
+   }
+  ],
+  "material": "Orffinstrumente aus Holz, Metall und Fell, mindestens 12, möglichst für jedes Kind eines, mit Schlägeln\n3 Reifen, 1 Tuch als Sichtschutz\nMaterialproben für die Karten: je 13 kleine Stücke Holz (Eisstiel), Alufolie und Leder oder Trommelfell",
+  "notizen": "Plan B\n– Zu wenige Instrumente: Löffel aus Holz und Metall, ein Eimer mit straff gespanntem Papier.\n– Sehr laut: Instrumente erst beim Zeichen aufnehmen, sonst auf dem Boden lassen.\nErwartete Ergebnisse\n– Die Triangel klingt hörbar länger nach als die Klanghölzer. Das Tamburin gehört zu Fell und hat Metallschellen.\nSicherheit\n– Schlägel und Klanghölzer nicht in Gesichtshöhe schwingen.\nOrganisation\n– Niemand muss singen. Spielen oder Karte halten zählt genauso.",
+  "sachanalyse": "Klänge aus Holz, Metall und Fell\n– Die Systematik von Hornbostel und Sachs ordnet Instrumente danach, was schwingt [[muahs 1]]\n– Bei Membranophonen schwingt eine straff gespannte Membran, bei Idiophonen das Material selbst [[muahs 1]]\n– Eine Trommel hat allgemein einen Zylinder aus Holz oder Messingblech mit bespannten Öffnungen [[muadtrom 1]]\n– Becken, Triangel, Gong und Glocken sind selbstklingende Instrumente [[muadidio 1]]\n– Bei der Schellentrommel kommen Trommelfell und Metallschellen in einem Instrument zusammen [[mucschtr 1]]\nInstrumente im Klassensatz\n– Klanghölzer sind Stäbchen aus Hartholz [[mucclav 1]]\n– Die Triangel ist ein gebogener Stahlstab und klingt hell [[muatria 1]]\n– Das Xylophon hat Stäbe aus Holz [[mucxylo 1]]\nZusammen spielen\n– Eine Band ist eine kleine Gruppe, die zusammen moderne Musik macht [[muadband 1]]\n– Ein Schlagzeug ist eine Gruppe von Schlaginstrumenten, die eine Person spielt [[muadschlg 1]]",
+  "lernvoraussetzungen": "Die Kinder können einem Zeichen folgen, ein Instrument still halten und ein bekanntes Kinderlied mitsingen oder mitsummen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "still zuhören, bis ein Klang verklungen ist",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Wörter Holz, Metall und Fell mit Gegenständen verbinden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu einem Lied gleichmäßig schlagen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was man mit der Hand schlägt, ist eine Trommel."
+    },
+    {
+     "t": "Das Tamburin gehört zum Metall, weil es klirrt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Materialprobe zum Fühlen und Partnerkind für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Kartenhalter und Zusatzfrage zum Nachklang für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Materialwörter am Gegenstand sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Ruhezeichen und Ablageplatz vorher vereinbaren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören hinter einem Tuch durch Zeigen auf eine Karte den Klang von Holz, Metall und Fell unterscheiden.",
+   "Die Schülerinnen und Schüler können an den Instrumenten im Sitzkreis nach dem Material jedes Instrument einem der drei Reifen zuordnen.",
+   "Die Schülerinnen und Schüler können in der Klangband zum Lied „Alle meine Entchen“ nur beim Zeichen der eigenen Gruppe das eigene Instrument spielen."
+  ],
+  "vorher": [
+   {
+    "t": "Instrumente zusammensuchen und jedes einmal ausprobieren",
+    "tage": 2
+   },
+   {
+    "t": "Materialproben auf die Karten kleben, Zeigekarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tuch zwischen zwei Stühlen spannen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Materialkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Holz",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Metall",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Fell",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeigekarten für Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Holz",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Metall",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Fell",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Lange und kurze Klänge",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Schlägt ein Klangholz und eine Triangel an: „Hebt die Hand und senkt sie erst, wenn ihr nichts mehr hört.“",
+   "kinder": "Halten die Hand oben und vergleichen: „Die Triangel klingt länger.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Klanghölzer und Triangel"
+    }
+   ],
+   "kommentar": "Der Nachklang ist ein zweites Merkmal zum Unterscheiden. Lohnt sich, wenn die Gruppen schon sicher zugeordnet werden."
+  },
+  "dida": {
+   "exemplar": "Klanghölzer, Triangel und Handtrommel stehen für drei Arten, wie ein Schlaginstrument klingen kann. Wer an ihnen nach dem Material fragt, kann auch einen Kochlöffel oder einen Topfdeckel zuordnen.",
+   "gegenwart": "Erstklässler klopfen ständig auf Tische, Dosen und Heizkörper und hören dabei Unterschiede. Diese Alltagserfahrung bekommt heute drei Wörter und wird gemeinsam geprüft.",
+   "zukunft": "Die drei Klinger führen später zu den Instrumentengruppen und zu der Frage, was bei Saiten oder in einer Flöte schwingt. Das Spielen nach Zeichen wird in jeder Begleitung gebraucht.",
+   "struktur": "Womit ein Instrument klingt, hängt davon ab, woraus der schwingende Teil besteht. Holz und Metall klingen selbst, beim Fell braucht es eine Spannung über einer Öffnung.",
+   "zugang": "Das Tuch macht aus bekannten Dingen ein Rätsel. Alle können durch Zeigen antworten, auch wer noch nicht liest oder wenig Deutsch spricht, denn die Materialprobe klebt auf der Karte.",
+   "reduktion": "Es bleiben drei Gruppen nach dem Material. Die Fachwörter Idiophon und Membranophon, Saiten und Luft fehlen bewusst. Das Tamburin wird nach seinem Fell eingeordnet und als Sonderfall benannt.",
+   "methodik": "Zuerst hören ohne Sehen, dann fühlen und legen, dann wieder nur hören. Gespielt wird als Gruppe erst am Ende, weil die Kinder dann wissen, wozu sie gehören, und das Instrument nicht mehr neu ist.",
+   "diff": "Alle raten, legen und spielen. Basis: Vergleichsinstrument neben der Karte, zuerst nur Holz und Metall, Partnerkind beim Einsatz. Erweitert: Nachklang beschreiben, Karten für die Band halten. Entschieden wird nach den ersten drei Rätselklängen.",
+   "schwierig": "Kinder schlagen alle gleichzeitig: Instrumente auf den Boden, erst beim Kartenzeichen aufnehmen. Holzrahmen der Trommel führt zu „Holz“: am Fell und am Rahmen klopfen und fragen, was beim Spielen getroffen wird."
+  }
+ },
+ "blaetter": [],
+ "quellenThemen": [
+  "musik/orff"
+ ]
+}

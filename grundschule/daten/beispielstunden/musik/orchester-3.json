@@ -1,0 +1,546 @@
+{
+ "thema": "musik/orchester",
+ "titel": "Wohin mit der Pauke? Unser Klassenorchester sucht seinen Platz",
+ "kurz": "Die Klasse baut ein Orchester, probiert Sitzordnungen hörend aus, plant, wer wann spielt, und führt unter eigener Leitung auf.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Sitzordnung eines Orchesters nach Lautstärke und Aufgaben der Gruppen begründen und ein Klassenorchester leiten und gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "Orchesterinstrumente in Gruppen einordnen (z. B. Blas-, Streich-, Zupf-, Schlag-, Tasten-, Elektronische Instrumente), benennen und ihre besonderen Merkmale beschreiben"
+   }
+  },
+  "kinderziel": "Heute stellen wir unser Orchester so auf, dass man alle hört, und spielen zusammen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Hörversuch mit zwei Aufstellungen",
+     "mass": "anhand des Gehörten",
+     "inhalt": "den günstigen Platz für leise und laute Gruppen",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Hinten sitzt …, weil …“",
+     "erw": "und erklären, warum es nicht nur eine richtige Ordnung gibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Sitzplan",
+     "mass": "nach den genannten Regeln",
+     "inhalt": "die vier Gruppen und die Stimmen der Streicher",
+     "op": "anordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Hauptgruppen",
+     "erw": "mit deutscher und amerikanischer Aufstellung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Planungsgruppe",
+     "mass": "mit klaren Einsätzen für jede Zeile",
+     "inhalt": "einen Spielplan zu „Bruder Jakob“",
+     "op": "erstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgegebenen Zeilen zum Ankreuzen",
+     "erw": "mit Lautstärke und Tempo für jede Zeile"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Klassenorchester oder als Mitspielende",
+     "mass": "mit verabredeten Zeichen für Beginn, Tempo und Ende",
+     "inhalt": "das Lied gemeinsam",
+     "op": "gestalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "als Mitspielende in einer Gruppe",
+     "erw": "als Dirigentin oder Dirigent mit verschiedenen Tempi"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Pauke ganz vorne",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt zwei Kinder mit Trommeln direkt vor die Klasse und dahinter vier Kinder, die leise die Hände reiben.\nSagt nur: „Spielt alle. Was hört ihr, was nicht?“\nFragt: „Wie würdet ihr das Orchester umbauen?“",
+    "kinder": "Hören: „Man hört nur die Trommel.“\nSchlagen vor: „Die Trommeln nach hinten.“ „Die Leisen nach vorne.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Handtrommeln"
+     }
+    ],
+    "kommentar": "Das Problem ist sofort zu hören und braucht kein Bild. Die Vorschläge der Kinder werden im nächsten Schritt geprüft."
+   },
+   {
+    "phase": "Vier Gruppen, ein Platz",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt vier Rollen: Streicher reiben Sandpapier oder Hände, Holzbläser summen, Blechbläser brummen mit den Lippen, Schlagwerk trommelt und klopft. Sagt dazu, dass dies nur Stellvertreter sind.\nStellt die Gruppen zuerst so auf, dass Schlagwerk und Blechbläser vorne sind, dann so, dass die leisen Gruppen vorne sind.\nLässt drei Hörkinder von vorne vergleichen und hängt die Gruppenkarten an.",
+    "kinder": "Spielen in ihrer Gruppe.\nHörkinder berichten: „Jetzt hört man das Reiben.“\nBauen um und vergleichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gruppenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Sandpapier, 2 Trommeln, Klanghölzer"
+     }
+    ],
+    "kommentar": "Umsetzen und Zuhören machen die Regel „leise vorne, laute hinten“ erfahrbar, bevor sie auf Papier steht."
+   },
+   {
+    "phase": "Sitzplan und Spielplan",
+    "min": 13,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt das Blatt und pro Gruppe einen Spielplan.\nSagt: „Erst zu zweit den Sitzplan, dann in der Gruppe: Wer spielt bei welcher Zeile?“\nErklärt das Spielen: „Holzbläser summen die Melodie, Blechbläser brummen sie mit den Lippen, Streicher reiben und Schlagwerk klopft im Rhythmus der Wörter.“\nFragt: „Wann sollen alle spielen? Wann nur eine Gruppe?“",
+    "kinder": "Füllen den Sitzplan aus und vergleichen.\nPlanen den Spielplan, probieren leise und markieren Einsätze.\nWählen, wer dirigieren möchte.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spielplan"
+     },
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Bruder Jakob“"
+     }
+    ],
+    "kommentar": "Der Sitzplan sichert das Fachwissen, der Spielplan nutzt es für eine eigene Entscheidung.",
+    "auftrag": [
+     "13 Minuten",
+     "Füllt den Sitzplan aus und plant, wer wann spielt.",
+     "Zu zweit, dann in vier Gruppen",
+     "Regeln auf dem Blatt, Liedblatt der App",
+     "Fertig, wenn jede Liedzeile jemanden hat.",
+     "Die Gruppe spielt ihre Zeilen leise an.",
+     "Sitzplan und Spielplan"
+    ],
+    "teile": [
+     {
+      "n": "Sitzplan",
+      "t": "Alle tragen die vier Gruppen ein. Wer sicher ist, füllt die zwei Aufstellungen der Streicher aus."
+     },
+     {
+      "n": "Spielplan",
+      "t": "Jede Gruppe kreuzt ihre Zeilen an und verabredet laut oder leise."
+     }
+    ]
+   },
+   {
+    "phase": "Dirigieren und aufführen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Macht drei Zeichen vor. Einsatz: die Gruppe ansehen und den Arm senken. Tempo: gleichmäßige Schläge, schneller oder langsamer. Schluss: die Hand zur Faust schließen.\nLässt nacheinander zwei Kinder, die möchten, dirigieren.\nBittet beim zweiten Mal um ein anderes Tempo.",
+    "kinder": "Sitzen in der gefundenen Ordnung und spielen nach Spielplan und Zeichen.\nDirigierende zählen vor und zeigen mit dem Arm oder einem Stift.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Instrumente wie oben, 1 Stift als Taktstock"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spielplan"
+     }
+    ],
+    "kommentar": "Erst beim Leiten merken Kinder, wozu ein Orchester eine gemeinsame Leitung braucht."
+   },
+   {
+    "phase": "Reflexion: Hat man alle gehört?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Gruppe war gut zu hören, welche nicht? Was würdet ihr ändern?“\nFragt: „Müssen alle Orchester so sitzen wie wir?“ Wer Aufgabe 3 geschrieben hat, liest vor.\nLässt auf der Zielscheibe einschätzen: „Wir haben auf die Zeichen geachtet.“",
+    "kinder": "Begründen: „Die Trommeln waren hinten, trotzdem laut.“\nSagen: „Nein, es kommt auf den Raum und das Stück an.“\nSetzen ihren Punkt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Der Rückbezug verbindet das eigene Klangerlebnis mit der Einsicht, dass Aufstellungen wählbar sind."
+   }
+  ],
+  "material": "2 Handtrommeln, Klanghölzer, Sandpapier in 6 Stücken\nJe Kind: 1 Blatt, Stift\n1 Stift als Taktstock, Lautsprecher für die App, Zielscheibe an der Tafel",
+  "notizen": "Plan B\n– Kein Platz zum Umbauen: Gruppen tauschen nur die Tische.\n– Niemand möchte dirigieren: die Lehrkraft dirigiert, ein Kind zählt mit ihr vor.\nErwartete Ergebnisse\n– Von hinten nach vorne: Schlagwerk, Blechbläser, Holzbläser, Streicher.\n– Die Antwort „Es gibt nicht nur eine Aufstellung“ mit einem Grund.\nSicherheit\n– Schlägel und Stift nicht in Gesichtshöhe schwingen.\nOrganisation\n– Niemand muss allein singen, dirigieren oder vorspielen.",
+  "sachanalyse": "Wo sitzt wer?\n– Es gibt keine Sitzordnung, die für jedes Orchester die beste ist, sie hängt vom Werk, von der Art der Aufführung, vom Raum und von der Gewohnheit ab [[mualuck 50–52]]\n– Als Grundregel spielen leise Instrumente vorne und laute hinten [[muasitz 7–8]]\n– Die Bläser schließen sich hinter den Streichern im Halbkreis an [[mualuck 47]]\n– In der deutschen Aufstellung sitzen die zweiten Violinen den ersten gegenüber vorne rechts [[mualuck 48]]\n– In der amerikanischen Aufstellung sitzen die zweiten Violinen neben den ersten, die Celli vorne rechts [[mualuck 49]]\nLeitung\n– Der Dirigent oder die Dirigentin gibt den Takt und damit das Tempo vor [[muaelbo 22]]\n– Dazu dient oft der Taktstock, ein dünner, kurzer Stab [[muatakt 1]]\n– Lange leitete ein Mitspieler das Ensemble, ein eigener Dirigent wurde erst später nötig [[muadir 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen die vier Gruppen des Orchesters oder lernen sie am Sitzplan kurz kennen. Sie können in Gruppen planen und auf Zeichen reagieren.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Namen der vier Orchestergruppen lesen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "ein Lied in Zeilen mitsingen oder mitklopfen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "einem Zeichen folgen und warten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die lauteste Gruppe gehört nach vorne, weil sie wichtig ist."
+    },
+    {
+     "t": "Jedes Orchester sitzt gleich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Spielplan zum Ankreuzen und Rolle als Mitspielende für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Aufstellungen und Dirigieren für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Dirigat, Aufstellung und Einsatz an Beispielen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Freifläche im Raum vorher räumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Hörversuch mit zwei Aufstellungen anhand des Gehörten den günstigen Platz für leise und laute Gruppen begründen.",
+   "Die Schülerinnen und Schüler können am Sitzplan nach den genannten Regeln die vier Gruppen und die Stimmen der Streicher anordnen.",
+   "Die Schülerinnen und Schüler können in der Planungsgruppe mit klaren Einsätzen für jede Zeile einen Spielplan zu „Bruder Jakob“ erstellen.",
+   "Die Schülerinnen und Schüler können vor dem Klassenorchester oder als Mitspielende mit verabredeten Zeichen für Beginn, Tempo und Ende das Lied gemeinsam gestalten."
+  ],
+  "vorher": [
+   {
+    "t": "„Bruder Jakob“ in der App anhören und die drei Dirigierzeichen üben",
+    "tage": 1
+   },
+   {
+    "t": "Gruppenkarten einmal und den Spielplan viermal drucken",
+    "tage": 1
+   },
+   {
+    "t": "Freifläche für das Orchester schaffen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gruppenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Streicher: reiben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><path d='M8 16v32M56 16v32'/><path d='M8 32h48'/><path d='M8 32q24-20 48 0M8 32q24 20 48 0' stroke-dasharray='5 5'/></svg>"
+     },
+     {
+      "v": "Holzbläser: summen",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Blechbläser: brummen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Schlagwerk: klopfen",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Spielplan",
+    "art": "text",
+    "text": "Spielplan zu „Bruder Jakob“\nKreuzt an, wer bei welcher Zeile spielt.\n\n1. Bruder Jakob\nStreicher [ ]   Holz [ ]   Blech [ ]   Schlagwerk [ ]   laut oder leise: ______\n\n2. Schläfst du noch?\nStreicher [ ]   Holz [ ]   Blech [ ]   Schlagwerk [ ]   laut oder leise: ______\n\n3. Hörst du nicht die Glocken?\nStreicher [ ]   Holz [ ]   Blech [ ]   Schlagwerk [ ]   laut oder leise: ______\n\n4. Ding dang dong\nStreicher [ ]   Holz [ ]   Blech [ ]   Schlagwerk [ ]   laut oder leise: ______"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der stille Dirigent",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind dirigiert ohne Ton. Ihr spielt nur so laut und so schnell, wie die Arme es zeigen.“",
+   "kinder": "Spielen nach großen, kleinen, schnellen und langsamen Bewegungen und sagen, woran sie sie erkannt haben.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Instrumente wie oben"
+    }
+   ],
+   "kommentar": "Die Zeichen werden ohne Worte gelesen. Lohnt sich, wenn die Aufführung schnell gelingt. Für das Ziel ist sie nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Die Frage nach dem Platz der Pauke zeigt, dass hinter einer Aufstellung Gründe stehen. Dieselbe Überlegung gilt für Chor, Band oder Schulaufführung: Wer leise ist, braucht den besseren Platz.",
+   "gegenwart": "Die Kinder stehen bei Schulfeiern selbst auf Bühnen und erleben, dass man manche Stimmen nicht hört. Orchester sehen sie in Übertragungen, oft ohne auf die Sitzordnung zu achten.",
+   "zukunft": "Zuhören, Lautstärke anpassen und auf ein gemeinsames Zeichen reagieren brauchen sie für jedes Ensemble. Später kommen Partituren, verschiedene Besetzungen und die Geschichte des Orchesters dazu.",
+   "struktur": "Lautstärke der Gruppe, Abstand zum Publikum und Sichtkontakt zur Leitung hängen zusammen. Die Regel leise vorne, laute hinten ist eine Grundregel, innerhalb der Streicher gibt es dagegen verschiedene Lösungen.",
+   "zugang": "Der falsche Aufbau zu Beginn ist hörbar und fordert zum Widerspruch heraus. Die Kinder bauen selbst um und hören die Folgen, bevor sie den Plan auf Papier sehen.",
+   "reduktion": "Vier Gruppen werden mit Körper und Klasseninstrumenten dargestellt. Harfe, Tasteninstrumente und genaue Besetzungszahlen bleiben weg. Die Stellvertreterklänge sind nicht die der Orchesterinstrumente, das wird offen gesagt.",
+   "methodik": "Hörversuch, Plan auf Papier, Spielplan, Aufführung: Jeder Schritt braucht den vorigen. Die Spielplanung liegt in Gruppen, weil vier Klanggruppen eigene Entscheidungen treffen können. Ein Lehrervortrag zur Sitzordnung ließe das Hören aus.",
+   "diff": "Alle spielen mit und füllen den Sitzplan. Basis: vier Hauptgruppen, Spielplan zum Ankreuzen. Erweitert: beide Streicheraufstellungen, Lautstärke und Tempo planen, dirigieren. Die Lehrkraft vergibt das Dirigieren nur an Kinder, die möchten.",
+   "schwierig": "Alle spielen gleichzeitig laut: Stillezeichen verabreden und gruppenweise proben. Das Tempo läuft davon: Die Leitung zählt vor und zeigt große Schläge. Kinder lesen links und rechts vom Orchester aus: Den Plan immer vom Publikum aus ansehen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wer sitzt wo? Der Sitzplan des Orchesters",
+   "s": {
+    "titel": "Wer sitzt wo im Orchester?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Regeln für die Bühne",
+     "text": "Leise Instrumente sitzen vorne, laute hinten.\nDas Schlagwerk ist am lautesten. Die Blechbläser sitzen direkt davor. Die Bläser sitzen hinter den Streichern.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Trage die vier Gruppen in den Sitzplan ein: Holzbläser, Schlagwerk, Streicher, Blechbläser.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "ganz hinten",
+       "davor",
+       "davor",
+       "vorne beim Publikum"
+      ],
+      [
+       "[Schlagwerk]",
+       "[Blechbläser]",
+       "[Holzbläser]",
+       "[Streicher]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "Zwei Aufstellungen der Streicher",
+     "text": "Die 1. Violinen sitzen immer links. Die Bratschen nehmen den freien Platz.\n**Deutsch:** 2. Violinen ganz rechts, Celli neben den 1. Violinen.\n**Amerikanisch:** 2. Violinen neben den 1. Violinen, Celli ganz rechts.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Fülle beide Sitzpläne aus. Setze 1. Violinen, 2. Violinen, Bratschen und Celli ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "ganz links",
+       "Mitte links",
+       "Mitte rechts",
+       "ganz rechts"
+      ],
+      [
+       "deutsch",
+       "[1. Violinen]",
+       "[Celli]",
+       "[Bratschen]",
+       "[2. Violinen]"
+      ],
+      [
+       "amerikanisch",
+       "[1. Violinen]",
+       "[2. Violinen]",
+       "[Bratschen]",
+       "[Celli]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mila sagt: „Jedes Orchester muss genau gleich sitzen.“ Hat sie recht? Warum sitzt die Pauke nicht vorne?",
+     "loesung": "Zum Beispiel: Nein, es gibt verschiedene Aufstellungen, zum Beispiel die deutsche und die amerikanische. Die Pauke ist laut. Vorne würde sie die leisen Instrumente übertönen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ],
+   "von": "ab:musik/orchester#k4"
+  }
+ ]
+}

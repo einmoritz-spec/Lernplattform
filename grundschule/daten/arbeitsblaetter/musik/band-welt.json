@@ -1,0 +1,279 @@
+{
+ "thema": "musik/band-welt",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Stromausfall: Welche Instrumente hört man noch?",
+   "kurz": "Akustisch und elektrisch unterscheiden und den Weg des Tons bei der E-Gitarre ordnen. Ohne Aufnahme.",
+   "s": {
+    "titel": "Stromausfall bei der Band",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Ein **Resonanzkörper** ist ein Hohlkörper aus Holz. Er verstärkt den Klang.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Braucht die Band dafür Strom? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "ankreuzen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Instrument",
+       "So ist es gebaut",
+       "ohne Strom",
+       "mit Strom"
+      ],
+      [
+       "akustische Gitarre",
+       "hat einen Resonanzkörper",
+       "X",
+       ""
+      ],
+      [
+       "E-Gitarre",
+       "hat keinen Resonanzkörper",
+       "",
+       "[X]"
+      ],
+      [
+       "Schlagzeug",
+       "Trommeln und Becken",
+       "[X]",
+       ""
+      ],
+      [
+       "E-Bass",
+       "ist auf Verstärkung angewiesen",
+       "",
+       "[X]"
+      ],
+      [
+       "Keyboard",
+       "ist elektronisch",
+       "",
+       "[X]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "44,0,26,24",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "So kommt der Ton aus der E-Gitarre. Nummeriere von 1 bis 4.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "[3]",
+       "Im Tonabnehmer entsteht ein elektrisches Signal."
+      ],
+      [
+       "1",
+       "Du zupfst eine Saite."
+      ],
+      [
+       "[4]",
+       "Verstärker und Lautsprecher machen daraus laute Töne."
+      ],
+      [
+       "[2]",
+       "Die Saite schwingt über den Magneten des Tonabnehmers."
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "16,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Beim Schulfest fällt der Strom aus. Ben sagt: „Ich zupfe meine E-Gitarre einfach fester. Dann hört man sie bis hinten.“ Hat Ben recht? Begründe. Womit geht es weiter?",
+     "loesung": "Zum Beispiel: Nein. Die E-Gitarre hat keinen Resonanzkörper und ist ohne Verstärker kaum zu hören. Die Band kann mit Schlagzeug, Gesang und akustischer Gitarre weitermachen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Was schwingt da? Instrumente aus aller Welt ordnen",
+   "kurz": "Instrumente danach ordnen, was schwingt, und einen Denkfehler zur Mbira aufklären. Ohne Aufnahme.",
+   "s": {
+    "titel": "Was schwingt da?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Fünf Klassen",
+     "text": "**Idiophon:** Das Material selbst schwingt. **Membranophon:** Ein gespanntes Fell schwingt. **Chordophon:** Saiten schwingen. **Aerophon:** Die Luft schwingt. **Elektrophon:** Der Klang wird elektronisch erzeugt.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe zu jedem Instrument die Klasse.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Instrument",
+       "Das passiert",
+       "Klasse"
+      ],
+      [
+       "Djembe aus Westafrika",
+       "Ein gespanntes Fell schwingt.",
+       "Membranophon"
+      ],
+      [
+       "Sitar aus Indien",
+       "Gespannte Saiten schwingen.",
+       "[Chordophon]"
+      ],
+      [
+       "Didgeridoo aus Nordaustralien",
+       "Die Luft im Rohr schwingt.",
+       "[Aerophon]"
+      ],
+      [
+       "Becken",
+       "Das Metall selbst schwingt.",
+       "[Idiophon]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "66,0,39",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Jetzt entscheidest du selbst: Was schwingt? Welche Klasse ist es?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Instrument",
+       "Was schwingt?",
+       "Klasse"
+      ],
+      [
+       "Oud: Laute mit Saitenpaaren (Iran, Syrien)",
+       "[die Saiten]",
+       "[Chordophon]"
+      ],
+      [
+       "Dudelsack: Windsack mit Pfeifen (Schottland, Irland)",
+       "[die Luft]",
+       "[Aerophon]"
+      ],
+      [
+       "Theremin: Handbewegungen an Antennen",
+       "[Elektronik]",
+       "[Elektrophon]"
+      ],
+      [
+       "Mbira: Brett mit Metallzungen (Malawi, Simbabwe)",
+       "[die Metallzungen]",
+       "[Idiophon]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "96,0,39",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mia sagt: „Die Mbira wird gezupft. Also ist sie ein Chordophon.“ Hat Mia recht? Begründe. Schreibe eine Regel auf.",
+     "loesung": "Nein. Es schwingen Metallzungen: Idiophon. Regel: Es zählt, was schwingt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

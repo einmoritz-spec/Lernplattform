@@ -1,0 +1,524 @@
+{
+ "thema": "musik/band-welt",
+ "titel": "Warum ist die E-Gitarre ohne Strom so leise?",
+ "kurz": "Die Kinder zupfen Gummibänder mit und ohne Schachtel, begleiten damit ein Lied und erklären, was Resonanzkörper und Verstärker leisten.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Akustische und elektrische Klangverstärkung an selbst erzeugten Klängen unterscheiden und erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "ausgewählte Instrumente verschiedener Instrumentengruppen unterscheiden, benennen (DS) und an ihrem Klang erkennen."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was einen leisen Ton laut macht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Gummiband und Schachtel",
+     "mass": "durch genaues Hinhören",
+     "inhalt": "den Klang mit und ohne Hohlraum",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „leiser“ und „lauter“",
+     "erw": "und zusätzlich beschreiben, wie sich die Klangfarbe ändert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem selbst gebauten Zupfer",
+     "mass": "im Grundschlag",
+     "inhalt": "das Lied „Bruder Jakob“",
+     "op": "begleiten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einmal Zupfen je Schlag neben einem sicheren Kind",
+     "erw": "mit einem eigenen kurzen Muster"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Arbeitsblatt zur Band",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Weg des Tons bei der E-Gitarre",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der vorgegebenen Nummer 1 und dem Partner",
+     "erw": "und begründen, was bei Stromausfall noch zu hören ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die stumme Gitarre",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Eine Band will ohne Strom üben. Die E-Gitarre hört man kaum, die andere Gitarre gut. Woran kann das liegen?“\nSingt mit allen „Bruder Jakob“ als Probenlied.\nSammelt Vermutungen an der Tafel.",
+    "kinder": "Singen mit.\nVermuten: „Die eine ist hohl.“ „Die E-Gitarre braucht einen Stecker.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Bruder Jakob“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherfrage"
+     }
+    ],
+    "kommentar": "Die Frage hat einen Anlass und zwei Fälle zum Vergleichen. Die Vermutungen werden später geprüft."
+   },
+   {
+    "phase": "Zupfen mit und ohne Schachtel",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Paar ein Gummiband und eine offene Schachtel.\n„Spannt zuerst zwischen zwei Fingern und zupft nah am Ohr. Dann spannt über die Schachtel.“\nGeht herum und fragt: „Wo schwingt außer dem Gummi noch etwas?“",
+    "kinder": "Zupfen abwechselnd, hören und vergleichen.\nSagen: „Über der Schachtel ist es lauter.“\nFühlen an der Schachtel das Zittern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Gummiband und 1 stabile offene Schachtel"
+     }
+    ],
+    "kommentar": "Der einzige Unterschied ist die Schachtel. So lässt sich die Lautstärke auf den Hohlraum zurückführen.",
+    "auftrag": [
+     "12 Minuten",
+     "Zupft mit und ohne Schachtel und vergleicht.",
+     "Zu zweit",
+     "Satzanfang „Mit Schachtel klingt es …“",
+     "Fertig, wenn beide gezupft und verglichen haben.",
+     "Ein Satz an die Nachbarn",
+     "Forscherversuch"
+    ]
+   },
+   {
+    "phase": "Die Gummiband-Band",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zählt bis vier ein und singt „Bruder Jakob“.\nEine Hälfte zupft im Grundschlag, die andere singt, dann Tausch.\nBietet im dritten Durchgang eigene Zupfmuster an.",
+    "kinder": "Zupfen oder singen und tauschen.\nWer mag, erfindet ein Muster wie „lang, kurz, kurz“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Schachtelzupfer"
+     },
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Bruder Jakob“"
+     }
+    ],
+    "kommentar": "Der Versuchsgegenstand wird zum Instrument. Im Spiel erleben die Kinder, dass auch der Resonanzkörper eine Band nicht beliebig laut macht.",
+    "auftrag": [
+     "10 Minuten",
+     "Begleite das Lied im Grundschlag.",
+     "In der Gruppe, Zupfen und Singen wechseln",
+     "Einzählen durch die Lehrkraft",
+     "Fertig, wenn jedes Kind gezupft hat.",
+     "Die singende Hälfte hört auf den Schlag",
+     "Liedbegleitung"
+    ]
+   },
+   {
+    "phase": "Vom Gummi zur E-Gitarre",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erklärt an der Tafel: „Die E-Gitarre hat keinen solchen Hohlraum. Ein Tonabnehmer macht aus der Schwingung ein elektrisches Signal.“\nVerteilt das Blatt und liest die Aufträge vor.",
+    "kinder": "Kreuzen an, nummerieren die vier Schritte und beurteilen Bens Satz.\nVergleichen zu zweit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Nach dem eigenen Versuch haben die Wörter Resonanzkörper und Verstärker etwas, woran sie hängen.",
+    "auftrag": [
+     "9 Minuten",
+     "Kreuze an, nummeriere und begründe.",
+     "Erst allein, dann zu zweit",
+     "Tafelbild",
+     "Fertig, wenn Aufgabe 1 und 2 stimmen.",
+     "Mit dem Nachbarkind vergleichen",
+     "Blatt „Stromausfall bei der Band“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was macht den Ton laut?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt die Vermutungen: „Was davon hat sich bestätigt?“\nFragt: „Was macht die Schachtel? Was macht der Verstärker?“\nSchließt mit einem leisen Durchgang des Lieds mit Zupfern.",
+    "kinder": "Antworten: „Die Schachtel schwingt mit.“ „Der Verstärker braucht Strom.“\nSpielen ein letztes Mal.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherfrage"
+     },
+     {
+      "typ": "frei",
+      "name": "Schachtelzupfer"
+     }
+    ],
+    "kommentar": "Zwei Wege der Verstärkung werden nebeneinandergestellt, mit Rückbezug auf die Frage vom Anfang."
+   }
+  ],
+  "material": "Je Paar: 2 Gummibänder, 1 stabile offene Schachtel (etwa Taschentuchbox)\nJe Kind: 1 Blatt\nLautsprecher für die App, wenn vorhanden eine akustische Gitarre zum Zeigen",
+  "notizen": "Plan B\n– Keine Schachteln: Gummiband über eine Brotdose oder an der Tischkante vergleichen.\n– Zeit knapp: nur Aufgabe 1 und 2 auf dem Blatt.\nErwartete Ergebnisse\n– Über der Schachtel ist der Ton deutlich lauter und voller.\nSicherheit\n– Gummibänder nicht auf Personen richten und nicht am Gesicht spannen, beschädigte Bänder austauschen.\nOrganisation\n– Niemand muss allein singen.",
+  "sachanalyse": "Resonanzkörper\n– Viele Saiteninstrumente haben einen Hohlkörper aus Holz, der den Klang verstärkt [[muadreso 1]]\n– Viele Instrumente haben einen Körper, der durch Resonanz mitschwingt, den Ton verstärkt und ihn voller macht [[kintsch 26]]\n– Der E-Gitarre fehlt ein Resonanzkörper, unverstärkt ist sie kaum zu hören [[muapjrock 76]]\nWeg zum Lautsprecher\n– Der Tonabnehmer wandelt die Schwingung der Saiten in ein elektrisches Signal um [[muapjrock 76]]\n– Er besteht aus Magneten und einer Spule unter den Saiten [[muapjrock 76]]\n– Verstärker und Lautsprecher machen aus dem Signal hörbare Töne [[muadegit 1]]\nAndere in der Band\n– Der E-Bass ist auf elektrische Verstärkung angewiesen [[muadebass 1]]\n– Das Keyboard ist ein elektronisches Tasteninstrument [[muadkeyb 1]]\n– Die Rhythmusgitarre dient vor allem in der Rockmusik als Rhythmusinstrument [[muadrhgit 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen Gitarren wenigstens vom Sehen, können zu zweit vergleichen und kurze Sätze lesen. Sie halten einen Grundschlag mit Unterstützung.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zwei Klänge nacheinander anhören und vergleichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu einem Lied im Grundschlag spielen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen und in eine Reihenfolge bringen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine E-Gitarre klingt auch ohne Strom laut."
+    },
+    {
+     "t": "Laut wird ein Ton nur durch festes Zupfen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfang und Partnerkind beim Vergleichen und Zupfen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigenes Zupfmuster und Begründung zum Stromausfall",
+     "art": "diff"
+    },
+    {
+     "t": "Resonanzkörper und Verstärker am Gegenstand benennen",
+     "art": "sprache"
+    },
+    {
+     "t": "Schachteln rechtzeitig sammeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an Gummiband und Schachtel durch genaues Hinhören den Klang mit und ohne Hohlraum vergleichen.",
+   "Die Schülerinnen und Schüler können mit dem selbst gebauten Zupfer im Grundschlag das Lied „Bruder Jakob“ begleiten.",
+   "Die Schülerinnen und Schüler können am Arbeitsblatt zur Band in der richtigen Reihenfolge den Weg des Tons bei der E-Gitarre ordnen."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern und Kinder um leere, stabile Schachteln bitten",
+    "tage": 14
+   },
+   {
+    "t": "Versuch mit einer Schachtel und einem Gummiband ausprobieren",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren, Forscherfrage drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherfrage",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Was macht den Ton laut?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Leiser Ton wird laut\n\nHohlkörper aus Holz: schwingt mit (Resonanzkörper)\n\nE-Gitarre:\nSaite, Tonabnehmer, Verstärker, Lautsprecher"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kurz und lang gespannt",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt: „Drückt das Gummiband mit einem Finger auf den Schachtelrand und zupft nur ein Stück.“",
+   "kinder": "Zupfen das kurze Stück und hören: „Jetzt ist der Ton höher.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Schachtelzupfer"
+    }
+   ],
+   "kommentar": "Die Tonhöhe ist eine zweite Eigenschaft neben der Lautstärke. Lohnt sich für schnelle Gruppen und öffnet den Blick auf das Greifen bei der Gitarre."
+  },
+  "dida": {
+   "exemplar": "Am Gummiband über der Schachtel zeigt sich, was viele Saiteninstrumente tun: Ein Hohlkörper schwingt mit. Die E-Gitarre ist das Gegenbeispiel, das eine zweite Art der Verstärkung nötig macht.",
+   "gegenwart": "Kinder sehen E-Gitarren auf Bühnen und in Videos und hören Musik aus Lautsprechern. Dass dabei ein Signal unterwegs ist, fällt ihnen erst auf, wenn der Strom fehlt.",
+   "zukunft": "Resonanz und Verstärkung tragen später das Ordnen der Instrumente und das Verstehen von Lautsprechern und Aufnahmen. Auch im Sachunterricht zum Schall wird darauf aufgebaut.",
+   "struktur": "Eine schwingende Saite allein ist leise. Lauter wird sie, wenn ein Körper mitschwingt oder wenn ihre Schwingung als Signal verstärkt wird. Beide Wege beginnen bei derselben Saite.",
+   "zugang": "Jedes Paar hält den Unterschied selbst in den Händen und am Ohr. Die Geschichte von der Probe ohne Strom gibt der Beobachtung eine Frage, die ohne Gitarre im Raum auskommt.",
+   "reduktion": "Magnet und Spule werden nur als Tonabnehmer benannt, die Spannung in der Spule bleibt weg. Das Gummiband steht vereinfacht für die Saite. Akustische Gitarre und Schachtel wirken nach demselben Grundgedanken.",
+   "methodik": "Zuerst vermuten, dann selbst vergleichen, dann spielen und erst danach die E-Gitarre erklären. Ein Vortrag über den Tonabnehmer am Anfang hätte keinen Anknüpfungspunkt.",
+   "diff": "Alle vergleichen, zupfen und bearbeiten Aufgabe 1. Basis: Satzanfang, Zupfen neben sicherem Kind, Nummer 1 vorgegeben. Erweitert: eigenes Muster und Begründung mit Aufgabe 3. Entschieden wird beim Versuch, wer den Unterschied selbst benennt.",
+   "schwierig": "Gummibänder werden zu Schleudern: Band nur flach zupfen, bei Verstoß Zupfer weglegen. Kinder hören im Lärm nichts: abwechselnd zupfen und Ohr nah halten. Signal und Ton werden verwechselt: am Tafelbild Schritt für Schritt zeigen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Stromausfall: Welche Instrumente hört man noch?",
+   "s": {
+    "titel": "Stromausfall bei der Band",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Ein **Resonanzkörper** ist ein Hohlkörper aus Holz. Er verstärkt den Klang.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Braucht die Band dafür Strom? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "ankreuzen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Instrument",
+       "So ist es gebaut",
+       "ohne Strom",
+       "mit Strom"
+      ],
+      [
+       "akustische Gitarre",
+       "hat einen Resonanzkörper",
+       "X",
+       ""
+      ],
+      [
+       "E-Gitarre",
+       "hat keinen Resonanzkörper",
+       "",
+       "[X]"
+      ],
+      [
+       "Schlagzeug",
+       "Trommeln und Becken",
+       "[X]",
+       ""
+      ],
+      [
+       "E-Bass",
+       "ist auf Verstärkung angewiesen",
+       "",
+       "[X]"
+      ],
+      [
+       "Keyboard",
+       "ist elektronisch",
+       "",
+       "[X]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "44,0,26,24",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "So kommt der Ton aus der E-Gitarre. Nummeriere von 1 bis 4.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "[3]",
+       "Im Tonabnehmer entsteht ein elektrisches Signal."
+      ],
+      [
+       "1",
+       "Du zupfst eine Saite."
+      ],
+      [
+       "[4]",
+       "Verstärker und Lautsprecher machen daraus laute Töne."
+      ],
+      [
+       "[2]",
+       "Die Saite schwingt über den Magneten des Tonabnehmers."
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": false,
+     "zh": 8,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "16,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Beim Schulfest fällt der Strom aus. Ben sagt: „Ich zupfe meine E-Gitarre einfach fester. Dann hört man sie bis hinten.“ Hat Ben recht? Begründe. Womit geht es weiter?",
+     "loesung": "Zum Beispiel: Nein. Die E-Gitarre hat keinen Resonanzkörper und ist ohne Verstärker kaum zu hören. Die Band kann mit Schlagzeug, Gesang und akustischer Gitarre weitermachen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ],
+   "von": "ab:musik/band-welt#k3"
+  }
+ ],
+ "quellenThemen": [
+  "musik/orff"
+ ]
+}

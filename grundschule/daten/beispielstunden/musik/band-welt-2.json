@@ -1,0 +1,370 @@
+{
+ "thema": "musik/band-welt",
+ "titel": "Unser Körper ist das Schlagzeug",
+ "kurz": "Die Kinder lernen den Rockschlag mit Fuß und Händen, verteilen ihn auf drei Gruppen und begleiten damit „Bruder Jakob“.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen Rockschlag am Körper mit verteilten Aufgaben zum Lied ausführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "Rhythmuspatterns mit zunehmendem Schwierigkeitsgrad imitieren, variieren und erfinden."
+   }
+  },
+  "kinderziel": "Heute spiele ich mit meinem Körper wie ein Schlagzeug.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Körper",
+     "mass": "an der richtigen Stelle",
+     "inhalt": "die Klänge für große Trommel, kleine Trommel und Hi-Hat",
+     "op": "spielen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit nur einem Klang",
+     "erw": "mit zwei Klängen gleichzeitig"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in drei Gruppen",
+     "mass": "zum gemeinsamen Zählen bis vier",
+     "inhalt": "den Rockschlag zum Lied „Bruder Jakob“",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "neben einem sicheren Kind",
+     "erw": "indem sie der Gruppe den Einsatz geben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Aufführung",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "was jede Gruppe zum Rhythmus beiträgt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Meine Gruppe hat …“",
+     "erw": "und erklären, was ohne eine Gruppe fehlen würde"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Person, viele Trommeln",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „In einer Band spielt oft ein Mensch ganz viele Trommeln und Becken auf einmal. Das heißt Schlagzeug.“\nSingt „Bruder Jakob“ und tippt dazu leise den Takt.\nFragt: „Womit könnten wir ohne Trommeln so etwas spielen?“",
+    "kinder": "Singen mit.\nSchlagen vor: „Klatschen.“ „Stampfen.“ „Auf die Beine klopfen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Bruder Jakob“"
+     }
+    ],
+    "kommentar": "Das bekannte Lied gibt den Puls, bevor etwas Neues dazukommt. Die Kinder bringen ihre eigenen Körperklänge ein."
+   },
+   {
+    "phase": "Drei Klänge an drei Stellen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „So verteilen wir heute die Zählzeiten in unserem eigenen Rockschlag.“\nMacht vor und zählt dabei bis vier: rechter Fuß stampft auf 1 und 3 (große Trommel).\nDann linke Hand auf den rechten Oberschenkel auf 2 und 4 (kleine Trommel).\nDann rechte Fingerspitzen auf den linken Oberschenkel auf jede Zahl (Hi-Hat).\nÜbt jeden Klang einzeln im Echo.",
+    "kinder": "Machen jeden Klang nach und zählen leise mit.\nProbieren, wer mag, zwei Klänge zusammen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schlagzeugkarten"
+     }
+    ],
+    "kommentar": "Einzeln geübt, kennt jedes Kind alle drei Stimmen. Das Zählen hält die Gruppe zusammen."
+   },
+   {
+    "phase": "Die Körperband probt",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt drei Gruppen mit je einer Karte ein.\nBeginnt mit der großen Trommel, nimmt nach vier Takten die kleine Trommel dazu, nach weiteren vier die Hi-Hat.\nSingt leise „Bruder Jakob“ dazu und lässt die Gruppen zweimal tauschen.",
+    "kinder": "Spielen ihre Stimme und warten auf den Einsatz.\nTauschen die Karten, sodass jede Gruppe jede Stimme spielt.\nSingen mit, wer es gleichzeitig kann.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schlagzeugkarten"
+     }
+    ],
+    "kommentar": "Die Stimmen kommen nacheinander dazu, so bleibt hörbar, was jede beiträgt. Der Tausch gibt allen jede Aufgabe.",
+    "auftrag": [
+     "14 Minuten",
+     "Spiele deine Stimme und zähle bis vier.",
+     "In drei Gruppen",
+     "Gruppenkarte und Vormachen",
+     "Fertig, wenn jede Gruppe jede Stimme hatte.",
+     "Ein Durchgang ohne Vormachen",
+     "Körperschlagzeug"
+    ],
+    "teile": [
+     {
+      "n": "Große Trommel",
+      "t": "Stampft mit dem rechten Fuß auf 1 und 3."
+     },
+     {
+      "n": "Kleine Trommel",
+      "t": "Patscht mit der linken Hand rechts auf 2 und 4."
+     },
+     {
+      "n": "Hi-Hat",
+      "t": "Tippt mit den rechten Fingerspitzen links auf jede Zahl."
+     }
+    ]
+   },
+   {
+    "phase": "Auftritt und Hörprobe",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zählt ein und lässt alle drei Gruppen zum Lied auftreten.\nSpielt einen zweiten Durchgang, bei dem eine Gruppe schweigt: „Hört, was fehlt.“",
+    "kinder": "Treten auf.\nHören beim zweiten Mal genau hin und nennen die fehlende Stimme.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schlagzeugkarten"
+     }
+    ],
+    "kommentar": "Erst das Weglassen macht den Beitrag jeder Stimme deutlich."
+   },
+   {
+    "phase": "Reflexion: Was trägt meine Stimme bei?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Was hat deine Gruppe gemacht? Was fehlte ohne sie?“\nFragt: „Was war leicht, was schwer?“\nBeendet mit einem gemeinsamen letzten Durchgang und Daumenprobe.",
+    "kinder": "Antworten: „Meine Gruppe hat gestampft. Ohne uns hat die große Trommel gefehlt.“\nSpielen noch einmal und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schlagzeugkarten"
+     }
+    ],
+    "kommentar": "Die Kinder sprechen über das, was sie gerade gehört haben, und spielen es zum Schluss besser."
+   }
+  ],
+  "material": "Freie Fläche oder Stühle im Halbkreis\n3 Gruppenkarten, Lautsprecher für die App",
+  "notizen": "Plan B\n– Beide Hände über Kreuz gelingen nicht: ohne Kreuzen patschen.\n– Zu unruhig: Hi-Hat zuletzt oder weglassen.\nErwartete Ergebnisse\n– In unserem Arrangement: Stampfen auf 1 und 3, kleine Trommel auf 2 und 4, Hi-Hat auf jede Zahl. Die Zählzeiten sind für diese Stunde festgelegt.\nSicherheit\n– Stampfen mit Schuhen am Platz, genug Abstand.\nOrganisation\n– Niemand muss allein vorspielen oder singen.",
+  "sachanalyse": "Das Schlagzeug\n– Ein Schlagzeug ist eine Gruppe von Schlaginstrumenten, die eine Person spielt [[muadschlg 1]]\n– Die Bassdrum wird mit einem Fußpedal gespielt, die Hi-Hat mit dem Stock oder dem Fuß, das Übrige meist mit Trommelstöcken [[mualhdrum 1]]\n– Ein einfacher Rockrhythmus entsteht aus Bassdrum, Snare und Hi-Hat [[mubtahh 11]]\nRockschlag am Körper\n– Die Bassdrum stampft der rechte Fuß, die Snare schlägt die linke Hand auf den rechten Oberschenkel [[muadrockb 1]]\n– Die Hi-Hat ist ein Tippen der rechten Fingerspitzen auf den linken Oberschenkel [[muadrockb 1]]\n– Zuerst beginnt die Bassdrum, nach vier Takten kommt die Snare dazu, nach weiteren vier die Hi-Hat [[muadrockb 1]]\nBand\n– Eine Band ist eine kleine Gruppe, die zusammen moderne Musik macht [[muadband 1]]\n– Schon im frühen Jazz sorgte das Schlagzeug für einen gleichmäßigen Grundschlag [[mualhdrum 1]]",
+  "lernvoraussetzungen": "Die Kinder können bis vier gleichmäßig zählen, Körperklänge nachmachen und ein bekanntes Lied mitsingen. Rechts und links dürfen noch geübt werden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Körperklänge im Echo nachmachen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "gemeinsam gleichmäßig bis vier zählen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "auf einen Einsatz warten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Schlagzeug ist eine einzige große Trommel."
+    },
+    {
+     "t": "Alle müssen dasselbe spielen, damit es gut klingt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nur eine Stimme und Partnerkind für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Klänge zugleich und Einsatz geben für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Große Trommel, kleine Trommel, Hi-Hat mit Bewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am eigenen Körper an der richtigen Stelle die Klänge für große Trommel, kleine Trommel und Hi-Hat spielen.",
+   "Die Schülerinnen und Schüler können in drei Gruppen zum gemeinsamen Zählen bis vier den Rockschlag zum Lied „Bruder Jakob“ spielen.",
+   "Die Schülerinnen und Schüler können nach der Aufführung mit eigenen Worten beschreiben, was jede Gruppe zum Rhythmus beiträgt."
+  ],
+  "vorher": [
+   {
+    "t": "Den Rockschlag selbst einige Male üben",
+    "tage": 2
+   },
+   {
+    "t": "Gruppenkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "„Bruder Jakob“ in der App anhören, Lautsprecher prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schlagzeugkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Große Trommel",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Kleine Trommel",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Hi-Hat",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stopp-Schlagzeug",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Zählt vor: „Beim Zeichen Hand hoch ist Stille, beim nächsten Einzählen geht es weiter.“",
+   "kinder": "Spielen, stoppen gemeinsam und setzen wieder ein.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Gruppenkarten"
+    }
+   ],
+   "kommentar": "Gemeinsames Aufhören und Anfangen braucht jede Band. Lohnt sich, wenn die drei Stimmen stehen."
+  },
+  "dida": {
+   "exemplar": "Der Rockschlag aus drei Stimmen zeigt, wie sich ein Rhythmus aus einfachen Teilen zusammensetzt. Was die Kinder hier erleben, gilt für jede Begleitung mit verteilten Aufgaben.",
+   "gegenwart": "Viele Lieder, die Kinder aus dem Radio oder von Videos kennen, haben ein Schlagzeug. Beim Mitwippen folgen sie ihm längst, ohne die Stimmen zu unterscheiden.",
+   "zukunft": "Aus Zählzeiten und geschichteten Stimmen werden später Takt, Rhythmusnotation und das Begleiten auf Instrumenten. Das Schlagzeug der Band wird in Klasse 3 und 4 wieder aufgegriffen.",
+   "struktur": "Jede Stimme hat eigene Zählzeiten, zusammen ergeben sie den Rhythmus. In unserem Arrangement liegt die große Trommel auf 1 und 3, die kleine antwortet auf 2 und 4, die Hi-Hat füllt alle vier.",
+   "zugang": "Der Körper ist immer da und braucht keine Anschaffung. Die Stelle am Körper macht jede Stimme fühlbar und sichtbar, so können Kinder sie auch bei den anderen ablesen.",
+   "reduktion": "Becken, Toms und das Fußpedal der Hi-Hat bleiben weg. Gespielt wird ein für diese Stunde festgelegtes Muster ohne Synkopen. Rechter Fuß und gekreuzte Hände dürfen gespiegelt werden, der Rhythmus bleibt derselbe.",
+   "methodik": "Erst lernen alle jede Stimme, dann erst wird verteilt. Alle drei gleichzeitig mit einem Körper wäre für die meisten zu viel, in Gruppen gelingt der volle Klang sofort.",
+   "diff": "Alle spielen eine Stimme in der Gruppe. Basis: nur Stampfen oder Hi-Hat mit sicherem Nachbarkind. Erweitert: zwei Stimmen zugleich und Einsatz für die Gruppe geben. Entschieden wird beim ersten Echo, wer zählt und trifft.",
+   "schwierig": "Das Tempo wird immer schneller: Stopp, gemeinsam langsam bis vier zählen. Kinder vertauschen rechts und links: gespiegelt zulassen. Die Gruppe verliert beim Singen den Schlag: erst nur sprechen oder summen."
+  }
+ },
+ "blaetter": []
+}

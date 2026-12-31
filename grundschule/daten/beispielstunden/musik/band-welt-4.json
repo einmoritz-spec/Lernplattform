@@ -1,0 +1,657 @@
+{
+ "thema": "musik/band-welt",
+ "titel": "Was schwingt da? Instrumente aus aller Welt ordnen",
+ "kurz": "Die Kinder erzeugen an Stationen Klänge, ordnen Instrumente aus vielen Ländern nach dem, was schwingt, und spielen als Klangorchester.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Instrumente nach der Klangerzeugung ordnen und die Ordnung mit eigenen Beispielen begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "ausgewählte Instrumente verschiedener Instrumentengruppen unterscheiden, benennen (DS) und an ihrem Klang erkennen."
+   }
+  },
+  "kinderziel": "Heute ordne ich Instrumente wie eine Forscherin oder ein Forscher.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an fünf Klangstationen",
+     "mass": "durch Fühlen und Hinhören",
+     "inhalt": "den schwingenden Teil",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "bei drei Stationen mit Hilfekarte",
+     "erw": "und einen eigenen Gegenstand einer Klasse zuordnen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Instrumentenkarten aus aller Welt",
+     "mass": "nach der Klangerzeugung",
+     "inhalt": "jedes Instrument einer der fünf Klassen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten, auf denen der schwingende Teil genannt ist",
+     "erw": "und einen Zweifelsfall vorstellen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der gezupften Mbira",
+     "mass": "in ein bis zwei Sätzen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Spielweise allein nicht zum Ordnen reicht"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Es schwingt …“",
+     "erw": "und eine Regel für alle Instrumente formulieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Klangorchester",
+     "mass": "beim Zeichen der Leitung",
+     "inhalt": "die Klasse der eigenen Gruppe",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Instrument aus dem Stationenbetrieb",
+     "erw": "indem sie selbst das Orchester leiten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie ordnet man fünf Klänge?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt Becken, Handtrommel, Gummizupfer, Flasche und Keyboard sichtbar in die Mitte und lässt jedes einmal erklingen.\nFragt nach kurzer Stille: „Wie würdet ihr diese fünf ordnen?“\nSammelt Vorschläge und stellt die Forscherfrage: „Was schwingt?“",
+    "kinder": "Hören, schauen und schlagen Ordnungen vor: „Nach laut und leise.“ „Schlagen, zupfen, blasen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Becken, Handtrommel, Gummizupfer, Flasche, Keyboard"
+     }
+    ],
+    "kommentar": "Eigene Ordnungen der Kinder kommen zuerst. Daran lässt sich später prüfen, was die Frage nach dem Schwingenden leistet."
+   },
+   {
+    "phase": "Klangstationen: Was schwingt?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Versuch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt fünf Stationen mit je einer Stationskarte auf.\nGibt das Wechselzeichen nach gut zwei Minuten.\nFragt an den Stationen: „Halte den Teil fest. Ist es dann noch zu hören?“",
+    "kinder": "Spielen, fühlen und halten den schwingenden Teil fest.\nNotieren auf einem Zettel: Station und „Es schwingt …“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Hilfekarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Becken oder Triangel, Handtrommel, Gummizupfer oder Gitarre, 5 bis 6 Flaschen, Keyboard"
+     }
+    ],
+    "kommentar": "Festhalten und Verstummen macht den schwingenden Teil erfahrbar. Alle spielen selbst.",
+    "auftrag": [
+     "14 Minuten",
+     "Spiele an jeder Station und finde, was schwingt.",
+     "In fünf Gruppen",
+     "Stationskarten",
+     "Fertig, wenn fünf Stationen notiert sind.",
+     "Gruppenzettel mit dem Tafelbild vergleichen",
+     "Klangstationen"
+    ]
+   },
+   {
+    "phase": "Instrumente aus aller Welt sortieren",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sichert die fünf Klassen mit dem Tafelbild.\nTeilt die Instrumentenkarten aus: „Ordnet nach dem, was schwingt. Lest auch, wo das Instrument gespielt wird.“\nFragt bei der Mbira: „Sie wird gezupft. Wohin gehört sie?“",
+    "kinder": "Lesen die Karten, legen sie unter die Klassen und streiten über Zweifelsfälle.\nSagen: „Die Mbira hat keine Saiten, das Metall schwingt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Instrumente aus aller Welt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Ordnung wird an unbekannten Instrumenten angewendet. Die Mbira zeigt, dass die Spielweise täuschen kann."
+   },
+   {
+    "phase": "Das Blatt sichert",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Karten umdrehen und verteilt das Blatt.\nHilft mit der Frage: „Was würde verstummen, wenn du es festhältst?“",
+    "kinder": "Tragen die Klassen ein, antworten Mia und schreiben eine Regel.\nDecken zum Schluss die Karten auf und prüfen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Jedes Kind zeigt allein, ob es die Frage nach dem Schwingenden anwenden kann.",
+    "auftrag": [
+     "8 Minuten",
+     "Trage die Klassen ein und antworte Mia.",
+     "Allein",
+     "Merkkasten auf dem Blatt",
+     "Fertig, wenn Aufgabe 1 und 2 ausgefüllt sind.",
+     "Mit den Karten prüfen",
+     "Blatt „Was schwingt da?“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Das Klangorchester",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Gibt den fünf Gruppen je eine Klasse und das passende Instrument, in der Gruppe wechselt man sich ab. Leitet mit hochgehaltenen Klassenschildern.\nÜbergibt die Leitung an ein Kind.\nFragt danach: „Warum fragt diese Ordnung nicht zuerst, wie man spielt?“",
+    "kinder": "Spielen, wenn ihr Schild oben ist, sind still bei gesenktem Schild.\nAntworten: „Weil man auch Metall zupfen kann.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Klassenschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Instrumente aus den Stationen"
+     }
+    ],
+    "kommentar": "Die fünf Klassen erklingen noch einmal und werden mit der Leitfrage verbunden."
+   }
+  ],
+  "material": "Becken oder Triangel, Handtrommel, Gummizupfer oder Gitarre, 6 Flaschen, je Kind 1 eigenes Strohhalmstück, ein Keyboard\nNotizzettel, Stifte\nJe Kind: 1 Blatt",
+  "notizen": "Plan B\n– Kein Keyboard: Elektrophone nur mit der Karte Theremin besprechen, die Station entfällt.\n– Zu laut: Stationen leise spielen, Becken nur mit einem Finger anschlagen.\nErwartete Ergebnisse\n– Metall, Fell, Saite, Luft und beim Keyboard elektronisch erzeugter Klang.\nSicherheit\n– Niemand setzt den Mund an eine Flasche: Jedes Kind bläst durch ein eigenes Strohhalmstück über die Öffnung. Gummibänder nicht am Gesicht spannen.\n– Lautsprecher leise einstellen.",
+  "sachanalyse": "Ordnen nach der Klangerzeugung\n– Hornbostel und Sachs veröffentlichten 1914 eine Systematik der Instrumente [[muahs 1]]\n– Sie fragt vor allem, wie der Klang entsteht, und weniger, wie man spielt [[muaisko 1]]\n– Elektrophone zählte Sachs erst 1940 zu den Hauptklassen [[muaisko 1]]\n– Auch ein gezupftes Instrument kann ein Idiophon sein [[muahs 1]]\nInstrumente aus aller Welt\n– Die Oud hat einen kurzen Hals und wird unter anderem in Iran und Syrien gespielt [[muaounes 1]]\n– Die Mbira hat Metallzungen und gehört zum Kulturerbe in Malawi und Simbabwe [[muambira 1]]\n– Die Djembe ist eine kelchförmige Trommel der Maninka und Susu in Westafrika [[muagrinn 1]]\n– Die Yolŋu in Nordost-Arnhem-Land nennen ihr Instrument Yidaki, es gehört allein ihnen [[muaaiats 1]]\n– Die Bağlama ist eine Langhalslaute, die lange von anatolischen Volksdichtern gespielt wird [[muadbagl 7]]\n– Der Dudelsack wird heute besonders in Schottland, Irland und Südosteuropa gespielt [[muaddudel 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Instrumente und die Gruppen Schlag-, Zupf- und Blasinstrumente. Sie lesen kurze Sachtexte und arbeiten selbstständig in Gruppen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in der Gruppe nach einer Karte selbstständig arbeiten",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen kurzen Sachtext lesen und eine Angabe entnehmen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eigene Entscheidungen mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Instrumente ordnet man nur danach, ob man sie bläst, zupft oder schlägt."
+    },
+    {
+     "t": "Die Mbira ist ein Saiteninstrument, weil man sie zupft."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Hilfekarten und Karten mit genanntem Schwingungsteil für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Zweifelsfall, eigene Regel und Orchesterleitung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter am Tafelbild mit Erklärung sichtbar lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen vor der Stunde aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an fünf Klangstationen durch Fühlen und Hinhören den schwingenden Teil bestimmen.",
+   "Die Schülerinnen und Schüler können mit den Instrumentenkarten aus aller Welt nach der Klangerzeugung jedes Instrument einer der fünf Klassen zuordnen.",
+   "Die Schülerinnen und Schüler können am Beispiel der gezupften Mbira in ein bis zwei Sätzen begründen, warum die Spielweise allein nicht zum Ordnen reicht.",
+   "Die Schülerinnen und Schüler können im Klangorchester beim Zeichen der Leitung die Klasse der eigenen Gruppe spielen."
+  ],
+  "vorher": [
+   {
+    "t": "Instrumente, Flaschen und Keyboard besorgen und jede Station ausprobieren",
+    "tage": 3
+   },
+   {
+    "t": "Stations-, Hilfe-, Instrumentenkarten und Klassenschilder drucken",
+    "tage": 1
+   },
+   {
+    "t": "Stationen aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Station 1: Schlage das Metall an. Halte es dann fest.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Station 2: Klopfe auf das Fell. Lege dann die Hand darauf.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Station 3: Zupfe. Berühre dann die Saite oder das Band.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Station 4: Blase mit dem Halm über die Öffnung. Fühle: Was bewegt sich?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Station 5: Spiele eine Taste. Schalte dann aus und drücke wieder.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Instrumente aus aller Welt",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Oud: Laute mit kurzem Hals und Saitenpaaren, unter anderem in Iran und Syrien",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sitar: indisches Zupfinstrument mit langem Hals und Saiten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bağlama oder Saz: Laute mit langem Hals und Stahlsaiten aus Anatolien",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Djembe: Trommel mit Ziegenfell, Maninka und Susu in Westafrika",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mbira: Holzbrett mit Metallzungen, Malawi und Simbabwe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Yidaki: Rohr aus Holz, durch das man bläst, Yolŋu in Nordaustralien",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dudelsack: Sack mit Luft und Pfeifen, Schottland, Irland, Südosteuropa",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Theremin: Antennen, Töne durch Handbewegungen, elektronisch",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was schwingt?\n\nIdiophon          das Material selbst\nMembranophon          ein Fell\nChordophon          Saiten\nAerophon          die Luft\nElektrophon          elektronisch erzeugt"
+   },
+   {
+    "id": "k4",
+    "name": "Klassenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Idiophon",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Membranophon",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Chordophon",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Aerophon",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Elektrophon",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Hilfekarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "Spiele. Halte dann einen Teil fest. Wird es still? Dann schreibe: „Es schwingt …“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Instrument aus dem Klassenraum",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Macht einen Gegenstand aus eurer Federtasche zum Instrument und sagt, in welche Klasse er gehört.“",
+   "kinder": "Probieren Lineal, Stiftkappe oder Gummi aus und begründen: „Beim Lineal schwingt das Material selbst.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Federtaschen"
+    }
+   ],
+   "kommentar": "Die Ordnung wird auf Dinge übertragen, die in keiner Liste stehen. Lohnt sich nach sicherem Sortieren."
+  },
+  "dida": {
+   "exemplar": "An wenigen Instrumenten aus verschiedenen Weltgegenden wird eine Ordnung geübt, die für jedes Instrument eine Frage stellt. Wer sie beherrscht, kann auch Unbekanntes einordnen.",
+   "gegenwart": "In der Klasse, in Musikschulen und in Videos begegnen Kindern Instrumente aus vielen Ländern, manchmal aus der eigenen Familie. Eine gemeinsame Frage behandelt alle gleich.",
+   "zukunft": "Die fünf Klassen ordnen später das Orchester und helfen beim Hören von Klangfarben. Der Gedanke, dass auch Ordnungen gemacht und geändert werden, trägt über den Musikunterricht hinaus.",
+   "struktur": "Entscheidend ist, was schwingt, nicht wie man den Klang anregt. Dieselbe Spielweise kann verschiedene Klassen treffen, und dieselbe Klasse kann gezupft, geschlagen oder gerieben werden.",
+   "zugang": "Erst hören und selbst ordnen, dann an Stationen den schwingenden Teil festhalten. Das Verstummen ist ein Beweis, den jedes Kind selbst führen kann.",
+   "reduktion": "Unterklassen und Ziffern der Systematik fehlen. Elektronische Instrumente kamen erst später dazu und werden hier als fünfte Klasse gleich mitgeführt. Instrumente, deren Einordnung die Themenseite offen lässt, etwa der Cajón, bleiben weg.",
+   "methodik": "Die Stationen kommen vor den Karten, weil die Kinder das Schwingen erst gespürt haben sollen, bevor sie es aus einem Satz erschließen. Das Blatt folgt einzeln, das Orchester führt zum Klang zurück.",
+   "diff": "Alle besuchen Stationen, sortieren und spielen. Basis: Hilfekarte, Karten mit klar genanntem Schwingungsteil, Satzanfang zur Mbira. Erweitert: Zweifelsfall, eigene Regel, Orchesterleitung. Entschieden wird an den ersten beiden Stationen.",
+   "schwierig": "Kinder ordnen nach Spielweise: an die Mbira-Karte erinnern und fragen, was verstummt. Beim Keyboard wird die Taste genannt: fragen, was ohne Strom bliebe. Die Luft ist unsichtbar: die Flasche beim Blasen festhalten lassen. Der Ton bleibt, also ist es nicht das Glas, das ihn macht."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Was schwingt da? Instrumente aus aller Welt ordnen",
+   "s": {
+    "titel": "Was schwingt da?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Fünf Klassen",
+     "text": "**Idiophon:** Das Material selbst schwingt. **Membranophon:** Ein gespanntes Fell schwingt. **Chordophon:** Saiten schwingen. **Aerophon:** Die Luft schwingt. **Elektrophon:** Der Klang wird elektronisch erzeugt.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe zu jedem Instrument die Klasse.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Instrument",
+       "Das passiert",
+       "Klasse"
+      ],
+      [
+       "Djembe aus Westafrika",
+       "Ein gespanntes Fell schwingt.",
+       "Membranophon"
+      ],
+      [
+       "Sitar aus Indien",
+       "Gespannte Saiten schwingen.",
+       "[Chordophon]"
+      ],
+      [
+       "Didgeridoo aus Nordaustralien",
+       "Die Luft im Rohr schwingt.",
+       "[Aerophon]"
+      ],
+      [
+       "Becken",
+       "Das Metall selbst schwingt.",
+       "[Idiophon]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "66,0,39",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Jetzt entscheidest du selbst: Was schwingt? Welche Klasse ist es?",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Instrument",
+       "Was schwingt?",
+       "Klasse"
+      ],
+      [
+       "Oud: Laute mit Saitenpaaren (Iran, Syrien)",
+       "[die Saiten]",
+       "[Chordophon]"
+      ],
+      [
+       "Dudelsack: Windsack mit Pfeifen (Schottland, Irland)",
+       "[die Luft]",
+       "[Aerophon]"
+      ],
+      [
+       "Theremin: Handbewegungen an Antennen",
+       "[Elektronik]",
+       "[Elektrophon]"
+      ],
+      [
+       "Mbira: Brett mit Metallzungen (Malawi, Simbabwe)",
+       "[die Metallzungen]",
+       "[Idiophon]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "96,0,39",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mia sagt: „Die Mbira wird gezupft. Also ist sie ein Chordophon.“ Hat Mia recht? Begründe. Schreibe eine Regel auf.",
+     "loesung": "Nein. Es schwingen Metallzungen: Idiophon. Regel: Es zählt, was schwingt.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ],
+   "von": "ab:musik/band-welt#k4"
+  }
+ ]
+}
