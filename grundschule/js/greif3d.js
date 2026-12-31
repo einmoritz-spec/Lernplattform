@@ -24,6 +24,7 @@ const haltung = () => ({
   hv: 0, hh: 0, hs: 0,             // Kopf im Rumpfmaß verschieben: vor, hoch, zur Seite (cm)
   schnabel: 0, lid: 0, kehle: 0,   // Schnabel offen (Bogenmaß), Lid zu 0 bis 1, Kehle gebläht
   plust: 0, atem: 0, wind: [0, 0, 0],
+  hals: 0,                         // 1: Hals nach vorn gestreckt (nur Arten mit form.halsFlug), im Flug von selbst
   schwanz: 0, schwanzs: 0, faecher: 0, // Schwanz heben, seitlich, 0 zu bis 1 ganz gefächert
   fl: 0, fr: 0,                    // Flügel links und rechts: 0 angelegt, 1 offen
   al: 0, ar: 0, hl: 0, hr: 0,      // Arm und Hand gegen die Waagerechte (Bogenmaß, + nach oben)
@@ -109,7 +110,7 @@ void main(){float g=vE.x,x=u.x,ax=abs(x),y=u.y,z=vE.w,i=vE.y,ar=vE.z,falt=vF.y;
   /* Umriss */float rd=g<.5?${zahl(R[0])}:g<1.5?${zahl(R[1])}:g<2.5?${zahl(R[2])}:g<3.5?${zahl(R[3])}:g<4.5?${zahl(R[4])}:${zahl(R[5])},pr=(.30+.70*smoothstep(0.,.16,y))*sqrt(max(0.,1.-pow(max(0.,(y-1.+rd)/rd),2.4)));
   ${Q.spitz ? `if(g>3.5&&g<4.5){float sp=max(0.,(y-${zahl(Q.spitz[0])})/${zahl(1 - Q.spitz[0])});pr*=mix(1.,${zahl(Q.spitz[1])},pow(sp,1.4));}/* steife spitze Stützfedern */` : ""}if(vF.z>.5)pr*=mix(1.,x>0.?${zahl(KE[0])}:${zahl(KE[1])},smoothstep(${zahl(KE[2])},${zahl(KE[3])},y))*mix(1.,${zahl(KE[4])},smoothstep(.8,1.,y));
   float ba=(y*vL-ax*vD.x*0.-ax*.9)*3.2+z*40.,w=max(fwidth(ax),.012),kerb=step(.988,hs(vec2(floor(ba*.35),z*77.)))*smoothstep(.55,.9,ax/max(pr,.05)),al=clamp((pr-ax)/w+.5,0.,1.)*(1.-kerb*.9);if(al<.1)discard;if(uTief>.5){if(al<.5)discard;o=vec4(1);return;}
-  vec3 V=normalize(uAuge-vP),N=normalize(vN);bool un=dot(N,V)<0.;if(vF.y<.35)un=vE.x>2.5&&vE.x<3.5;if(vE.x>3.5&&vE.x<4.5)un=dot(N,V)<0.;if(dot(N,V)<0.)N=-N;
+  if(vP.y<uWasser)discard;vec3 V=normalize(uAuge-vP),N=normalize(vN);bool un=dot(N,V)<0.;if(vF.y<.35)un=vE.x>2.5&&vE.x<3.5;if(vE.x>3.5&&vE.x<4.5)un=dot(N,V)<0.;if(dot(N,V)<0.)N=-N;
   float r=ax/max(pr,.05),lod=1.-smoothstep(.35,1.2,fwidth(ba)),st=mix(1.,.88+.24*ra1(ba,z*9.),lod),en=1.-y,kr=max(r,smoothstep(.72,1.,y)*.98);vec3 c;float glz=1.;
   if(g>7.5){/* Federn am Lauf (befiederte Beine) */c=${v3(Q.lauf || [0, 0, 0])}*mix(.8,1.15,hs(vec2(z,2.)))*mix(.85,1.1,y);}
   else{${Q.muster}}
@@ -166,7 +167,7 @@ function bild(gl, bin, _, wahl = {}) {
   const HR = [1, 2, 3, 4, 5].map(i => bogen(H0, TH, i / 6));
   /* Lange Hälse (SK.HALS_LANG): Die Länge bleibt gleich, also krümmt sich der Hals stärker, wenn der Kopf näher kommt */
   const halsLang = (H, tH) => { let l = 0, p = A0; for (let i = 1; i <= 12; i++) { const q = bogen(H, tH, i / 12)[0]; l += v.l(v.p(q, p, -1)); p = q; } return l; }, HL0 = halsLang(H0, TH), HS0 = v.e(v.p(H0, A0, -1));
-  const halsStellen = (H, lokal) => { const w = q.von(HS0, v.e(v.p(H, A0, -1))), tH = v.e(v.mi(q.dreh(lokal, TH), q.dreh(w, TH), .3)); halsT = v.e(v.mi(TA, q.dreh(w, TA), .5)); let a = .12, b = 4; for (let i = 0; i < 14; i++) { halsG = (a + b) / 2; if (halsLang(H, tH) > HL0) b = halsG; else a = halsG; } return tH; };
+  const halsStellen = (H, lokal) => { const w = q.von(HS0, v.e(v.p(H, A0, -1))), tH = v.e(v.mi(q.dreh(lokal, TH), q.dreh(w, TH), .3)); halsT = v.e(v.mi(halsT, q.dreh(w, halsT), .5)); let a = .12, b = 4; for (let i = 0; i < 14; i++) { halsG = (a + b) / 2; if (halsLang(H, tH) > HL0) b = halsG; else a = halsG; } return tH; };
   /* Rumpfform je Bild. Im Flug nach Seitenaufnahmen: Rumpf nur ein Fünftel so hoch wie der Vogel lang ist. Beim Beugen gibt die Kehlseite des Halses nach */
   const AX = SK.ACHSE.map((a, i, S) => { const p = S[max(0, i - 1)], n = S[min(S.length - 1, i + 1)], l = hypot(n[0] - p[0], n[1] - p[1]); return [a[0], a[1], (n[0] - p[0]) / l, (n[1] - p[1]) / l]; }), AXF = new Float32Array(AX.flat()), FF = new Float32Array(36).fill(1);
   const { schmal: SCHMAL, beuge: BEUGE, knieFlug: KF, laufFlug } = art.form;
@@ -178,7 +179,7 @@ function bild(gl, bin, _, wahl = {}) {
     /* Kopf zur Standrichtung ausgerichtet: bleibt ruhig, wenn sich der Rumpf neigt */
     const lokal = q.mal(q.inv(q.mal(q.a(0, 0, 1, h.nick), q.a(1, 0, 0, h.roll))), q.mal(q.mal(q.a(0, 1, 0, h.kd), q.a(0, 0, 1, h.kn)), q.a(1, 0, 0, h.kr)));
     if (h.kw) { const w = q.mal(q.mal(q.inv(q.mal(q.a(0, 0, 1, h.nick), q.a(1, 0, 0, h.roll))), q.a(1, 0, 0, h.kw)), q.mal(q.mal(q.a(0, 1, 0, h.kd), q.a(0, 0, 1, h.kn)), q.a(1, 0, 0, h.kr))); for (let i = 0; i < 4; i++) lokal[i] = w[i]; }
-    const H = v.p(H0, [h.hv, h.hh, h.hs]), kopf = { r: lokal, t: v.p(H, q.dreh(lokal, H0), -1) }; let tH = q.dreh(lokal, TH); if (SK.HALS_LANG) tH = halsStellen(H, lokal); else tH = v.e(v.mi(tH, v.e(v.p(H, A0, -1)), .45));
+    const H = v.p(H0, [h.hv, h.hh, h.hs]), kopf = { r: lokal, t: v.p(H, q.dreh(lokal, H0), -1) }; let tH = q.dreh(lokal, TH); /* gestreckter Hals (form.halsFlug, form.kopfFlug): im Flug und beim Gründeln läuft er vorn aus der Brust heraus */ const HF = art.form.halsFlug, ge = HF ? klemm(max(h.schlank || 0, h.hals || 0)) : 0; halsT = ge > 0 ? v.e(v.mi(TA, [...HF, 0], ge)) : TA; if (SK.HALS_LANG) tH = halsStellen(H, lokal); else tH = v.e(v.mi(tH, v.e(v.p(H, A0, -1)), .45)); if (ge > 0) tH = v.e(v.mi(tH, q.dreh(lokal, [...(art.form.kopfFlug || HF), 0]), ge));
     const B = [{ r: [0, 0, 0, 1], t: [0, 0, 0] }]; for (let i = 1; i <= 5; i++) { const t = i / 6, [p0, d0] = HR[i - 1], [p, d] = bogen(H, tH, t), dw = q.a(d[0], d[1], d[2], (SK.LIEGT ? h.kw || 0 : h.kd) * auf(.02, 1.05, t)), r = q.mal(dw, q.von(d0, d)); B.push({ r, t: v.p(p, q.dreh(r, p0), -1) }); } B.push(kopf);
     const KI = [...SK.KIEFER, 0], uk = q.mal(lokal, q.a(0, 0, 1, -h.schnabel)); B.push({ r: uk, t: v.p(L.pkt(kopf, KI), q.dreh(uk, KI), -1) });
     /* Beine: Fuß steht, Knie sitzt im Rumpf, die Ferse ergibt sich aus zwei Längen */

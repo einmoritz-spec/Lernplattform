@@ -47,7 +47,7 @@ function backe(id) {
   /* Kopf: was die App von jedem großen Vogel wissen will, im Maß der App (mcm je echtem cm, g echte cm je Bauplan-cm), dazu alles, was js/greif3d*.js von der Art braucht */
   const g = (art.bezug_cm || art.laenge_cm) / 54, mcm = art.mcm, e = x => +(x * mcm * g).toFixed(4), P = art.app;
   if (Object.keys(art.haken || {}).length) throw Error("haken: Funktionen gehören als Satz in SAETZE in js/greif3d-leben.js (vh.satz), die Seite erlaubt kein eval");
-  const kopf = { greif3d: 1, ...art.kopfExtra, id, kleid: art.kleid, name: art.name, laenge_cm: art.laenge_cm, spannweite_cm: art.spannweite_cm, g, gross: 1, bau: P.bau || "greif", mcm, box: P.box.map(k => k.map(e)), mitte: P.mitte.map(e), stand: P.stand.map(e), fluegel: { spann: e(P.spann) }, schwanz: { l: e(P.schwanz), spiess: 0 }, wesen: P.wesen,
+  const kopf = { greif3d: 1, ...art.kopfExtra, id, kleid: art.kleid, name: art.name, laenge_cm: art.laenge_cm, spannweite_cm: art.spannweite_cm, g, gross: 1, bau: P.bau || "greif", mcm, box: P.box.map(k => k.map(e)), mitte: P.mitte.map(e), stand: P.stand.map(e), ...(P.wl ? { wl: e(P.wl) } : {}), fluegel: { spann: e(P.spann) }, schwanz: { l: e(P.schwanz), spiess: 0 }, wesen: P.wesen,
     nF: puffer.length, nV: haut.P.length, nD: haut.D.length, nP: fest.P.length, nI: fest.D.length, FB, auge, SK: { ...K.SK, ACHSE: K.SK.ACHSE }, fl: art.fl, sw: art.sw, glsl: art.glsl, bein: art.bein, form: art.form, vh: art.vh, ...(art.fein ? { fein: art.fein } : {}),
     /* der Schatten muss den offenen Flügel ganz fassen */ schatten: { ...art.schatten, r: [art.schatten.r[0], Math.max(art.schatten.r[1], P.spann + 3)] },
     ansichten: art.ansichten };
