@@ -84,7 +84,7 @@ function flugfuss(C, s, vor, nick) { const e = vor, w = mi(C.nick, .42, e), [a, 
 /* Eine Haltung im Flug zusammensetzen. P Ort, g Gier, bank Kurvenlage, vor Fänge vor */
 function stelle(C, h, F, { P = [0, 0, 0], g = 0, bank = 0, vor = 0, gier = 0 } = {}, SK = C.SK) {
   const [d, n, r, a] = lage(g, F.steig, bank), HX = SK.HUEFTE[0], H0 = um.y([HX, 0, 0], g), H1 = um.y([HX, 0, 0], d);
-  Object.assign(h, { fl: F.fl, fr: F.fr, al: F.al, ar: F.ar, hl: F.hl, hr: F.hr, vl: F.vl, vr: F.vr, pl: F.pl, pr: F.pr, last: F.last, faecher: F.faecher, schwanz: F.schwanz, schwanzs: F.schwanzs });
+  Object.assign(h, { fl: F.fl, fr: F.fr, al: F.al, ar: F.ar, hl: F.hl, hr: F.hr, vl: F.vl, vr: F.vr, pl: F.pl, pr: F.pr, last: F.last, faecher: F.faecher, schwanz: F.schwanz + (C.flugschwanz || 0) /* gestelzter Schwanz legt sich im Flug (Zaunkönig) */, schwanzs: F.schwanzs });
   h.dreh = d; h.nick = n; h.roll = r; h.x = P[0] + H0[0] - H1[0]; h.y = P[1] + F.bob; h.z = P[2] + H0[2] - H1[2]; h.kd = gier - a; h.kn = F.kn; h.kr = -.12 * bank; h.flug = 1 - vor; h.schlank = 1; h.bodenlos = true;
   const halt = her([0, -F.bob, 0], 0, n, r); h.hv = F.hv + halt[0]; h.hh = F.hh + halt[1]; h.hs = halt[2];
   const hueft = [h.x + H1[0], h.y + SK.HUEFTE[1], h.z + H1[2]];
