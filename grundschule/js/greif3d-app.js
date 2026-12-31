@@ -6,7 +6,7 @@
 if (Vogel3D.eigen) return; Vogel3D.eigen = true;
 const { bild, leben } = Vogel3D, PROGS = new WeakMap(), kopf = bin => JSON.parse(new TextDecoder().decode(new Uint8Array(bin, 4, new DataView(bin).getUint32(0, true))));
 /* Haltung zwischen beiden Maßen, k Faktor */
-const mass = (h, k) => ({ ...h, x: h.x * k, y: h.y * k, z: h.z * k, fuss: h.fuss && h.fuss.map(f => [f[0] * k, f[1] * k, f[2] * k, ...f.slice(3)]) });
+const mass = (h, k) => ({ ...h, x: h.x * k, y: h.y * k, z: h.z * k, fuss: h.fuss && h.fuss.map(f => { const r = [f[0] * k, f[1] * k, f[2] * k, ...f.slice(3)], a = f.halm; if (a) r.halm = { ...a, m: a.m.map(x => x * k), r: a.r * k }; return r; }) }); Vogel3D.mass = mass; /* auch für js/greif3d-halm.js */
 const strecke = (V, k) => { const r = new Float32Array(V); for (let i = 0; i < 12; i++) r[i] *= k; return r; };
 /* Fischfresser: Der Fang (js/vogel3d-fang.js) rechnet mit Mundwinkel und Schnabelspitze (art.KIEFER, art.SPITZE, im Maß der App) und der Kopflage B.letzte im Aufbau des alten Modells.
    Spitze: vorderste Ecke der beiden Schnabelnetze (Knochen 6 Kopf, 7 Unterschnabel). Mundwinkel: etwas vor dem Auge auf der Linie vom Kiefergelenk zur Spitze, eine Art kann ihn selbst setzen (kopfExtra.mund [x, y], Bauplan-cm) */
@@ -30,7 +30,7 @@ Vogel3D.bild = (gl, bin, federn, wahl = {}) => {
 };
 Vogel3D.leben = (saat, o = {}) => {
   const a = o.art; if (!a?.greif3d) return leben(saat, o);
-  const m = a.mcm * (a.g || 1), g = o.boden, R = o.raum, je = k => [k[0] / m, k[1] / m], L = Greif3dLeben.leben(a, { saat, ast: o.ast, wasser: o.wasser, raum: R && { x: je(R.x), z: je(R.z) }, boden: g && ((x, z) => g(x * m, z * m) / m) }), W = L.weiter; let zeit = 0;
+  const m = a.mcm * (a.g || 1), g = o.boden, R = o.raum, je = k => [k[0] / m, k[1] / m], L = Greif3dLeben.leben(a, { saat, ast: o.ast, klettern: o.klettern, wasser: o.wasser, raum: R && { x: je(R.x), z: je(R.z) }, boden: g && ((x, z) => g(x * m, z * m) / m) }), W = L.weiter; let zeit = 0;
   L.weiter = dt => { zeit += dt; const h = W(dt); return { ...mass(h, m), greif3d: 1, zeit }; }; return L;
 };
 })();
