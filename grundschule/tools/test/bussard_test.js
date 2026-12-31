@@ -18,5 +18,10 @@ let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log
   { /* zweite Art: eigene Tätigkeiten dürfen an der CSP der Seite nicht scheitern */
     const p = await seite(); await p.goto(ORT + "#/sammlung/schau/turmfalke"); await p.waitForFunction(() => window.Vogelschau?.stand && document.querySelector(".vs-bild.da") && !document.querySelector(".vs.laedt"), null, { timeout: 90000 }).catch(() => {});
     const s = await p.evaluate(() => { const b = window.Vogelschau?.stand?.b; return b ? { eigen: !!b.B.art.greif3d, taten: b.L.taten.includes("wippen"), gl: b.gl.getError() } : null; }); ok("Schau: Turmfalke mit eigenen Tätigkeiten", s && s.eigen && s.taten && !s.gl, s); await p.close(); }
+  /* Krähenvögel: am Boden picken sie, auf dem Ast wetzen sie den Schnabel, die Elster wippt mit dem Schwanz */
+  await Promise.all([["rabenkraehe", ["rufen", "picken"], ["wetzen"]], ["elster", ["rufen", "wetzen", "schwanzwippen"], ["picken"]]].map(async ([id, da, weg]) => {
+    const p = await seite(); await p.goto(ORT + "#/sammlung/schau/" + id); await p.waitForFunction(() => window.Vogelschau?.stand && document.querySelector(".vs-bild.da") && !document.querySelector(".vs.laedt"), null, { timeout: 90000 }).catch(() => {});
+    const s = await p.evaluate(da => { const b = window.Vogelschau?.stand?.b; if (!b) return null; for (const n of da) { b.L.tu(n); for (let i = 0; i < 24; i++) b.L.weiter(.05); b.bild(.05); } return { eigen: !!b.B.art.greif3d, taten: b.L.taten, gl: b.gl.getError() }; }, da);
+    ok("Schau: " + id, s && s.eigen && !s.gl && da.every(n => s.taten.includes(n)) && !weg.some(n => s.taten.includes(n)), s); if (BILDER) await p.screenshot({ path: `${BILDER}/schau-${id}.png` }); await p.close(); }));
   ok("keine Skriptfehler", !fehler.length, fehler); await b.close(); console.log(schlecht ? schlecht + " Fehler" : "alles gut"); process.exit(schlecht ? 1 : 0);
 })();

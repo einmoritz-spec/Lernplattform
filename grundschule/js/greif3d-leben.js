@@ -145,6 +145,14 @@ const SAETZE = { falke: {
     wippen: { g: 2.5, d: function () { return 3.2; }, los: function () { w.blick.kd = w.zw(-.5, .5); w.blick.kn = -.12; w.blick.kr = 0; }, tu: function (t) { const e = w.puls(t, .2, .5, 2.2, 2.8), s = Math.sin(t * 2 * Math.PI * 1.9); w.naechst = w.T + .8; w.Z.ky = 1.2 * e * s; w.Z.kx = .5 * e * Math.max(0, s); w.Z.kn = w.blick.kn - .1 * e * s; w.Z.nick = -.05 * e * Math.max(0, -s); } },
     rufen: { g: 1.1, d: function () { return .5 + this.n * .2 + .5; }, los: function () { this.n = 4 + Math.floor(w.zz() * 7); w.blick.kd = w.zw(-.6, .6); w.blick.kn = .06; w.blick.kr = 0; }, tu: function (t) { const x = (t - .35) / .2, i = Math.floor(x), f = x - i, an = w.puls(t, .1, .35, .35 + this.n * .2, .6 + this.n * .2), e = t > .35 && i < this.n ? w.puls(f, 0, .3, .5, .95) : 0; w.naechst = w.T + .8; w.Z.schnabel = an * (.13 + .2 * e); w.Z.kehle = .12 * e; w.Z.kx = .7 * an; w.Z.kn = w.blick.kn + .05 * an; w.Z.nick = -.06 * an; w.Z.plust = .1 * an; w.Z.schwanz = -.06 * e; } }
   }; }
+}, /* Krähenvögel: rufen mit Verbeugung und gespreiztem Schwanz, picken am Boden, wetzen den Schnabel am Ast */ kraehe: {
+  taten: function (w) { const R = w.C.rufen; return {
+    rufen: { g: 1.4, d: function () { return .6 + this.n * R.takt + .5; }, los: function () { this.n = Math.min(R.n, 2 + Math.floor(w.zz() * R.n)); w.blick.kd = w.zw(-.5, .5); w.blick.kn = R.kn; w.blick.kr = 0; }, tu: function (t) { const x = (t - .4) / R.takt, i = Math.floor(x), f = x - i, an = w.puls(t, .05, .4, .4 + this.n * R.takt, .8 + this.n * R.takt), e = t > .4 && i < this.n ? w.puls(f, 0, .22, .5, .92) : 0; w.naechst = w.T + .8; w.Z.schnabel = R.offen * e; w.Z.kehle = R.kehle * (.3 * an + .7 * e); w.Z.kx = 1.4 * an + 1.3 * e; w.Z.ky = -.6 * an - .9 * e; w.Z.kn = w.blick.kn - .10 * e; w.Z.nick = -.10 * an - .07 * e; w.Z.plust = .12 * an; w.Z.faecher = .10 * an + .16 * e; w.Z.schwanz = -.07 * e; } },
+    ...(w.ast ? {} : { picken: { g: 3.2, d: function () { return 1.5 + this.n * .75; }, los: function () { this.n = 2 + Math.floor(w.zz() * 3); this.kd = w.zw(-.35, .35); w.blick.kd = 0; w.blick.kn = 0; w.blick.kr = 0; }, tu: function (t, d) { const e = w.puls(t, 0, .6, d - .75, d - .1), x = (t - .6) / .75, f = x - Math.floor(x), s = t > .6 && x < this.n ? w.puls(f, .05, .28, .36, .75) : 0; w.naechst = w.T + .8; w.Z.halt = 1 - e; w.Z.kd = this.kd * e; w.Z.nick = -.62 * e - .20 * s; w.Z.kn = -1.02 * e - .22 * s; w.Z.hv = 1.6 * e + 1.2 * s; w.Z.hh = -2.0 * e - 1.2 * s; w.Z.schnabel = .10 * s * (1 - s) * 4; w.Z.schwanz = .10 * e; } } }),
+    ...(w.ast ? { wetzen: { g: 1.3, d: function () { return 3.2; }, los: function () { this.r = w.wurf(); w.blick.kd = 0; w.blick.kn = 0; w.blick.kr = 0; }, tu: function (t, d) { const e = w.puls(t, 0, .6, d - .8, d - .1), s = Math.sin(t * 2 * Math.PI * 1.5); w.naechst = w.T + .8; w.Z.halt = 1 - .8 * e; w.Z.kd = this.r * e * (.55 + .35 * s); w.Z.kr = this.r * e * .35 * s; w.Z.kn = -1.0 * e; w.Z.nick = -.70 * e; w.Z.hv = 2.0 * e; w.Z.hh = (-2.4 + .5 * s) * e; w.Z.schwanz = .10 * e; w.Z.hs = -this.r * .9 * s * e; } } } : {}),
+    /* nur mit vh.schwanzwippen (Elster, Häher): zwei bis vier schnelle Schläge des Schwanzes nach oben */
+    ...(w.C.schwanzwippen ? { schwanzwippen: { g: w.C.schwanzwippen, d: function () { return .4 + this.n * .42 + .5; }, los: function () { this.n = 2 + Math.floor(w.zz() * 3); }, tu: function (t) { const x = (t - .2) / .42, f = x - Math.floor(x), s = x > 0 && x < this.n ? w.puls(f, 0, .3, .4, 1) : 0; w.Z.schwanz = .34 * s; w.Z.nick = -.07 * s; w.Z.faecher = .08 * s; } } } : {})
+  }; }
 } };
 const MERKER = new WeakMap();
 function werte(art) {
@@ -193,7 +201,7 @@ function leben(art, wahl = {}) {
     schwanz: { g: 1.1, d: () => 2.4, tu(t) { const k = puls(t, .1, .35, .8, 1.5); Z.wedeln = k; Z.faecher = .45 * k; Z.plust = .15 * k; } }
   };
   /* eigene Tätigkeiten der Art: haken.taten bekommt das Werkzeug und gibt { name: { g, d, los, tu } } zurück */
-  if (C.haken.taten) Object.assign(TATEN, C.haken.taten({ Z, blick, puls, auf, klemm, mi, zw, zz, wurf, schau, flg, hebe, get T() { return T; }, set naechst(x) { naechst = x; } }));
+  if (C.haken.taten) Object.assign(TATEN, C.haken.taten({ C, ast: !!wahl.ast, Z, blick, puls, auf, klemm, mi, zw, zz, wurf, schau, flg, hebe, get T() { return T; }, set naechst(x) { naechst = x; } }));
   const GEW = { ...Object.fromEntries(Object.entries(TATEN).map(([n, x]) => [n, x.g])), fliegen: wahl.fliegen ? .5 : 0 }; for (const [n, g] of Object.entries({ ...art?.wesen?.gewichte, ...wahl.gewichte })) if (n in GEW) GEW[n] = g;
 
   /* ---------- Flug: Bahn vom Ansitz im Bogen zurück zum Ansitz, im Maß des Ansitzes (er sitzt bei 0, Blick +x) ---------- */

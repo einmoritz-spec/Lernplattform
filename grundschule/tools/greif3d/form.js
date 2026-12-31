@@ -45,7 +45,7 @@ function backe(id) {
   if (haut.P.length > 65535 || fest.P.length > 65535) throw Error("mehr als 65535 Ecken, haut.h vergrößern");
   const fB = Buffer.alloc(fest.P.length * 40); fest.P.forEach((p, i) => [...p, ...fest.N[i], ...fest.C[i].map(x => x / 255), fest.K[i]].forEach((x, k) => fB.writeFloatLE(x, i * 40 + k * 4))); const eB = Buffer.alloc(Math.ceil(fest.D.length / 2) * 4); fest.D.forEach((x, i) => eB.writeUInt16LE(x, i * 2));
   /* Kopf: was die App von jedem großen Vogel wissen will, im Maß der App (mcm je echtem cm, g echte cm je Bauplan-cm), dazu alles, was js/greif3d*.js von der Art braucht */
-  const g = art.laenge_cm / 54, mcm = art.mcm, e = x => +(x * mcm * g).toFixed(4), P = art.app;
+  const g = (art.bezug_cm || art.laenge_cm) / 54, mcm = art.mcm, e = x => +(x * mcm * g).toFixed(4), P = art.app;
   if (Object.keys(art.haken || {}).length) throw Error("haken: Funktionen gehören als Satz in SAETZE in js/greif3d-leben.js (vh.satz), die Seite erlaubt kein eval");
   const kopf = { greif3d: 1, ...art.kopfExtra, id, kleid: art.kleid, name: art.name, laenge_cm: art.laenge_cm, spannweite_cm: art.spannweite_cm, g, gross: 1, bau: P.bau || "greif", mcm, box: P.box.map(k => k.map(e)), mitte: P.mitte.map(e), stand: P.stand.map(e), fluegel: { spann: e(P.spann) }, schwanz: { l: e(P.schwanz), spiess: 0 }, wesen: P.wesen,
     nF: puffer.length, nV: haut.P.length, nD: haut.D.length, nP: fest.P.length, nI: fest.D.length, FB, auge, SK: { ...K.SK, ACHSE: K.SK.ACHSE }, fl: art.fl, sw: art.sw, glsl: art.glsl, bein: art.bein, form: art.form, vh: art.vh,

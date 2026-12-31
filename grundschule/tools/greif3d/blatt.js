@@ -14,7 +14,7 @@ async function backe(alt) {
   /* ---------- Haltungen ---------- */
   const sitz = (gier, o = {}) => ({ ...Z.haltung(), plust: .04, ...o, dreh: gier * G }), luft = (i, gier, bank = 0) => { const F = P.flugform(F_, i >= 8 ? { T: 0 } : { ph: i / 8 * 2 * Math.PI, kraft: 1 }), h = P.stelle(F_, Z.haltung(), F, { g: gier * G, bank }); h.y = i >= 8 ? 0 : h.y; return h; };
   const T = [], neu = (id, H, neig, flug) => (AF[id] || id === "d") && T.push({ id, H, neig, flug, f: AF[id]?.[6] || 1 }), gib = id => T.find(t => t.id === id);
-  const kopf = { s0: {}, s1: { kd: -.9 }, s2: { kd: .7 }, s3: { kd: -.24, kn: .28, hv: .6 }, s4: { kd: -.17, kn: -.5, hv: 1 }, s6: { kd: -2.1, kn: -.55 } }; for (const n in kopf) neu(n, sitz(-20, kopf[n]), 6);
+  const kopf = { s0: {}, s1: { kd: -.9 }, s2: { kd: .7 }, s3: { kd: -.24, kn: .28, hv: .6 }, s4: { kd: -.17, kn: -.5, hv: 1 }, s5: { kd: -.24, kn: .30, hv: .6, schnabel: .4, kehle: .5 } /* singt oder ruft, nur wenn der Eintrag es hat */, s6: { kd: -2.1, kn: -.55 } }; for (const n in kopf) neu(n, sitz(-20, kopf[n]), 6);
   neu("s7", sitz(-72), 6); neu("s8", sitz(48), 6); neu("s9", sitz(-90), 6); neu("p1", sitz(-20, { plust: .8 }), 6); neu("p2", sitz(-20, { plust: .8, kd: .28, kr: .4, roll: .06 }), 6); neu("p3", sitz(-20, { plust: .8, kd: -.28, kr: -.4, roll: -.06 }), 6);
   for (let i = 0; i < 9; i++) { neu("f" + i, luft(i, -14), -5, 1); if (i < 8) neu(`f${i}h`, luft(i + .5, -14), -5, 1); }
   for (let i = 0; i < 28; i++) neu("k" + i, luft(8, i * 360 / 28, KURVE), -38, 1);
