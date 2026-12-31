@@ -1,0 +1,565 @@
+{
+ "thema": "musik/grundschlag-takt",
+ "titel": "Hat Ben recht? Lieder, die vor der Eins beginnen",
+ "kurz": "Die Kinder prüfen an Liedern, wo die erste Eins liegt, unterscheiden Volltakt und Auftakt und leiten in Gruppen den Einsatz an.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Auftakt und Volltakt in Liedern hören, begründen und beim Anleiten zeigen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-23",
+    "t": "Taktart 2/4, 4/4, 3/4, 6/8-Takt, Auftakt, Volltakt"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, ob ein Lied gleich auf der Eins beginnt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Mitsingen mit Klopfen auf jeder Eins",
+     "mass": "durch genaues Hinhören",
+     "inhalt": "die Silbe auf der ersten Eins",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an Liedern mit vorgegebenen Silben in der Tabelle",
+     "erw": "auch an den neuen Liedern der zweiten Tabelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Partnerarbeit",
+     "mass": "mit einem Lied als Beleg",
+     "inhalt": "Bens Behauptung über die Eins",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Nein, denn bei …“",
+     "erw": "mit zwei Liedern, je eines mit und ohne Auftakt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit einem deutlichen Zeichen vor der Eins",
+     "inhalt": "den Beginn eines Liedes",
+     "op": "anleiten"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Lied ohne Auftakt",
+     "erw": "mit einem Lied mit Auftakt und Einzählen möglichst ohne Blick auf die Karte"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Hat Ben recht?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt an die Tafel: „Ben sagt: Der erste Ton ist immer die Eins.“\nLässt mit Daumen abstimmen: stimmt, stimmt nicht, weiß nicht. Zählt und hält die Zahlen fest.\nSingt mit allen „Alle meine Entchen“ und „Ein Männlein steht im Walde“ und klopft dabei nur laut auf jede Eins.\nFragt: „Bei welchem Lied kommt vor dem ersten Klopfen schon etwas?“",
+    "kinder": "Zeigen ihre Vermutung.\nSingen mit und achten auf das erste Klopfen.\nBeschreiben: „Beim Männlein singen wir schon, bevor es klopft.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Ein Männlein steht im Walde“ (#/musik/lieder/ein-maennlein-steht)"
+     }
+    ],
+    "kommentar": "Die Abstimmung legt jede Vermutung offen. Zwei Lieder, die sich nur an dieser Stelle unterscheiden, lassen die Frage hören."
+   },
+   {
+    "phase": "Lieder untersuchen",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt das Blatt aus und schreibt den Satzanfang „Nein, denn bei …“ an die Tafel.\nSingt von jedem Lied nur die erste Zeile und klopft dabei nur jede Eins. Ganze Strophen kosten zu viel Zeit. Alternativ die App mit den Knöpfen „Grundschlag“ und „Vorzählen“ nutzen, dort klingt die Eins betont, und nach der ersten Zeile anhalten.\nLässt jedes Lied erst nur hören, dann einmal mitsingen. Rechnet etwa 2 Minuten je Lied. Entchen ist das Beispiel, das Männlein kennen alle aus dem Einstieg.\nSagt: „Erst allein vermuten, dann mit dem Partner vergleichen.“\nSpricht bei Zweifel das Anfangswort noch einmal langsam und klopft dazu.",
+    "kinder": "Hören, singen leise mit und klopfen die Eins mit dem Finger auf den Tisch.\nTragen die Silbe auf der Eins ein und entscheiden Auftakt ja oder nein.\nVergleichen mit dem Partner.\nPrüfen Bens Satz mit einem Lied.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Auftakt: Beginnt das Lied auf der Eins?"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: Entchen, Hänsel und Gretel, O Tannenbaum, Kuckuck, Kommt ein Vogel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die Tabelle zwingt, das Klopfen und die Silbe zusammenzubringen. Der Vergleich mit dem Partner klärt Hörunterschiede, bevor geurteilt wird.",
+    "auftrag": [
+     "14 Minuten",
+     "Hört, wo die erste Eins liegt, und entscheidet, ob es einen Auftakt gibt.",
+     "Erst allein, dann zu zweit",
+     "Die erste Tabellenzeile zeigt das Vorgehen",
+     "Fertig, wenn deine Tabellen ausgefüllt sind und ihr Ben antworten könnt.",
+     "Partnervergleich, dann gemeinsam an der Tafel",
+     "Blatt „Mit oder ohne Auftakt?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die erste Tabelle und die Zeile „O Tannenbaum“ ausfüllen. Bens Satz zu zweit mündlich prüfen: „Nein, denn bei …“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beide Tabellen ausfüllen, dann Bens Satz schriftlich mit einem Lied mit und einem ohne Auftakt prüfen."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Auftakt und Volltakt",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sammelt die Silben auf der Eins an der Tafel in zwei Spalten: „beginnt auf der Eins“ und „beginnt davor“.\nSagt: „Lieder ohne Vorlauf heißen volltaktig. Die Töne vor der ersten Eins heißen Auftakt. Der erste Takt ist dann nicht voll.“\nKehrt zu Ben zurück und lässt neu abstimmen.",
+    "kinder": "Nennen die Silben und ordnen die Lieder ein.\nErklären: „O ist schon da, die Eins ist erst Tan.“\nStimmen neu ab und sagen, was sich geändert hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit zwei Spalten"
+     }
+    ],
+    "kommentar": "Die Begriffe kommen nach den Hörbeispielen und erhalten sofort Belege. Die zweite Abstimmung zeigt, wie sich die Meinung geändert hat."
+   },
+   {
+    "phase": "Die Gruppe anleiten",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe eine Liedkarte mit Zählhinweis und singt ihr den Anfang einmal vor. So hat sie auch den ersten Ton.\nZeigt das Zeichen am Beispiel „Der Mond ist aufgegangen“: zählt „eins, zwei, drei“, hebt die Hand, auf vier singen alle „Der“, auf der Eins landet „Mond“ mit einem Schritt.\nSagt: „Findet euer Zeichen. Wer leitet, übt zweimal mit der Gruppe.“\nLässt zwei bis drei Gruppen vorführen. Alle anderen beurteilen: „Waren alle gleichzeitig da?“",
+    "kinder": "Untersuchen die Liedkarte und entscheiden: Auftakt oder Volltakt.\nÜben Zählen, Handzeichen und Einsatz.\nEin Kind leitet, die anderen setzen ein und machen auf der Eins einen Schritt.\nGeben Rückmeldung: „Der Einsatz war klar.“ oder „Beim Auftakt waren zwei zu früh.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedkarten mit Zählhilfe"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: Der Mond ist aufgegangen, Es tanzt ein Bi-Ba-Butzemann, Der Kuckuck und der Esel, Bruder Jakob"
+     }
+    ],
+    "kommentar": "Wer einen Einsatz zeigt, muss die Lage der Eins wirklich kennen. Am Zusammenklang der Gruppe wird sofort hörbar, ob das Zeichen stimmt.",
+    "auftrag": [
+     "10 Minuten",
+     "Leitet ein Lied an: zählt, gebt das Zeichen, setzt gemeinsam ein.",
+     "In der Vierergruppe",
+     "Liedkarte mit Zählhilfe, Liederbuch der App",
+     "Fertig, wenn alle dreimal gleichzeitig beginnen.",
+     "Die Nachbargruppe hört zu",
+     "Liedkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Volltaktiges Lied „Bruder Jakob“: vier zählen, auf der nächsten Eins beginnen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein Lied mit Auftakt einzählen, möglichst ohne auf die Karte zu schauen, und die Eins mit einem Schritt zeigen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was wissen wir über die Eins?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Singt mit allen „O Tannenbaum“ und lässt auf jeder Eins klatschen.\nFragt: „Wie würdet ihr Ben jetzt antworten?“\nLässt jedes Kind auf einen Zettel schreiben: ein Lied mit Auftakt, aber nicht „O Tannenbaum“, und die Silbe auf der Eins. Das Blatt darf helfen.\nSammelt die Zettel ein.",
+    "kinder": "Singen und klatschen die Eins, die nicht auf „O“ fällt.\nAntworten Ben in einem Satz.\nSchreiben zum Beispiel: „Kommt ein Vogel, Vo.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel und Stifte"
+     }
+    ],
+    "kommentar": "Der Zettel zeigt der Lehrkraft, wer die Unterscheidung auf ein Lied anwenden kann."
+   }
+  ],
+  "material": "Je Kind: Arbeitsblatt, 1 Zettel, Stift\nTafel\nAbspielgerät für das Liederbuch der App\nJe Gruppe 1 Liedkarte",
+  "notizen": "Plan B\n– Ohne Abspielgerät: die Lehrkraft singt selbst und klopft laut auf jede Eins.\n– Zeit knapp: nur eine Gruppe führt vor, die anderen üben nur das Zeichen.\n– Ein Lied ist der Gruppe fremd: den Text im Rhythmus sprechen statt singen, das Einzählen bleibt gleich.\n– Unsicher beim Hören: erst sprechen und klopfen, dann singen.\nErwartete Ergebnisse\n– Volltaktig: Entchen, Hänsel, Kuckuck, Bruder Jakob. Auftakt: Männlein, Tannenbaum, Vogel, Mond, Butzemann, Kuckuck und Esel.\n– Ben hat nicht recht.\nOrganisation\n– Stopp-Zeichen: Faust hoch, alle schweigen. Gruppen üben leise, sonst hört man den Auftakt nicht.\n– Wer nicht allein anleiten will, leitet zu zweit.",
+  "sachanalyse": "Volltakt und Auftakt\n– Viele Stücke beginnen auf der Eins des ersten vollen Takts, also volltaktig; andere schicken dem Schwerpunkt Töne voraus [[mucfitch]]\n– Der Auftakt ist der unvollständige Takt am Beginn eines Musikstücks [[mucauft]]\n– Der erste Ton eines Stücks ist also nicht immer die Eins [[mucfitch]]\n– „Alle meine Entchen“ beginnt volltaktig, in „Ein Männlein steht im Walde“ ist „Ein“ Auftakt und „Männ-“ die Eins [[mucfitch]]\n– Auch Hörer ohne Notenkenntnisse beginnen beim Tanzen auf dem Schwerpunkt und zählen dort die Eins [[mucfitch]]\nSchreiben und Zählen\n– Der Taktstrich ist der senkrechte Strich, der Anfang und Ende eines Takts markiert [[mudtstr]]\n– Die Zählzeit entspricht dem Grundschlag und vermittelt im Takt das metrische Gewicht [[muczaehl]]\n– Bei 2/4, 3/4 und 4/4 nennt die obere Zahl die Schläge im Takt, die untere den Notenwert eines Schlags [[mucomts]]",
+  "lernvoraussetzungen": "Die Kinder kennen die betonte Eins und zählen Takte. Sie singen bekannte Lieder mit und lesen Liedzeilen mit Silben. Zu zweit und in der Gruppe arbeiten sie selbstständig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die starke Eins beim Zählen hören",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Behauptung mit einem Beispiel prüfen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe eine Leitungsaufgabe übernehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der erste Ton ist immer die Eins."
+    },
+    {
+     "t": "Ein Auftakt ist ein zu kurzer oder falscher Takt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgegebene Silben und ein Lied ohne Auftakt beim Anleiten",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Belege und ein Lied mit Auftakt anleiten",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter „volltaktig“, „Auftakt“ und „die Eins“ an der Tafel festhalten",
+     "art": "sprache"
+    },
+    {
+     "t": "Liedkarten und Abspielgerät vorher bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die Lieder der Tabelle und der Liedkarten singen und jede Eins klopfen",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren, Liedkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Bens Satz an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Liedkarten mit Zählhilfe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Der Mond ist aufgegangen: zählt „eins, zwei, drei“, auf vier singt ihr „Der“. Eins: „Mond“.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es tanzt ein Bi-Ba-Butzemann: zählt „eins, zwei, drei“, auf vier singt ihr „Es“. Eins: „tanzt“.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Kuckuck und der Esel: zählt „eins und zwei“, auf dem nächsten „und“ singt ihr „Der“. Eins: „Kuck-“.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bruder Jakob: zählt „eins, zwei, drei, vier“. Danach beginnt ihr mit „Bru-“ auf der Eins.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Alle meine Entchen: Al, nein\nEin Männlein steht im Walde: Männ, ja\nHänsel und Gretel: Hän, nein\nO Tannenbaum: Tan, ja\nKuckuck, Kuckuck: Ku, nein\nKommt ein Vogel geflogen: Vo, ja\n\nBen hat nicht recht: Bei „O Tannenbaum“ kommt „O“ vor der Eins."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Auftakt am Lieblingslied",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Denkt euch ein bekanntes Lied, das nicht auf dem Blatt steht. Klopft die Eins und prüft: Auftakt oder nicht?“\nNennt bei Bedarf „Die Vogelhochzeit“ als Beispiel.",
+   "kinder": "Singen leise, klopfen und prüfen mit dem Partner.\nBei „Die Vogelhochzeit“ ist „Ein“ der Auftakt und „Vo-“ die Eins.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Liederbuch der App: „Die Vogelhochzeit“ (#/musik/lieder/die-vogelhochzeit)"
+    }
+   ],
+   "kommentar": "Lohnt sich bei frühem Ende der Untersuchung. Die Kinder übertragen das Vorgehen ohne vorgegebene Silben."
+  },
+  "dida": {
+   "exemplar": "Am Auftakt zeigt sich, dass die Eins nicht am ersten Ton hängt, sondern am Gewicht im Takt. Wer das an zwei Liedern versteht, kann Takte und Einsätze auch in fremden Stücken richtig hören.",
+   "gegenwart": "Die Frage stellt sich bei Liedern wie „O Tannenbaum“ und immer dann, wenn eine Gruppe gemeinsam anfangen will. Wird nur auf drei angezählt, bleibt offen, ob ein Lied mit oder vor der Eins beginnt.",
+   "zukunft": "Beim mehrstimmigen Spielen und Begleiten müssen Einsätze sicher sein. Wer später Noten liest, findet den Auftakt als unvollständigen Takt wieder und kann ihn beim Zählen berücksichtigen.",
+   "struktur": "Die Eins liegt an einer festen Stelle im Takt. Beginnt ein Lied dort, ist es volltaktig. Gehen Töne voraus, bilden sie den Auftakt, der erste Takt ist dann unvollständig. Der Einsatz hängt davon ab, wo die Eins liegt.",
+   "zugang": "Bens Satz ist leicht zu glauben und lässt sich mit zwei bekannten Liedern prüfen. Die Kinder stimmen ab, hören und korrigieren sich selbst, und beim Anleiten müssen sie ihre Erkenntnis anwenden.",
+   "reduktion": "Betrachtet werden Volltakt und Auftakt in bekannten Liedern. Die Länge des ersten und letzten Takts, die Ergänzung zum vollen Takt und die Notenwerte bleiben weg. Dass der Auftakt meist nur wenige Töne hat, reicht für das Hören.",
+   "methodik": "Die Frage steht vor den Begriffen, weil so jedes Kind eine Vermutung hat. Erst untersucht das Paar, dann ordnet die Klasse. Das Anleiten in der Gruppe folgt danach, weil es die Unterscheidung voraussetzt, und bringt die Theorie ins Klingen.",
+   "diff": "Alle untersuchen Lieder und leiten an. Basis: vorgegebene Silben und „Bruder Jakob“ anleiten. Erweitert: zwei Belege und ein Lied mit Auftakt. Entschieden wird beim Rundgang: Wer die Zeile zum Männlein allein schafft, bearbeitet die zweite Tabelle.",
+   "schwierig": "Kinder klopfen die Eins auf den ersten Ton: das Wort langsam sprechen und das Klopfen auf die betonte Silbe legen. Beim Anleiten setzen manche vor dem Zeichen ein: vorher „Mund auf erst beim Zeichen“ verabreden. Dreiertakte irritieren: dreimal zählen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Mitsingen mit Klopfen auf jeder Eins durch genaues Hinhören die Silbe auf der ersten Eins bestimmen.",
+   "Die Schülerinnen und Schüler können in der Partnerarbeit mit einem Lied als Beleg Bens Behauptung über die Eins beurteilen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit einem deutlichen Zeichen vor der Eins den Beginn eines Liedes anleiten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Auftakt: Beginnt das Lied auf der Eins?",
+   "von": "ab:musik/grundschlag-takt#k4",
+   "s": {
+    "titel": "Mit oder ohne Auftakt?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Volltakt und Auftakt",
+     "text": "**Volltaktig:** Das Lied beginnt auf der Eins.\n**Auftakt:** Vor der ersten Eins erklingt schon etwas. Dieser erste Takt ist nicht voll.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "**Du brauchst:** die Stimme deiner Lehrkraft. Sie klopft bei jeder Eins.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Singt leise mit. Welche Silbe fällt auf das erste Klopfen? Hat das Lied einen Auftakt? Die erste Zeile zeigt, wie es geht.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Lied",
+       "So beginnt es",
+       "Silbe auf der ersten Eins",
+       "Auftakt? ja oder nein"
+      ],
+      [
+       "Alle meine Entchen",
+       "Al-le mei-ne Ent-chen",
+       "Al",
+       "nein"
+      ],
+      [
+       "Ein Männlein steht im Walde",
+       "Ein Männ-lein steht",
+       "[Männ]",
+       "[ja]"
+      ],
+      [
+       "Hänsel und Gretel",
+       "Hän-sel und Gre-tel",
+       "[Hän]",
+       "[nein]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "56,58,36,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Untersuche neue Lieder.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Lied",
+       "So beginnt es",
+       "Silbe auf der ersten Eins",
+       "Auftakt? ja oder nein"
+      ],
+      [
+       "O Tannenbaum",
+       "O Tan-nen-baum",
+       "[Tan]",
+       "[ja]"
+      ],
+      [
+       "Kuckuck, Kuckuck",
+       "Ku-ckuck, Ku-ckuck",
+       "[Ku]",
+       "[nein]"
+      ],
+      [
+       "Kommt ein Vogel geflogen",
+       "Kommt ein Vo-gel",
+       "[Vo]",
+       "[ja]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "56,58,36,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben sagt: „Der erste Ton ist immer die Eins.“ Hat er recht? Begründe mit einem Lied.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "",
+     "loesung": "Nein. Bei „O Tannenbaum“ kommt „O“ vor der Eins. Die Eins ist erst „Tan“.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

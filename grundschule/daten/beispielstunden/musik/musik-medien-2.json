@@ -1,0 +1,548 @@
+{
+ "thema": "musik/musik-medien",
+ "titel": "Was steckt in der Kiste? Musik macht aus einer Szene viele Filme",
+ "kurz": "Fünf Gruppen begleiten dieselbe stumme Szene live mit verschiedener Musik. Das Publikum hört heraus, was gleich passieren könnte.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine stumme Szene mit Klängen, Geräuschen und Stille so begleiten, dass eine Stimmung entsteht",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "Musik gezielt einsetzen, um Gefühle darzustellen"
+   }
+  },
+  "kinderziel": "Heute verändere ich eine Filmszene, ohne das Spiel zu ändern. Ich ändere nur die Musik.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Hören von zwei Begleitungen zur gleichen Szene",
+     "mass": "mit einem passenden Klangwort",
+     "inhalt": "die Wirkung der Musik",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wort von den Klangkarten",
+     "erw": "mit einem Satz, der Klang und Stimmung verbindet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit vier Klangkarten in der Gruppe",
+     "mass": "passend zur gezogenen Stimmung",
+     "inhalt": "eine Begleitung für vier Szenenbilder",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "zu jedem Bild genau eine Karte und ein Instrument",
+     "erw": "mit einem allmählichen Wechsel oder einem Geräusch, das etwas verrät"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf die Zeichen der Musikleitung",
+     "mass": "gemeinsam und ohne zu sprechen",
+     "inhalt": "ihre Begleitung zur gespielten Szene",
+     "op": "vorspielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem festen Klang an einer festen Stelle",
+     "erw": "und selbst die Zeichen für Beginn, Stille und Schluss geben"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Film ohne Ton",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt ohne ein Wort die Szene: trägt eine Kiste herein, stellt sie ab, horcht, öffnet sie einen Spalt und erstarrt. Hängt die vier Szenenbilder auf.\nFragt: „Was ist in der Kiste?“\nSpielt genau dieselbe Szene noch einmal. Ein vorher eingewiesenes Kind begleitet auf der Handtrommel: leise beim Hereintragen, schneller beim Abstellen, Stille beim Horchen, ein Schlag beim Öffnen.\nFragt: „Was ist jetzt in der Kiste? Was hat sich geändert, ich oder die Musik?“",
+    "kinder": "Schauen zu und raten durcheinander: „ein Geschenk“, „alte Sachen“.\nHören und sehen die zweite Fassung.\nVermuten nun zum Beispiel: „etwas Gefährliches“, „ein Monster“.\nStellen fest: „Du hast das Gleiche gemacht. Nur die Trommel war neu.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 leere Kiste mit Deckel, 1 Handtrommel (Ersatz: Tischplatte)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Szenenbilder für die Tafel"
+     }
+    ],
+    "kommentar": "Die gleiche Szene zweimal zu sehen ist der Vergleich, auf dem die ganze Stunde ruht. Die Frage nach der Kiste hält die Antworten offen."
+   },
+   {
+    "phase": "Klangkarten ausprobieren",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Nennt das Ziel: „Gleich macht ihr die Musik. Das Spiel bleibt immer gleich.“\nHält nacheinander Klangkarten hoch und lässt alle mit Händen auf den Knien spielen: leise, laut, langsam, schnell, immer lauter, Stille.\nLässt eine Tür mit der Stimme quietschen: „Wer kommt da? Das Geräusch erzählt mit.“\nVereinbart die Zeichen: Hand auf heißt spielen, Faust heißt Stille.",
+    "kinder": "Setzen jede Karte sofort in Klang um.\nBleiben bei „Stille“ ganz ruhig und spüren die Spannung.\nMachen Tür und Schritte mit Stimme und Füßen nach.\nReagieren auf Hand und Faust.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Klangkarten"
+     }
+    ],
+    "kommentar": "Alle haben jeden Klang einmal am eigenen Körper gespielt. In der Gruppe geht es danach um die Auswahl und nicht mehr um die Bedeutung der Karten."
+   },
+   {
+    "phase": "Unsere Musik zur Szene",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt jede Gruppe verdeckt eine Stimmungskarte ziehen: „Zeigt sie niemandem.“\nSagt: „Überlegt erst eine Minute still: Welcher Klang passt zu Bild 1? Dann einigt euch und legt unter jedes Bild eine Klangkarte.“\nHilft mit Fragen: „Wo soll es still sein? Woran hört man eure Stimmung?“\nErinnert nach acht Minuten: „Jetzt mit Spiel proben, zweimal ganz durch.“",
+    "kinder": "Lesen ihre Stimmung und überlegen still.\nLegen vier Klangkarten unter die Szenenbilder und probieren sie aus.\nVerteilen die Rollen: ein Kind spielt die Szene, eines leitet mit der Hand, die anderen musizieren.\nProben die Szene zweimal ohne zu sprechen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stimmungskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Klangkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Szenenbilder für die Gruppen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 kleine Schlaginstrumente, Ersatz: Tisch, Stifte, Stimme, Papier"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Legen der Karten ist der Klangplan. Die Gruppe kann ihn umlegen, sobald es nicht passt, ohne etwas durchzustreichen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zu jedem Bild genau eine Klangkarte legen. Jedes Kind hat ein Instrument und spielt an einer festen Stelle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine Karte „immer lauter“ oder „Geräusch“ einbauen und begründen, was sie dem Publikum verrät."
+     }
+    ],
+    "auftrag": [
+     "12 Minuten",
+     "Legt zu vier Bildern vier Klänge und probt mit der Szene.",
+     "In der Gruppe zu viert oder fünft",
+     "Klangkarten, Handzeichen, Instrumente auf dem Tisch",
+     "Fertig, wenn ihr die Szene zweimal ganz gespielt habt.",
+     "Prüft in der Gruppe: Hört man unsere Stimmung?",
+     "Live-Musik zur Szene „Die Kiste“"
+    ]
+   },
+   {
+    "phase": "Fünfmal dieselbe Szene",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     1
+    ],
+    "lehrer": "Gibt den Hörauftrag: „Achtet nur auf die Musik. Danach sagt ihr, was in der Kiste ist und woran ihr es gehört habt.“\nRuft die Gruppen nacheinander auf und zeigt erst nach dem Raten die Stimmungskarte.\nSchreibt je Gruppe ein Klangwort neben die Stimmung an die Tafel.",
+    "kinder": "Spielen ihre Szene in etwa 20 Sekunden vor, auf das Zeichen der Musikleitung.\nRaten: „Ein Clown, weil es so schnell und hüpfend war“, „Etwas Trauriges, es war leise und langsam.“\nDecken ihre Stimmungskarte auf und vergleichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stimmungskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Kiste, Instrumente der Gruppen"
+     }
+    ],
+    "kommentar": "Das Publikum prüft mit seiner Vermutung, ob die Musik gewirkt hat. Die Rückmeldung gilt dem Klang und nicht den Spielenden."
+   },
+   {
+    "phase": "Reflexion: Was hat die Musik verraten?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt auf die Klangwörter: „Welche Klänge gehörten zu spannend, welche zu lustig?“\nFragt: „Wo war Stille stärker als Musik?“\nLässt den Merksatz ergänzen und ins Musikheft übernehmen: „Das Bild bleibt gleich. Die Musik …“\nFragt zum Ziel: „Wer hat eine Szene verändert, ohne das Spiel zu ändern?“",
+    "kinder": "Vergleichen die Spalten an der Tafel.\nNennen das Horchen als Stelle, an der es still sein durfte.\nErgänzen zum Beispiel: „… zeigt, wie es sich anfühlt.“\nSchreiben den Satz ab und melden sich zum Ziel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Musikheft"
+     }
+    ],
+    "kommentar": "Aus fünf Vorführungen wird ein Satz, der auch beim nächsten Film gilt. Das Tafelbild hält fest, welche Klangmittel gewirkt haben."
+   }
+  ],
+  "material": "Lehrkraft: 1 leere Kiste mit Deckel, 1 Handtrommel, Magnete\nJe Gruppe (5 Gruppen): 3 kleine Schlaginstrumente, wenn vorhanden. Ersatz: Tischplatte, Stifte, Papier, Stimme, Füße. Dazu 1 Korb oder Karton, der beim Proben die Kiste ist\nJe Kind: Musikheft, Stift\nFür die Reserve: Liederbuch der App",
+  "notizen": "Ohne Aufnahme\n– Diese Stunde kommt mit Absicht ohne Ton- und Videoaufnahme aus. Wer die Vorführungen filmen möchte, braucht vorher die Einwilligung der Eltern für genau diesen Zweck.\nPlan B\n– Zeit knapp: drei Gruppen spielen vor, zwei zeigen nur ihre gelegten Klangkarten.\n– Keine Instrumente da: nur Körper, Tisch und Stimme. Die Karten passen unverändert.\n– Ein Kind möchte nicht schauspielern: Es leitet mit der Hand oder spielt ein Instrument.\nErwartete Ergebnisse\n– spannend: leise, immer lauter, Stille. lustig: schnell, laut, kurze Klänge. traurig: leise, langsam. feierlich: langsam, laut. geheimnisvoll: leise, Geräusch, Stille. Andere Lösungen gelten, wenn das Publikum die Stimmung hört.\nOrganisation\n– Schlägel ruhen, solange eine andere Gruppe spielt. Laut heißt nicht so laut wie möglich, nie nah am Ohr spielen.",
+  "sachanalyse": "Was Filmmusik leistet\n– Filmmusik kann Gefühle unterstützen und Spannung erzeugen [[mudfilm 1]]\n– Filmmusik kann Zeitsprünge überbrücken, Leitmotive schaffen und Zeiten, Milieus oder Orte andeuten [[mudfilm 1]]\n– Auch Stille ist ein Gestaltungsmittel [[mudtonf 1]]\nVom Stummfilm zum Tonfilm\n– Stummfilme wurden zunächst von Klavierspielern begleitet, später von Orchestern [[mudfilm 1]]\n– Seit dem Tonfilm werden Geräusche und Musik aufgezeichnet und auf die Handlung abgestimmt [[mudfilm 1]]\nGeräusche erzählen mit\n– Das Quietschen einer Tür verrät zum Beispiel, dass jemand den Raum betritt, ohne dass man die Person sieht [[mudtonf 1]]\n– Ein Geräuschemacher erzeugt Geräusche zur Handlung künstlich [[mudtonf 1]]\n– Sounddesigner gestalten Stimmungen, und bei der Mischung werden alle Teile zusammengefügt [[mudtonf 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen kleine Schlaginstrumente oder Körperklänge und können leise und laut, langsam und schnell spielen. Sie haben schon kurze Szenen gespielt oder dabei zugeschaut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "laut, leise, schnell und langsam spielen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Gefühlswörter wie traurig, lustig, spannend verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf eine Lösung einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: Das Schauspiel wird verändert statt der Musik."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: Alle Instrumente spielen die ganze Zeit, Stille wird nicht als Möglichkeit gesehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Eine Karte je Bild und ein fester Einsatz je Kind geben Halt",
+     "art": "diff"
+    },
+    {
+     "t": "„immer lauter“ und „Geräusch“ als zusätzliche Karten für Gruppen mit schnellen Ideen",
+     "art": "diff"
+    },
+    {
+     "t": "Klangwörter an der Tafel neben die Stimmungen schreiben und beim Raten benutzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Instrumente und Karten je Gruppe in einem Korb bereitstellen, der beim Proben die Kiste ist",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Szenenbilder, Klangkarten und Stimmungskarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Die Szene mit der Kiste zweimal vor dem Spiegel üben, damit beide Fassungen gleich sind",
+    "tage": 1
+   },
+   {
+    "t": "Einem Kind die vier Trommelstellen zeigen und die Szene einmal gemeinsam proben",
+    "tage": 0
+   },
+   {
+    "t": "Fünf Körbe mit Instrumenten oder Ersatzmaterial packen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Szenenbilder für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Ein Kind trägt eine Kiste herein.",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "2. Es stellt die Kiste ab und bleibt stehen.",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "3. Es beugt sich vor und horcht.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "4. Es öffnet die Kiste und schaut hinein.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Klangkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "laut",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "langsam",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "schnell",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "immer lauter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "kurze Klänge",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stille",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Geräusch: Schritte",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Geräusch: Quietschen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stimmungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "spannend",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "lustig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "traurig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "feierlich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "geheimnisvoll",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Szenenbilder für die Gruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "1. Ein Kind trägt eine Kiste herein.",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "2. Es stellt die Kiste ab und bleibt stehen.",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "3. Es beugt sich vor und horcht.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "4. Es öffnet die Kiste und schaut hinein.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was steckt in der Kiste?\n\nWelche Klänge haben gewirkt?\nspannend: ____________________\nlustig: ____________________\ntraurig: ____________________\nfeierlich: ____________________\ngeheimnisvoll: ____________________\n\nDas Bild bleibt gleich. Die Musik zeigt, wie es sich anfühlt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Lied, zwei Stimmungen",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Singt mit allen „Alle meine Entchen“ wie gewohnt.\nHält dann zwei Klangkarten hoch, zum Beispiel „leise“ und „langsam“: „Singt so, dass die Entchen traurig sind.“ Danach „schnell“ und „kurze Klänge“.\nFragt: „Welche Entchenszene seht ihr jetzt vor euch?“",
+   "kinder": "Singen das Lied in beiden Fassungen.\nBeschreiben zwei verschiedene Szenen und nennen den Klang, der sie hervorruft.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Liederbuch der App (Musik, Lieder): Alle meine Entchen"
+    },
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Klangkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Vorführungen zügig gehen. Der Kern wird umgedreht: Diesmal entsteht das Bild im Kopf, und die Klangkarten wirken auf eine bekannte Melodie."
+  },
+  "dida": {
+   "exemplar": "Die Szene mit der Kiste steht für jeden Film, in dem Musik uns ahnen lässt, was gleich geschieht. Sie ist kurz, braucht keine Worte und lässt offen, was in der Kiste liegt. Genau diese Offenheit füllt die Musik.",
+   "gegenwart": "Trickfilme, Serien und kleine Videos sind oft mit Musik unterlegt. Wer solche Filme kennt, kann in dieser Stunde davon erzählen und fragen, woher in einem Film eigentlich die Spannung kommt.",
+   "zukunft": "Wer die Wirkung von Musik benennen kann, schaut Filme und Werbung wacher an. In Klasse 4 wird daraus das begründete Vergleichen von Medienprodukten. Auch für eigene Hörspiele und vertonte Fotogeschichten ist der Klangplan die Grundlage.",
+   "struktur": "Bild und Klang werden zusammen wahrgenommen. Bleibt das Bild gleich und ändert sich nur der Klang, muss die neue Wirkung vom Klang kommen. Lautstärke, Tempo, Geräusch und Stille sind die Mittel, und jedes wirkt erst an einer bestimmten Stelle der Handlung.",
+   "zugang": "Die Lehrkraft spielt zweimal genau dasselbe, und trotzdem ändern die Kinder ihre Vermutung. Dieser Widerspruch macht neugierig. Die gezogene Stimmungskarte ist geheim, darum wird das Vorspielen zum Rätsel für alle.",
+   "reduktion": "Von den Aufgaben der Filmmusik ist nur die Stimmung ausgewählt. Leitmotive, Zeitsprünge und Orte bleiben weg, ebenso die Geschichte des Stummfilms. Fünf Stimmungswörter und neun Klangkarten genügen. Dass eine Stimmung auf verschiedene Weise klingen darf, bleibt ausdrücklich offen.",
+   "methodik": "Ein fertiger Filmausschnitt läge nahe, doch dort lässt sich die Musik nur mit Technik austauschen. Die live gespielte Szene lässt sich beliebig oft neu begleiten und braucht keine Technik. Think-Pair-Share gibt auch leisen Kindern eine Idee, bevor die Gruppe laut wird.",
+   "diff": "Alle begleiten dieselben vier Bilder. Basis legt je Bild eine Karte und hat feste Einsätze. Erweitert baut einen allmählichen Wechsel oder ein Geräusch ein und übernimmt die Leitung. Entschieden wird nach etwa fünf Minuten: Liegen vier Karten und klingt es schon, kommt die Zusatzkarte ins Spiel.",
+   "schwierig": "Eine Gruppe spielt durchgehend laut: eine Karte „Stille“ dazulegen und fragen, an welches Bild sie gehört. Das spielende Kind übertreibt mit dem Gesicht: an die Regel erinnern, dass nur die Musik sich ändert. Das Publikum rät daneben: nachfragen, welcher Klang auf die falsche Spur geführt hat, das ist auch ein Ergebnis."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Hören von zwei Begleitungen zur gleichen Szene mit einem passenden Klangwort die Wirkung der Musik beschreiben.",
+   "Die Schülerinnen und Schüler können mit vier Klangkarten in der Gruppe passend zur gezogenen Stimmung eine Begleitung für vier Szenenbilder gestalten.",
+   "Die Schülerinnen und Schüler können auf die Zeichen der Musikleitung gemeinsam und ohne zu sprechen ihre Begleitung zur gespielten Szene vorspielen."
+  ]
+ },
+ "blaetter": []
+}

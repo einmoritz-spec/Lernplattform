@@ -1,0 +1,515 @@
+{
+ "thema": "musik/genau-hoeren",
+ "titel": "Spielt, was da steht! Eure Klangpartitur im Härtetest",
+ "kurz": "Die Kinder vereinbaren Zeichen für laut, hoch, lang und Tempo, komponieren in Gruppen und lassen ihre Partitur von anderen spielen.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Klangverläufe mit Lautstärke, Tonhöhe, Tondauer und Tempo in selbst vereinbarten Zeichen notieren, spielen und prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-17",
+    "t": "Klangverläufe und musikalische Strukturen in bildhafter Form notieren,"
+   }
+  },
+  "kinderziel": "Heute schreibe ich Musik so auf, dass eine andere Gruppe sie spielen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Klasse",
+     "mass": "gemeinsam",
+     "inhalt": "je ein Zeichen für laut und leise, hoch und tief sowie lang und kurz",
+     "op": "vereinbaren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "anhand der vorgeschlagenen Zeichen an der Tafel",
+     "erw": "mit eigenen Zeichen für lauter und leiser werdend und für das Tempo"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit mindestens drei verschiedenen Eigenschaften",
+     "inhalt": "eine Klangpartitur aus acht Feldern",
+     "op": "entwerfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Feldern und zwei Eigenschaften",
+     "erw": "mit acht Feldern, allen Eigenschaften und einer Tempoangabe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Partitur einer anderen Gruppe",
+     "mass": "ohne mündliche Erklärung",
+     "inhalt": "die notierten Klänge",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer einzelnen Stimme oder einem Instrument",
+     "erw": "mit mehreren Stimmen gleichzeitig nach den Zeilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich von Aufschrieb und Spiel",
+     "mass": "an einem Beispiel",
+     "inhalt": "die Eindeutigkeit eines Zeichens",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Zeichen war klar, weil …“",
+     "erw": "mit einem Verbesserungsvorschlag für ein zweideutiges Zeichen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Vier Zeichen, viele Deutungen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeichnet ohne Erklärung an die Tafel: einen dicken Punkt, einen kleinen Punkt, einen langen Strich hoch oben, drei Punkte eng beieinander unten.\nSagt: „Spielt das mit Stimme oder Körperklängen, so wie ihr es versteht.“\nLässt drei Gruppen nacheinander vortragen und fragt: „Warum klang es verschieden? Was müssten wir wissen?“\nSagt das Ziel: „Heute schreibt ihr Musik so auf, dass andere sie spielen können.“",
+    "kinder": "Überlegen kurz und summen, klatschen oder schnipsen.\nVergleichen: „Bei uns war der dicke Punkt laut, bei euch lang.“\nStellen fest: „Wir brauchen Regeln, was ein Zeichen bedeutet.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelzeichen"
+     }
+    ],
+    "kommentar": "Die unterschiedlichen Deutungen machen den Bedarf nach Absprachen hörbar. Damit entsteht die Aufgabe aus der Sache."
+   },
+   {
+    "phase": "Unsere Zeichenlegende",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Fragt für jede Eigenschaft: „Wie zeichnen wir laut? Wie hoch? Wie lang?“\nSchlägt vor und lässt abstimmen: Größe für Lautstärke, Lage im Feld für Höhe, Strich oder Punkt für Dauer, ein Wort darüber für das Tempo.\nSchreibt f für laut und p für leise dazu und erklärt die Wörter forte und piano.\nLässt zu jeder Regel einen Klang von allen ausprobieren.\nGibt schnellen Kindern den Zusatz: „Erfindet ein Zeichen für lauter werden und leiser werden.“",
+    "kinder": "Machen Vorschläge und entscheiden gemeinsam.\nSingen oder klatschen jedes Zeichen kurz an.\nÜbertragen die Zeichen in die Legende auf dem Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Legende"
+     }
+    ],
+    "kommentar": "Die Klasse legt selbst fest, was die Zeichen bedeuten. Das sofortige Ausprobieren prüft, ob jedes Zeichen einen hörbaren Unterschied meint."
+   },
+   {
+    "phase": "Komponierwerkstatt",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Freiarbeit",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Acht Felder, von links nach rechts. Jede Zeile ist eine Stimme. Ein leeres Feld ist Pause.“\nVerteilt Instrumente und lässt erst probieren, dann aufschreiben.\nFragt an den Tischen: „Welche Eigenschaft ändert sich von Feld 1 zu Feld 2? Kann man das sehen?“\nKündigt an: „Eine andere Gruppe spielt euer Blatt ohne Erklärung.“",
+    "kinder": "Probieren Klänge mit Stimme, Körper und Instrumenten aus.\nZeichnen die Zeichen in die Felder und schreiben das Tempo darüber.\nSpielen ihr Stück einmal durch und ändern, was nicht klingt wie gedacht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 bis 3 Instrumente"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Probieren und Aufschreiben wechseln sich ab, so bleibt die Notation an Klänge gebunden. Die angekündigte fremde Spielgruppe verlangt Genauigkeit.",
+    "auftrag": [
+     "13 Minuten",
+     "Schreibt ein kurzes Stück in acht Feldern auf.",
+     "In der Vierergruppe",
+     "Legende an der Tafel, Instrumente zum Probieren",
+     "Fertig, wenn ihr das Stück zweimal gleich spielt.",
+     "Andere Gruppe spielt danach",
+     "Klangpartitur"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllt vier Felder mit zwei Eigenschaften, zum Beispiel laut und leise sowie lang und kurz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt acht Felder mit drei Zeilen, allen Eigenschaften und einem Tempowechsel."
+     }
+    ]
+   },
+   {
+    "phase": "Tausch: Spielt, was da steht",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppentausch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bildet Gruppenpaare. Jede Gruppe gibt ein Blatt an ihre Partnergruppe. Erst spielt die eine, die Autoren hören zu, dann umgekehrt.\nSagt: „Spielt genau, was da steht. Nicht nachfragen.“\nFordert danach zum Vergleich auf und lässt Aufgabe 3 auf dem Blatt ausfüllen: „Autoren, was klang anders, als ihr dachtet? Welches Zeichen war schuld?“\nLässt ein Zeichen verbessern.",
+    "kinder": "Lesen die fremde Partitur, verteilen die Stimmen und spielen.\nHören als Autorengruppe zu und notieren eine Abweichung.\nBesprechen die Stelle und ändern das Zeichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Instrumente der Gruppen"
+     }
+    ],
+    "kommentar": "Das Spiel der anderen ist ein ehrlicher Test. Abweichungen zeigen, wo die Schrift noch nicht eindeutig ist, und niemand muss die eigene Musik verteidigen.",
+    "auftrag": [
+     "9 Minuten",
+     "Spielt die fremde Partitur und vergleicht.",
+     "Zwei Gruppen im Tausch",
+     "Legende an der Tafel",
+     "Fertig, wenn ein Zeichen geprüft ist.",
+     "Autorengruppe hört zu und bestätigt",
+     "Partiturtausch"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was war eindeutig?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt eine Partitur zweimal spielen, einmal von den Autoren, einmal von den Fremden.\nFragt: „Wo war es gleich, wo verschieden? Was konnte man nicht aufschreiben?“\nBlitzlicht: „Ein Zeichen, das gut funktioniert, ist …, weil …“",
+    "kinder": "Hören beide Fassungen und vergleichen.\nNennen: „Laut und leise war klar, die genaue Höhe nicht.“\nSagen ihren Satz im Blitzlicht.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Legende"
+     }
+    ],
+    "kommentar": "Zwei Fassungen nebeneinander zeigen, was eine Schrift festhält und was sie offenlässt. Daran knüpft die Notenschrift an."
+   }
+  ],
+  "material": "Je Gruppe: 2 bis 3 Instrumente (zum Beispiel Trommel, Klangstäbe, Glockenspiel oder Triangel), Stimme und Körper\nJe Kind: Arbeitsblatt Klangpartitur, Bleistift\nTafel, Timer",
+  "notizen": "Plan B\n– Keine Instrumente: nur Stimme und Körperklänge.\n– Zu laut: Gruppen proben nacheinander oder auf dem Flur mit Aufsicht, sonst nur leise.\n– Zeit knapp: nur eine Stimme statt drei Zeilen.\nErwartete Ergebnisse\n– Größe für laut und leise, Lage für hoch und tief, Strich oder Punkt für lang und kurz, Wort für Tempo. Andere vereinbarte Zeichen sind richtig.\n– Unklar bleiben meist genaue Tonhöhe und Abstände zwischen den Klängen.\nSicherheit und Organisation\n– Schlägel nicht in Ohrnähe, kräftige Klänge nur kurz.\n– Rollen: Dirigieren, Spielen, Schreiben, Zeit im Blick behalten. Niemand muss solo spielen.",
+  "sachanalyse": "Was ein Klang an Eigenschaften hat\n– Die Tondauer ist die Zeit, in der ein Ton gehalten wird [[muadauer 1]]\n– Tonhöhe, Lautstärke und Tondauer gehören zu den Größen, mit denen man Musik als zeitliche Abfolge von Schallereignissen beschreibt [[muaalles 52]]\n– Wie laut etwas klingt, hängt am Ausschlag der Schwingung, ein großer Ausschlag ergibt einen lauten Ton [[kintsch 12]]\n– Die Tonhöhe hängt an der Zahl der Schwingungen pro Sekunde, diese Frequenz wird in Hertz angegeben [[kintsch 12]]\nTempo\n– Das Tempo ist keine Eigenschaft eines einzelnen Klangs, sondern das Zeitmaß eines ganzen Stücks [[mudtempo 1]]\n– Wie schnell gespielt werden soll, lässt sich in Schlägen pro Minute angeben, in Noten mit M.M. und einer Zahl [[muameinel 293]]\n– Das Metronom zeigt solche Schläge an, Mälzel ließ es 1815 patentieren, die Idee stammte von Winkel [[muametro 1]] [[muameinel 293, 295]]\n– Schnelle Schwingungen ergeben einen hohen Ton, schnelle Schläge eine Musik in raschem Tempo [[kintsch 12]] [[muameinel 293]]\nStolperstellen beim Unterscheiden\n– Sollten Kinder mit einer Spieluhr lauter spielen, drehten praktisch alle schneller an der Kurbel [[boeschl18 134]]\n– Eine Unterrichtsidee: Kinder malen einen angeschlagenen Klang spontan auf eine Karte und ordnen die Karten später wieder den Klängen zu [[muaschil 51]]",
+  "lernvoraussetzungen": "Die Kinder unterscheiden laut und leise, hoch und tief sowie lang und kurz beim Hören. Sie arbeiten selbstständig in Gruppen und können eine Vereinbarung einhalten. Noten lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "laut und leise, hoch und tief, lang und kurz hörend unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Vorschläge abstimmen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Folge von links nach rechts lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Schneller spielen wird mit lauter spielen verwechselt.",
+     "b": [
+      "boeschl18",
+      "134"
+     ]
+    },
+    {
+     "t": "Ein Zeichen wird für selbstverständlich gehalten, obwohl andere es anders lesen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vier Felder und zwei Eigenschaften mit Legende als Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Acht Felder, drei Stimmen und Tempowechsel für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "forte, piano und die Gegensatzwörter an der Tafel stehen lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Probezeiten und Tauschrichtung vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Blatt kopieren und je Gruppe ein Ersatzblatt bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Instrumente gruppenweise in Körbe legen",
+    "tage": 1
+   },
+   {
+    "t": "Die vier Tafelzeichen vor der Stunde auf die zugeklappte Tafel zeichnen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelzeichen",
+    "art": "text",
+    "text": "Zeichen für den Einstieg (groß an die Tafel)\n\n● dick in der Mitte\n· klein in der Mitte\n——— lang, weit oben\n··· drei Punkte eng, weit unten"
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild Legende",
+    "art": "text",
+    "text": "Unsere Zeichen\n\ngroß  =  laut (forte, f)\nklein  =  leise (piano, p)\noben im Feld  =  hoch\nunten im Feld  =  tief\nStrich  =  lang\nPunkt  =  kurz\nWort darüber  =  langsam oder schnell"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Dirigieren statt Aufschreiben",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Eine Person zeigt mit den Händen laut, leise, schneller und langsamer, die anderen folgen. Welche Zeichen mit der Hand könnte man gut aufschreiben?“",
+   "kinder": "Dirigieren abwechselnd und spielen dazu.\nÜberlegen, wie sie „lauter werden“ als Zeichen schreiben würden.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Instrumente der Gruppen"
+    }
+   ],
+   "kommentar": "Die Kinder vergleichen Handzeichen und Schriftzeichen und finden Zeichen für Veränderungen. Lohnt sich für Gruppen, die den Tausch früh beendet haben."
+  },
+  "dida": {
+   "gegenwart": "Lautstärkeregler, Wiedergabetempo oder Zeitleisten können Viertklässlern als fertige Zeichen begegnen. Hier legen sie selbst fest, was ein Zeichen bedeutet, und prüfen, ob andere es verstehen.",
+   "zukunft": "Die Notenschrift und die Zeichen für Dynamik und Tempo werden so als Vereinbarungen verständlich. Beim Lesen echter Partituren wissen die Kinder, dass Lage, Form und Zusatzwörter Verschiedenes festhalten.",
+   "struktur": "Eine Partitur ordnet Klänge in der Zeit. Jede Eigenschaft braucht ein eigenes Zeichen, sonst lassen sie sich nicht getrennt ändern. Ob ein Zeichen gut ist, zeigt erst das Spiel durch jemand anderen.",
+   "exemplar": "Die eigene Klangpartitur steht für jede Form, Musik festzuhalten, von Notenschrift über Spielanweisungen bis zur Grafik. An ihr wird sichtbar, was aufgeschrieben ist und was die Spielenden selbst entscheiden.",
+   "zugang": "Vier unerklärte Zeichen lassen sich verschieden spielen. Diese Erfahrung führt zu der Frage, wie man sich einigen kann, und die Antwort ist hörbar überprüfbar.",
+   "reduktion": "Genaue Tonhöhen, Taktarten und Notenwerte bleiben weg, hoch und tief gelten nur ungefähr. Von den italienischen Wörtern werden nur forte und piano benutzt. So bleibt die Aufmerksamkeit bei den Eigenschaften und beim Vergleich.",
+   "methodik": "Der Tausch ersetzt ein Lob durch eine Prüfung: Die andere Gruppe spielt, die Autoren hören. Die Legende wird gemeinsam vereinbart, damit alle Blätter lesbar sind. Ein fertiges Zeichenset vorzugeben, würde den Kern der Stunde vorwegnehmen.",
+   "diff": "Alle vereinbaren, notieren und spielen. Basis arbeitet mit vier Feldern und zwei Eigenschaften, Erweitert mit acht Feldern, mehreren Stimmen und Tempowechsel. Entschieden wird nach fünf Minuten am Tisch: Wer noch nicht schreibt, beginnt mit vier Feldern.",
+   "schwierig": "Die Gruppe malt Bilder statt Zeichen: fragen, wie ein anderes Kind das spielen soll. Lauter und schneller gehen zusammen: beides getrennt vorklatschen und wiederholen. Die Spielgruppe fragt nach: auf die Legende verweisen und das Zeichen als Prüfstelle markieren."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in der Klasse gemeinsam je ein Zeichen für laut und leise, hoch und tief sowie lang und kurz vereinbaren.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit mindestens drei verschiedenen Eigenschaften eine Klangpartitur aus acht Feldern entwerfen.",
+   "Die Schülerinnen und Schüler können nach der Partitur einer anderen Gruppe ohne mündliche Erklärung die notierten Klänge spielen.",
+   "Die Schülerinnen und Schüler können beim Vergleich von Aufschrieb und Spiel an einem Beispiel die Eindeutigkeit eines Zeichens beurteilen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "4",
+   "name": "Unsere Klangpartitur",
+   "kurz": "Zeichen vereinbaren, ein Stück notieren und die Partitur von anderen prüfen lassen.",
+   "s": {
+    "titel": "Unsere Klangpartitur",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe eure Zeichen in die Legende.",
+     "loesung": "Zum Beispiel: groß = laut, klein = leise, oben = hoch, unten = tief, Strich = lang, Punkt = kurz.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "laut",
+       "leise",
+       "hoch",
+       "tief",
+       "lang",
+       "kurz"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 6,
+     "kopf": true,
+     "zh": 14,
+     "kh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Notiert euer Stück. Jede Zeile ist eine Stimme. Schreibt das Tempo darüber.",
+     "sym": [
+      "malen"
+     ],
+     "modus": "erfinden",
+     "zeilen": "Stimme 1\nStimme 2\nStimme 3",
+     "felder": 8,
+     "legende": false,
+     "items": [
+      [
+       "welle",
+       "punkte",
+       "",
+       "punkt",
+       "",
+       "",
+       "welle",
+       ""
+      ],
+      [
+       "",
+       "hoch",
+       "",
+       "",
+       "hoch",
+       "",
+       "linie",
+       "hoch"
+      ],
+      [
+       "linie",
+       "punkte",
+       "linie",
+       "punkte",
+       "linie",
+       "punkt",
+       "",
+       "welle"
+      ]
+     ],
+     "typ": "klangpartitur",
+     "niveau": 2
+    },
+    {
+     "anw": "Tausch: Welches Zeichen war unklar? Schreibe es auf und begründe.",
+     "loesung": "Zum Beispiel: Der Strich war unklar, weil man nicht sieht, wie lange er klingt.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

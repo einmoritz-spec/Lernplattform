@@ -1,0 +1,643 @@
+{
+ "thema": "musik/notenwerte",
+ "titel": "Maus macht ta, Katze macht ti-ti: Tiere geben den Rhythmus",
+ "kurz": "Die Kinder klatschen Tierwörter, stellen Viertel und Achtel mit dem Körper dar und legen aus Tierkarten einen eigenen Takt, den andere nachklatschen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Bekannte Rhythmen aus Viertel- und Achtelnoten in Noten wiederfinden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-16",
+    "t": "schon bekannte rhythmische und melodische Patterns in Grafik und Noten erkennen"
+   }
+  },
+  "kinderziel": "Heute klatsche ich Tierwörter und finde die passenden Noten dazu.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum gemeinsamen Grundschlag",
+     "mass": "deutlich",
+     "inhalt": "Tierwörter mit einer oder zwei Silben",
+     "op": "klatschen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Tierwort, das sich wiederholt",
+     "erw": "mit vier wechselnden Tierwörtern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in vier Feldern auf dem Boden",
+     "mass": "gemeinsam mit anderen",
+     "inhalt": "eine Viertelnote und zwei Achtelnoten mit dem Körper",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Kind an der Seite, das leise mitspricht",
+     "erw": "als Ansage für die ganze Reihe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "richtig",
+     "inhalt": "die passenden Silben und Noten zu Tierwörtern",
+     "op": "notieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Silben „ta“ und „ti-ti“ in Aufgabe 1 und den ersten Tieren",
+     "erw": "mit zwei eigenen Wegen für sechs Klatscher"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit vier Tierkarten",
+     "mass": "zum Nachklatschen für andere",
+     "inhalt": "einen eigenen Takt",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "aus zwei verschiedenen Tieren",
+     "erw": "aus vier verschiedenen Tieren"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Welche Tiere klatsche ich?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die großen Karten „Maus“ und „Katze“ in die Mitte und patscht einen ruhigen Grundschlag.\nSagt: „Ich klatsche vier Tiere. Sie heißen nur Maus oder Katze. Hört genau hin.“ Klatscht Rätsel 1 bis 3, jedes zweimal.\nFragt: „Woran habt ihr die Katze gehört?“\nNennt das Ziel: „Heute finden wir Noten für unsere Tiere.“",
+    "kinder": "Patschen mit.\nFlüstern die Lösung erst dem Nachbarkind zu und sagen sie dann laut: „Maus, Maus, Katze, Maus.“\nErklären: „Bei Katze klatschst du zweimal. Das geht schneller.“\nWiederholen das Ziel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Maus und Katze für den Kreis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rätsel und Lösungen"
+     }
+    ],
+    "kommentar": "Zwei Tiere genügen für die Entdeckung: gleich viel Zeit, aber einmal ein Klang und einmal zwei. Das Flüstern gibt jedem Kind Zeit zum Hören."
+   },
+   {
+    "phase": "Wir sind die Noten",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Standbild",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt vier Blätter als Felder in eine Reihe: „Jedes Feld ist ein Schlag.“\nStellt ein Kind in ein Feld: „Das ist ein ta.“ Stellt zwei Kinder in das nächste Feld, sie halten einander einen Arm hin: „Das ist ein ti-ti. Euer Arm ist der Balken.“\nZeigt dazu die Notenkarten und lässt vergleichen.\nPatscht den Grundschlag. Die Klasse spricht die lebenden Noten von links nach rechts. Danach stellen Kinder eigene Reihen auf.",
+    "kinder": "Sehen zu und benennen: „Ein Kind, ein Klang. Zwei Kinder, zwei Klänge.“\nStellen sich in die Felder und bilden mit den Armen den Balken.\nFinden den Balken auf der Karte wieder.\nSprechen und klatschen „ta, ti-ti, ta, ta“. Sagen einander neue Reihen an.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Blätter A3 als Felder auf dem Boden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Notenkarten ta und ti-ti"
+     }
+    ],
+    "kommentar": "Im Feld ist zu sehen, was das Ohr schon weiß: Zwei Achtelnoten teilen sich einen Schlag. Der Arm als Balken bereitet das Zeichnen vor."
+   },
+   {
+    "phase": "Tiere bekommen Noten",
+    "min": 13,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Klatscht mit allen die erste Reihe des Blatts „ta und ti-ti“ und spricht die acht Tiernamen einmal gemeinsam.\nZeichnet an der Tafel eine Viertelnote und zwei Achtelnoten langsam vor: Kopf, Hals, Balken.\nSagt: „Erst sprechen, dann klatschen, dann schreiben.“\nFragt einzelne Kinder: „Wie viele Klänge hat Ente? Wo ist der Balken?“",
+    "kinder": "Klatschen die erste Reihe mit und sprechen die Tiernamen nach.\nZeichnen die Bewegung mit dem Finger auf dem Tisch nach.\nSprechen jedes Tier leise, klatschen und schreiben.\nKontrollieren zu zweit: Ein Kind klatscht, das andere zeigt mit dem Finger mit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Notenkarten ta und ti-ti"
+     }
+    ],
+    "kommentar": "Die feste Folge aus Sprechen, Klatschen und Schreiben hält das Notenbild am Klang. Wer sich verzeichnet, hört den Fehler beim Klatschen.",
+    "auftrag": [
+     "13 Minuten",
+     "Sprich und klatsche. Schreibe dann die Silben und die Noten.",
+     "Allein, am Ende zu zweit",
+     "Notenkarten an der Tafel, leises Sprechen",
+     "Fertig, wenn Aufgabe 1 und 2 fertig sind.",
+     "Ein Kind klatscht, das andere zeigt mit.",
+     "Blatt „ta und ti-ti“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und die obere Tierreihe von Aufgabe 2. Wer unsicher ist, klatscht jedes Tier zuerst mit dem Nachbarkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle Aufgaben. In Aufgabe 3 zwei Wege für sechs Klatscher suchen und den Satz darunter ergänzen."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Tier-Takt",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Singen und Musizieren",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jedem Paar einen Satz Tierkarten: „Legt vier Tiere in eine Reihe. Das ist euer Takt. Übt ihn leise mit den Fingerspitzen.“\nPatscht den Grundschlag und ruft Paare auf. Die Klasse klatscht jeden Takt sofort nach.\nLegt am Ende mit den Rückseiten der Tierkarten die Reihe „ti-ti ti-ti ta ta“ aus und klatscht sie: „Welches Lied fängt so an?“\nSingt mit allen „Alle meine Entchen“ und klatscht die erste Zeile.",
+    "kinder": "Wählen vier Tiere, legen und üben. Drehen die Karten zur Kontrolle um.\nKlatschen vor und nach, ohne Pause zwischen den Paaren.\nRaten und singen die erste Zeile leise mit.\nSingen und klatschen: „Al-le mei-ne Ent-chen“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tierkarten für Paare"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Alle meine Entchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rätsel und Lösungen"
+     }
+    ],
+    "kommentar": "Aus Lesen wird Musik: Der eigene Takt wird gelegt, geübt und von allen beantwortet. Das Lied zeigt, dass dieselben Bausteine in bekannter Musik stecken.",
+    "auftrag": [
+     "4 Minuten",
+     "Legt vier Tiere zu einem Takt und übt ihn.",
+     "Zu zweit",
+     "Rückseite der Karten mit ta oder ti-ti",
+     "Fertig, wenn ihr den Takt zweimal ohne Stocken klatscht.",
+     "Karten umdrehen und vergleichen",
+     "Tier-Takt aus vier Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei verschiedene Tiere auswählen und zweimal hintereinander legen. Beim Klatschen die Tiernamen mitsprechen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vier verschiedene Tiere legen. Beim Klatschen nur „ta“ und „ti-ti“ sprechen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Ein Klang oder zwei?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt abwechselnd die beiden Notenkarten: „Nennt ein Tier, das passt.“\nHält zwei Achtel hoch: „Ein Schlag und zwei Klänge. Wie sehe ich das?“\nFragt: „Was hat dir heute beim Finden der Noten geholfen: sprechen, klatschen oder im Feld stehen?“\nLässt zum Ziel ein lachendes oder nachdenkliches Gesicht zeigen.",
+    "kinder": "Nennen zum Beispiel „Hund“ zu ta und „Affe“ zu ti-ti.\nAntworten: „Es sind zwei Köpfe mit einem Balken.“\nErzählen, was geholfen hat.\nZeigen ihr Gesicht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Notenkarten ta und ti-ti"
+     }
+    ],
+    "kommentar": "Der Weg wird umgekehrt: vom Notenbild zum Wort. So zeigt sich, wer die Noten schon mit einem Klang verbindet."
+   }
+  ],
+  "material": "4 Blätter A3 als Felder auf dem Boden (Ersatz: 4 Reifen oder Kreidefelder)\nHände und Stimme\nJe Kind: Bleistift",
+  "notizen": "Plan B\n– Kein Platz im Kreis: Die vier Felder an die Tafel zeichnen und die Kinder davor aufstellen.\n– Keine Tafel mit Internet: „Alle meine Entchen“ selbst anstimmen.\n– Zeit knapp: Beim Vorspielen klatschen immer drei Paare direkt nacheinander.\nErwartete Ergebnisse\n– Ein Klang: Maus, Hund, Bär, Fisch. Zwei Klänge: Katze, Hase, Affe, Ente.\n– Aufgabe 3 des Blatts: immer zweimal ta und zweimal ti-ti, die Reihenfolge ist frei.\nOrganisation\n– Nur Tierwörter mit einer oder zwei Silben annehmen. Elefant und Krokodil kommen in eine „Später“-Ecke der Tafel.",
+  "sachanalyse": "Zeichen für Töne\n– Eine Note ist ein grafisches Zeichen für einen Ton [[mudnote 1]]\n– Ihr Platz im Liniensystem steht für die Tonhöhe, ihre Form für die Dauer [[mudomtno 1]] [[mudomtrh 1]]\n– Der Notenkopf ist oval und leicht schräg nach rechts oben geneigt, der Hals führt rechts nach oben oder links nach unten [[mudomtno 1]]\nViertel und Achtel\n– Die Achtelnote ist halb so lang wie die Viertelnote [[mudomtrh 1]]\n– Der Balken ist ein waagerechter Strich, der mehrere kurze Noten verbindet [[mudomtno 1]]\n– Er fasst in der Regel die Noten zusammen, die auf einen Schlag fallen, bei der Viertel als Schlag also zwei Achtel, Viertelnoten erhalten keinen Balken [[mucomts 1]]\nRhythmen sprechen\n– Bei Kodály führen Silben zur Notenschrift hin, etwa ta für die Viertel und ti für die Achtel [[muabrun 81]]\n– Carl Orff und Gunild Keetman arbeiten mit Wörtern, zum Beispiel Bir-nen oder Sil-vi-a [[muabrun 81]]\n– Im Sitzkreis wird zu einem durchlaufenden Grundpuls mit Rhythmussilben gearbeitet [[muabrun 82]]",
+  "lernvoraussetzungen": "Silben klatschen ist aus dem Deutschunterricht vertraut. Einen Grundschlag patschen gelingt mit Vorbild. Einzelne Wörter werden sicher gelesen, Notenzeichen müssen noch nicht bekannt sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wörter in Silben gliedern",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "zum Vorbild gleichmäßig patschen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Tierwörter lesen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "sich mit einem Partnerkind auf eine Reihenfolge einigen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Für diese Stunde eingeplant: „ti-ti“ könnte so lang geklatscht werden wie zweimal „ta“."
+    },
+    {
+     "t": "Für diese Stunde eingeplant: Beim Zeichnen könnte der Balken fehlen oder an der Viertelnote stehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tierkarten mit Silben auf der Rückseite zur eigenen Kontrolle",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Wege für sechs Klatscher als Knobelaufgabe",
+     "art": "diff"
+    },
+    {
+     "t": "Tiernamen vor dem Klatschen gemeinsam sprechen, damit alle die Wörter kennen",
+     "art": "sprache"
+    },
+    {
+     "t": "Felder auf dem Boden machen den Schlag sichtbar",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Große Karten und Notenkarten drucken, Tierkarten für jedes Paar (14 Sätze) beidseitig drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blatt „ta und ti-ti“ für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Die drei Rätsel zum gleichmäßigen Patschen üben",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Maus und Katze für den Kreis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Maus",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Katze",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Notenkarten ta und ti-ti",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "ta",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'><path transform='translate(12 31) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='21.469' y1='29.884' x2='21.469' y2='9.3' stroke='black' stroke-width='0.806'/></svg>"
+     },
+     {
+      "v": "ti-ti",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 40'><g><path transform='translate(8.095 31) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='17.564' y1='29.884' x2='17.564' y2='9.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(28.095 31) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='37.564' y1='29.884' x2='37.564' y2='9.3' stroke='black' stroke-width='0.806'/></g><path d='M17.161 9.3L37.967 9.3V12.4L17.161 12.4z' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rätsel und Lösungen",
+    "art": "text",
+    "text": "Rätsel für den Einstieg (je 4 Schläge)\n1. Maus, Maus, Katze, Maus: ta, ta, ti-ti, ta\n2. Katze, Maus, Katze, Maus: ti-ti, ta, ti-ti, ta\n3. Maus, Katze, Katze, Maus: ta, ti-ti, ti-ti, ta\n\nLiedrätsel (4 Schläge)\nAl-le, mei-ne, Ent, chen: ti-ti, ti-ti, ta, ta\nJedes „ta“ hat hier nur eine Silbe: „Ent“ und „chen“ klingen länger."
+   },
+   {
+    "id": "k4",
+    "name": "Tierkarten für Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 14,
+    "liste": [
+     {
+      "v": "Maus",
+      "r": "ta",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Hund",
+      "r": "ta",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Bär",
+      "r": "ta",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Fisch",
+      "r": "ta",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Katze",
+      "r": "ti-ti",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Hase",
+      "r": "ti-ti",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Affe",
+      "r": "ti-ti",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Ente",
+      "r": "ti-ti",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo steckt der falsche Schlag?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Legt vier Tierkarten auf die vier Felder: Hund, Ente, Bär, Hase. Klatscht aber Hund, Ente, Affe, Hase.\nFragt: „In welchem Feld habe ich mich geirrt?“\nZweite Runde: Es liegt Katze, Affe, Maus, Fisch. Geklatscht wird Katze, Hund, Maus, Fisch.",
+   "kinder": "Lesen beim Hören mit dem Finger mit.\nZeigen das falsche Feld: erst das dritte, dann das zweite.\nSagen zum Beispiel: „Im dritten Feld liegt der Bär. Du hast aber zweimal geklatscht.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Tierkarten für Paare"
+    },
+    {
+     "typ": "frei",
+     "name": "4 Felder auf dem Boden"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die meisten sicher vorklatschen. Die Kinder vergleichen Gehörtes und Notiertes Feld für Feld, das ist genaues Mitlesen."
+  },
+  "dida": {
+   "exemplar": "Maus und Katze stehen für alle Wörter mit einem oder zwei Klängen in einem Schlag. An ihnen lernen die Kinder ein Vorgehen: sprechen, Klänge hören, Note wählen. Es lässt sich danach auf viele Tiere und auf den Anfang von „Alle meine Entchen“ übertragen.",
+   "gegenwart": "Silben klatschen kennen die Kinder aus dem Deutschunterricht. Dass man das Geklatschte aufschreiben kann, damit andere es nachspielen, kommt heute dazu. Die acht Tiernamen sind kurz und werden vorher gemeinsam gesprochen, so können auch Kinder mitmachen, die noch wenig Deutsch sprechen.",
+   "zukunft": "Viertel und zwei Achtel sind die ersten Bausteine, mit denen die Kinder Rhythmen lesen. Halbe Noten, Pausen und ganze Takte kommen später dazu. Wer jetzt den Schlag als festes Feld erlebt, findet sich dann auch in längeren Reihen zurecht.",
+   "struktur": "Der Schlag bleibt gleich lang, nur die Zahl der Klänge darin wechselt. Ein Klang heißt „ta“ und wird eine Viertelnote, zwei gleich lange Klänge heißen „ti-ti“ und werden zwei Achtelnoten mit Balken. Wort, Silbe, Klatschen und Notenbild meinen dasselbe.",
+   "zugang": "Ein Hörrätsel mit zwei Tieren braucht keine Erklärung und lässt sofort alle mitdenken. Danach werden die Kinder selbst zu Noten: Zwei Kinder in einem Feld müssen sich den Platz teilen, so wie zwei Achtelnoten sich einen Schlag teilen.",
+   "reduktion": "Es kommen nur Viertelnoten und Paare von Achtelnoten vor, immer vier Schläge lang. Einzelne Achtel mit Fähnchen, Pausen und das Wort Takt als Fachbegriff werden nicht erklärt. „Ein Feld ist ein Schlag“ ist richtig, solange die Viertelnote den Schlag trägt, und das ist hier immer der Fall.",
+   "methodik": "Vom Ohr über den Körper zum Zeichen: Das Rätsel klärt den Klang, die Felder zeigen die Ordnung, erst dann wird geschrieben. Tierwörter und Silben ergänzen sich, weil Wörter leicht zu merken sind und Silben für jedes Wort gelten. Am Ende steht kein weiteres Blatt, sondern ein gespielter Takt.",
+   "diff": "Alle klatschen, stellen Noten dar und legen einen Takt. Basis schreibt Aufgabe 1 und die obere Tierreihe und legt zwei Tiere im Wechsel. Erweitert knobelt an den sechs Klatschern und legt vier verschiedene Tiere. Wer in Aufgabe 1 zwei Felder hintereinander richtig beschriftet, geht zu den Tieren weiter.",
+   "schwierig": "„ti-ti“ wird zu langsam: Die Klasse patscht weiter, und das Kind spricht das Tierwort dazu. Der Balken fehlt: zwei Kinder ins Feld stellen und fragen, was ihre Arme zeigen. Ein Kind schlägt „Elefant“ vor: gemeinsam klatschen, drei Klänge feststellen und das Wort für später notieren."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum gemeinsamen Grundschlag deutlich Tierwörter mit einer oder zwei Silben klatschen.",
+   "Die Schülerinnen und Schüler können in vier Feldern auf dem Boden gemeinsam mit anderen eine Viertelnote und zwei Achtelnoten mit dem Körper darstellen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt richtig die passenden Silben und Noten zu Tierwörtern notieren.",
+   "Die Schülerinnen und Schüler können mit vier Tierkarten zum Nachklatschen für andere einen eigenen Takt gestalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "ta und ti-ti: Tiere im Rhythmus",
+   "von": "ab:musik/notenwerte#k2",
+   "s": {
+    "titel": "ta und ti-ti",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Jedes Feld ist ein Schlag. Bei **ta** klatschst du einmal, bei **ti-ti** zweimal.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Sprich und klatsche. Schreibe **ta** oder **ti-ti** darunter.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzIgNTciIHdpZHRoPSIxNzIwIiBoZWlnaHQ9IjU3MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjAuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyNi40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5LjA0OCAxMykgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjIzLjc4MiIgeTE9IjEyLjQ0MiIgeDI9IjIzLjc4MiIgeTI9IjIuMTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48bGluZSB4MT0iNSIgeTE9IjI0IiB4Mj0iMzgiIHkyPSIyNCIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjIxLjUiIHk9IjIyLjIiIGZvbnQtc2l6ZT0iNS42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj50YTwvdGV4dD48cmVjdCB4PSI0My4zIiB5PSIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjI2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTQuODg4IDEzKSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iNTkuNjIzIiB5MT0iMTIuNDQyIiB4Mj0iNTkuNjIzIiB5Mj0iMi4xNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcwLjc5OCAxMykgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9Ijc1LjUzMyIgeTE9IjEyLjQ0MiIgeDI9Ijc1LjUzMyIgeTI9IjIuMTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48cGF0aCBkPSJNNTkuNDIxIDIuMTVMNzUuNzM0IDIuMTVWMy43TDU5LjQyMSAzLjd6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjQ4IiB5MT0iMjQiIHgyPSI4MSIgeTI9IjI0IiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMC4zIi8+PHJlY3QgeD0iODYuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyNi40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwNS4wNDggMTMpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIxMDkuNzgyIiB5MT0iMTIuNDQyIiB4Mj0iMTA5Ljc4MiIgeTI9IjIuMTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48bGluZSB4MT0iOTEiIHkxPSIyNCIgeDI9IjEyNCIgeTI9IjI0IiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMC4zIi8+PHJlY3QgeD0iMTI5LjMiIHk9IjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDguMDQ4IDEzKSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTUyLjc4MiIgeTE9IjEyLjQ0MiIgeDI9IjE1Mi43ODIiIHkyPSIyLjE1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PGxpbmUgeDE9IjEzNCIgeTE9IjI0IiB4Mj0iMTY3IiB5Mj0iMjQiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48cmVjdCB4PSIwLjMiIHk9IjMwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjI2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTEuODg4IDQzKSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTYuNjIzIiB5MT0iNDIuNDQyIiB4Mj0iMTYuNjIzIiB5Mj0iMzIuMTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNy43OTggNDMpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIzMi41MzMiIHkxPSI0Mi40NDIiIHgyPSIzMi41MzMiIHkyPSIzMi4xNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxwYXRoIGQ9Ik0xNi40MjEgMzIuMTVMMzIuNzM0IDMyLjE1VjMzLjdMMTYuNDIxIDMzLjd6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjUiIHkxPSI1NCIgeDI9IjM4IiB5Mj0iNTQiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48cmVjdCB4PSI0My4zIiB5PSIzMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyNi40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU0Ljg4OCA0Mykgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjU5LjYyMyIgeTE9IjQyLjQ0MiIgeDI9IjU5LjYyMyIgeTI9IjMyLjE1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzAuNzk4IDQzKSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iNzUuNTMzIiB5MT0iNDIuNDQyIiB4Mj0iNzUuNTMzIiB5Mj0iMzIuMTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48cGF0aCBkPSJNNTkuNDIxIDMyLjE1TDc1LjczNCAzMi4xNVYzMy43TDU5LjQyMSAzMy43eiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSI0OCIgeTE9IjU0IiB4Mj0iODEiIHkyPSI1NCIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjAuMyIvPjxyZWN0IHg9Ijg2LjMiIHk9IjMwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjI2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTA1LjA0OCA0Mykgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjEwOS43ODIiIHkxPSI0Mi40NDIiIHgyPSIxMDkuNzgyIiB5Mj0iMzIuMTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48bGluZSB4MT0iOTEiIHkxPSI1NCIgeDI9IjEyNCIgeTI9IjU0IiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMC4zIi8+PHJlY3QgeD0iMTI5LjMiIHk9IjMwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjI2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQwLjg4OCA0Mykgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjE0NS42MjMiIHkxPSI0Mi40NDIiIHgyPSIxNDUuNjIzIiB5Mj0iMzIuMTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTYuNzk4IDQzKSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTYxLjUzMyIgeTE9IjQyLjQ0MiIgeDI9IjE2MS41MzMiIHkyPSIzMi4xNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxwYXRoIGQ9Ik0xNDUuNDIxIDMyLjE1TDE2MS43MzQgMzIuMTVWMzMuN0wxNDUuNDIxIDMzLjd6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjEzNCIgeTE9IjU0IiB4Mj0iMTY3IiB5Mj0iNTQiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48L3N2Zz4=",
+     "ratio": 0.3314,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzIgNTciIHdpZHRoPSIxNzIwIiBoZWlnaHQ9IjU3MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjAuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyNi40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5LjA0OCAxMykgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjIzLjc4MiIgeTE9IjEyLjQ0MiIgeDI9IjIzLjc4MiIgeTI9IjIuMTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48bGluZSB4MT0iNSIgeTE9IjI0IiB4Mj0iMzgiIHkyPSIyNCIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjIxLjUiIHk9IjIyLjIiIGZvbnQtc2l6ZT0iNS42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj50YTwvdGV4dD48cmVjdCB4PSI0My4zIiB5PSIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjI2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTQuODg4IDEzKSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iNTkuNjIzIiB5MT0iMTIuNDQyIiB4Mj0iNTkuNjIzIiB5Mj0iMi4xNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcwLjc5OCAxMykgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9Ijc1LjUzMyIgeTE9IjEyLjQ0MiIgeDI9Ijc1LjUzMyIgeTI9IjIuMTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48cGF0aCBkPSJNNTkuNDIxIDIuMTVMNzUuNzM0IDIuMTVWMy43TDU5LjQyMSAzLjd6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjQ4IiB5MT0iMjQiIHgyPSI4MSIgeTI9IjI0IiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMC4zIi8+PHRleHQgeD0iNjQuNSIgeT0iMjIuMiIgZm9udC1zaXplPSI3LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPnRpLXRpPC90ZXh0PjxyZWN0IHg9Ijg2LjMiIHk9IjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDUuMDQ4IDEzKSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTA5Ljc4MiIgeTE9IjEyLjQ0MiIgeDI9IjEwOS43ODIiIHkyPSIyLjE1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PGxpbmUgeDE9IjkxIiB5MT0iMjQiIHgyPSIxMjQiIHkyPSIyNCIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjEwNy41IiB5PSIyMi4yIiBmb250LXNpemU9IjUuNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+dGE8L3RleHQ+PHJlY3QgeD0iMTI5LjMiIHk9IjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDguMDQ4IDEzKSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTUyLjc4MiIgeTE9IjEyLjQ0MiIgeDI9IjE1Mi43ODIiIHkyPSIyLjE1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PGxpbmUgeDE9IjEzNCIgeTE9IjI0IiB4Mj0iMTY3IiB5Mj0iMjQiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSIxNTAuNSIgeT0iMjIuMiIgZm9udC1zaXplPSI1LjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPnRhPC90ZXh0PjxyZWN0IHg9IjAuMyIgeT0iMzAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMS44ODggNDMpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIxNi42MjMiIHkxPSI0Mi40NDIiIHgyPSIxNi42MjMiIHkyPSIzMi4xNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI3Ljc5OCA0Mykgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjMyLjUzMyIgeTE9IjQyLjQ0MiIgeDI9IjMyLjUzMyIgeTI9IjMyLjE1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PHBhdGggZD0iTTE2LjQyMSAzMi4xNUwzMi43MzQgMzIuMTVWMzMuN0wxNi40MjEgMzMuN3oiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iNSIgeTE9IjU0IiB4Mj0iMzgiIHkyPSI1NCIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjIxLjUiIHk9IjUyLjIiIGZvbnQtc2l6ZT0iNy40IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZDIyZjI3Ij50aS10aTwvdGV4dD48cmVjdCB4PSI0My4zIiB5PSIzMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyNi40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU0Ljg4OCA0Mykgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjU5LjYyMyIgeTE9IjQyLjQ0MiIgeDI9IjU5LjYyMyIgeTI9IjMyLjE1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzAuNzk4IDQzKSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iNzUuNTMzIiB5MT0iNDIuNDQyIiB4Mj0iNzUuNTMzIiB5Mj0iMzIuMTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48cGF0aCBkPSJNNTkuNDIxIDMyLjE1TDc1LjczNCAzMi4xNVYzMy43TDU5LjQyMSAzMy43eiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSI0OCIgeTE9IjU0IiB4Mj0iODEiIHkyPSI1NCIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjY0LjUiIHk9IjUyLjIiIGZvbnQtc2l6ZT0iNy40IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZDIyZjI3Ij50aS10aTwvdGV4dD48cmVjdCB4PSI4Ni4zIiB5PSIzMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyNi40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwNS4wNDggNDMpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIxMDkuNzgyIiB5MT0iNDIuNDQyIiB4Mj0iMTA5Ljc4MiIgeTI9IjMyLjE1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PGxpbmUgeDE9IjkxIiB5MT0iNTQiIHgyPSIxMjQiIHkyPSI1NCIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjAuMyIvPjx0ZXh0IHg9IjEwNy41IiB5PSI1Mi4yIiBmb250LXNpemU9IjUuNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+dGE8L3RleHQ+PHJlY3QgeD0iMTI5LjMiIHk9IjMwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjI2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQwLjg4OCA0Mykgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjE0NS42MjMiIHkxPSI0Mi40NDIiIHgyPSIxNDUuNjIzIiB5Mj0iMzIuMTUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTYuNzk4IDQzKSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTYxLjUzMyIgeTE9IjQyLjQ0MiIgeDI9IjE2MS41MzMiIHkyPSIzMi4xNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxwYXRoIGQ9Ik0xNDUuNDIxIDMyLjE1TDE2MS43MzQgMzIuMTVWMzMuN0wxNDUuNDIxIDMzLjd6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjEzNCIgeTE9IjU0IiB4Mj0iMTY3IiB5Mj0iNTQiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSIxNTAuNSIgeT0iNTIuMiIgZm9udC1zaXplPSI3LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPnRpLXRpPC90ZXh0Pjwvc3ZnPg=="
+      }
+     ]
+    },
+    {
+     "anw": "Sprich die Tiere und klatsche dazu. Zeichne die Noten.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzIgNDciIHdpZHRoPSIxNzIwIiBoZWlnaHQ9IjQ3MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjAuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyMS40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjIxLjUiIHk9IjUuOCIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPk1hdXM8L3RleHQ+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTkuMDQ4IDE4LjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIyMy43ODIiIHkxPSIxOC4yNDIiIHgyPSIyMy43ODIiIHkyPSI3Ljk1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PHJlY3QgeD0iNDMuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyMS40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjY0LjUiIHk9IjUuOCIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPkthdHplPC90ZXh0PjxyZWN0IHg9Ijg2LjMiIHk9IjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjEuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48dGV4dCB4PSIxMDcuNSIgeT0iNS44IiBmb250LXNpemU9IjUuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+SGFzZTwvdGV4dD48cmVjdCB4PSIxMjkuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyMS40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjE1MC41IiB5PSI1LjgiIGZvbnQtc2l6ZT0iNS40IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5IdW5kPC90ZXh0PjxyZWN0IHg9IjAuMyIgeT0iMjUuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjEuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48dGV4dCB4PSIyMS41IiB5PSIzMC44IiBmb250LXNpemU9IjUuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+QWZmZTwvdGV4dD48cmVjdCB4PSI0My4zIiB5PSIyNS4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyMS40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjY0LjUiIHk9IjMwLjgiIGZvbnQtc2l6ZT0iNS40IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5Cw6RyPC90ZXh0PjxyZWN0IHg9Ijg2LjMiIHk9IjI1LjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIxLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PHRleHQgeD0iMTA3LjUiIHk9IjMwLjgiIGZvbnQtc2l6ZT0iNS40IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5GaXNjaDwvdGV4dD48cmVjdCB4PSIxMjkuMyIgeT0iMjUuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjEuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48dGV4dCB4PSIxNTAuNSIgeT0iMzAuOCIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPkVudGU8L3RleHQ+PC9zdmc+",
+     "ratio": 0.2733,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzIgNDciIHdpZHRoPSIxNzIwIiBoZWlnaHQ9IjQ3MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjAuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyMS40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjIxLjUiIHk9IjUuOCIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPk1hdXM8L3RleHQ+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTkuMDQ4IDE4LjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSIyMy43ODIiIHkxPSIxOC4yNDIiIHgyPSIyMy43ODIiIHkyPSI3Ljk1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PHJlY3QgeD0iNDMuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIyMS40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjx0ZXh0IHg9IjY0LjUiIHk9IjUuOCIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPkthdHplPC90ZXh0PjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU0Ljg4OCAxOC44KSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiNkMjJmMjciLz48bGluZSB4MT0iNTkuNjIzIiB5MT0iMTguMjQyIiB4Mj0iNTkuNjIzIiB5Mj0iNy45NSIgc3Ryb2tlPSIjZDIyZjI3IiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcwLjc5OCAxOC44KSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiNkMjJmMjciLz48bGluZSB4MT0iNzUuNTMzIiB5MT0iMTguMjQyIiB4Mj0iNzUuNTMzIiB5Mj0iNy45NSIgc3Ryb2tlPSIjZDIyZjI3IiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxwYXRoIGQ9Ik01OS40MjEgNy45NUw3NS43MzQgNy45NVY5LjVMNTkuNDIxIDkuNXoiIGZpbGw9IiNkMjJmMjciLz48cmVjdCB4PSI4Ni4zIiB5PSIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIxLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PHRleHQgeD0iMTA3LjUiIHk9IjUuOCIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPkhhc2U8L3RleHQ+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTcuODg4IDE4LjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iI2QyMmYyNyIvPjxsaW5lIHgxPSIxMDIuNjIzIiB5MT0iMTguMjQyIiB4Mj0iMTAyLjYyMyIgeTI9IjcuOTUiIHN0cm9rZT0iI2QyMmYyNyIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTMuNzk4IDE4LjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iI2QyMmYyNyIvPjxsaW5lIHgxPSIxMTguNTMzIiB5MT0iMTguMjQyIiB4Mj0iMTE4LjUzMyIgeTI9IjcuOTUiIHN0cm9rZT0iI2QyMmYyNyIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48cGF0aCBkPSJNMTAyLjQyMSA3Ljk1TDExOC43MzQgNy45NVY5LjVMMTAyLjQyMSA5LjV6IiBmaWxsPSIjZDIyZjI3Ii8+PHJlY3QgeD0iMTI5LjMiIHk9IjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMjEuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48dGV4dCB4PSIxNTAuNSIgeT0iNS44IiBmb250LXNpemU9IjUuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+SHVuZDwvdGV4dD48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDguMDQ4IDE4LjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iI2QyMmYyNyIvPjxsaW5lIHgxPSIxNTIuNzgyIiB5MT0iMTguMjQyIiB4Mj0iMTUyLjc4MiIgeTI9IjcuOTUiIHN0cm9rZT0iI2QyMmYyNyIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48cmVjdCB4PSIwLjMiIHk9IjI1LjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIxLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PHRleHQgeD0iMjEuNSIgeT0iMzAuOCIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPkFmZmU8L3RleHQ+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTEuODg4IDQzLjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iI2QyMmYyNyIvPjxsaW5lIHgxPSIxNi42MjMiIHkxPSI0My4yNDIiIHgyPSIxNi42MjMiIHkyPSIzMi45NSIgc3Ryb2tlPSIjZDIyZjI3IiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI3Ljc5OCA0My44KSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiNkMjJmMjciLz48bGluZSB4MT0iMzIuNTMzIiB5MT0iNDMuMjQyIiB4Mj0iMzIuNTMzIiB5Mj0iMzIuOTUiIHN0cm9rZT0iI2QyMmYyNyIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48cGF0aCBkPSJNMTYuNDIxIDMyLjk1TDMyLjczNCAzMi45NVYzNC41TDE2LjQyMSAzNC41eiIgZmlsbD0iI2QyMmYyNyIvPjxyZWN0IHg9IjQzLjMiIHk9IjI1LjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIxLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PHRleHQgeD0iNjQuNSIgeT0iMzAuOCIgZm9udC1zaXplPSI1LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPkLDpHI8L3RleHQ+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjIuMDQ4IDQzLjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iI2QyMmYyNyIvPjxsaW5lIHgxPSI2Ni43ODIiIHkxPSI0My4yNDIiIHgyPSI2Ni43ODIiIHkyPSIzMi45NSIgc3Ryb2tlPSIjZDIyZjI3IiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxyZWN0IHg9Ijg2LjMiIHk9IjI1LjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIxLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PHRleHQgeD0iMTA3LjUiIHk9IjMwLjgiIGZvbnQtc2l6ZT0iNS40IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5GaXNjaDwvdGV4dD48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDUuMDQ4IDQzLjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iI2QyMmYyNyIvPjxsaW5lIHgxPSIxMDkuNzgyIiB5MT0iNDMuMjQyIiB4Mj0iMTA5Ljc4MiIgeTI9IjMyLjk1IiBzdHJva2U9IiNkMjJmMjciIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PHJlY3QgeD0iMTI5LjMiIHk9IjI1LjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjIxLjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PHRleHQgeD0iMTUwLjUiIHk9IjMwLjgiIGZvbnQtc2l6ZT0iNS40IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj5FbnRlPC90ZXh0PjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0MC44ODggNDMuOCkgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjZDIyZjI3Ii8+PGxpbmUgeDE9IjE0NS42MjMiIHkxPSI0My4yNDIiIHgyPSIxNDUuNjIzIiB5Mj0iMzIuOTUiIHN0cm9rZT0iI2QyMmYyNyIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTYuNzk4IDQzLjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iI2QyMmYyNyIvPjxsaW5lIHgxPSIxNjEuNTMzIiB5MT0iNDMuMjQyIiB4Mj0iMTYxLjUzMyIgeTI9IjMyLjk1IiBzdHJva2U9IiNkMjJmMjciIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PHBhdGggZD0iTTE0NS40MjEgMzIuOTVMMTYxLjczNCAzMi45NVYzNC41TDE0NS40MjEgMzQuNXoiIGZpbGw9IiNkMjJmMjciLz48L3N2Zz4="
+      }
+     ]
+    },
+    {
+     "anw": "Klatsche in 4 Schlägen genau 6-mal. Zeichne zwei Wege.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzIgMzciIHdpZHRoPSIxNzIwIiBoZWlnaHQ9IjM3MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjAuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIxNi40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxyZWN0IHg9IjQzLjMiIHk9IjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMTYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48cmVjdCB4PSI4Ni4zIiB5PSIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjE2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PHJlY3QgeD0iMTI5LjMiIHk9IjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMTYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48cmVjdCB4PSIwLjMiIHk9IjIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjE2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PHJlY3QgeD0iNDMuMyIgeT0iMjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMTYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48cmVjdCB4PSI4Ni4zIiB5PSIyMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIxNi40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxyZWN0IHg9IjEyOS4zIiB5PSIyMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIxNi40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjwvc3ZnPg==",
+     "ratio": 0.2151,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzIgMzciIHdpZHRoPSIxNzIwIiBoZWlnaHQ9IjM3MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjAuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIxNi40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE5LjA0OCAxMy44KSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiNkMjJmMjciLz48bGluZSB4MT0iMjMuNzgyIiB5MT0iMTMuMjQyIiB4Mj0iMjMuNzgyIiB5Mj0iMi45NSIgc3Ryb2tlPSIjZDIyZjI3IiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxyZWN0IHg9IjQzLjMiIHk9IjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMTYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NC44ODggMTMuOCkgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjZDIyZjI3Ii8+PGxpbmUgeDE9IjU5LjYyMyIgeTE9IjEzLjI0MiIgeDI9IjU5LjYyMyIgeTI9IjIuOTUiIHN0cm9rZT0iI2QyMmYyNyIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MC43OTggMTMuOCkgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjZDIyZjI3Ii8+PGxpbmUgeDE9Ijc1LjUzMyIgeTE9IjEzLjI0MiIgeDI9Ijc1LjUzMyIgeTI9IjIuOTUiIHN0cm9rZT0iI2QyMmYyNyIgc3Ryb2tlLXdpZHRoPSIwLjQwMyIvPjwvZz48cGF0aCBkPSJNNTkuNDIxIDIuOTVMNzUuNzM0IDIuOTVWNC41TDU5LjQyMSA0LjV6IiBmaWxsPSIjZDIyZjI3Ii8+PHJlY3QgeD0iODYuMyIgeT0iMC4zIiB3aWR0aD0iNDIuNCIgaGVpZ2h0PSIxNi40IiBmaWxsPSJub25lIiBzdHJva2U9IiM4ODgiIHN0cm9rZS13aWR0aD0iMC4zNSIvPjxnPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwNS4wNDggMTMuOCkgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjZDIyZjI3Ii8+PGxpbmUgeDE9IjEwOS43ODIiIHkxPSIxMy4yNDIiIHgyPSIxMDkuNzgyIiB5Mj0iMi45NSIgc3Ryb2tlPSIjZDIyZjI3IiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxyZWN0IHg9IjEyOS4zIiB5PSIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjE2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQwLjg4OCAxMy44KSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiNkMjJmMjciLz48bGluZSB4MT0iMTQ1LjYyMyIgeTE9IjEzLjI0MiIgeDI9IjE0NS42MjMiIHkyPSIyLjk1IiBzdHJva2U9IiNkMjJmMjciIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTU2Ljc5OCAxMy44KSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiNkMjJmMjciLz48bGluZSB4MT0iMTYxLjUzMyIgeTE9IjEzLjI0MiIgeDI9IjE2MS41MzMiIHkyPSIyLjk1IiBzdHJva2U9IiNkMjJmMjciIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PHBhdGggZD0iTTE0NS40MjEgMi45NUwxNjEuNzM0IDIuOTVWNC41TDE0NS40MjEgNC41eiIgZmlsbD0iI2QyMmYyNyIvPjxyZWN0IHg9IjAuMyIgeT0iMjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMTYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMS44ODggMzMuOCkgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjZDIyZjI3Ii8+PGxpbmUgeDE9IjE2LjYyMyIgeTE9IjMzLjI0MiIgeDI9IjE2LjYyMyIgeTI9IjIyLjk1IiBzdHJva2U9IiNkMjJmMjciIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjcuNzk4IDMzLjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iI2QyMmYyNyIvPjxsaW5lIHgxPSIzMi41MzMiIHkxPSIzMy4yNDIiIHgyPSIzMi41MzMiIHkyPSIyMi45NSIgc3Ryb2tlPSIjZDIyZjI3IiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxwYXRoIGQ9Ik0xNi40MjEgMjIuOTVMMzIuNzM0IDIyLjk1VjI0LjVMMTYuNDIxIDI0LjV6IiBmaWxsPSIjZDIyZjI3Ii8+PHJlY3QgeD0iNDMuMyIgeT0iMjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMTYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NC44ODggMzMuOCkgc2NhbGUoMC41KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjZDIyZjI3Ii8+PGxpbmUgeDE9IjU5LjYyMyIgeTE9IjMzLjI0MiIgeDI9IjU5LjYyMyIgeTI9IjIyLjk1IiBzdHJva2U9IiNkMjJmMjciIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzAuNzk4IDMzLjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iI2QyMmYyNyIvPjxsaW5lIHgxPSI3NS41MzMiIHkxPSIzMy4yNDIiIHgyPSI3NS41MzMiIHkyPSIyMi45NSIgc3Ryb2tlPSIjZDIyZjI3IiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjxwYXRoIGQ9Ik01OS40MjEgMjIuOTVMNzUuNzM0IDIyLjk1VjI0LjVMNTkuNDIxIDI0LjV6IiBmaWxsPSIjZDIyZjI3Ii8+PHJlY3QgeD0iODYuMyIgeT0iMjAuMyIgd2lkdGg9IjQyLjQiIGhlaWdodD0iMTYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjAuMzUiLz48Zz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDUuMDQ4IDMzLjgpIHNjYWxlKDAuNSkiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iI2QyMmYyNyIvPjxsaW5lIHgxPSIxMDkuNzgyIiB5MT0iMzMuMjQyIiB4Mj0iMTA5Ljc4MiIgeTI9IjIyLjk1IiBzdHJva2U9IiNkMjJmMjciIHN0cm9rZS13aWR0aD0iMC40MDMiLz48L2c+PHJlY3QgeD0iMTI5LjMiIHk9IjIwLjMiIHdpZHRoPSI0Mi40IiBoZWlnaHQ9IjE2LjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIwLjM1Ii8+PGc+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ4LjA0OCAzMy44KSBzY2FsZSgwLjUpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiNkMjJmMjciLz48bGluZSB4MT0iMTUyLjc4MiIgeTE9IjMzLjI0MiIgeDI9IjE1Mi43ODIiIHkyPSIyMi45NSIgc3Ryb2tlPSIjZDIyZjI3IiBzdHJva2Utd2lkdGg9IjAuNDAzIi8+PC9nPjwvc3ZnPg=="
+      }
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Ich brauche immer [2]-mal ta und [2]-mal ti-ti.",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    }
+   ]
+  }
+ ]
+}

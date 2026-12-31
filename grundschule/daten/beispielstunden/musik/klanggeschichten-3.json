@@ -1,0 +1,560 @@
+{
+ "thema": "musik/klanggeschichten",
+ "titel": "Geheime Partitur: Können andere eure Klänge lesen?",
+ "kurz": "Gruppen schreiben eine geheime Klangszene mit grafischen Zeichen auf, tauschen die Partitur und prüfen, ob die anderen sie richtig spielen.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Kurze Klangszenen verklanglichen und als grafische Partitur festhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "Alltagssituationen, Bilder oder Bewegungen verklanglichen (BNE),"
+   }
+  },
+  "kinderziel": "Heute schreiben wir Klänge so auf, dass andere sie spielen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einer Partitur mit zwei Zeilen",
+     "mass": "Feld für Feld im gemeinsamen Ablauf",
+     "inhalt": "die grafischen Zeichen mit Stimme und Instrumenten",
+     "op": "umsetzen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in der oberen Zeile mit den Zeichen kurz, lang und viele",
+     "erw": "auch leiser, lauter und den Verlauf der Tonhöhe hörbar machen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe mit Zeichen",
+     "mass": "in vier Feldern geordnet",
+     "inhalt": "eine Klangszene als Partitur",
+     "op": "notieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeichenblatt und einem Zeichen je Feld",
+     "erw": "mit zwei gleichzeitigen Klängen und einer Stille oder Wiederholung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Tausch an der gehörten Fassung",
+     "mass": "mit einem Beispiel",
+     "inhalt": "",
+     "op": "beurteilen",
+     "nach": "ob die eigene Partitur eindeutig ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das Feld, das anders klang",
+     "erw": "mit einem Vorschlag, wie das Zeichen eindeutiger wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Proben in der Gruppe",
+     "mass": "mit Blick und Handzeichen",
+     "inhalt": "den gemeinsamen Anfang und Schluss",
+     "op": "abstimmen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Kind, das einzählt und die Felder zeigt",
+     "erw": "ohne Einzählen allein durch Blickkontakt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kann man Klänge zeichnen?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeichnet ohne Worte eine lange Linie an die Tafel, zeigt mit dem Finger daran entlang und lädt mit einer Geste zum Mitsingen ein.\nZeichnet danach einzelne Punkte und eine Welle. Fragt: „Wie klingt das? Probiert es mit der Stimme.“\nDreht es um: Macht ein „huiii“ von tief nach hoch. „Malt mit dem Finger in die Luft, was ihr gehört habt.“",
+    "kinder": "Summen oder singen so lange, wie der Finger fährt.\nSprechen kurze Töne und wackelnde Töne.\nZeichnen einen Bogen nach oben in die Luft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel und Kreide"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Das Problem ist sofort hörbar: Ein Zeichen muss so eindeutig sein, dass alle dasselbe tun. Die Kinder lesen und erfinden es in beide Richtungen."
+   },
+   {
+    "phase": "Wir spielen die erste Partitur",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Heftet die Zeichenkarten mit Namen an und geht sie kurz durch.\nZeichnet die Probepartitur mit vier Feldern und zwei Zeilen an: oben Stimme, unten Tisch.\nZählt „eins, zwei, drei, los“, zeigt mit dem Finger Feld für Feld, etwa vier ruhige Schläge je Feld. Die Faust beendet.\nFragt: „Woran seht ihr, dass zwei Klänge gleichzeitig erklingen?“",
+    "kinder": "Lesen die Namen der Zeichen.\nEine Hälfte spielt die obere Zeile, die andere die untere, dann wird getauscht.\nAntworten: „Sie stehen untereinander.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Probepartitur"
+     }
+    ],
+    "kommentar": "Die Klasse einigt sich auf gemeinsame Zeichen, bevor Gruppen damit arbeiten. Untereinander für gleichzeitig ist die schwierigste Leseregel und wird am Klang erlebt."
+   },
+   {
+    "phase": "Unsere geheime Klangszene",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Teilt 6 Gruppen zu 4 Kindern ein und gibt die Szenenkarten verdeckt aus: Gruppe 1 Murmel, 2 Drachen, 3 Wasserhahn, 4 Murmel, 5 Drachen, 6 Wasserhahn.\nLässt jede Gruppe ihren Instrumentenkorb holen.\nSagt: „Ein Satz ist ein Feld. Probiert erst die Klänge, dann zeichnet. Verratet eure Szene nicht.“\nNach 4 Minuten: „Spätestens jetzt wird gezeichnet.“ Fragt an den Tischen: „Würde eine fremde Gruppe wissen, wie laut das ist?“\nLässt jede Gruppe mindestens zweimal ganz durchspielen. Ein Kind zeigt die Felder.",
+    "kinder": "Lesen ihre Karte, probieren Instrumente und Stimme.\nVerteilen die Zeilen, zeichnen die vier Felder.\nProben leise mit Anfangs- und Schlusszeichen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Partitur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Szenenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Instrumentenkorb"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Die Grenze von vier Feldern zwingt zur Auswahl der wichtigen Klänge. Weil die Szene geheim bleibt, muss die Partitur alles selbst sagen.",
+    "auftrag": [
+     "14 Minuten",
+     "Macht aus eurer Szene eine Partitur.",
+     "In der Gruppe zu viert",
+     "Zeichenlegende auf dem Blatt",
+     "Fertig, wenn vier Felder gezeichnet und zweimal gespielt sind.",
+     "Tausch mit einer anderen Gruppe",
+     "Partitur „Unsere Partitur“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt ein Zeichen je Feld und Zeile, ein Kind zählt die Felder an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut zwei gleichzeitige Klänge und eine Stille oder Wiederholung ein."
+     }
+    ]
+   },
+   {
+    "phase": "Tauschen und raten",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppentausch",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Schreibt an die Tafel: Murmel, Drachen, Wasserhahn.\nLässt tauschen: Gruppe 1 mit 2, 3 mit 4, 5 mit 6. „Spielt nur, was da steht. Fragt nicht nach.“\nGibt 3 Minuten zum Üben. Dann spielen die Gruppen 1, 3 und 5 gleichzeitig leise ihrer Tauschgruppe vor, danach die Gruppen 2, 4 und 6.\nDanach dürfen die Schreibenden sagen, was sie gemeint haben, und Aufgabe 3 ausfüllen.",
+    "kinder": "Üben die fremde Partitur.\nSpielen vor und raten: „Das war der Drachen, weil es nach oben ging.“\nHören als Schreibende zu und vergleichen: „Bei uns sollte Feld 3 leiser sein.“\nNotieren eine Verbesserung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Partitur"
+     },
+     {
+      "typ": "frei",
+      "name": "Instrumentenkörbe"
+     }
+    ],
+    "kommentar": "Die fremde Gruppe ist die ehrliche Prüfung der Partitur. Wer das eigene Stück von außen hört, merkt, welches Zeichen noch fehlt.",
+    "auftrag": [
+     "11 Minuten, davon 3 zum Üben",
+     "Spielt die fremde Partitur und ratet die Szene.",
+     "In der Gruppe zu viert",
+     "Zeichenlegende, nicht die Schreibenden",
+     "Fertig, wenn ihr einmal ohne Stocken durchspielt.",
+     "Die Schreibenden hören zu",
+     "Aufführung der fremden Partitur"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was stand da, was klang?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt eine Partitur zeigen und von der Tauschgruppe noch einmal spielen.\nFragt: „Welches Zeichen war eindeutig? Wo habt ihr verschieden gelesen?“\nFragt: „Was fehlt unseren Zeichen noch?“ und sammelt Vorschläge, etwa für die Anzahl oder die Dauer.\nHängt alle Partituren zum Ausstellen auf.",
+    "kinder": "Schauen auf das Blatt und hören.\nNennen Beispiele: „Die Linie sagt nicht, wie lange.“\nSchlagen ein neues Zeichen oder eine Zahl über dem Feld vor.\nHängen die Blätter auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Partitur"
+     }
+    ],
+    "kommentar": "Die Kinder erfahren, dass Zeichen Absprachen sind und verbessert werden können."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Blatt „Unsere Partitur“, 1 Bleistift, 1 Instrumentenkorb mit Trommel, Klanghölzern, Rassel und, soweit vorhanden, Glockenspiel oder Xylofon mit Schlägeln\nLehrkraft: Zeichenkarten, Szenenkarten, Magnete, Tafel",
+  "notizen": "Plan B\n– Ohne Instrumente: Alle Szenen mit Stimme, Fingern auf dem Tisch und Händen reiben.\n– Zu laut beim Üben: Zwei Gruppen proben nur mit Stimme und Fingern, bis die Ampel wieder grün ist.\n– Zeit knapp: Nur zwei Tauschpaare spielen vor, das dritte nach der Stunde.\nErwartete Ergebnisse\n– Murmel: Feld 1 leer, Feld 2 Zeichen für lauter, Feld 3 drei Punkte, Feld 4 Zeichen für leiser.\n– Drachen: lauter, tief nach hoch, wackelt, hoch nach tief.\n– Wasserhahn: ein Punkt, viele Punkte, lange Linie, leeres Feld.\nOrganisation\n– Stopp-Zeichen ist die geschlossene Faust, Instrumente dann auf den Tisch.\n– Tauschpaare sitzen nebeneinander, die Paare möglichst weit auseinander.",
+  "sachanalyse": "Die grafische Partitur\n– Eine Partitur ist die geordnete Aufzeichnung aller Stimmen eines Musikwerks, in Notenschrift oder in grafischer Notation [[mudgoll 24]]\n– Klangzeichen bieten sich an, wenn Takt, Rhythmus und Tonart nicht eindeutig festgelegt sind [[mudgoll 24]]\n– Zeichen kann man für Klangarten vereinbaren, etwa für Punktklang, Liegeklang, verhallenden Klang oder Glissando [[mudgoll 25]]\n– In der Partitur muss zu erkennen sein, was nacheinander und was gleichzeitig erklingt [[mudgoll 7, 35]]\nKlänge auswählen\n– Beim Beschreiben wird in Klänge übersetzt, was nur zu sehen ist, etwa ein Bergaufsteigen und Herunterpurzeln [[mucpezz 302]]\n– Ein kürzeres freies Ende eines Lineals klingt höher, stärkeres Ausschlagen klingt lauter [[kintsch 11–12]]\n– Ein Geräusch entsteht, wenn die Schallquelle unregelmäßig schwingt [[kintsch 21]] [[mucaxdg 12]]\nÜben und erweitern\n– Zum Weiterführen kann das eigene Stück Pausen oder eine Wiederholung enthalten [[muaschil 52]]",
+  "lernvoraussetzungen": "Die Kinder können in einer Gruppe nach Schritten arbeiten und sich auf Zeichen einigen. Sie kennen einfache Schlaginstrumente und wissen, wie man sie anschlägt. Kurze Sätze lesen sie sicher.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Szenensätze lesen und in eine Reihenfolge bringen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Instrumente so spielen, dass laut, leise, kurz und lang hörbar sind",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen und einander ausreden lassen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Zeichen ist ein Bild vom Gegenstand, also wird ein Drachen gemalt statt ein Klang."
+    },
+    {
+     "t": "Was in der Partitur untereinander steht, wird nacheinander gespielt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ein Zeichen je Feld und ein anzählendes Kind als Hilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Gleichzeitige Klänge, Stille oder Wiederholung für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Namen der Zeichen stehen an der Tafel und auf dem Blatt",
+     "art": "sprache"
+    },
+    {
+     "t": "Szenenkarten in der festen Verteilung verdeckt austeilen, damit jedes Tauschpaar zwei verschiedene Szenen hat",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Zeichenkarten und Szenenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blatt „Unsere Partitur“ sechsmal kopieren, gern auf A3 vergrößert",
+    "tage": 1
+   },
+   {
+    "t": "6 Instrumentenkörbe packen",
+    "tage": 1
+   },
+   {
+    "t": "Die Probepartitur einmal selbst sprechen und klopfen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "kurz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='7' fill='black'/></svg>"
+     },
+     {
+      "v": "viele kurze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><g fill='black'><circle cx='14' cy='24' r='4'/><circle cx='28' cy='42' r='4'/><circle cx='40' cy='20' r='4'/><circle cx='52' cy='38' r='4'/></g></svg>"
+     },
+     {
+      "v": "lang",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M6 32h52'/></svg>"
+     },
+     {
+      "v": "lauter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M56 14L8 32l48 18'/></svg>"
+     },
+     {
+      "v": "leiser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 14l48 18L8 50'/></svg>"
+     },
+     {
+      "v": "tief nach hoch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M6 52C32 50 38 20 58 12'/></svg>"
+     },
+     {
+      "v": "hoch nach tief",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M6 12C26 20 32 50 58 52'/></svg>"
+     },
+     {
+      "v": "wackelt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M6 32q6-14 13 0t13 0t13 0t13 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Probepartitur",
+    "art": "text",
+    "text": "An die Tafel zeichnen, vier Felder, zwei Zeilen:\n\n               Feld 1          Feld 2          Feld 3               Feld 4\nStimme         lang            wackelt         leer                 leiser\nTisch          leer            kurz            viele kurze          leer\n\nJedes Feld dauert vier ruhige Schläge. Die Lehrkraft zeigt mit und zählt leise mit."
+   },
+   {
+    "id": "k3",
+    "name": "Szenenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Murmel\n1. Eine Murmel liegt still.\n2. Sie rollt los und wird lauter.\n3. Sie hüpft drei Stufen hinunter.\n4. Sie rollt fort und wird leiser.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Drachen\n1. Der Wind wird stärker.\n2. Der Drachen steigt hoch hinauf.\n3. Oben wackelt er hin und her.\n4. Er stürzt nach unten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wasserhahn\n1. Ein Tropfen fällt.\n2. Viele Tropfen fallen.\n3. Ein langer Strahl läuft.\n4. Der Hahn ist zu. Stille.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rückwärts gelesen",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Spielt eure Partitur von rechts nach links. Welche Zeichen bedeuten jetzt etwas anderes? Erzählt die Geschichte dazu.“",
+   "kinder": "Spielen die Felder in umgekehrter Reihenfolge, aus lauter wird leiser.\nErfinden dazu einen Satz, zum Beispiel: „Die Murmel rollt die Stufen wieder hinauf.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1",
+     "name": "Unsere Partitur"
+    },
+    {
+     "typ": "frei",
+     "name": "Instrumentenkörbe"
+    }
+   ],
+   "kommentar": "Die Kinder müssen jedes Zeichen neu lesen und merken, dass manche eine Richtung haben. Lohnt sich, wenn das Tauschen zügig ging."
+  },
+  "dida": {
+   "exemplar": "Die drei kurzen Szenen stehen für jede Vorlage, die man verklanglichen kann. An ihnen wird sichtbar, was eine Partitur leisten muss: eine Reihenfolge festhalten, Gleichzeitiges zeigen und so genau sein, dass Fremde danach spielen können.",
+   "gegenwart": "Zeichen, die für etwas anderes stehen, begegnen den Kindern täglich, vom Verkehrsschild bis zum Symbol auf dem Bildschirm. Klänge dagegen werden meist nur gehört. Hier erleben sie, dass man auch Flüchtiges festhalten und weitergeben kann.",
+   "zukunft": "Die Erfahrung mit selbst gelesenen Zeichen bereitet die Notenschrift und die Zeichen für Dynamik und Tempo in Klasse 4 vor. Planen, Aufschreiben, Prüfen und Verbessern kehren beim Hörspiel und beim Arrangieren wieder.",
+   "struktur": "In der Partitur verläuft die Zeit von links nach rechts, und untereinander steht, was zugleich klingt. Jedes Zeichen steht für eine Eigenschaft des Klangs: Dauer, Menge, Lautstärke oder Tonhöhe. Eindeutig wird eine Partitur erst durch die Absprache aller Spielenden.",
+   "zugang": "Die Tafellinie, die ohne Worte zum Singen einlädt, macht aus einem Strich eine Spielanweisung. Die geheime Szene gibt dem Aufschreiben einen echten Zweck: Eine andere Gruppe soll richtig raten. Murmel, Drachen und Wasserhahn kann jedes Kind vor sich sehen.",
+   "reduktion": "Es gibt acht vorgegebene Zeichen, vier Felder und zwei Zeilen. Notenwerte, Takte und Tonnamen bleiben weg, die Dauer eines Feldes gibt die zeigende Hand vor. Dass die Zeichen nicht alles festlegen, wird nicht verschwiegen, sondern in der Reflexion zum Thema.",
+   "methodik": "Zuerst spielt die Klasse eine gemeinsame Partitur, damit die Leseregeln am Klang geklärt sind. Danach arbeitet jede Gruppe geheim und tauscht. Eine Vorführung aller sechs Gruppen nacheinander würde lange dauern und wenig prüfen, der Tausch gibt jeder Gruppe eine Rückmeldung.",
+   "diff": "Alle zeichnen, spielen und tauschen. Basis: ein Zeichen je Feld, ein Kind zählt an und zeigt. Erweitert: gleichzeitige Klänge, Stille oder Wiederholung und ein Verbesserungsvorschlag. Die Lehrkraft entscheidet nach vier Minuten, welche Gruppe noch nicht zeichnet, und spielt mit ihr das erste Feld vor.",
+   "schwierig": "Gemalt werden Murmel und Drachen statt Zeichen: auf die Legende zeigen und fragen, wie das klingen soll. Die Gruppe verrät ihre Szene durch Sprechen: nur Klänge erlaubt, auch beim Proben leise. Die Tauschgruppe fragt nach: Die Schreibenden hören schweigend zu und antworten erst nach dem Vorspiel."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an einer Partitur mit zwei Zeilen Feld für Feld im gemeinsamen Ablauf die grafischen Zeichen mit Stimme und Instrumenten umsetzen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit Zeichen in vier Feldern geordnet eine Klangszene als Partitur notieren.",
+   "Die Schülerinnen und Schüler können nach dem Tausch an der gehörten Fassung mit einem Beispiel beurteilen, ob die eigene Partitur eindeutig ist.",
+   "Die Schülerinnen und Schüler können beim Proben in der Gruppe mit Blick und Handzeichen den gemeinsamen Anfang und Schluss abstimmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Partitur",
+   "s": {
+    "titel": "Unsere Partitur",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Zeichnet in jedes Feld, was man hören soll. Gelesen wird von links nach rechts.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "erfinden",
+     "zeilen": "Kind 1 und 2\nKind 3 und 4",
+     "felder": 4,
+     "legende": true,
+     "items": [
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "typ": "klangpartitur"
+    },
+    {
+     "anw": "Lasst in mindestens einem Feld beide Zeilen gleichzeitig spielen. Schreibt auf, womit ihr spielt.",
+     "loesung": "Zum Beispiel: Trommel, Klanghölzer, Stimme.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "Nach dem Tausch: Was hat die andere Gruppe anders gespielt? Wie wird eure Partitur eindeutiger?",
+     "loesung": "Zum Beispiel: Sie spielten die Stufen zu schnell. Wir zeichnen drei Punkte mit Abstand.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

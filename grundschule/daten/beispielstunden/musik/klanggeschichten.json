@@ -1,0 +1,526 @@
+{
+ "thema": "musik/klanggeschichten",
+ "titel": "Huuu, tipp, bumm: Wir machen Wetter",
+ "kurz": "Die Kinder machen mit Stimme und Händen Wind, Regen und Donner, spielen eine Wettergeschichte mit Dirigent und finden zu jedem Klang sein Zeichen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ein Wettergeschehen mit Stimme und Händen verklanglichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "experimentelle Klänge mit Musik- und Körperinstrumenten, Naturmaterialien und Gebrauchsgegenständen erzeugen (BO) sowie handlungs- und situationsgerecht anwenden,"
+   }
+  },
+  "kinderziel": "Heute mache ich mit Händen und Stimme Wind, Regen und Donner.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Sitzkreis nach dem Vormachen",
+     "mass": "passend",
+     "inhalt": "die Klänge für Wind, Regen und Donner mit Händen und Stimme",
+     "op": "nachmachen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Kind daneben als Vorbild",
+     "erw": "und dabei ohne Vorbild laut und leise unterscheiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Wettergeschichte",
+     "mass": "zu den Zeichen des Dirigenten",
+     "inhalt": "laute und leise Wetterklänge",
+     "op": "spielen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wetterklang, den das Kind sich aussucht",
+     "erw": "alle Klänge mit allmählichem Lauterwerden und Leiserwerden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Blatt „So klingt das Wetter“",
+     "mass": "nach dem genauen Hinhören",
+     "inhalt": "den Wetterklängen ihr Zeichen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Verbinden der drei Bilder mit den Zeichen",
+     "erw": "und für Schnee ein eigenes Zeichen erfinden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was klopft denn da?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt den Finger auf den Mund und wartet, bis es still ist.\nTippt mit den Fingerspitzen auf den Boden, erst einzeln und langsam, dann mit allen Fingern schnell. Fragt: „Was hört ihr?“\nSagt: „Macht mit.“ Tippt wieder, wird schneller und wieder langsamer und schließt am Ende die Faust.\nErklärt das Zeichen: „Geschlossene Faust heißt: Sofort still, Hände in den Schoß.“ Probiert es zweimal.\nSagt das Ziel: „Heute machen wir ein ganzes Wetter. Nur mit Händen und Stimme.“",
+    "kinder": "Lauschen.\nAntworten zum Beispiel: „Regen“, „Tropfen“, „Pferde“.\nTippen mit, werden schneller und langsamer.\nLegen bei der Faust die Hände in den Schoß.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "kein Material, nur die Hände"
+     }
+    ],
+    "kommentar": "Es klingt schon in der ersten Minute. Das Stopp-Zeichen wird gleich am Anfang spielerisch geübt, bevor es laut wird."
+   },
+   {
+    "phase": "Wind, Regen, Donner",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die Wetterkarte „Wind“ in die Mitte. Macht vor: „huuu“ mit der Stimme, dazu kreisen beide Hände. Alle machen nach.\nKarte „Regen“: mit den Fingerspitzen auf die Oberschenkel tippen und leise „tipp, tipp“ sprechen. Alle machen nach.\nKarte „Donner“: zweimal mit beiden flachen Händen auf den Boden schlagen und „bumm“ rufen. Alle machen nach.\nZeigt: Hände dicht am Boden heißt leise, Arme weit oben heißt laut. Lässt Wind und Regen lauter und leiser werden.\nSpielt das Kartenspiel: Zeigt eine Karte, alle spielen, Faust heißt still. Tauscht die Karten in schneller Folge.",
+    "kinder": "Heulen wie Wind, tippen Regen, lassen den Donner krachen.\nSagen, was sich anders anhört: „Jetzt ist der Wind stark.“\nSchauen auf die Karte und die Hand und wechseln den Klang.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wetterkarten"
+     }
+    ],
+    "kommentar": "Echo ist in Klasse 1 der sicherste Weg zu einem gemeinsamen Klangvorrat. Die Karten knüpfen an die Zeichen an, die später auf dem Blatt stehen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Darf neben der Lehrkraft sitzen und bei ihr abschauen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Darf nach ein paar Runden die Karten zeigen und die Lautstärke mit den Armen lenken."
+     }
+    ]
+   },
+   {
+    "phase": "Friedas Wettergeschichte klingt",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest die Geschichte langsam vor und macht an jeder Klammer eine Pause. Die Kinder spielen in der Pause den Klang, der in der Klammer steht, die Faust beendet ihn.\nFragt: „Wo war es ganz still? Warum ist das auch schön?“\nZweiter Durchgang: Ein Kind ist Wetterdirigent, zeigt die Karte und mit den Armen laut oder leise. Die Lehrkraft liest.\nDritter Durchgang im Stehen: Zum Wind wiegen sich alle, beim Donner stampfen sie zweimal auf.",
+    "kinder": "Spielen in jeder Pause den passenden Klang.\nSagen: „Am Anfang und am Ende ist es still.“\nFolgen dem Kind, das dirigiert.\nSpielen, wiegen sich und stampfen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wettergeschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wetterkarten"
+     }
+    ],
+    "kommentar": "Die Geschichte gibt den Klängen eine Reihenfolge. Die Pause nach jedem Satz hält die Erzählstimme hörbar, und das Dirigieren macht Lautstärke zu einer Entscheidung der Kinder.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielt nur den Wetterklang mit, den es sich vorher ausgesucht hat, und lauscht bei den anderen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt alle Klänge und lässt Wind und Regen allmählich lauter und leiser werden. Ein Kind dirigiert."
+     }
+    ]
+   },
+   {
+    "phase": "Zeichen für das Wetter",
+    "min": 12,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt das Blatt. Aufgabe 1: Macht jeden Klang noch einmal vor, die Kinder verbinden Wetter und Zeichen.\nAufgabe 2: „Augen zu.“ Spielt, solange alle Augen zu sind, der Reihe nach 1 Wind, 2 Regen, 3 Donner, 4 Regen. Nach jedem Klang: Augen auf, Zeichen ins Feld malen.\nAufgabe 3 für schnelle Kinder: Einen Schneeklang ausprobieren, ein Zeichen malen, dem Nachbarkind vorspielen.\nFragt an den Tischen: „Woran hast du den Donner erkannt?“",
+    "kinder": "Verbinden Regen mit Punkten, Wind mit der Welle, Donner mit dem dicken Punkt.\nHören mit geschlossenen Augen und malen das Zeichen.\nErfinden zum Beispiel: mit der flachen Hand leise über den Tisch streichen.\nAntworten: „Der war tief und kurz.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "So klingt das Wetter"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind Stifte"
+     }
+    ],
+    "kommentar": "Erst jetzt werden die Zeichen geschrieben, nachdem jeder Klang oft getan war. Beim Hören ohne Sehen muss das Kind Klang und Zeichen wirklich verbinden.",
+    "auftrag": [
+     "12 Minuten",
+     "Höre, verbinde und male die Zeichen.",
+     "Jedes Kind für sich",
+     "Wetterkarten an der Tafel",
+     "Fertig, wenn Aufgabe 1 und 2 ausgefüllt sind.",
+     "Vergleich mit den Wetterkarten",
+     "Blatt „So klingt das Wetter“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgaben 1 und 2. Bei Aufgabe 2 werden die Klänge zweimal gespielt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Auch Aufgabe 3: einen Schneeklang und ein eigenes Zeichen erfinden."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Wetterkonzert",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Heftet die drei Wetterkarten in einer neuen Reihenfolge an die Tafel und die Karte „Stille“ an das Ende.\nSagt: „Wir spielen, was an der Tafel steht. Ich zeige von links nach rechts.“\nLässt ein oder zwei Kinder mit dem Schneeklang vorspielen, wer mag.\nFragt: „Wie hast du leise gespielt? Welcher Klang war heute deiner?“ Daumenprobe: „Ich weiß, wie Wind, Regen und Donner klingen.“",
+    "kinder": "Spielen die Reihe von links nach rechts und hören mit der Faust auf.\nSpielen ihren Schneeklang, die anderen lauschen.\nSagen: „Beim Regen nur mit einem Finger.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wetterkarten"
+     }
+    ],
+    "kommentar": "Aus Zeichen wird wieder Klang. So merken die Kinder, dass man ein Wetter aufschreiben und noch einmal spielen kann."
+   }
+  ],
+  "material": "Je Kind: Stifte, Blatt „So klingt das Wetter“\n1 Satz Wetterkarten für Kreis und Tafel, Magnete",
+  "notizen": "Plan B\n– Zu unruhig im Stehen: Den dritten Durchgang im Sitzen spielen, nur die Arme bewegen sich.\n– Kein Platz für den Kreis: Alles am Platz, getippt wird auf den Tisch.\nErwartetes Ergebnis\n– Aufgabe 1: Regen zu den Punkten „tipp, tipp“, Wind zur Welle „huuu“, Donner zum dicken Punkt „bumm“.\n– Aufgabe 2: Welle, Punkte, dicker Punkt, Punkte.\nOrganisation\n– Stopp-Zeichen ist die geschlossene Faust. Kommt es nicht an, sofort unterbrechen und noch einmal üben.\n– Nicht in die Ohren des Nachbarkindes heulen oder rufen.",
+  "sachanalyse": "Eine Geschichte zum Klingen bringen\n– In einer Klanggeschichte wird eine Vorlage mit Klängen gestaltet, gespielt wird mit Instrumenten, mit der Stimme und mit anderen Klangerzeugern [[mudgoll 3, 9–10]]\n– Beim Nachahmen wird nachgemacht, was in der Geschichte zu hören ist, etwa Wind und Wellen [[mucpezz 302]]\n– Alle Kinder können sich an der gemeinsamen Gestaltung beteiligen und gewinnen dabei Einsichten in musikalische Zusammenhänge [[mucnacht 12]]\nWetter mit Händen und Stimme\n– Regen kann mit den Fingern auf Bank oder Trommel klingen, Wind mit der Stimme, Donner auf Trommel oder Bank [[muawege 27]]\n– Schnee kann durch Streichen mit der Handfläche über die Bank klingen [[muawege 27]]\nLaut und leise\n– Die Lautstärke hängt davon ab, wie weit etwas ausschlägt, die Tonhöhe davon, wie oft es in einer Sekunde schwingt [[kintsch 12]]\n– Manche meinen, leiser heiße auch tiefer, doch beim Leiserwerden ändert sich nur der Ausschlag [[kintsch 12]]\nZeichen\n– Schon in Klasse 1 und 2 können Kinder eigene Zeichen für gehörte Klänge erfinden [[muaschil 51]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wind, Regen und Gewitter aus eigener Erfahrung. Sie können im Kreis sitzen und eine Bewegung nachmachen. Lesen ist kaum nötig, die Aufträge werden mündlich gegeben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine vorgemachte Bewegung nachmachen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf ein vereinbartes Zeichen hin aufhören",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "die Wörter laut und leise sicher verwenden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Gewitter ist vor allem sehr laut, leise Stellen gehören nicht dazu."
+    },
+    {
+     "t": "Leise heißt auch tief.",
+     "b": [
+      "kintsch",
+      "12"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sitzplatz neben der Lehrkraft und ein selbst gewählter Klang für Kinder, denen der Wechsel zu schnell geht",
+     "art": "diff"
+    },
+    {
+     "t": "Dirigieren und ein eigener Schneeklang für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wetterwörter immer zusammen mit Klang und Karte sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kinder, die Geräusche schlecht ertragen, dürfen Abstand nehmen oder die Karten zeigen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Wetterkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Die Geschichte einmal laut mit allen Klängen üben, auch die Faust als Stopp-Zeichen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wetterkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wind",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M6 32q6-14 13 0t13 0t13 0t13 0'/></svg>"
+     },
+     {
+      "v": "Regen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><g fill='black'><circle cx='14' cy='22' r='4'/><circle cx='34' cy='40' r='4'/><circle cx='48' cy='18' r='4'/><circle cx='52' cy='46' r='4'/><circle cx='18' cy='48' r='4'/></g></svg>"
+     },
+     {
+      "v": "Donner",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='20' fill='black'/></svg>"
+     },
+     {
+      "v": "Stille",
+      "r": "",
+      "bild": "zeichen:leise"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wettergeschichte",
+    "art": "text",
+    "text": "Frieda steht im Garten. Alles ist still.\n(Stille)\nDa kommt der Wind.\n(Wind, leise)\nDer Wind wird stärker.\n(Wind, laut)\nDie ersten Tropfen fallen auf Friedas Nase.\n(Regen, leise)\nJetzt regnet es sehr.\n(Regen, laut)\nRumms! Es donnert.\n(Donner, zweimal)\nFrieda läuft schnell ins Haus.\n(Regen, laut)\nDer Regen wird leiser und hört auf.\n(Regen, leiser bis still)\nDann ist alles still.\n(Stille)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wetter raten zu zweit",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Ein Kind dreht sich um. Das andere spielt leise ein Wetter. Dann dreht sich das erste Kind zurück und zeigt auf dem Blatt das Zeichen dazu. Danach tauscht ihr.“",
+   "kinder": "Spielen abwechselnd Wind, Regen oder Donner und zeigen auf das passende Zeichen.\nSpielen den Klang noch einmal, wenn falsch geraten wurde.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1",
+     "name": "So klingt das Wetter"
+    }
+   ],
+   "kommentar": "Jedes Kind spielt und hört nun selbst, nicht nur in der großen Gruppe. Lohnt sich, wenn das Blatt früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Das Wetter steht für alles, was man in einer Geschichte hören kann. Wer mit Stimme und Händen Wind, Regen und Donner machen und als Zeichen wiederfinden kann, hat den Grundgedanken jeder Klanggeschichte erlebt: Ein Ereignis bekommt einen eigenen Klang.",
+   "gegenwart": "Erstklässler erleben Wind und Regen auf dem Schulweg und ahmen Geräusche im Spiel ohnehin nach. Auch Angst vor Gewitter kann vorkommen. In der Stunde machen sie den Donner selbst und bestimmen, wann er aufhört.",
+   "zukunft": "Auf den Klangvorrat und die Zeichen bauen später Figurenmotive, grafische Partituren und das Hörspiel auf. Auch die Unterscheidung von laut und leise und das Reagieren auf ein Dirigierzeichen werden in jeder weiteren Musikstunde gebraucht.",
+   "struktur": "Zu jedem Wetter gehören eine Klangart und ein Zeichen: die Welle zum langen Heulen, viele Punkte zu vielen Tropfen, ein dicker Punkt zu einem Schlag. Die Geschichte ordnet die Klänge in der Zeit, die Lautstärke zeigt, wie nah und stark das Wetter ist.",
+   "zugang": "Der Anfang ist ein Geräusch ohne Erklärung, das alle sofort mitmachen können. Körper und Stimme hat jedes Kind dabei, kein Instrument muss erst verteilt werden. Die Geschichte gibt einen Grund, auf den richtigen Augenblick zu warten.",
+   "reduktion": "Ausgewählt sind drei Wetterklänge und die Stille sowie laut und leise. Tempo, Tonhöhe und das Wort Partitur bleiben weg. Die Zeichen sind vorgegeben, damit die Kinder sich auf das Hören richten, nur für den Schnee erfinden schnelle Kinder selbst eines.",
+   "methodik": "Zuerst wird im Echo gespielt, dann in der Geschichte, erst danach gezeichnet. So hat jedes Zeichen beim Schreiben schon einen Klang im Ohr. Die ganze Klasse spielt gemeinsam, weil sich Schüchterne darin sicher fühlen. Niemand muss allein vorspielen.",
+   "diff": "Alle spielen und hören. Basis: Platz neben der Lehrkraft, ein selbst gewählter Klang, Aufgaben 1 und 2 mit doppeltem Vorspiel. Erweitert: dirigieren, Schneeklang und eigenes Zeichen. Die Lehrkraft entscheidet im dritten Durchgang der Geschichte, wer sicher auf die Karten reagiert und dirigieren kann.",
+   "schwierig": "Der Donner wird zum Dauerlärm: die Faust zeigen, neu beginnen und nur zwei Schläge erlauben. Kinder malen beim Hörrätsel das Bild statt des Zeichens: an die Karte erinnern. Beim Augen-zu-Spiel wird geblinzelt: Dann spielt die Lehrkraft verdeckt hinter einem aufgestellten Buch oder lässt die Köpfe auf die Arme legen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Sitzkreis nach dem Vormachen passend die Klänge für Wind, Regen und Donner mit Händen und Stimme nachmachen.",
+   "Die Schülerinnen und Schüler können in der Wettergeschichte zu den Zeichen des Dirigenten laute und leise Wetterklänge spielen.",
+   "Die Schülerinnen und Schüler können auf dem Blatt „So klingt das Wetter“ nach dem genauen Hinhören den Wetterklängen ihr Zeichen zuordnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "von": "ab:musik/klanggeschichten#k1",
+   "name": "So klingt das Wetter",
+   "s": {
+    "titel": "So klingt das Wetter",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Hände, Stimme und Stifte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Mache die Klänge nach. Verbinde Wetter und Zeichen.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "verbinden"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgNTAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzUwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzEwJyB5PSc1JyB3aWR0aD0nMjcwJyBoZWlnaHQ9JzE5NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTQwLDE0MCwxNDApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNzUgMTAwQzQwIDk1IDUwIDQ3IDk1IDU1QzEwMCAxMyAxNzUgMTMgMTgzIDUxQzIzNSAzNyAyNTMgOTcgMjA3IDEwMFonIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwYXRoIGQ9J005MCAxMTJDMTAyIDEyOSA5NyAxMzcgOTAgMTM3QzgzIDEzNyA3OCAxMjkgOTAgMTEyWicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNMTI1IDEyMkMxMzcgMTM5IDEzMiAxNDcgMTI1IDE0N0MxMTggMTQ3IDExMyAxMzkgMTI1IDEyMlonIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTE2MCAxMTJDMTcyIDEyOSAxNjcgMTM3IDE2MCAxMzdDMTUzIDEzNyAxNDggMTI5IDE2MCAxMTJaJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwYXRoIGQ9J00xOTUgMTIyQzIwNyAxMzkgMjAyIDE0NyAxOTUgMTQ3QzE4OCAxNDcgMTgzIDEzOSAxOTUgMTIyWicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNMTA3IDE1MkMxMTkgMTY5IDExNCAxNzcgMTA3IDE3N0MxMDAgMTc3IDk1IDE2OSAxMDcgMTUyWicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNMTQyIDE1N0MxNTQgMTc0IDE0OSAxODIgMTQyIDE4MkMxMzUgMTgyIDEzMCAxNzQgMTQyIDE1N1onIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTE3NyAxNTJDMTg5IDE2OSAxODQgMTc3IDE3NyAxNzdDMTcwIDE3NyAxNjUgMTY5IDE3NyAxNTJaJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzE0NScgY3k9JzIxOCcgcj0nMTAnIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nMzE1JyB5PSc1JyB3aWR0aD0nMjcwJyBoZWlnaHQ9JzE5NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTQwLDE0MCwxNDApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNMzUwIDY4SDQ5MEM1MzIgNjggNTMwIDIyIDQ5OCAyOEM0ODAgMzIgNDg0IDUyIDUwMCA1MCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNMzUwIDEwNUg1MjJDNTYyIDEwNSA1NjAgNjIgNTM0IDY4JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwYXRoIGQ9J00zNTAgMTQySDQ3MkM1MTIgMTQyIDUxMCAxODggNDgwIDE4MkM0NjQgMTc4IDQ2NiAxNjAgNDgwIDE2MCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PSc0NTAnIGN5PScyMTgnIHI9JzEwJyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzYyMCcgeT0nNScgd2lkdGg9JzI3MCcgaGVpZ2h0PScxOTUnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE0MCwxNDAsMTQwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTY4NSAxMDBDNjUwIDk1IDY2MCA0NyA3MDUgNTVDNzEwIDEzIDc4NSAxMyA3OTMgNTFDODQ1IDM3IDg2MyA5NyA4MTcgMTAwWicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTc2MCAxMDBMNzE3IDE1Mkg3NTBMNzMzIDE5MEw3OTcgMTMwSDc2M0w3ODcgMTAwWicgZmlsbD0ncmdiKDI1NSwyMTMsNzkpJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxjaXJjbGUgY3g9Jzc1NScgY3k9JzIxOCcgcj0nMTAnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTQ1JyBjeT0nMzEyJyByPScxMCcgZmlsbD0nYmxhY2snLz48cmVjdCB4PScxMCcgeT0nMzMwJyB3aWR0aD0nMjcwJyBoZWlnaHQ9JzE2NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTQwLDE0MCwxNDApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNjUuMiAzODIuNXE2LjcgLTIwLjkgMjYuNiAwcTYuNyAyMC45IDI2LjYgMHE2LjcgLTIwLjkgMjYuNiAwcTYuNyAyMC45IDI2LjYgMHE2LjcgLTIwLjkgMjYuNiAwcTYuNyAyMC45IDI2LjYgMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48dGV4dCB4PScxNDUnIHk9JzQ3NScgZm9udC1zaXplPSc0MCcgZmlsbD0nYmxhY2snIHRleHQtYW5jaG9yPSdtaWRkbGUnPmh1dXU8L3RleHQ+PGNpcmNsZSBjeD0nNDUwJyBjeT0nMzEyJyByPScxMCcgZmlsbD0nYmxhY2snLz48cmVjdCB4PSczMTUnIHk9JzMzMCcgd2lkdGg9JzI3MCcgaGVpZ2h0PScxNjUnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE0MCwxNDAsMTQwKScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nNDUwJyBjeT0nMzgyJyByPSczMScgZmlsbD0nYmxhY2snLz48dGV4dCB4PSc0NTAnIHk9JzQ3NScgZm9udC1zaXplPSc0MCcgZmlsbD0nYmxhY2snIHRleHQtYW5jaG9yPSdtaWRkbGUnPmJ1bW08L3RleHQ+PGNpcmNsZSBjeD0nNzU1JyBjeT0nMzEyJyByPScxMCcgZmlsbD0nYmxhY2snLz48cmVjdCB4PSc2MjAnIHk9JzMzMCcgd2lkdGg9JzI3MCcgaGVpZ2h0PScxNjUnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE0MCwxNDAsMTQwKScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nNjk4JyBjeT0nMzY4JyByPSc3JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzczNicgY3k9JzM5Nycgcj0nNycgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3NzAnIGN5PSczNjQnIHI9JzcnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nODA4JyBjeT0nMzkyJyByPSc3JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9Jzc1NScgeT0nNDc1JyBmb250LXNpemU9JzQwJyBmaWxsPSdibGFjaycgdGV4dC1hbmNob3I9J21pZGRsZSc+dGlwcCwgdGlwcDwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.5555555555555556,
+     "breite": 86,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgNTAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzUwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzEwJyB5PSc1JyB3aWR0aD0nMjcwJyBoZWlnaHQ9JzE5NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTQwLDE0MCwxNDApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNzUgMTAwQzQwIDk1IDUwIDQ3IDk1IDU1QzEwMCAxMyAxNzUgMTMgMTgzIDUxQzIzNSAzNyAyNTMgOTcgMjA3IDEwMFonIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwYXRoIGQ9J005MCAxMTJDMTAyIDEyOSA5NyAxMzcgOTAgMTM3QzgzIDEzNyA3OCAxMjkgOTAgMTEyWicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNMTI1IDEyMkMxMzcgMTM5IDEzMiAxNDcgMTI1IDE0N0MxMTggMTQ3IDExMyAxMzkgMTI1IDEyMlonIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTE2MCAxMTJDMTcyIDEyOSAxNjcgMTM3IDE2MCAxMzdDMTUzIDEzNyAxNDggMTI5IDE2MCAxMTJaJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwYXRoIGQ9J00xOTUgMTIyQzIwNyAxMzkgMjAyIDE0NyAxOTUgMTQ3QzE4OCAxNDcgMTgzIDEzOSAxOTUgMTIyWicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNMTA3IDE1MkMxMTkgMTY5IDExNCAxNzcgMTA3IDE3N0MxMDAgMTc3IDk1IDE2OSAxMDcgMTUyWicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNMTQyIDE1N0MxNTQgMTc0IDE0OSAxODIgMTQyIDE4MkMxMzUgMTgyIDEzMCAxNzQgMTQyIDE1N1onIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTE3NyAxNTJDMTg5IDE2OSAxODQgMTc3IDE3NyAxNzdDMTcwIDE3NyAxNjUgMTY5IDE3NyAxNTJaJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzE0NScgY3k9JzIxOCcgcj0nMTAnIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nMzE1JyB5PSc1JyB3aWR0aD0nMjcwJyBoZWlnaHQ9JzE5NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTQwLDE0MCwxNDApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNMzUwIDY4SDQ5MEM1MzIgNjggNTMwIDIyIDQ5OCAyOEM0ODAgMzIgNDg0IDUyIDUwMCA1MCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNMzUwIDEwNUg1MjJDNTYyIDEwNSA1NjAgNjIgNTM0IDY4JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwYXRoIGQ9J00zNTAgMTQySDQ3MkM1MTIgMTQyIDUxMCAxODggNDgwIDE4MkM0NjQgMTc4IDQ2NiAxNjAgNDgwIDE2MCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PSc0NTAnIGN5PScyMTgnIHI9JzEwJyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzYyMCcgeT0nNScgd2lkdGg9JzI3MCcgaGVpZ2h0PScxOTUnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE0MCwxNDAsMTQwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTY4NSAxMDBDNjUwIDk1IDY2MCA0NyA3MDUgNTVDNzEwIDEzIDc4NSAxMyA3OTMgNTFDODQ1IDM3IDg2MyA5NyA4MTcgMTAwWicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTc2MCAxMDBMNzE3IDE1Mkg3NTBMNzMzIDE5MEw3OTcgMTMwSDc2M0w3ODcgMTAwWicgZmlsbD0ncmdiKDI1NSwyMTMsNzkpJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxjaXJjbGUgY3g9Jzc1NScgY3k9JzIxOCcgcj0nMTAnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMTQ1JyBjeT0nMzEyJyByPScxMCcgZmlsbD0nYmxhY2snLz48cmVjdCB4PScxMCcgeT0nMzMwJyB3aWR0aD0nMjcwJyBoZWlnaHQ9JzE2NScgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTQwLDE0MCwxNDApJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNjUuMiAzODIuNXE2LjcgLTIwLjkgMjYuNiAwcTYuNyAyMC45IDI2LjYgMHE2LjcgLTIwLjkgMjYuNiAwcTYuNyAyMC45IDI2LjYgMHE2LjcgLTIwLjkgMjYuNiAwcTYuNyAyMC45IDI2LjYgMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48dGV4dCB4PScxNDUnIHk9JzQ3NScgZm9udC1zaXplPSc0MCcgZmlsbD0nYmxhY2snIHRleHQtYW5jaG9yPSdtaWRkbGUnPmh1dXU8L3RleHQ+PGNpcmNsZSBjeD0nNDUwJyBjeT0nMzEyJyByPScxMCcgZmlsbD0nYmxhY2snLz48cmVjdCB4PSczMTUnIHk9JzMzMCcgd2lkdGg9JzI3MCcgaGVpZ2h0PScxNjUnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE0MCwxNDAsMTQwKScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nNDUwJyBjeT0nMzgyJyByPSczMScgZmlsbD0nYmxhY2snLz48dGV4dCB4PSc0NTAnIHk9JzQ3NScgZm9udC1zaXplPSc0MCcgZmlsbD0nYmxhY2snIHRleHQtYW5jaG9yPSdtaWRkbGUnPmJ1bW08L3RleHQ+PGNpcmNsZSBjeD0nNzU1JyBjeT0nMzEyJyByPScxMCcgZmlsbD0nYmxhY2snLz48cmVjdCB4PSc2MjAnIHk9JzMzMCcgd2lkdGg9JzI3MCcgaGVpZ2h0PScxNjUnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE0MCwxNDAsMTQwKScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nNjk4JyBjeT0nMzY4JyByPSc3JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzczNicgY3k9JzM5Nycgcj0nNycgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3NzAnIGN5PSczNjQnIHI9JzcnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nODA4JyBjeT0nMzkyJyByPSc3JyBmaWxsPSdibGFjaycvPjx0ZXh0IHg9Jzc1NScgeT0nNDc1JyBmb250LXNpemU9JzQwJyBmaWxsPSdibGFjaycgdGV4dC1hbmNob3I9J21pZGRsZSc+dGlwcCwgdGlwcDwvdGV4dD48cGF0aCBkPSdNMTQ1IDIxOEw3NTUgMzEyJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwYXRoIGQ9J000NTAgMjE4TDE0NSAzMTInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIxMCw0NywzOSknIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTc1NSAyMThMNDUwIDMxMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjEwLDQ3LDM5KScgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48L3N2Zz4="
+      }
+     ]
+    },
+    {
+     "anw": "Augen zu. Was hörst du? Male dann das Zeichen.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzUnIHk9JzUnIHdpZHRoPScyMTUnIGhlaWdodD0nMTkwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNDAsMTQwLDE0MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzMzJyB5PSc0NScgZm9udC1zaXplPSczNCcgZmlsbD0nYmxhY2snIHRleHQtYW5jaG9yPSdtaWRkbGUnPjE8L3RleHQ+PHJlY3QgeD0nMjMwJyB5PSc1JyB3aWR0aD0nMjE1JyBoZWlnaHQ9JzE5MCcgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTQwLDE0MCwxNDApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48dGV4dCB4PScyNTgnIHk9JzQ1JyBmb250LXNpemU9JzM0JyBmaWxsPSdibGFjaycgdGV4dC1hbmNob3I9J21pZGRsZSc+MjwvdGV4dD48cmVjdCB4PSc0NTUnIHk9JzUnIHdpZHRoPScyMTUnIGhlaWdodD0nMTkwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNDAsMTQwLDE0MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzQ4MycgeT0nNDUnIGZvbnQtc2l6ZT0nMzQnIGZpbGw9J2JsYWNrJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4zPC90ZXh0PjxyZWN0IHg9JzY4MCcgeT0nNScgd2lkdGg9JzIxNScgaGVpZ2h0PScxOTAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDE0MCwxNDAsMTQwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PScxMCA3Jy8+PHRleHQgeD0nNzA4JyB5PSc0NScgZm9udC1zaXplPSczNCcgZmlsbD0nYmxhY2snIHRleHQtYW5jaG9yPSdtaWRkbGUnPjQ8L3RleHQ+PC9zdmc+",
+     "ratio": 0.2222222222222222,
+     "breite": 86,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzUnIHk9JzUnIHdpZHRoPScyMTUnIGhlaWdodD0nMTkwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNDAsMTQwLDE0MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzMzJyB5PSc0NScgZm9udC1zaXplPSczNCcgZmlsbD0nYmxhY2snIHRleHQtYW5jaG9yPSdtaWRkbGUnPjE8L3RleHQ+PHBhdGggZD0nTTM5LjAgMTEwLjBxNi4xIC0zMC44IDI0LjUgMHE2LjEgMzAuOCAyNC41IDBxNi4xIC0zMC44IDI0LjUgMHE2LjEgMzAuOCAyNC41IDBxNi4xIC0zMC44IDI0LjUgMHE2LjEgMzAuOCAyNC41IDAnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIxMCw0NywzOSknIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHJlY3QgeD0nMjMwJyB5PSc1JyB3aWR0aD0nMjE1JyBoZWlnaHQ9JzE5MCcgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTQwLDE0MCwxNDApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48dGV4dCB4PScyNTgnIHk9JzQ1JyBmb250LXNpemU9JzM0JyBmaWxsPSdibGFjaycgdGV4dC1hbmNob3I9J21pZGRsZSc+MjwvdGV4dD48Y2lyY2xlIGN4PScyODUnIGN5PSc4OScgcj0nMTAnIGZpbGw9J3JnYigyMTAsNDcsMzkpJy8+PGNpcmNsZSBjeD0nMzIwJyBjeT0nMTMxJyByPScxMCcgZmlsbD0ncmdiKDIxMCw0NywzOSknLz48Y2lyY2xlIGN4PSczNTInIGN5PSc4Micgcj0nMTAnIGZpbGw9J3JnYigyMTAsNDcsMzkpJy8+PGNpcmNsZSBjeD0nMzg2JyBjeT0nMTI0JyByPScxMCcgZmlsbD0ncmdiKDIxMCw0NywzOSknLz48cmVjdCB4PSc0NTUnIHk9JzUnIHdpZHRoPScyMTUnIGhlaWdodD0nMTkwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNDAsMTQwLDE0MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzQ4MycgeT0nNDUnIGZvbnQtc2l6ZT0nMzQnIGZpbGw9J2JsYWNrJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4zPC90ZXh0PjxjaXJjbGUgY3g9JzU2MicgY3k9JzExMCcgcj0nNDYnIGZpbGw9J3JnYigyMTAsNDcsMzkpJy8+PHJlY3QgeD0nNjgwJyB5PSc1JyB3aWR0aD0nMjE1JyBoZWlnaHQ9JzE5MCcgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTQwLDE0MCwxNDApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzEwIDcnLz48dGV4dCB4PSc3MDgnIHk9JzQ1JyBmb250LXNpemU9JzM0JyBmaWxsPSdibGFjaycgdGV4dC1hbmNob3I9J21pZGRsZSc+NDwvdGV4dD48Y2lyY2xlIGN4PSc3MzUnIGN5PSc4OScgcj0nMTAnIGZpbGw9J3JnYigyMTAsNDcsMzkpJy8+PGNpcmNsZSBjeD0nNzcwJyBjeT0nMTMxJyByPScxMCcgZmlsbD0ncmdiKDIxMCw0NywzOSknLz48Y2lyY2xlIGN4PSc4MDInIGN5PSc4Micgcj0nMTAnIGZpbGw9J3JnYigyMTAsNDcsMzkpJy8+PGNpcmNsZSBjeD0nODM2JyBjeT0nMTI0JyByPScxMCcgZmlsbD0ncmdiKDIxMCw0NywzOSknLz48L3N2Zz4="
+      }
+     ]
+    },
+    {
+     "anw": "Nun schneit es. Erfinde einen Klang. Male dein Zeichen. Spiele Regen, Schnee und Wind.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen",
+      "spielen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1MDAgMjAwJyB3aWR0aD0nNTAwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzUnIHk9JzUnIHdpZHRoPSc0OTAnIGhlaWdodD0nMTkwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNDAsMTQwLDE0MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjwvc3ZnPg==",
+     "ratio": 0.4,
+     "breite": 48,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1MDAgMjAwJyB3aWR0aD0nNTAwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzUnIHk9JzUnIHdpZHRoPSc0OTAnIGhlaWdodD0nMTkwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxNDAsMTQwLDE0MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nMTAgNycvPjx0ZXh0IHg9JzI1MCcgeT0nMTc1JyBmb250LXNpemU9JzI0JyBmaWxsPSdyZ2IoMjEwLDQ3LDM5KScgdGV4dC1hbmNob3I9J21pZGRsZSc+WnVtIEJlaXNwaWVsOiDDvGJlciBkaWUgQmFuayBzdHJlaWNoZW48L3RleHQ+PHBhdGggZD0nTTY2IDcwSDExNE03OCA0OUwxMDIgOTFNMTAyIDQ5TDc4IDkxJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwYXRoIGQ9J00xNTYgMTE1SDIwNE0xNjggOTRMMTkyIDEzNk0xOTIgOTRMMTY4IDEzNicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjEwLDQ3LDM5KScgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48cGF0aCBkPSdNMjQ2IDY1SDI5NE0yNTggNDRMMjgyIDg2TTI4MiA0NEwyNTggODYnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIxMCw0NywzOSknIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PHBhdGggZD0nTTMyNiAxMTBIMzc0TTMzOCA4OUwzNjIgMTMxTTM2MiA4OUwzMzggMTMxJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxwYXRoIGQ9J00zOTYgNzBINDQ0TTQwOCA0OUw0MzIgOTFNNDMyIDQ5TDQwOCA5MScgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjEwLDQ3LDM5KScgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48L3N2Zz4="
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

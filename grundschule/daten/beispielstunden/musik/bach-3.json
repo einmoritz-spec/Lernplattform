@@ -1,0 +1,496 @@
+{
+ "thema": "musik/bach",
+ "titel": "Hand drückt, Fuß tritt, Luft klingt: Wir sind eine Orgel",
+ "kurz": "Die Kinder werden Pfeifen, Register und Spieler einer Klassenorgel und begleiten damit das Lied „Froh zu sein bedarf es wenig“.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Orgel als Instrument Bachs an Bauweise und Klangerzeugung beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "ausgewählte Instrumente verschiedener Instrumentengruppen unterscheiden, benennen (DS) und an ihrem Klang erkennen."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie eine Orgel klingt und gespielt wird, und bin selbst ein Teil davon.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Stimme und Atem",
+     "mass": "genau nach dem Zeichen der Taste",
+     "inhalt": "den Klang einer Orgelpfeife",
+     "op": "nachahmen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Partnerkind auf demselben Ton",
+     "erw": "mit einer eigenen Klangfarbe für ein Register"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Klassenorgel",
+     "mass": "mit den passenden Fachwörtern",
+     "inhalt": "Manual, Pedal, Pfeifen und Register",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten in der Hand",
+     "erw": "mit einem Satz zur Aufgabe jedes Teils"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf die Zeichen des spielenden Kindes",
+     "mass": "im richtigen Augenblick",
+     "inhalt": "das Lied mit zwei Tönen",
+     "op": "begleiten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in der Pfeifengruppe mit Handzeichen der Lehrkraft",
+     "erw": "als spielendes Kind mit Hand und Fuß"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Heft",
+     "mass": "in drei vollständigen Sätzen",
+     "inhalt": "die Klangerzeugung der Orgel",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Satzstreifen, deren Lücken gefüllt werden",
+     "erw": "ohne Streifen und mit dem Vergleich zum Cembalo"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Taste, ein Ton",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält eine Handfläche vor den Mund und singt einen langen Ton: „Was spürt ihr an eurer Hand, wenn ihr das nachmacht?“\nErklärt die Regel: „Meine Hand ist die Taste. Ist sie unten, klingt ihr. Ist sie oben, seid ihr still.“ Drückt und hebt die Hand mehrmals, kurz und lang.\nFragt: „Welches Instrument hat Tasten und klingt mit Luft?“\nLiest den Erzähltext über Bach und die Orgel vor und nennt das Ziel.",
+    "kinder": "Singen einen Ton in die Handfläche und sagen: „Da kommt Luft.“\nKlingen und schweigen nach der Hand der Lehrkraft.\nVermuten: „Akkordeon“, „Orgel“.\nHören zu, wo Bach Orgel gespielt hat.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzähltext"
+     }
+    ],
+    "kommentar": "Bevor ein Fachwort fällt, haben alle Luft und Taste selbst ausprobiert. Darauf lässt sich jedes Teil der Orgel beziehen."
+   },
+   {
+    "phase": "Wir bauen die Klassenorgel",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt zwei Pfeifengruppen ein. Gruppe D singt den Ton d, Gruppe G den höheren Ton g. Gibt beide Töne mit einem Instrument oder der Stimme vor.\nLegt die Wortkarten Manual und Pedal auf den Boden: „Das Manual spielt die Hand, das Pedal spielt der Fuß.“ Der Fuß ruft Gruppe D, die Hand ruft Gruppe G.\nFührt die Register ein: „Jetzt klingen alle auf u. Jetzt auf a. Die Töne bleiben gleich, die Klangfarbe ändert sich.“\nOrdnet die Wortkarten mit den Kindern den Teilen der Klassenorgel zu.",
+    "kinder": "Finden ihren Ton und singen ihn leise auf „u“.\nKlingen, wenn ihr Zeichen kommt: Fuß unten für D, Hand unten für G.\nWechseln auf Zuruf das Register von „u“ zu „a“.\nZeigen auf die Teile: „Wir sind die Pfeifen. Das ist das Pedal.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Glockenspiel, Klavier oder Stimmgabel zum Angeben der Töne d und g"
+     }
+    ],
+    "kommentar": "Jedes Fachwort bekommt sofort eine Stelle im Raum und eine Aufgabe. Gleicher Ton mit anderem Vokal macht hörbar, was mit Klangfarbe gemeint ist."
+   },
+   {
+    "phase": "Die Orgel begleitet ein Lied",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Gruppentausch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Singt mit allen „Froh zu sein bedarf es wenig“ und zeigt dabei den Spielplan: Fuß, Hand, Fuß, Hand, zusammen achtmal.\nSpielt die Orgel beim ersten Mal selbst: Der Fuß beginnt auf „Froh“, jeder Ton dauert zwei Schläge.\nÜbergibt einem Kind das Spiel und lässt nach jedem Durchgang die Rollen wechseln.\nFragt zwischendurch: „Was passiert, wenn die Hand zu früh kommt?“",
+    "kinder": "Singen das Lied im Kinderchor, danach als Pfeifen die Begleitung.\nSpielen Hand und Fuß im Wechsel und warten jeweils zwei Schläge.\nTauschen die Rollen, bis jede Gruppe gesungen und geklungen hat.\nStellen fest: „Dann passt der Ton nicht zum Lied.“",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Froh zu sein bedarf es wenig"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spielplan der Klassenorgel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
+     }
+    ],
+    "kommentar": "Zwei Töne genügen für das ganze Lied, darum klingt es rasch gut. Das spielende Kind hört unmittelbar, ob seine Zeichen rechtzeitig kommen.",
+    "auftrag": [
+     "13 Minuten",
+     "Begleitet das Lied mit zwei Tönen auf die Zeichen von Fuß und Hand.",
+     "In drei Gruppen, ein Kind spielt",
+     "Spielplan, Lehrkraft zeigt mit",
+     "Fertig, wenn jede Gruppe einmal gesungen und einmal geklungen hat.",
+     "Lied und Begleitung hören gemeinsam auf.",
+     "Klassenorgel zu „Froh zu sein“"
+    ],
+    "teile": [
+     {
+      "n": "Kinderchor",
+      "t": "Singt das Lied und achtet auf die Begleitung."
+     },
+     {
+      "n": "Pfeifen D und G",
+      "t": "Gruppe D klingt, solange der Fuß unten ist. Gruppe G klingt, solange die Hand unten ist. Basis: Die Lehrkraft zeigt mit."
+     },
+     {
+      "n": "Spielendes Kind",
+      "t": "Spielt abwechselnd Fuß und Hand, achtmal je zwei Schläge. Erweitert: Es ruft vor dem Lied ein Register aus."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: So klingt eine Orgel",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Hefteintrag",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hängt die Wortkarten an die Tafel: „Schreibt drei Sätze. Womit wird gespielt? Was klingt? Was macht die Luft?“\nVerteilt die Satzstreifen an Kinder, die sie brauchen.\nDeckt nach 6 Minuten das Tafelbild auf.",
+    "kinder": "Schreiben drei Sätze in das Heft.\nVergleichen die Fachwörter mit dem Tafelbild und verbessern.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
+     }
+    ],
+    "kommentar": "Die Sätze halten fest, was eben noch Spiel war. Drei Fragen geben die Ordnung vor, ohne die Sätze vorzuschreiben.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibe drei Sätze: Womit wird die Orgel gespielt, was klingt, was macht die Luft?",
+     "Allein",
+     "Wortkarten, Satzstreifen",
+     "Fertig, wenn drei Sätze im Heft stehen.",
+     "Vergleich mit dem Tafelbild",
+     "Hefteintrag „So klingt eine Orgel“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Drei Satzstreifen in die richtige Reihenfolge legen, abschreiben und die Lücken mit den Wortkarten füllen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eigene Sätze schreiben und einen vierten Satz zum Cembalo ergänzen. Die Angabe dazu steht auf der Wortkarte „das Cembalo“ an der Tafel."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Orgel an, Orgel aus",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt eine letzte Aufgabe: „Unsere Orgel spielt noch einmal. Danach nennt jedes Kind im Halbkreis kurz seinen Teil und was er tut.“\nFragt zum Ziel: „Was wisst ihr jetzt über das Instrument, das Bach gespielt hat?“\nHebt am Ende die Hand: „Taste oben.“",
+    "kinder": "Spielen und singen das Lied ein letztes Mal.\nSagen reihum: „Ich war eine Pfeife. Ich brauche Luft.“ „Ich war das Pedal, mich spielt der Fuß.“\nVerstummen gemeinsam.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spielplan der Klassenorgel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
+     }
+    ],
+    "kommentar": "Aus der eigenen Rolle heraus fällt das Erklären leichter als über ein fremdes Instrument. Das gemeinsame Verstummen greift die Regel vom Anfang auf."
+   }
+  ],
+  "material": "Glockenspiel, Klavier oder Stimmgabel zum Angeben der Töne d und g, ersatzweise die Stimme\nLiederbuch der App oder eigenes Liederbuch mit „Froh zu sein bedarf es wenig“\nHefte\nWenn vorhanden: ein Foto einer Orgel aus der Kirche am Ort",
+  "notizen": "Plan B\n– Die Töne d und g sind schwer zu halten: beide Gruppen klatschen ihre zwei Schläge oder spielen die Stäbe D und G auf dem Glockenspiel.\n– Kein Abspielgerät: Die Lehrkraft singt vor, die Töne kommen vom Glockenspiel.\n– Zeit knapp: nur zwei Rollenwechsel, im Heft zwei Sätze.\nErwartete Ergebnisse\n– Begleitung: D, G, D, G, D, G, D, G. Vier Takte zu vier Schlägen, je Ton zwei Schläge.\n– Hefteintrag: Tasten für Hände und Füße, Pfeifen, Luftstrom.\nOrganisation\n– Leise singen und oft atmen, damit niemandem schwindlig wird. Wer nicht singen mag, zeigt den Spielplan mit.",
+  "sachanalyse": "Die Orgel\n– Die Orgel ist ein großes Tasteninstrument mit mehreren Manualen, den Tastenreihen für die Hände, und mit Pedalen, den Tasten für die Füße [[mudorgel 1]]\n– Ein Luftstrom bringt ihre Pfeifen zum Klingen [[mudorgel 1]]\n– Die Pfeifen sind nach Klangfarben in Register geordnet [[mudorgel 1]]\n– Beim Cembalo werden Saiten angezupft, nicht angeschlagen [[mudoecemb 1]]\nBach als Organist\n– Bachs älterer Bruder Johann Christoph, ein Organist in Ohrdruf, unterrichtete ihn im Orgel- und Klavierspiel und in der Komposition [[mudndbach 485–488]]\n– Organist war Bach in Arnstadt, Mühlhausen und Weimar [[mudndbach 485–488]]\n– Die Orgel in Arnstadt baute Johann Friedrich Wender aus Mühlhausen zwischen 1699 und 1703 [[mudbmag 17]]\n– Von Arnstadt aus reiste Bach zu dem Organisten Dietrich Buxtehude nach Lübeck und blieb statt vier Wochen fast vier Monate [[mudbmag 16]]\n– In Weimar lag ein Schwerpunkt seines Schaffens auf der Orgelmusik [[mudndbach 485–488]]",
+  "lernvoraussetzungen": "Hilfreich ist, wenn die Kinder einen vorgesungenen Ton abnehmen und halten können. Das Lied kann in der Stunde gelernt werden. Eine Orgel müssen sie noch nicht gesehen haben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen vorgegebenen Ton nachsingen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "auf ein Zeichen beginnen und aufhören",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "einfache Sätze über eine Sache schreiben",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: Register wird mit laut und leise verwechselt statt mit Klangfarbe verbunden."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: Gruppe G rutscht beim Klingen auf den Ton der Gruppe D."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzstreifen mit Lücken für Kinder, die beim Schreiben Hilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Vergleich mit dem Cembalo für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter auf Karten sichtbar an die Klassenorgel legen",
+     "art": "sprache"
+    },
+    {
+     "t": "Töne vor jedem Durchgang neu angeben",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Wortkarten, Satzstreifen und Spielplan drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Das Lied mit den Zeichen von Fuß und Hand einmal selbst durchspielen, der Fuß beginnt",
+    "tage": 1
+   },
+   {
+    "t": "Instrument zum Angeben der Töne d und g bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erzähltext",
+    "art": "text",
+    "text": "Johann Sebastian Bach spielte Orgel.\nSein großer Bruder brachte es ihm bei.\n1703 bekam Bach seine Stelle als Organist in Arnstadt. Die Orgel dort war gerade fertig geworden.\nEinmal reiste er bis nach Lübeck, um bei dem Organisten Buxtehude zu lernen. Vier Wochen wollte er bleiben. Es wurden fast vier Monate.\nWas ist das für ein Instrument, für das jemand so weit reist?"
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "das Manual:\nTasten für die Hände",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Pedal:\nTasten für die Füße",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Pfeifen:\nklingen durch Luft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Register:\nPfeifen mit gleicher Klangfarbe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Cembalo:\nSaiten werden gezupft",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Spielplan der Klassenorgel",
+    "art": "text",
+    "text": "Froh zu sein bedarf es wenig (4/4-Takt)\nJeder Ton dauert zwei Schläge. Der Fuß ruft D, die Hand ruft G.\n\nTakt 1      Fuß D     Hand G\nTakt 2      Fuß D     Hand G\nTakt 3      Fuß D     Hand G\nTakt 4      Fuß D     Hand G"
+   },
+   {
+    "id": "k4",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Die Orgel spielt man mit ________ und Füßen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Luftstrom bringt die ________ zum Klingen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Pfeifen sind in ________ geordnet.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So klingt eine Orgel\n\nDie Orgel spielt man mit Händen und Füßen.\nDas Manual ist für die Hände, das Pedal für die Füße.\nEin Luftstrom bringt die Pfeifen zum Klingen.\nDie Pfeifen sind nach Klangfarben in Register geordnet.\n\nJohann Sebastian Bach war Organist in Arnstadt, Mühlhausen und Weimar."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Orgel oder Cembalo?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Zeigt die Wortkarte „das Cembalo“: „Auch das Cembalo hat Tasten. Aber hier werden Saiten gezupft.“\nLässt alle einen kurzen Ton „pling“ und einen langen Ton „uuu“ singen und ruft abwechselnd „Orgel“ und „Cembalo“.\nFragt: „Woher kommt der Klang bei der Orgel, woher beim Cembalo?“",
+   "kinder": "Singen bei „Cembalo“ ein kurzes „pling“ und zupfen in die Luft, bei „Orgel“ einen Ton, solange die Hand unten ist.\nErklären: „Bei der Orgel ist es die Luft in den Pfeifen, beim Cembalo die gezupfte Saite.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Wortkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Begleitung früh gelingt. Der Vergleich schärft, dass Tasten allein noch nichts über den Klang sagen. Für das Stundenziel ist er nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Die Orgel steht für Instrumente, bei denen Luft den Klang erzeugt und Tasten ihn steuern. Zu Bach passt sie besonders, weil er an drei Orten als Organist arbeitete und in Weimar viel Orgelmusik schrieb.",
+   "gegenwart": "Tasten kennen Kinder vom Keyboard oder Klavier im Musikraum. Eine Orgel steht oft in der Kirche am Ort. Wer schon eine gehört hat, kann davon erzählen, die anderen bekommen hier eine erste Erfahrung.",
+   "zukunft": "Die Frage „Was wird bewegt, damit es klingt?“ hilft später beim Ordnen aller Instrumente. Die Begleitung mit zwei Grundtönen bereitet das mehrstimmige Singen und das Spielen auf Stabspielen vor.",
+   "struktur": "Drei Dinge greifen ineinander: Die Taste steuert, der Luftstrom treibt an, die Pfeife klingt. In unserer Klassenorgel verändert das Register nur die Klangfarbe, die Töne bleiben gleich. Fehlt eines davon, bleibt die Orgel stumm oder klingt anders.",
+   "zugang": "Jedes Kind ist selbst eine Pfeife und braucht wirklich Atem, um zu klingen. Fragwürdig wird es, wenn nur ein Fuß und eine Hand eine ganze Klasse zum Klingen bringen: Wer macht hier eigentlich die Musik?",
+   "reduktion": "Ausgewählt sind Manual, Pedal, Pfeifen, Luft und Register. Eine Taste je Hand und Fuß genügt, obwohl die Orgel ganze Reihen hat. Woher die Luft kommt und wie Register eingeschaltet werden, bleibt offen. Der Vergleich ist als Modell richtig, weil Tasten und Luftstrom darin dieselbe Aufgabe haben.",
+   "methodik": "Zuerst entsteht der Klang, dann kommen die Wörter, zuletzt die Schrift. Ein beschriftetes Bild wäre schneller, zeigt aber weder Luft noch Klangfarbe. Das Lied gibt der Klassenorgel eine Aufgabe, an der Fehler hörbar werden. Die Rollen wechseln, damit alle singen und klingen.",
+   "diff": "Alle klingen als Pfeifen und schreiben drei Sätze. Basis achtet auf das Mitzeigen der Lehrkraft und nutzt Satzstreifen. Erweitert spielt mit Hand und Fuß und ergänzt den Vergleich mit dem Cembalo. Wer nach zwei Minuten keinen Satz hat, bekommt die Streifen.",
+   "schwierig": "Die Gruppen verlieren ihren Ton: anhalten, Ton neu angeben, leiser singen. Hand und Fuß kommen gleichzeitig: Das Kind spricht mit „Fuß, warten, Hand, warten“. Register wird als Lautstärke verstanden: denselben Ton gleich laut auf „u“ und auf „a“ singen lassen und vergleichen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Stimme und Atem genau nach dem Zeichen der Taste den Klang einer Orgelpfeife nachahmen.",
+   "Die Schülerinnen und Schüler können an der Klassenorgel mit den passenden Fachwörtern Manual, Pedal, Pfeifen und Register zeigen.",
+   "Die Schülerinnen und Schüler können auf die Zeichen des spielenden Kindes im richtigen Augenblick das Lied mit zwei Tönen begleiten.",
+   "Die Schülerinnen und Schüler können im Heft in drei vollständigen Sätzen die Klangerzeugung der Orgel beschreiben."
+  ]
+ },
+ "blaetter": []
+}

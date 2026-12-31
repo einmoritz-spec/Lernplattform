@@ -1,0 +1,463 @@
+{
+ "thema": "musik/lieder-jahr",
+ "titel": "Summ, summ, summ: Die Biene zeigt, wie wir singen",
+ "kurz": "Die Kinder lernen „Summ, summ, summ“ im Sitzkreis, singen nach den Zeichen einer Papierbiene leise und kräftig und legen ihre eigene Fassung.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ein Frühlingslied im Kreis auswendig vortragen und dabei leise und kräftig singen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-4",
+    "t": "ein altersgerechtes Repertoire an Sprechstücken, Kinder- und Volksliedern (DS) sowie Liedern verschiedener Stilrichtungen, Herkunft, Sprachen und Tongeschlechter (BNE) imitieren und auswendig vortragen,"
+   }
+  },
+  "kinderziel": "Heute lerne ich ein Bienenlied und singe es mal leise und mal kräftig.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach Vorsingen Zeile für Zeile",
+     "mass": "ohne Liedblatt",
+     "inhalt": "die erste Strophe von „Summ, summ, summ“",
+     "op": "singen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den beiden Summzeilen, sonst mit Summen",
+     "erw": "mit allen vier Zeilen auch in kleiner Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den Zeichen mit der Papierbiene",
+     "mass": "ohne zu schreien",
+     "inhalt": "leise und kräftig",
+     "op": "singen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Mitmachen der Handzeichen neben dem Singen oder Summen",
+     "erw": "als Bienenkind, das der Klasse die Zeichen gibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Bienenkarten",
+     "mass": "gemeinsam im Kreis",
+     "inhalt": "die Lautstärke jeder Liedzeile",
+     "op": "festlegen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die große oder die kleine Biene",
+     "erw": "mit einem Grund, warum eine Zeile leise oder kräftig klingen soll"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Biene wacht auf",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt die Papierbiene langsam aus der hohlen Hand kriechen und summt dazu leise auf „mmm“. Wartet.\nErzählt und macht vor: „Die Biene wacht auf und riecht an einer Blume.“ Zweimal durch die Nase einatmen und langsam ausatmen.\n„Jetzt brummt sie los.“ Summt auf „sss“, die Biene steigt hoch, die Stimme geht mit hinauf und wieder hinunter.\n„Sie fliegt ganz nah vorbei.“ Summt kräftiger. „Sie versteckt sich.“ Schließt die Hand und summt ganz leise.",
+    "kinder": "Schauen auf die Biene und summen mit.\nRiechen an der gedachten Blume und atmen langsam aus.\nFahren mit der Hand und der Stimme hoch und hinunter.\nSummen kräftiger und wieder leise, bei der geschlossenen Hand ganz leise.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Papierbiene oder kleines Stofftier"
+     }
+    ],
+    "kommentar": "Die kleine Geschichte wärmt die Stimme auf und führt ohne Worte das Zeichen ein, um das es später geht."
+   },
+   {
+    "phase": "Lied lernen: Summ, summ, summ",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt den Anfangston (in der Liederbuch-Tonart F-Dur das hohe C), zählt „eins, zwei, drei, vier“ und singt die erste Strophe einmal ganz vor.\nFragt: „Was hast du am Anfang gehört und am Ende noch einmal?“\nSingt Zeile für Zeile vor: „Summ, summ, summ, Bienchen summ herum.“ / „Ei, wir tun dir nichts zu Leide,“ / „flieg nur aus in Wald und Heide,“ / „summ, summ, summ, Bienchen summ herum.“\nKlärt: „zu Leide tun heißt: wehtun. Die Heide ist eine weite Wiese mit niedrigen Büschen.“\nZeigt dazu Bewegungen: bei den Summzeilen kreist ein Finger vor dem Bauch, bei den beiden Zeilen in der Mitte gehen die Arme weit auf.\nSingt die ganze Strophe zwei- bis dreimal mit allen.",
+    "kinder": "Hören zu.\nAntworten: „Summ, summ, summ!“\nSingen jede Zeile nach.\nLassen den Finger kreisen und öffnen die Arme.\nSingen die ganze Strophe. Wer nicht singen möchte, summt oder macht die Bewegungen mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedtext für die Lehrkraft"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/lieder-jahr",
+      "name": "Liederbuch: „Summ, summ, summ“ mit Anfangston und Vor- und nachsingen"
+     }
+    ],
+    "kommentar": "Anfang und Ende sind gleich, darum können alle früh mitsingen. Die Bewegungen zeigen, wo im Lied man gerade ist, ohne dass jemand lesen muss."
+   },
+   {
+    "phase": "Die Biene zeigt: leise oder kräftig",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Vereinbart zwei Zeichen: Biene auf der offenen Hand heißt kräftig singen, Biene in der hohlen Hand heißt leise singen. „Kräftig ist nicht schreien.“\nStopp-Zeichen: flache Hand hoch, alle sind still.\nSingt mit allen und wechselt das Zeichen zuerst nach jeder ganzen Strophe, dann nach jeder Zeile.\nGibt die Biene an Kinder, die leiten möchten. Jedes leitet eine Strophe, nach etwa fünf Kindern ist Schluss.",
+    "kinder": "Schauen auf die Biene und singen leise oder kräftig.\nWerden beim Stopp-Zeichen still.\nEin Kind zeigt die Zeichen, alle anderen singen. Wer leiten möchte, meldet sich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Papierbiene"
+     }
+    ],
+    "kommentar": "Die Kinder reagieren auf ein sichtbares Zeichen und hören den Unterschied an sich selbst. Weil alle anderen weitersingen, wartet niemand untätig.",
+    "auftrag": [
+     "11 Minuten",
+     "Singe so, wie die Biene es zeigt.",
+     "Alle im Kreis",
+     "Vormachen, Zeichen der Biene",
+     "Fertig, wenn die Kinder mit Biene einmal geleitet haben.",
+     "Die Klasse folgt dem Zeichen hörbar.",
+     "Lied mit leise und kräftig"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Singt oder summt mit und macht das Zeichen der Biene mit der eigenen Hand nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Leitet als Bienenkind eine Strophe und wechselt das Zeichen nach jeder Zeile."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Bienenfassung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Legt vier Plätze in die Mitte, für jede Liedzeile einen, von links nach rechts. Daneben liegen große und kleine Bienen.\nSagt: „Große Biene heißt kräftig, kleine Biene heißt leise. Wie soll unsere erste Zeile klingen?“ Singt die Zeile so, wie das Kind es vorschlägt.\nVerfährt so mit allen vier Zeilen und fragt: „Warum soll diese Zeile leise sein?“\nSingt mit allen die fertige Fassung zweimal und zeigt dabei auf die Karten.",
+    "kinder": "Schlagen für jede Zeile eine Biene vor und legen die Karte hin.\nProbieren die Zeile sofort singend aus.\nSagen zum Beispiel: „Die zweite leise, damit die Biene keine Angst hat.“\nSingen ihre Fassung und schauen auf die Karten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bienenkarten groß und klein"
+     }
+    ],
+    "kommentar": "Jetzt entscheiden die Kinder selbst, was sie vorher nach Zeichen getan haben. Die vier Karten halten die Entscheidung fest, und jeder Vorschlag wird sofort hörbar."
+   },
+   {
+    "phase": "Reflexion: Wie klang unsere Biene?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe",
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Fragt: „An welcher Stelle hat man den Unterschied gut gehört?“\nDaumenprobe: „Ich habe leise gesungen, als die Biene klein war.“\nSingt die Fassung ein letztes Mal. Am Ende schließt sich die Hand um die Papierbiene, und alle summen ganz leise aus.\nHängt die vier Karten in ihrer Reihenfolge an die Tafel und verteilt das Blatt: „Die Zahlen sind unsere vier Zeilen. Kreist in jeder Zeile die Biene ein, die an der Tafel hängt.“",
+    "kinder": "Zeigen auf eine Karte und nennen die Zeile.\nZeigen mit dem Daumen.\nSingen und summen leise aus.\nKreisen in jeder Zeile die große oder die kleine Biene ein. Die Blume malen sie, wenn noch Zeit ist.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bienenkarten in der gewählten Reihenfolge"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel und Magnete"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Bienenfassung"
+     },
+     {
+      "typ": "frei",
+      "name": "Bleistifte und Buntstifte"
+     }
+    ],
+    "kommentar": "Die Frage lenkt das Ohr noch einmal auf den Unterschied. Das Blatt hält die Klassenfassung für jedes Kind fest und braucht nur vier Kreise, kein Schreiben."
+   }
+  ],
+  "material": "1 Papierbiene oder kleines Stofftier, das in eine Hand passt\nTafel und Magnete\nGerät zum Abspielen des Liederbuchs der App, falls die Lehrkraft nicht vorsingen möchte\nJe Kind Bleistift und Buntstifte",
+  "notizen": "Plan B\n– Kein Sitzkreis möglich: Alle bleiben am Platz, die Biene wird vorn gezeigt, die Karten hängen gleich an der Tafel.\n– Lehrkraft singt ungern: Liederbuch abspielen und „Vor- und nachsingen“ einschalten.\n\nErwartetes Ergebnis\n– Die Klasse singt Strophe 1 auswendig und folgt den Zeichen für leise und kräftig. An der Tafel hängen vier Bienen in der gewählten Reihenfolge, auf dem Blatt ist in jeder Zeile dieselbe Biene eingekreist.\n\nOrganisation\n– Stopp-Zeichen: flache Hand hoch.\n– Niemand muss allein singen. Die Biene leitet nur, wer das möchte.\n– Kräftig singen heißt nicht schreien. Kippt der Klang, wird die Biene wieder klein.",
+  "sachanalyse": "Lieder im Jahr\n– Ein Lied ist ein vertontes Gedicht aus einfachen, gleichmäßig gebauten Strophen, die auf dieselbe Melodie gesungen werden [[mubljlied]]\n– Manche Lieder sind nach ihrer Zeit im Jahr benannt, ein Frühlingslied etwa wird im Frühling gesungen [[mubljfl]]\nVortrag\n– Volkslieder werden vor allem mündlich weitergegeben und verändern sich mit der Zeit [[mubljvlk]]\n– Beim Volkslied ändert sich beim Singen auch die Art des Vortrags [[mubljvlk]]\nSingen anleiten\n– Eine zum Monat passende Geschichte mit Atem-, Sprech- und Stimmübungen kann vor dem Lied die Stimme aufwärmen [[mubljlk]]\n– Für die Einsinggeschichten sind rund 10 Minuten Einsingen und 10 Minuten Lieder vorgesehen [[mubljlk]]\n– Kinder werden zum Singen motiviert, nicht gezwungen [[muawege 9]]\n– Schön singen ist wichtiger als laut singen [[muawege 9]]",
+  "lernvoraussetzungen": "Die Kinder können im Kreis sitzen und etwas nachsingen oder mitsummen. Bienen kennen sie von Wiesen, aus Büchern oder Bildern. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine kurze Melodie nachsingen oder mitsummen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf ein Handzeichen schauen und reagieren",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "nacheinander vorschlagen und eine Entscheidung mittragen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kräftig singen heißt so laut wie möglich rufen."
+    },
+    {
+     "t": "Leise singen heißt flüstern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nur die Summzeilen mitsingen oder summen",
+     "art": "diff"
+    },
+    {
+     "t": "Als Bienenkind die Zeichen geben",
+     "art": "diff"
+    },
+    {
+     "t": "„zu Leide“ und „Heide“ kurz erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Kreis vor der Stunde stellen und Stopp-Zeichen zeigen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Summ, summ, summ“ im Liederbuch der App anhören und die erste Strophe selbst singen",
+    "tage": 1
+   },
+   {
+    "t": "Eine Papierbiene basteln oder ein kleines Stofftier bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Bienenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblatt für jedes Kind kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Liedtext für die Lehrkraft",
+    "art": "text",
+    "text": "Summ, summ, summ (F-Dur, 4/4-Takt, Anfangston hohes C)\n\n1. Summ, summ, summ, Bienchen summ herum.\nEi, wir tun dir nichts zu Leide,\nflieg nur aus in Wald und Heide,\nsumm, summ, summ, Bienchen summ herum."
+   },
+   {
+    "id": "k2",
+    "name": "Bienenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "kräftig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(32 34) scale(1) translate(-32 -34)'><ellipse cx='32' cy='38' rx='20' ry='13'/><path d='M27 26v24M38 26v24'/><ellipse cx='24' cy='18' rx='7' ry='10'/><ellipse cx='40' cy='18' rx='7' ry='10'/><path d='M52 38l8 0'/><circle cx='17' cy='35' r='1.5'/></g></svg>",
+      "n": 4
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(32 34) scale(0.45) translate(-32 -34)'><ellipse cx='32' cy='38' rx='20' ry='13'/><path d='M27 26v24M38 26v24'/><ellipse cx='24' cy='18' rx='7' ry='10'/><ellipse cx='40' cy='18' rx='7' ry='10'/><path d='M52 38l8 0'/><circle cx='17' cy='35' r='1.5'/></g></svg>",
+      "n": 4
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Biene fliegt auf den Schlag",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Die Biene reist im Kreis.“ Gibt sie beim Singen auf jeden ersten Schlag eines Taktes an das nächste Kind weiter und zählt dabei anfangs „eins, zwei, drei, vier“.\nBeim letzten Wort bleibt die Biene liegen, dort beginnt die nächste Runde leise.",
+   "kinder": "Geben die Biene ruhig weiter und singen. Wer die Biene nicht nehmen möchte, lässt sie vorbeiwandern.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Papierbiene"
+    }
+   ],
+   "kommentar": "Das Weitergeben macht den ruhigen Schlag spürbar, während die Strophe noch einmal klingt. Lohnt sich, wenn die Fassung schnell gefunden ist."
+  },
+  "dida": {
+   "exemplar": "„Summ, summ, summ“ steht für kurze Lieder, die an eine Jahreszeit gebunden sind und mit wenigen Zeilen auskommen. Weil die erste und die letzte Zeile gleich sind, können schon Schulanfänger es rasch auswendig singen und dann daran arbeiten, wie es klingen soll.",
+   "gegenwart": "Im Frühling begegnen Kindern Bienen und Hummeln auf dem Schulhof und im Garten, manche haben Respekt vor ihnen. Das Lied spricht das Bienchen freundlich an. Leise und laut kennen die Kinder aus dem Klassenraum als Regel, hier wird es zu einer Wahl beim Singen.",
+   "zukunft": "Auf Zeichen leise und kräftig zu singen bereitet das Singen mit Dirigenten und das Gestalten von Strophen vor. Die vier Karten sind ein erster Schritt zu Zeichen, die festhalten, wie Musik klingen soll.",
+   "struktur": "Die Melodie der ersten Zeile kehrt in der letzten wieder, die beiden mittleren Zeilen haben eine gemeinsame eigene Melodie. Die Lautstärke ist davon unabhängig: Dasselbe Lied mit denselben Tönen kann leise oder kräftig klingen und wirkt dann anders.",
+   "zugang": "Die Papierbiene macht die Lautstärke sichtbar: offen in der Hand oder versteckt. Gesummt wird, bevor ein Wort gesungen wird, so hört jedes Kind den Unterschied schon am eigenen Summen.",
+   "reduktion": "Gelernt wird nur die erste Strophe, und es gibt nur zwei Stufen der Lautstärke. Fachwörter wie piano und forte sowie allmähliches Lauterwerden bleiben weg. „Kräftig“ statt „laut“ sagt, dass der Ton getragen und nicht gerufen wird.",
+   "methodik": "Erst Stimme aufwärmen, dann das Lied, dann die Zeichen: Wer die Wörter noch sucht, kann nicht zugleich auf die Biene achten. Geleitet wird im Sitzkreis mit einer einzigen Biene, damit alle auf dasselbe Zeichen schauen. Ein Tanz würde den Blick und das Ohr vom Klang wegziehen.",
+   "diff": "Alle singen oder summen und folgen dem Zeichen. Basis: die Summzeilen singen, sonst summen, das Handzeichen nachmachen, beim Legen auf eine Biene zeigen. Erweitert: als Bienenkind leiten und eine Wahl begründen. Entschieden wird beim dritten Durchsingen daran, wer die Strophe schon sicher kann.",
+   "schwierig": "Kräftig wird zum Schreien: Stopp-Zeichen, die Biene klein zeigen und neu beginnen. Leise wird zum Flüstern: leise summen lassen und dann mit derselben Stimme singen. Alle wollen die Biene: vorher sagen, dass etwa fünf Kinder leiten und die anderen beim nächsten Mal."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach Vorsingen Zeile für Zeile ohne Liedblatt die erste Strophe von „Summ, summ, summ“ singen.",
+   "Die Schülerinnen und Schüler können nach den Zeichen mit der Papierbiene ohne zu schreien leise und kräftig singen.",
+   "Die Schülerinnen und Schüler können mit den Bienenkarten gemeinsam im Kreis die Lautstärke jeder Liedzeile festlegen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "1",
+   "name": "Unsere Bienenfassung",
+   "s": {
+    "titel": "Unsere Bienenfassung",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Wie singt ihr? Kreise in jeder Zeile eine Biene ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMjAgMzIwJyB3aWR0aD0nOTYwJyBoZWlnaHQ9Jzk2MCc+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMCAwKSc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzMxMicgaGVpZ2h0PSc2OCcgcng9JzEwJyBmaWxsPSdub25lJyBzdHJva2U9JyM5Y2EzYWYnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMzQnIHk9JzUwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzFmMjkzNyc+MTwvdGV4dD48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgxMjUgNDApIHNjYWxlKDEpIHRyYW5zbGF0ZSgtMzIgLTM0KScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWYyOTM3JyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PGVsbGlwc2UgY3g9JzMyJyBjeT0nMzgnIHJ4PScyMCcgcnk9JzEzJy8+PHBhdGggZD0nTTI3IDI2djI0TTM4IDI2djI0TTUyIDM4aDgnLz48ZWxsaXBzZSBjeD0nMjQnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxlbGxpcHNlIGN4PSc0MCcgY3k9JzE4JyByeD0nNycgcnk9JzEwJy8+PGNpcmNsZSBjeD0nMTcnIGN5PSczNScgcj0nMS41Jy8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDI0NSA0MCkgc2NhbGUoMC41KSB0cmFuc2xhdGUoLTMyIC0zNCknIGZpbGw9J25vbmUnIHN0cm9rZT0nIzFmMjkzNycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnPjxlbGxpcHNlIGN4PSczMicgY3k9JzM4JyByeD0nMjAnIHJ5PScxMycvPjxwYXRoIGQ9J00yNyAyNnYyNE0zOCAyNnYyNE01MiAzOGg4Jy8+PGVsbGlwc2UgY3g9JzI0JyBjeT0nMTgnIHJ4PSc3JyByeT0nMTAnLz48ZWxsaXBzZSBjeD0nNDAnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxjaXJjbGUgY3g9JzE3JyBjeT0nMzUnIHI9JzEuNScvPjwvZz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMCA4MCknPjxyZWN0IHg9JzQnIHk9JzYnIHdpZHRoPSczMTInIGhlaWdodD0nNjgnIHJ4PScxMCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjOWNhM2FmJyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzM0JyB5PSc1MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMxZjI5MzcnPjI8L3RleHQ+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTI1IDQwKSBzY2FsZSgxKSB0cmFuc2xhdGUoLTMyIC0zNCknIGZpbGw9J25vbmUnIHN0cm9rZT0nIzFmMjkzNycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnPjxlbGxpcHNlIGN4PSczMicgY3k9JzM4JyByeD0nMjAnIHJ5PScxMycvPjxwYXRoIGQ9J00yNyAyNnYyNE0zOCAyNnYyNE01MiAzOGg4Jy8+PGVsbGlwc2UgY3g9JzI0JyBjeT0nMTgnIHJ4PSc3JyByeT0nMTAnLz48ZWxsaXBzZSBjeD0nNDAnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxjaXJjbGUgY3g9JzE3JyBjeT0nMzUnIHI9JzEuNScvPjwvZz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgyNDUgNDApIHNjYWxlKDAuNSkgdHJhbnNsYXRlKC0zMiAtMzQpJyBmaWxsPSdub25lJyBzdHJva2U9JyMxZjI5MzcnIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJz48ZWxsaXBzZSBjeD0nMzInIGN5PSczOCcgcng9JzIwJyByeT0nMTMnLz48cGF0aCBkPSdNMjcgMjZ2MjRNMzggMjZ2MjRNNTIgMzhoOCcvPjxlbGxpcHNlIGN4PScyNCcgY3k9JzE4JyByeD0nNycgcnk9JzEwJy8+PGVsbGlwc2UgY3g9JzQwJyBjeT0nMTgnIHJ4PSc3JyByeT0nMTAnLz48Y2lyY2xlIGN4PScxNycgY3k9JzM1JyByPScxLjUnLz48L2c+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDAgMTYwKSc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzMxMicgaGVpZ2h0PSc2OCcgcng9JzEwJyBmaWxsPSdub25lJyBzdHJva2U9JyM5Y2EzYWYnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMzQnIHk9JzUwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzFmMjkzNyc+MzwvdGV4dD48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgxMjUgNDApIHNjYWxlKDEpIHRyYW5zbGF0ZSgtMzIgLTM0KScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWYyOTM3JyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PGVsbGlwc2UgY3g9JzMyJyBjeT0nMzgnIHJ4PScyMCcgcnk9JzEzJy8+PHBhdGggZD0nTTI3IDI2djI0TTM4IDI2djI0TTUyIDM4aDgnLz48ZWxsaXBzZSBjeD0nMjQnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxlbGxpcHNlIGN4PSc0MCcgY3k9JzE4JyByeD0nNycgcnk9JzEwJy8+PGNpcmNsZSBjeD0nMTcnIGN5PSczNScgcj0nMS41Jy8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDI0NSA0MCkgc2NhbGUoMC41KSB0cmFuc2xhdGUoLTMyIC0zNCknIGZpbGw9J25vbmUnIHN0cm9rZT0nIzFmMjkzNycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnPjxlbGxpcHNlIGN4PSczMicgY3k9JzM4JyByeD0nMjAnIHJ5PScxMycvPjxwYXRoIGQ9J00yNyAyNnYyNE0zOCAyNnYyNE01MiAzOGg4Jy8+PGVsbGlwc2UgY3g9JzI0JyBjeT0nMTgnIHJ4PSc3JyByeT0nMTAnLz48ZWxsaXBzZSBjeD0nNDAnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxjaXJjbGUgY3g9JzE3JyBjeT0nMzUnIHI9JzEuNScvPjwvZz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMCAyNDApJz48cmVjdCB4PSc0JyB5PSc2JyB3aWR0aD0nMzEyJyBoZWlnaHQ9JzY4JyByeD0nMTAnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzljYTNhZicgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PSczNCcgeT0nNTAnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMWYyOTM3Jz40PC90ZXh0PjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEyNSA0MCkgc2NhbGUoMSkgdHJhbnNsYXRlKC0zMiAtMzQpJyBmaWxsPSdub25lJyBzdHJva2U9JyMxZjI5MzcnIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJz48ZWxsaXBzZSBjeD0nMzInIGN5PSczOCcgcng9JzIwJyByeT0nMTMnLz48cGF0aCBkPSdNMjcgMjZ2MjRNMzggMjZ2MjRNNTIgMzhoOCcvPjxlbGxpcHNlIGN4PScyNCcgY3k9JzE4JyByeD0nNycgcnk9JzEwJy8+PGVsbGlwc2UgY3g9JzQwJyBjeT0nMTgnIHJ4PSc3JyByeT0nMTAnLz48Y2lyY2xlIGN4PScxNycgY3k9JzM1JyByPScxLjUnLz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMjQ1IDQwKSBzY2FsZSgwLjUpIHRyYW5zbGF0ZSgtMzIgLTM0KScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWYyOTM3JyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PGVsbGlwc2UgY3g9JzMyJyBjeT0nMzgnIHJ4PScyMCcgcnk9JzEzJy8+PHBhdGggZD0nTTI3IDI2djI0TTM4IDI2djI0TTUyIDM4aDgnLz48ZWxsaXBzZSBjeD0nMjQnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxlbGxpcHNlIGN4PSc0MCcgY3k9JzE4JyByeD0nNycgcnk9JzEwJy8+PGNpcmNsZSBjeD0nMTcnIGN5PSczNScgcj0nMS41Jy8+PC9nPjwvZz48L3N2Zz4=",
+     "ratio": 1,
+     "breite": 68,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAzMjAgMzIwJyB3aWR0aD0nOTYwJyBoZWlnaHQ9Jzk2MCc+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMCAwKSc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzMxMicgaGVpZ2h0PSc2OCcgcng9JzEwJyBmaWxsPSdub25lJyBzdHJva2U9JyM5Y2EzYWYnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMzQnIHk9JzUwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzFmMjkzNyc+MTwvdGV4dD48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgxMjUgNDApIHNjYWxlKDEpIHRyYW5zbGF0ZSgtMzIgLTM0KScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWYyOTM3JyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PGVsbGlwc2UgY3g9JzMyJyBjeT0nMzgnIHJ4PScyMCcgcnk9JzEzJy8+PHBhdGggZD0nTTI3IDI2djI0TTM4IDI2djI0TTUyIDM4aDgnLz48ZWxsaXBzZSBjeD0nMjQnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxlbGxpcHNlIGN4PSc0MCcgY3k9JzE4JyByeD0nNycgcnk9JzEwJy8+PGNpcmNsZSBjeD0nMTcnIGN5PSczNScgcj0nMS41Jy8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDI0NSA0MCkgc2NhbGUoMC41KSB0cmFuc2xhdGUoLTMyIC0zNCknIGZpbGw9J25vbmUnIHN0cm9rZT0nIzFmMjkzNycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnPjxlbGxpcHNlIGN4PSczMicgY3k9JzM4JyByeD0nMjAnIHJ5PScxMycvPjxwYXRoIGQ9J00yNyAyNnYyNE0zOCAyNnYyNE01MiAzOGg4Jy8+PGVsbGlwc2UgY3g9JzI0JyBjeT0nMTgnIHJ4PSc3JyByeT0nMTAnLz48ZWxsaXBzZSBjeD0nNDAnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxjaXJjbGUgY3g9JzE3JyBjeT0nMzUnIHI9JzEuNScvPjwvZz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMCA4MCknPjxyZWN0IHg9JzQnIHk9JzYnIHdpZHRoPSczMTInIGhlaWdodD0nNjgnIHJ4PScxMCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjOWNhM2FmJyBzdHJva2Utd2lkdGg9JzEuNScvPjx0ZXh0IHg9JzM0JyB5PSc1MCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyMxZjI5MzcnPjI8L3RleHQ+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTI1IDQwKSBzY2FsZSgxKSB0cmFuc2xhdGUoLTMyIC0zNCknIGZpbGw9J25vbmUnIHN0cm9rZT0nIzFmMjkzNycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnPjxlbGxpcHNlIGN4PSczMicgY3k9JzM4JyByeD0nMjAnIHJ5PScxMycvPjxwYXRoIGQ9J00yNyAyNnYyNE0zOCAyNnYyNE01MiAzOGg4Jy8+PGVsbGlwc2UgY3g9JzI0JyBjeT0nMTgnIHJ4PSc3JyByeT0nMTAnLz48ZWxsaXBzZSBjeD0nNDAnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxjaXJjbGUgY3g9JzE3JyBjeT0nMzUnIHI9JzEuNScvPjwvZz48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgyNDUgNDApIHNjYWxlKDAuNSkgdHJhbnNsYXRlKC0zMiAtMzQpJyBmaWxsPSdub25lJyBzdHJva2U9JyMxZjI5MzcnIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJz48ZWxsaXBzZSBjeD0nMzInIGN5PSczOCcgcng9JzIwJyByeT0nMTMnLz48cGF0aCBkPSdNMjcgMjZ2MjRNMzggMjZ2MjRNNTIgMzhoOCcvPjxlbGxpcHNlIGN4PScyNCcgY3k9JzE4JyByeD0nNycgcnk9JzEwJy8+PGVsbGlwc2UgY3g9JzQwJyBjeT0nMTgnIHJ4PSc3JyByeT0nMTAnLz48Y2lyY2xlIGN4PScxNycgY3k9JzM1JyByPScxLjUnLz48L2c+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDAgMTYwKSc+PHJlY3QgeD0nNCcgeT0nNicgd2lkdGg9JzMxMicgaGVpZ2h0PSc2OCcgcng9JzEwJyBmaWxsPSdub25lJyBzdHJva2U9JyM5Y2EzYWYnIHN0cm9rZS13aWR0aD0nMS41Jy8+PHRleHQgeD0nMzQnIHk9JzUwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzFmMjkzNyc+MzwvdGV4dD48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgxMjUgNDApIHNjYWxlKDEpIHRyYW5zbGF0ZSgtMzIgLTM0KScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWYyOTM3JyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PGVsbGlwc2UgY3g9JzMyJyBjeT0nMzgnIHJ4PScyMCcgcnk9JzEzJy8+PHBhdGggZD0nTTI3IDI2djI0TTM4IDI2djI0TTUyIDM4aDgnLz48ZWxsaXBzZSBjeD0nMjQnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxlbGxpcHNlIGN4PSc0MCcgY3k9JzE4JyByeD0nNycgcnk9JzEwJy8+PGNpcmNsZSBjeD0nMTcnIGN5PSczNScgcj0nMS41Jy8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDI0NSA0MCkgc2NhbGUoMC41KSB0cmFuc2xhdGUoLTMyIC0zNCknIGZpbGw9J25vbmUnIHN0cm9rZT0nIzFmMjkzNycgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtbGluZWNhcD0ncm91bmQnPjxlbGxpcHNlIGN4PSczMicgY3k9JzM4JyByeD0nMjAnIHJ5PScxMycvPjxwYXRoIGQ9J00yNyAyNnYyNE0zOCAyNnYyNE01MiAzOGg4Jy8+PGVsbGlwc2UgY3g9JzI0JyBjeT0nMTgnIHJ4PSc3JyByeT0nMTAnLz48ZWxsaXBzZSBjeD0nNDAnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxjaXJjbGUgY3g9JzE3JyBjeT0nMzUnIHI9JzEuNScvPjwvZz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMCAyNDApJz48cmVjdCB4PSc0JyB5PSc2JyB3aWR0aD0nMzEyJyBoZWlnaHQ9JzY4JyByeD0nMTAnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzljYTNhZicgc3Ryb2tlLXdpZHRoPScxLjUnLz48dGV4dCB4PSczNCcgeT0nNTAnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjMWYyOTM3Jz40PC90ZXh0PjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEyNSA0MCkgc2NhbGUoMSkgdHJhbnNsYXRlKC0zMiAtMzQpJyBmaWxsPSdub25lJyBzdHJva2U9JyMxZjI5MzcnIHN0cm9rZS13aWR0aD0nMycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJz48ZWxsaXBzZSBjeD0nMzInIGN5PSczOCcgcng9JzIwJyByeT0nMTMnLz48cGF0aCBkPSdNMjcgMjZ2MjRNMzggMjZ2MjRNNTIgMzhoOCcvPjxlbGxpcHNlIGN4PScyNCcgY3k9JzE4JyByeD0nNycgcnk9JzEwJy8+PGVsbGlwc2UgY3g9JzQwJyBjeT0nMTgnIHJ4PSc3JyByeT0nMTAnLz48Y2lyY2xlIGN4PScxNycgY3k9JzM1JyByPScxLjUnLz48L2c+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMjQ1IDQwKSBzY2FsZSgwLjUpIHRyYW5zbGF0ZSgtMzIgLTM0KScgZmlsbD0nbm9uZScgc3Ryb2tlPScjMWYyOTM3JyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PGVsbGlwc2UgY3g9JzMyJyBjeT0nMzgnIHJ4PScyMCcgcnk9JzEzJy8+PHBhdGggZD0nTTI3IDI2djI0TTM4IDI2djI0TTUyIDM4aDgnLz48ZWxsaXBzZSBjeD0nMjQnIGN5PScxOCcgcng9JzcnIHJ5PScxMCcvPjxlbGxpcHNlIGN4PSc0MCcgY3k9JzE4JyByeD0nNycgcnk9JzEwJy8+PGNpcmNsZSBjeD0nMTcnIGN5PSczNScgcj0nMS41Jy8+PC9nPjwvZz48L3N2Zz4=",
+       "ratio": 1
+      }
+     ]
+    },
+    {
+     "anw": "Male eine Blume für die Biene.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "n": 1,
+     "h": 55,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  }
+ ]
+}

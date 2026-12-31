@@ -1,0 +1,526 @@
+{
+ "thema": "musik/konzert-theater",
+ "titel": "Schwatzen in der Oper? Zeitreise durch drei Konzertsäle",
+ "kurz": "Ein Lied, dreimal ein anderes Publikum: Die Kinder erleben Regeln von früher und heute und schreiben eine begründete Hausordnung.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das Verhalten des Publikums früher und heute vergleichen und beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-mu-19",
+    "t": "Musik in Beziehung zu kulturellen, historischen, regionalen und funktionalen Kontexten setzen (BNE) (BO)"
+   }
+  },
+  "kinderziel": "Heute reise ich als Publikum durch die Zeit und entscheide, welche Regeln ich gut finde.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einer Rollenkarte",
+     "mass": "passend zu Zeit und Saal",
+     "inhalt": "das Verhalten eines Publikums",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem einzigen Auftrag",
+     "erw": "mit einer eigenen passenden Handlung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach drei gespielten Sälen",
+     "mass": "an zwei Merkmalen",
+     "inhalt": "das Publikum der Mozartzeit und das Publikum im klassischen Konzert heute",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Stichwörtern Licht und Applaus",
+     "erw": "auch mit dem Publikum im Rockkonzert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an fünf Programmkarten",
+     "mass": "folgerichtig",
+     "inhalt": "die Anordnung des Kaisers zur Wiederholung",
+     "op": "anwenden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Wie viele Stimmen singen?“",
+     "erw": "mit einer eigenen Programmkarte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einer kurzen Hausordnung",
+     "mass": "mit mindestens einem Grund",
+     "inhalt": "zum Verhalten im Publikum",
+     "op": "Stellung nehmen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „In meinem Saal darf man …, weil …“",
+     "erw": "aus der Sicht des Publikums und aus der Sicht der Singenden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Abend vor langer Zeit",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vorlesen",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Ich lese euch eine erfundene Geschichte vor. Diesen Besucher hat es nie gegeben. Das Theater, den Tag und das Stück gab es wirklich.“ Liest die Geschichte vor.\nFragt: „Was davon kann damals so gewesen sein? Daumen hoch oder runter?“\nLöst auf: „Aus dieser Zeit wissen wir: Im Theater blieb es hell, das Publikum redete laut und klatschte auch mitten im Stück. Ob es an genau diesem Abend so war, wissen wir nicht.“\nNennt das Ziel: „Wir probieren aus, wie sich das für die Singenden und für das Publikum anfühlt.“",
+    "kinder": "Hören zu und stimmen über Einzelheiten ab.\nWundern sich: „Die haben einfach dazwischengeredet?“\nVermuten: „Vielleicht war es zu lang.“ „Vielleicht wollten sie Freunde treffen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vorlesetext"
+     }
+    ],
+    "kommentar": "Die erfundene Geschichte widerspricht dem, was die Kinder über das Stillsein gelernt haben. Aus dem Staunen wird eine Frage an die Geschichte."
+   },
+   {
+    "phase": "Drei Säle, ein Lied",
+    "min": 16,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Rollenspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Übt mit allen kurz „Froh zu sein bedarf es wenig“ einstimmig.\nTeilt drei Gruppen ein. Jede singt in einem Saal auf der Bühne, die anderen beiden sind das Publikum.\nSaal 1: Licht an, verteilt die Rollenkarten. Saal 2: Licht aus, stille Reihen. Saal 3: Alle dürfen im Takt klatschen und mitsingen.\nFragt nach jedem Saal zuerst die Singenden: „Wie war das für euch?“ Dann das Publikum: „Was habt ihr gehört?“\nTrägt die Antworten in das Tafelbild ein.",
+    "kinder": "Singen das Lied auf der Bühne je zweimal und spielen in den anderen Sälen das Publikum.\nBerichten: „Wir haben uns selbst kaum gehört.“ „Im Dunkeln habe ich besser zugehört.“ „Beim Mitklatschen hat es am meisten Spaß gemacht.“\nVergleichen Licht, Geräusch und Applaus.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Froh zu sein bedarf es wenig"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten für Saal 1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Saalkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Lied bleibt gleich, nur das Publikum wechselt. Jede Gruppe kennt danach beide Seiten und kann über Regeln urteilen.",
+    "auftrag": [
+     "16 Minuten für alle drei Säle",
+     "Singt oder spielt das Publikum so, wie es zum Saal passt.",
+     "Drei Gruppen, die nach jedem Saal wechseln",
+     "Saalkarte, Rollenkarte",
+     "Fertig, wenn jede Gruppe einmal gesungen hat.",
+     "Gespräch nach jedem Saal",
+     "Zeitreise „Drei Säle, ein Lied“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Kind bekommt eine Rollenkarte mit einem Auftrag und führt ihn einmal aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Kind erfindet zu seiner Karte eine zweite Handlung, die in denselben Saal passt."
+     }
+    ]
+   },
+   {
+    "phase": "Der Kaiser greift ein",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vorlesen",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erzählt anhand der Karte, was der Kaiser anordnete.\nHeftet fünf Programmkarten an: „Diese Stücke habe ich erfunden. Klatscht nach jeder Karte heftig, denn ihr wollt das Stück noch einmal hören. Darf es wiederholt werden? Beratet zu zweit, dann Daumen.“\nFragt: „Warum hat der Kaiser das wohl angeordnet?“ Löst auf: „Die Vorstellung sollte nicht zu lang werden.“",
+    "kinder": "Klatschen Beifall, beraten kurz und zeigen den Daumen.\nBegründen: „Nein, da singen zwei.“ „Ja, das ist nur eine Stimme.“\nVermuten: „Sonst hört der Abend nie auf.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Die Anordnung des Kaisers"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Programmkarten"
+     }
+    ],
+    "kommentar": "Die Anordnung ist kurz und eindeutig. An erfundenen Programmpunkten zeigt sich, ob die Bedingung verstanden ist.",
+    "auftrag": [
+     "4 Minuten",
+     "Entscheidet bei jeder Karte: Darf wiederholt werden?",
+     "Zu zweit",
+     "Die Frage „Wie viele Stimmen singen?“",
+     "Fertig, wenn ihr zu allen fünf Karten einen Daumen habt.",
+     "Lösung auf der Karte der Lehrkraft",
+     "Programmkarten"
+    ]
+   },
+   {
+    "phase": "Meine Hausordnung",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Hefteintrag"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Ihr leitet jetzt selbst einen Saal. Entscheidet zuerst: Welche Musik wird dort gespielt? Welche zwei Regeln gelten für das Publikum?“\nSchreibt den Satzanfang an: „In meinem Saal darf man …, weil …“\nErinnert: „Denkt an die Singenden und an das Publikum.“",
+    "kinder": "Schreiben Musikart und zwei Regeln mit Gründen ins Heft.\nBeispiele: „Bei mir spielt eine Rockband. In meinem Saal darf man mitsingen, weil die Musik laut genug ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Musikheft oder Blatt mit Linien"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder müssen Musik und Regel aufeinander beziehen. So wird aus „früher schlecht, heute gut“ ein Urteil mit Gründen.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibe für deinen Saal zwei Regeln mit Grund auf.",
+     "Allein",
+     "Satzanfang und Tafelbild",
+     "Fertig, wenn hinter jeder Regel ein Grund steht.",
+     "Lies deine Regeln leise durch: Passen sie zu deiner Musik?",
+     "Hefteintrag „Meine Hausordnung“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Regeln mit dem Satzanfang und den Stichwörtern Licht, Reden, Klatschen von der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Regeln und ein Satz dazu, was ein Besucher aus Mozarts Zeit an diesem Saal seltsam fände."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welche Regel gilt bei uns?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt drei Hausordnungen vorlesen. Die Klasse prüft: „Passt die Regel zur Musik?“\nFragt: „Was hat sich seit Mozarts Zeit verändert? Was findet ihr bis heute?“\nLässt eine Regel für das nächste gemeinsame Singen wählen und singt mit allen „Froh zu sein“ im gewählten Saal.",
+    "kinder": "Lesen vor und geben Rückmeldung.\nFassen zusammen: „Früher war es hell und laut. Im klassischen Konzert ist es heute dunkel und still. Im Rockkonzert ist es lebhaft.“\nWählen eine Regel und singen noch einmal.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Hefteinträge der Kinder"
+     }
+    ],
+    "kommentar": "Die Frage führt den Vergleich und das eigene Urteil zusammen. Das letzte Singen probt die gewählte Regel gleich aus."
+   }
+  ],
+  "material": "Stühle in Reihen, freie Fläche als Bühne\nLichtschalter oder Vorhänge für Saal 1 und Saal 2\nJe Kind Heft oder Linienblatt und Stift\nMagnete für Saalkarten und Programmkarten",
+  "notizen": "Plan B\n– Raum lässt sich nicht verdunkeln: In Saal 2 schließt das Publikum die Augen.\n– Zeit knapp: Saal 3 wird nur mit einem Durchgang gespielt, eine Regel im Heft genügt.\n– Lied unbekannt: Die Lehrkraft singt beide Teile vor, die Klasse singt nach. Es bleibt einstimmig.\nErwartete Ergebnisse\n– Programmkarten: Karte 1 und 3 dürfen wiederholt werden, denn dort singt eine Stimme. Karte 2, 4 und 5 nicht.\n– Hausordnungen dürfen verschieden ausfallen. Entscheidend ist, dass der Grund zur Musik passt.\nOrganisation\n– „Froh zu sein“ hat vier Takte mit je vier Schlägen und dauert etwa 10 Sekunden. Zweimal singen reicht je Saal.\n– Vor Saal 1 ein Schlusszeichen vereinbaren, bei dem alle sofort still sind. Geredet wird nur mit Zimmerstimme, niemand wird ausgelacht.",
+  "sachanalyse": "Publikum im 18. Jahrhundert\n– Während der Aufführungen unterhielt sich das Publikum lautstark [[mudschick 200]]\n– Beifall und Missfallen äußerte man auch mitten im Stück [[mudschick 202]]\n– Man ging auch in die Oper, um zu sehen und gesehen zu werden [[mudschick 204]]\n– Der Zuschauerraum blieb beleuchtet [[mudschick 206]]\n– Besonders beliebte Opernarien wurden zu Mozarts Zeit nach heftigem Applaus wiederholt [[mudkripp 1]]\n– Nach der Uraufführung des „Figaro“ ordnete Kaiser Joseph II. an, kein Stück für mehr als eine Singstimme zu wiederholen, damit die Vorstellung nicht zu lang wurde [[mudndmoz 1]]\nWie es stiller wurde\n– Im 19. Jahrhundert wurde die Aufmerksamkeit für das Werk allmählich höher bewertet und das Publikum zum schweigenden Zuhören erzogen [[mudschick 206]]\n– Gasbeleuchtung machte es möglich, den Saal abzudunkeln, an der Pariser Opéra ab 1830 [[mudschick 206]]\n– Richard Wagner komponierte schließlich ohne Pausen, in denen man den Sängern applaudieren konnte [[mudschick 207]]\nHeute\n– Im klassischen Konzert sitzt man in Stuhlreihen im abgedunkelten Saal [[mudschick 211]]\n– Die früher übliche lebhafte Art des Zuhörens findet sich bei Jazz-, Pop- und Rockkonzerten [[mudschick 212]]\nDer Abend im Vorlesetext\n– „Die Zauberflöte“ wurde am 30. September 1791 im Freihaustheater auf der Wieden uraufgeführt, einem Wiener Vorstadttheater [[mudoefrei 1]]\n– Papageno ist die komische Figur des Stücks, er treibt Späße und singt lustige Lieder [[mudhabs 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen Verhaltensregeln für das Zuhören aus der Schule. Sie singen einfache Lieder sicher, spielen kurze Rollen und schreiben Sätze mit „weil“. Wissen über Mozart oder die Oper wird nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine kurze Rolle nach einer Karte spielen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Aussagen in einer Tabelle vergleichen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eingeplante Schwierigkeit: Das Publikum von damals wird als unhöflich abgetan, statt nach den Gewohnheiten seiner Zeit zu fragen."
+    },
+    {
+     "t": "Eingeplante Schwierigkeit: Stille gilt als einzig richtige Regel für jede Musik."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rollenkarten mit einem Auftrag, für schnelle Kinder eine zweite eigene Handlung",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang und Stichwörter an der Tafel, dazu eine Zusatzaufgabe mit Blickwechsel",
+     "art": "diff"
+    },
+    {
+     "t": "Arie als großes Lied für eine einzelne Stimme erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Schlusszeichen vor Saal 1 üben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Rollenkarten, Saalkarten und Programmkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Ausprobieren, wie dunkel sich der Raum machen lässt",
+    "tage": 1
+   },
+   {
+    "t": "Stuhlreihen stellen und eine Bühne frei räumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vorlesetext",
+    "art": "text",
+    "text": "Eine erfundene Geschichte an einem Abend, den es wirklich gab\n\nWien, 30. September 1791. Im Freihaustheater auf der Wieden wird zum ersten Mal „Die Zauberflöte“ von Mozart gespielt.\n\nEin erfundener Besucher erzählt:\n„Der Saal ist hell. Gut so, denn ich will sehen, wer heute gekommen ist. Und man soll auch mich sehen!\nIch unterhalte mich mit meinem Nachbarn, während vorn schon gesungen wird.\nDa kommt Papageno. Er macht Späße und singt ein lustiges Lied. Wir klatschen, mitten im Stück!“\n\n(Für die Lehrkraft: Den Besucher und seine Erlebnisse gibt es nur in dieser Geschichte. Belegt sind Ort, Tag, Stück und die Figur Papageno. Für das 18. Jahrhundert allgemein ist belegt: Der Zuschauerraum blieb beleuchtet, das Publikum unterhielt sich laut, äußerte Beifall auch mitten im Stück und ging auch in die Oper, um zu sehen und gesehen zu werden. Ob es an genau diesem Abend so war, wissen wir nicht. Das den Kindern beim Auflösen sagen.)"
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten für Saal 1",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Unterhalte dich mit deinem Nachbarn, während gesungen wird.",
+      "r": "",
+      "bild": "zeichen:sprechen",
+      "n": 5
+     },
+     {
+      "v": "Schau herum, wer alles da ist. Winke einem Bekannten zu.",
+      "r": "",
+      "bild": "zeichen:schauen",
+      "n": 5
+     },
+     {
+      "v": "Klatsche mitten im Lied, wenn dir eine Stelle gefällt.",
+      "r": "",
+      "bild": "zeichen:klatschen",
+      "n": 5
+     },
+     {
+      "v": "Klatsche nach dem Lied sehr lange. Du willst es noch einmal hören.",
+      "r": "",
+      "bild": "zeichen:gut",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Saalkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Saal 1: Oper zu Mozarts Zeit\nDas Licht bleibt an. Das Publikum redet, schaut und klatscht auch mitten im Stück.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Saal 2: Klassisches Konzert heute\nDer Saal ist dunkel. Alle sitzen still in Reihen und klatschen am Schluss.",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Saal 3: Rockkonzert heute\nDas Publikum ist lebhaft. Wir spielen das so: im Takt klatschen und mitsingen.",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Drei Säle, ein Lied\n\nSaal 1: Oper zu Mozarts Zeit\nLicht: hell          Reden: ja          Klatschen: auch mitten im Stück\n\nSaal 2: Klassisches Konzert heute\nLicht: dunkel          Reden: nein          Klatschen: am Schluss\n\nSaal 3: Rockkonzert heute\nDas Publikum hört lebhaft zu.\n\nDazwischen, im 19. Jahrhundert: Das Publikum lernt still zuzuhören.\nDer Saal kann nun abgedunkelt werden.\n\nIn meinem Saal darf man …, weil …"
+   },
+   {
+    "id": "k5",
+    "name": "Die Anordnung des Kaisers",
+    "art": "text",
+    "text": "Zu Mozarts Zeit war es üblich, besonders beliebte Arien nach heftigem Applaus zu wiederholen.\nNach der ersten Aufführung des „Figaro“ ordnete Kaiser Joseph II. an:\nKein Stück für mehr als eine Singstimme darf wiederholt werden.\n\nLösung für die Lehrkraft\nWarum? Damit die Vorstellung nicht zu lang wurde.\nKarte 1: ja, eine Stimme. Karte 2: nein, zwei Stimmen. Karte 3: ja, eine Stimme. Karte 4: nein, drei Stimmen. Karte 5: nein, viele Stimmen."
+   },
+   {
+    "id": "k6",
+    "name": "Programmkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Arie der Gärtnerin\nSie singt allein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2. Streit der Schwestern\nZwei singen zusammen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3. Lied des müden Dieners\nEr singt allein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4. Plan der Diebe\nDrei singen zusammen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5. Großes Finale\nAlle singen zusammen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Besucher aus Mozarts Zeit",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Interview",
+    "Rollenspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Unser erfundener Besucher von damals sitzt plötzlich in einem klassischen Konzert von heute. Einer fragt, einer antwortet als Besucher.“\nGibt drei Fragen vor: „Was wundert Sie? Was vermissen Sie? Was gefällt Ihnen?“",
+   "kinder": "Fragen und antworten in der Rolle: „Warum ist es so dunkel? Ich sehe ja meine Freunde nicht!“\nTauschen nach zwei Minuten die Rollen.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Klasse die alte Zeit nur komisch findet. Der Blickwechsel zeigt, dass auch unsere Regeln jemandem seltsam vorkommen können. Vergleich und Urteil sind schon vorher gesichert."
+  },
+  "dida": {
+   "exemplar": "Das Publikum steht dafür, dass Gewohnheiten rund um Musik eine Geschichte haben. An derselben kurzen Melodie in drei Sälen lässt sich zeigen, dass nicht die Töne wechseln, sondern der Umgang mit ihnen. Das gilt ebenso für andere Regeln, die Kindern selbstverständlich erscheinen.",
+   "gegenwart": "Viertklässler hören „Psst!“ bei der Schulaufführung und erleben Mitklatschen beim Schulfest. Die Stunde nimmt ihre Erfahrungen als Publikum ernst und lässt sie selbst Regeln setzen.",
+   "zukunft": "Wer weiß, dass Regeln geworden sind, kann sie einhalten und trotzdem über sie nachdenken. Das hilft bei fremden Musikstilen und bei Besuchen in Oper, Konzert oder Festival. Auch der vorsichtige Umgang mit erfundenen und belegten Teilen einer Erzählung wird weiter gebraucht.",
+   "struktur": "Licht, Lautstärke, Applaus und Erwartung hängen zusammen. Im hellen Saal kann man einander sehen, im dunklen vor allem die Bühne. Als die Aufmerksamkeit für das Werk wichtiger wurde, sollte das Publikum schweigend zuhören. Bei Jazz-, Pop- und Rockkonzerten findet sich das lebhafte Zuhören bis heute.",
+   "zugang": "Der erfundene Besucher erzählt so fröhlich von seinem Abend, dass die Kinder stutzen. Dann sitzen sie selbst im hellen, lauten und im dunklen, stillen Saal. Wer eben gesungen hat, während andere redeten, hat eine Meinung dazu.",
+   "reduktion": "Drei Säle vertreten einen langen Zeitraum, das 19. Jahrhundert erscheint nur als Übergang an der Tafel. Wagner und die Jahreszahlen zur Beleuchtung bleiben bei der Lehrkraft. Laute Zeichen des Missfallens werden erwähnt, aber nicht gespielt, damit kein singendes Kind ausgebuht wird. „Früher laut, später still“ ist vereinfacht, doch der dritte Saal hält die Vielfalt offen.",
+   "methodik": "Der Raum wird zum Versuch: ein Lied, drei Arten von Publikum. Ein Zeitstrahl oder Sachtext läge nahe, würde aber nicht spürbar machen, was Reden und Licht für die Singenden bedeuten. Das Lied ist kurz und bekannt, damit alle Kraft im Zuhören steckt. Die Anordnung des Kaisers folgt nach dem Spiel, weil dann jeder weiß, wie eine Zugabe mitten im Stück wirkt.",
+   "diff": "Alle singen, spielen Publikum, entscheiden über die Programmkarten und schreiben Regeln. Basis hat eine Rolle mit einem Auftrag, die Leitfrage nach den Stimmen und den Satzanfang. Erweitert erfindet eine zweite Handlung und schreibt den Blick des Besuchers dazu. Wer bei den Programmkarten zweimal ohne Grund den Daumen zeigt, schreibt neben dem Tafelbild.",
+   "schwierig": "Saal 1 wird zu wild: Das vereinbarte Schlusszeichen beendet die Runde, danach spielt nur noch die Hälfte der Rollen. Kinder sagen „Die waren unhöflich“: Die Lehrkraft fragt, was damals als üblich galt und wo Reden heute erlaubt ist. Die Hausordnung wird zur Verbotsliste: Jede Regel braucht einen Grund, und mindestens eine soll etwas erlauben."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit einer Rollenkarte passend zu Zeit und Saal das Verhalten eines Publikums darstellen.",
+   "Die Schülerinnen und Schüler können nach drei gespielten Sälen an zwei Merkmalen das Publikum der Mozartzeit und das Publikum im klassischen Konzert heute vergleichen.",
+   "Die Schülerinnen und Schüler können an fünf Programmkarten folgerichtig die Anordnung des Kaisers zur Wiederholung anwenden.",
+   "Die Schülerinnen und Schüler können in einer kurzen Hausordnung mit mindestens einem Grund zum Verhalten im Publikum Stellung nehmen."
+  ]
+ },
+ "blaetter": []
+}

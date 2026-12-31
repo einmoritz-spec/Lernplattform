@@ -1,0 +1,748 @@
+{
+ "thema": "musik/tonleiter-dur-moll",
+ "titel": "Die Melodie geht spazieren: Schritt, Sprung oder Stehenbleiben?",
+ "kurz": "Die Kinder gehen Melodien auf einer Tonstraße ab, untersuchen „Hänsel und Gretel“ und erfinden eine eigene kleine Melodie.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Tonschritte, Tonsprünge und Tonwiederholungen in Melodien unterscheiden und singend nachahmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-4",
+    "t": "Tonschritte und Tonsprünge in Melodieverläufen erkennen und imitieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie eine Melodie von Ton zu Ton geht, und erfinde eine eigene.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Tonstraße am Boden",
+     "mass": "passend zum Gesang",
+     "inhalt": "eine kurze Melodie",
+     "op": "nachgehen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Kind an der Seite, das die Tonnamen mitspricht",
+     "erw": "und dabei die Tonnamen selbst singen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Noten von „Hänsel und Gretel“",
+     "mass": "mit den Abkürzungen W, S und Sp",
+     "inhalt": "Wiederholungen, Schritte und Sprünge",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in Aufgabe 1 mit der Notenreihe oben auf dem Blatt",
+     "erw": "in Aufgabe 1 und 2, dazu die Noten selbst eintragen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Tonkarten",
+     "mass": "nach einer vorgegebenen Regel",
+     "inhalt": "eine eigene Melodie",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "aus 5 Tönen mit einem Sprung und einer Wiederholung",
+     "erw": "aus 8 Tönen mit genau 2 Sprüngen und einer Wiederholung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorstellen der Melodien",
+     "mass": "mit den Wörtern Schritt, Sprung und Wiederholung",
+     "inhalt": "den Weg einer Melodie",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "für zwei benachbarte Töne",
+     "erw": "für die ganze Melodie"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Spaziergang auf Tönen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hat acht Tonfelder als Straße auf den Boden gelegt: c, d, e, f, g, a, h, c.\nGeht ohne ein Wort c, d, e, e, g, e, c und singt bei jedem Halt den Ton auf „la“. Tritt bei e, e auf der Stelle.\nWartet und geht denselben Weg noch einmal.\nFragt: „Wie bin ich gegangen? Zeigt mir zwei Stellen, die verschieden sind.“\nSagt das Ziel: „Heute findet ihr heraus, wie eine Melodie geht. Dann erfindet ihr selbst eine.“",
+    "kinder": "Schauen und hören zu.\nBeschreiben zum Beispiel: „Erst ein Feld weiter“, „Einmal auf der Stelle“, „Da hast du ein Feld ausgelassen.“\nEin Kind geht den Weg nach, alle singen auf „la“ mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tonfelder für den Boden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tonspaziergänge für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Der Weg am Boden macht sichtbar, was beim Singen in einem Augenblick vorbei ist. Weil nicht gesprochen wird, müssen die Kinder selbst Worte für die drei Bewegungen finden."
+   },
+   {
+    "phase": "Hänsel und Gretel auf der Tonstraße",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Spielt im Liederbuch die erste Strophe von „Hänsel und Gretel“ vor, Tonart auf C-Dur gestellt. Alle singen die Strophe.\nHeftet die drei Wörter an: Wiederholung, Schritt, Sprung. Verabredet Zeichen: Wiederholung heißt Hände aufeinander, Schritt heißt eine Hand wandert ein kleines Stück, Sprung heißt die Hand hüpft.\nSingt die erste Zeile langsam auf Tonnamen: g, e, f, g, e, c, d, d, d, e, c.\nLässt drei Kinder nacheinander die Zeile auf der Straße gehen.",
+    "kinder": "Singen die Strophe im Stehen, locker und nicht zu laut.\nZeigen beim langsamen Singen die Zeichen mit.\nGehen die Zeile ab und sagen: „Von g zu e ist ein Sprung, weil f dazwischen liegt.“",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Hänsel und Gretel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tonfelder für den Boden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Lied kommt vor den Noten. Ohr, Stimme und Füße kennen den Weg schon, wenn er gleich auf dem Papier steht."
+   },
+   {
+    "phase": "Die Melodie auf dem Papier",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt das Blatt und liest die drei Abkürzungen vor. Klärt die beiden vorgegebenen Kästchen an der Tafel.\nSagt: „Singt leise, bevor ihr schreibt.“\nGeht herum und fragt: „Welcher Ton liegt dazwischen?“\nVergleicht Aufgabe 1 mit allen: Ein Kind geht, die Klasse nennt die Abkürzung.",
+    "kinder": "Schreiben die Notennamen unter „Hänsel und Gretel“.\nTragen W, S oder Sp ein und vergleichen zu zweit.\nPrüfen im Zweifel auf der Tonstraße.\nNennen beim Vergleichen: Sp, S, S, Sp, Sp, S, W, W, S, Sp.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Notenlinien zeigen denselben Weg wie die Straße. Wer unsicher ist, kann jeden Schritt am Boden prüfen und braucht dafür keine Erklärung der Lehrkraft.",
+    "auftrag": [
+     "8 Minuten, dann 3 Minuten vergleichen",
+     "Bestimmt, wie die Melodie von Ton zu Ton geht.",
+     "Zu zweit, jedes Kind schreibt auf sein Blatt",
+     "Notenreihe oben auf dem Blatt, Tonstraße am Boden",
+     "Fertig, wenn Aufgabe 1 ganz ausgefüllt ist.",
+     "Mit dem Partnerkind vergleichen, dann mit der Klasse",
+     "Blatt „Schritt, Sprung oder Wiederholung?“, Aufgabe 1, danach Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1. Zuerst die Namen von der Notenreihe oben ablesen, dann auf der Tonstraße prüfen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 1 zügig, dann Aufgabe 2: Noten selbst zeichnen und die Abkürzungen eintragen."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Melodie geht los",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Lernspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar einen Satz Tonkarten und nennt die Regel: „Beginnt und endet mit c.“\nLässt nach 6 Minuten drei Paare vorstellen: Ein Kind geht die Melodie auf der Straße, die Klasse singt die Töne auf „la“ mit. Hilft mit der Stimme oder einem Stabspiel.\nFragt: „Wo war der Sprung?“",
+    "kinder": "Legen eine Melodie und singen sie leise, Ton für Ton.\nZeichnen sie bei Aufgabe 3 in die Notenlinien.\nHören bei den anderen zu und beschreiben den Weg: „Erst Schritt, dann Wiederholung.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tonkarten für die Paare"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tonfelder für den Boden"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Gelegte Karten lassen sich ohne Radieren tauschen. So entsteht die Melodie durch Probieren und Singen und wird erst am Schluss aufgeschrieben.",
+    "auftrag": [
+     "6 Minuten",
+     "Legt mit den Tonkarten eine eigene Melodie und singt sie.",
+     "Zu zweit",
+     "Tafelbild, Tonstraße",
+     "Fertig, wenn ihr die Melodie singen könnt und sie aufgeschrieben ist.",
+     "Das Partnerkind zählt Sprünge und Wiederholungen nach",
+     "Eigene Melodie, Aufgabe 3 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "5 Töne, Anfang und Ende c, dazwischen ein Sprung und eine Wiederholung, sonst Schritte. Beispiel, falls nötig: c, d, d, e, c. Auf dem Blatt streicht das Paar bei Aufgabe 3 die Regel durch und schreibt „5 Töne, 1 Sprung, 1 Wiederholung“ daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "8 Töne, Anfang und Ende c, genau 2 Sprünge und eine Wiederholung, sonst Schritte. Danach mit einem anderen Paar tauschen und deren Melodie singen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wie geht eine Melodie?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Singt zwei kurze Wege auf „la“, ohne zu gehen: c, d, e, f und dann c, e, g und das hohe c. „Welcher Weg hat mehr Sprünge?“\nFragt: „Woran merkst du einen Sprung, wenn du nur hörst?“\nDaumenprobe: „Ich kann Schritt, Sprung und Wiederholung zeigen.“\nZum Schluss singen alle „Hänsel und Gretel“ mit den Handzeichen in der ersten Zeile.",
+    "kinder": "Hören zu und entscheiden: „Der zweite Weg, da ist immer etwas ausgelassen.“\nAntworten mit eigenen Worten und singen dazu ein Beispiel.\nZeigen mit dem Daumen.\nSingen und zeigen den Weg der Melodie.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tonspaziergänge für die Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Am Ende fehlt die Straße. Ob die Unterscheidung auch ohne Bild gelingt, zeigt sich erst beim reinen Hören."
+   }
+  ],
+  "material": "Je Paar: 1 Satz Tonkarten\nJe Kind: Bleistift, Radiergummi\nKlasse: Klebeband für die Tonfelder, Gerät mit Lautsprecher für das Liederbuch\nWenn vorhanden: 1 Stabspiel oder Klavier zum Mitspielen, sonst die Stimme",
+  "notizen": "Plan B\n– Ohne Gerät: Die Lehrkraft singt das Lied vor. Der Anfang auf Tonnamen steht im Text „Tonspaziergänge“.\n– Zeit knapp: Die Melodie nur legen und singen, Aufgabe 3 später eintragen.\n– Zu wenig Platz: Die Tonstraße waagerecht an die Tafel heften und mit dem Finger gehen.\nErwartetes Ergebnis\n– Jedes Paar hat eine eigene Melodie, die der Regel folgt und die es singen kann.\nSicherheit\n– Tonfelder rundum festkleben, damit niemand ausrutscht. Auf der Straße geht immer nur ein Kind, ein zweites darf daneben mitgehen.\nOrganisation\n– Im Liederbuch steht das Lied in D-Dur. Mit dem Minus bei „Tonart“ zweimal tiefer stellen, dann passt es zum Blatt.",
+  "sachanalyse": "Drei Wege von Ton zu Ton\n– Von einem Ton zum nächsten kann eine Melodie auf drei Arten weitergehen [[mudomtspk 1]]\n– Tonwiederholung: Derselbe Ton erklingt mehrmals nacheinander [[mudomtspk 1]]\n– Tonschritt: Die Melodie geht zum benachbarten Ton der Tonleiter [[mudomtspk 1]]\n– Tonsprung: Mindestens ein Ton wird übersprungen, der Abstand beträgt eine Terz oder mehr [[mudomtspk 1]]\n– In Melodien der westlichen Musik sind Schritte häufiger als Sprünge und kleine Sprünge häufiger als große [[mudomtspk 1]]\nAbstände zählen\n– Der Abstand zweier Töne heißt in der Musiklehre Intervall [[mudomtint 1]]\n– Abgezählt wird über Linien und Zwischenräume, der Ausgangston gilt dabei als eins [[mudomtint 1]]\n– Die Wiederholung heißt danach Prime, der Schritt Sekunde, die Sprünge Terz, Quarte, Quinte und so weiter [[mudomtint 1]]\nDie Töne der Straße\n– Töne ohne Vorzeichen und Versetzungszeichen heißen Stammtöne [[mudstamm 1]]\n– Eine Tonleiter ist die Folge der Ganz- und Halbtöne einer Tonart vom Grundton bis zur Oktave [[muddwtonl 1]]",
+  "lernvoraussetzungen": "Die Kinder haben die Notennamen von c bis zum nächsten c schon benutzt und können sie mit Hilfe einer Notenreihe ablesen. „Hänsel und Gretel“ wird vor der Stunde gesungen, damit die Melodie sitzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Notennamen c bis c mit einer Hilfe ablesen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine kurze Melodie auf „la“ nachsingen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit eine Regel einhalten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eigene Planung: Schwierig wird voraussichtlich die Stelle, an der nur ein Ton ausgelassen ist, weil die Noten nah beieinanderstehen."
+    },
+    {
+     "t": "Eigene Planung: Mancher Schritt abwärts könnte zuerst übersehen werden, weil die Aufmerksamkeit auf dem Aufwärtsgehen liegt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kurze Melodie aus 5 Tönen mit Beispiel für Kinder, die Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgabe 2 und die lange Melodie für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster an der Tafel: „Von … zu … ist ein …, weil …“",
+     "art": "sprache"
+    },
+    {
+     "t": "Tonkarten statt sofortiger Notenschrift",
+     "art": "material"
+    },
+    {
+     "t": "Immer nur ein Kind auf der Straße, die anderen singen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Hänsel und Gretel“ im Singkreis einführen, erste Strophe auswendig",
+    "tage": 7
+   },
+   {
+    "t": "Tonfelder und Tonkarten drucken und schneiden, je Paar einen Satz abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Tonstraße kleben, im Liederbuch die Tonart auf C-Dur stellen und die Lautstärke prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tonfelder für den Boden",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "c",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "d",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "e",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "f",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "g",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "a",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "h",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "c",
+      "r": "",
+      "bild": "zeichen:oben"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tonkarten für die Paare",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "c",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "d",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "e",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "f",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "g",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "a",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "h",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "c",
+      "r": "",
+      "bild": "zeichen:oben"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tonspaziergänge für die Lehrkraft",
+    "art": "text",
+    "text": "Einstieg: c  d  e  e  g  e  c\nSchritt, Schritt, Wiederholung, Sprung, Sprung, Sprung\n\nErste Zeile von „Hänsel und Gretel“ in C-Dur:\ng  e  f  g  e  c  d  d  d  e  c\nSp  S  S  Sp  Sp  S  W  W  S  Sp\n\nReflexion, Weg 1: c  d  e  f\nnur Schritte\nReflexion, Weg 2: c  e  g  c (das hohe c)\nnur Sprünge\n\nReserve, Weg 1: c  c  d  e  g\nWiederholung, Schritt, Schritt, Sprung\nReserve, Weg 2: g  f  e  c  d\nSchritt, Schritt, Sprung, Schritt\nReserve, Weg 3: e  g  g  a  g\nSprung, Wiederholung, Schritt, Schritt"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie geht die Melodie?\n\nWiederholung (W): derselbe Ton noch einmal\nSchritt (S): zum Nachbarton\nSprung (Sp): über mindestens einen Ton hinweg\n\nVon g zu e ist ein Sprung, weil f dazwischen liegt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Blinder Spaziergang",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Singt einen der drei Wege aus „Tonspaziergänge“ zweimal auf „la“ und nennt nur den ersten Ton.\nSagt: „Legt mit den Tonkarten, wie die Melodie weitergeht.“\nSingt zur Kontrolle auf Tonnamen.",
+   "kinder": "Hören, legen die fünf Töne und vergleichen mit dem Partnerkind.\nSagen, an welcher Stelle ein Sprung war.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Tonkarten für die Paare"
+    },
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Tonspaziergänge für die Lehrkraft"
+    }
+   ],
+   "kommentar": "Der Weg führt hier vom Hören zu den Tönen und nicht wie auf dem Blatt von den Noten zum Weg. Lohnt sich, wenn das Beschreiben leichtfällt. Das Stundenziel ist auch ohne diese Runde erreicht."
+  },
+  "dida": {
+   "exemplar": "Die erste Zeile von „Hänsel und Gretel“ steht für jede einfache Melodie, denn in nur elf Tönen kommen Schritt, Sprung und Wiederholung vor. Was die Kinder an dieser Zeile unterscheiden, können sie an jedem anderen Lied des Liederbuchs prüfen.",
+   "gegenwart": "Die Kinder singen im Unterricht Lieder, ohne über den Weg der Töne nachzudenken. In dieser Stunde bekommen sie Wörter für etwas, das ihre Stimme längst macht. Damit können sie einander sagen, wo eine Stelle im Lied knifflig ist.",
+   "zukunft": "Wer Nachbartöne sicher findet, kann später fragen, ob alle Schritte gleich groß sind. Darauf baut in Klasse 4 der Bauplan der Durtonleiter mit Ganz- und Halbtonschritten auf. Beim Singen nach Noten hilft die Unterscheidung in jedem neuen Lied.",
+   "struktur": "Entscheidend ist immer das Verhältnis zweier benachbarter Melodietöne und nicht ein einzelner Ton. Ob Schritt oder Sprung, hängt nur davon ab, ob ein Ton der Leiter ausgelassen wird. Die Richtung spielt dafür keine Rolle: Ein Schritt bleibt aufwärts wie abwärts ein Schritt.",
+   "zugang": "Die Melodie wird zum Fußweg. Dass die Lehrkraft schweigend auf der Stelle tritt oder ein Feld auslässt, wirft Fragen auf, die ohne Notenkenntnis beantwortet werden können. Sehen, Hören und Gehen geschehen gleichzeitig.",
+   "reduktion": "Ausgewählt sind drei Arten der Fortbewegung auf den acht Tönen von c bis c. Weg bleiben die Namen der Intervalle und die Frage, ob ein Schritt ein Ganzton oder ein Halbton ist. Die Vereinfachung trägt, weil beide Schrittgrößen zum Nachbarton der Leiter führen und deshalb Schritte sind.",
+   "methodik": "Der Weg führt vom Gehen über das Singen zur Notenschrift und erst dann zum Erfinden. Mit dem Blatt zu beginnen läge nahe, würde aber Abzählen vor Hören stellen. Partnerarbeit passt, weil ein Kind singen kann, während das andere mitzeigt. Das Liederbuch gibt die Melodie sicher vor und lässt der Lehrkraft den Blick frei für die Handzeichen.",
+   "diff": "Alle singen, gehen und bearbeiten Aufgabe 1. Basis legt eine Melodie aus 5 Tönen und hat ein Beispiel. Erweitert zeichnet in Aufgabe 2 selbst Noten und erfindet 8 Töne mit zwei Sprüngen. Entschieden wird beim Vergleichen: Wer den Sprung von g zu e erklären kann, nimmt die lange Melodie.",
+   "schwierig": "Ein Sprung über nur einen Ton wird als Schritt gezählt: auf der Tonstraße gehen und das leere Feld benennen lassen. Paare legen viele Karten, ohne zu singen: nach jedem dritten Ton gemeinsam ansingen. Die Töne der eigenen Melodie werden nicht getroffen: Die Lehrkraft gibt c vor und singt mit, es zählt der richtige Weg und nicht der schöne Klang."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können auf der Tonstraße am Boden passend zum Gesang eine kurze Melodie nachgehen.",
+   "Die Schülerinnen und Schüler können an den Noten von „Hänsel und Gretel“ mit den Abkürzungen W, S und Sp Wiederholungen, Schritte und Sprünge bestimmen.",
+   "Die Schülerinnen und Schüler können mit Tonkarten nach einer vorgegebenen Regel eine eigene Melodie erfinden.",
+   "Die Schülerinnen und Schüler können beim Vorstellen der Melodien mit den Wörtern Schritt, Sprung und Wiederholung den Weg einer Melodie beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Schritt, Sprung oder Wiederholung?",
+   "von": "ab:musik/tonleiter-dur-moll#k3",
+   "s": {
+    "titel": "Schritt, Sprung oder Wiederholung?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "W  Wiederholung",
+       "S  Schritt",
+       "Sp  Sprung"
+      ],
+      [
+       "derselbe Ton",
+       "zum Nachbarton",
+       "über mindestens einen Ton hinweg"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "55,45,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "blau",
+     "typ": "tabelle"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNDIgMjMuMicgd2lkdGg9JzcxMCcgaGVpZ2h0PScxMTYnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz48bGluZSB4MT0nMCcgeTE9JzYuMicgeDI9JzE0MicgeTI9JzYuMicgc3Ryb2tlPSdyZ2IoNzQsODUsOTkpJyBzdHJva2Utd2lkdGg9JzAuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPSc4LjInIHgyPScxNDInIHkyPSc4LjInIHN0cm9rZT0ncmdiKDc0LDg1LDk5KScgc3Ryb2tlLXdpZHRoPScwLjInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScwJyB5MT0nMTAuMicgeDI9JzE0MicgeTI9JzEwLjInIHN0cm9rZT0ncmdiKDc0LDg1LDk5KScgc3Ryb2tlLXdpZHRoPScwLjInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScwJyB5MT0nMTIuMicgeDI9JzE0MicgeTI9JzEyLjInIHN0cm9rZT0ncmdiKDc0LDg1LDk5KScgc3Ryb2tlLXdpZHRoPScwLjInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScwJyB5MT0nMTQuMicgeDI9JzE0MicgeTI9JzE0LjInIHN0cm9rZT0ncmdiKDc0LDg1LDk5KScgc3Ryb2tlLXdpZHRoPScwLjInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuOCAxMi4yKSBzY2FsZSgwLjMyMykiIGQ9Ik05LjY5IC0zNy40MWMwLjA5IC0wLjA5IDAuMjQgLTAuMDYgMC4zNiAwYzAuMTIgMC4wOSAwLjU3IDAuNiAwLjk2IDEuMTFjMS43NyAyLjM0IDMuMjEgNS44NSAzLjU3IDguNzNjMC4yMSAxLjU2IDAuMDMgMy4yNyAtMC40NSA0Ljg2Yy0wLjY5IDIuMzEgLTEuOTIgNC40NyAtNC4yMyA3LjQ0Yy0wLjMgMC4zOSAtMC41NyAwLjcyIC0wLjYgMC43NWMtMC4wMyAwLjA2IDAgMC4xNSAwLjE4IDAuNzhjMC41NCAxLjY4IDEuMzggNC40NCAxLjY4IDUuNDlsMC4wOSAwLjQybDAuMzkgMGMxLjQ3IDAuMDkgMi43NiAwLjUxIDMuOTYgMS4yOWMxLjgzIDEuMjMgMy4wNiAzLjIxIDMuMzkgNS41MmMwLjA5IDAuNDUgMC4xMiAxLjI5IDAuMDYgMS43NGMtMC4wOSAxLjAyIC0wLjMzIDEuODMgLTAuNzUgMi43M2MtMC44NCAxLjcxIC0yLjI4IDMuMDYgLTQuMDIgMy43MmwtMC4zMyAwLjEybDAuMDMgMS4yNmMwIDEuNzQgLTAuMDYgMy42MyAtMC4yMSA0LjYyYy0wLjQ1IDMuMDYgLTIuMTkgNS40OSAtNC40NyA2LjIxYy0wLjU3IDAuMTggLTAuOSAwLjIxIC0xLjU5IDAuMjFjLTAuNjkgMCAtMS4wMiAtMC4wMyAtMS42NSAtMC4yMWMtMS4xNCAtMC4yNyAtMi4xMyAtMC44NCAtMi45NCAtMS42NWMtMC45OSAtMC45OSAtMS41NiAtMi4xNiAtMS43MSAtMy41NGMtMC4wOSAtMC44MSAwLjA2IC0xLjUzIDAuNDUgLTIuMTNjMC42MyAtMC45OSAxLjgzIC0xLjU2IDMgLTEuNTNjMS41IDAuMDkgMi42NCAxLjMyIDIuNzMgMi45NGMwLjA2IDEuNDcgLTAuOTMgMi43IC0yLjM3IDIuOTdjLTAuNDUgMC4wNiAtMC44NCAwLjAzIC0xLjI5IC0wLjA5bC0wLjIxIC0wLjA5bDAuMDkgMC4xMmMwLjM5IDAuNTQgMC43OCAwLjkzIDEuMzIgMS4yNmMxLjM1IDAuODcgMy4wNiAxLjAyIDQuMzUgMC4zNmMxLjQ0IC0wLjcyIDIuNTIgLTIuMjggMi45NyAtNC4zNWMwLjE1IC0wLjY2IDAuMjQgLTEuNSAwLjMgLTMuMDNjMC4wMyAtMC44NCAwLjAzIC0yLjk0IDAgLTNjLTAuMDMgMCAtMC4xOCAwIC0wLjM2IDAuMDNjLTAuNjYgMC4xMiAtMC45OSAwLjEyIC0xLjgzIDAuMTJjLTEuMDUgMCAtMS43MSAtMC4wNiAtMi42MSAtMC4zYy00LjAyIC0wLjk5IC03LjExIC00LjM1IC03LjggLTguNDZjLTAuMTIgLTAuNjYgLTAuMTIgLTAuOTkgLTAuMTIgLTEuODNjMCAtMC44NCAwIC0xLjE0IDAuMTUgLTEuOTJjMC4zNiAtMi4yOCAxLjQxIC00LjYyIDMuMyAtNy4yOWwyLjc5IC0zLjZjMC41NCAtMC42NiAwLjk2IC0xLjIgMC45NiAtMS4yM2MwIC0wLjAzIC0wLjA5IC0wLjMzIC0wLjE4IC0wLjY5Yy0wLjk2IC0zLjIxIC0xLjQxIC01LjI4IC0xLjU5IC03LjY4Yy0wLjEyIC0xLjM4IC0wLjE1IC0zLjA5IC0wLjA2IC0zLjk2YzAuMzMgLTIuNjcgMS4zOCAtNS4wNyAzLjEyIC03LjA4YzAuMzYgLTAuNDIgMC45OSAtMS4wNSAxLjE3IC0xLjE0em0yLjAxIDQuNzFjLTAuMTUgLTAuMyAtMC4zIC0wLjU0IC0wLjMgLTAuNTRjLTAuMDMgMCAtMC4xOCAwLjA5IC0wLjMgMC4yMWMtMi40IDEuNzQgLTMuODcgNC4yIC00LjI2IDcuMTFjLTAuMDYgMC41NCAtMC4wNiAxLjQxIC0wLjAzIDEuODljMC4wOSAxLjI5IDAuNDggMy4xMiAxLjA4IDUuMjJjMC4xNSAwLjQyIDAuMjQgMC43OCAwLjI0IDAuODFjMCAwLjAzIDAuODQgLTEuMTEgMS4yMyAtMS42OGMxLjg5IC0yLjczIDIuODggLTUuMDcgMy4xNSAtNy41M2MwLjA5IC0wLjU3IDAuMTIgLTEuNzQgMC4wNiAtMi4zN2MtMC4wOSAtMS4yMyAtMC4yNyAtMS45MiAtMC44NyAtMy4xMnptLTIuOTQgMjAuN2MtMC4yMSAtMC43MiAtMC4zOSAtMS4zMiAtMC40MiAtMS4zMmMwIDAgLTEuMiAxLjQ3IC0xLjg2IDIuMzdjLTIuNzkgMy42MyAtNC4wMiA2LjMgLTQuMzUgOS4zYy0wLjAzIDAuMjEgLTAuMDMgMC42OSAtMC4wMyAxLjA4YzAgMC42OSAwIDAuNzUgMC4wNiAxLjExYzAuMTIgMC41NCAwLjI3IDAuOTkgMC41MSAxLjQ3YzAuNjkgMS4zOCAxLjgzIDIuNTUgMy40MiAzLjQyYzAuOTYgMC41NCAyLjA3IDAuOSAzLjIxIDEuMDhjMC43OCAwLjEyIDIuMDQgMC4xMiAyLjk0IC0wLjAzYzAuNTEgLTAuMDYgMC40NSAtMC4wMyAwLjQyIC0wLjNjLTAuMjQgLTMuMzMgLTAuNzIgLTYuMzMgLTEuNjIgLTEwLjA4Yy0wLjA5IC0wLjM5IC0wLjE4IC0wLjc1IC0wLjE4IC0wLjc4Yy0wLjAzIC0wLjAzIC0wLjQyIDAgLTAuODEgMC4wOWMtMC45IDAuMTggLTEuNjUgMC41NyAtMi4yMiAxLjE0Yy0wLjcyIDAuNzIgLTEuMDggMS42NSAtMS4wNSAyLjY0YzAuMDYgMC45NiAwLjQ4IDEuODMgMS4yMyAyLjU4YzAuMzYgMC4zNiAwLjcyIDAuNjMgMS4xNyAwLjljMC4zMyAwLjE4IDAuMzYgMC4yMSAwLjQyIDAuMzNjMC4xOCAwLjQyIC0wLjE4IDAuOSAtMC42IDAuODdjLTAuMTggLTAuMDMgLTAuODQgLTAuMzYgLTEuMjYgLTAuNjNjLTAuNzggLTAuNTEgLTEuMzggLTEuMTEgLTEuODYgLTEuODNjLTEuNzcgLTIuNyAtMC45OSAtNi40MiAxLjcxIC04LjE5YzAuMyAtMC4yMSAwLjgxIC0wLjQ4IDEuMTcgLTAuNjNjMC4zIC0wLjA5IDEuMDIgLTAuMyAxLjE0IC0wLjNjMC4wNiAwIDAuMDkgMCAwLjA5IC0wLjAzYzAuMDMgLTAuMDMgLTAuNTEgLTEuOTIgLTEuMjMgLTQuMjZ6bTMuNzggNy40MWMtMC4xOCAtMC4wMyAtMC4zNiAtMC4wNiAtMC4zOSAtMC4wNmMtMC4wMyAwIDAgMC4yMSAwLjE4IDEuMDJjMC43NSAzLjE4IDEuMjYgNi4zIDEuNSA5LjA5YzAuMDYgMC43MiAwIDAuNjkgMC41MSAwLjQyYzAuNzggLTAuMzYgMS40NCAtMC45NiAxLjk4IC0xLjc3YzEuMDggLTEuNjIgMS4yIC0zLjY5IDAuMyAtNS41NWMtMC44MSAtMS42MiAtMi4zMSAtMi43OSAtNC4wOCAtMy4xNXoiIGZpbGw9InJnYigyMiwzMiw0MykiLz48bGluZSB4MT0nMTcuNTE3NzQxOTM1NDgzODczJyB5MT0nMTYuMicgeDI9JzIyLjQ4MjI1ODA2NDUxNjEyNycgeTI9JzE2LjInIHN0cm9rZT0ncmdiKDc0LDg1LDk5KScgc3Ryb2tlLXdpZHRoPScwLjI1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxOC40MTggMTYuMikgc2NhbGUoMC4zMjMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9InJnYigyMiwzMiw0MykiLz48bGluZSB4MT0iMjEuNDcyIiB5MT0iMTUuODQiIHgyPSIyMS40NzIiIHkyPSI5LjIiIHN0cm9rZT0icmdiKDIyLDMyLDQzKSIgc3Ryb2tlLXdpZHRoPSIwLjI2Ii8+PHRleHQgeD0nMjAnIHk9JzIxLjQnIGZvbnQtc2l6ZT0nNScgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmM8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzMuOTE4IDE1LjIpIHNjYWxlKDAuMzIzKSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSJyZ2IoMjIsMzIsNDMpIi8+PGxpbmUgeDE9IjM2Ljk3MiIgeTE9IjE0Ljg0IiB4Mj0iMzYuOTcyIiB5Mj0iOC4yIiBzdHJva2U9InJnYigyMiwzMiw0MykiIHN0cm9rZS13aWR0aD0iMC4yNiIvPjx0ZXh0IHg9JzM1LjUnIHk9JzIxLjQnIGZvbnQtc2l6ZT0nNScgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmQ8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDkuNDE4IDE0LjIpIHNjYWxlKDAuMzIzKSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSJyZ2IoMjIsMzIsNDMpIi8+PGxpbmUgeDE9IjUyLjQ3MiIgeTE9IjEzLjg0IiB4Mj0iNTIuNDcyIiB5Mj0iNy4yIiBzdHJva2U9InJnYigyMiwzMiw0MykiIHN0cm9rZS13aWR0aD0iMC4yNiIvPjx0ZXh0IHg9JzUxJyB5PScyMS40JyBmb250LXNpemU9JzUnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5lPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDY0LjkxOCAxMy4yKSBzY2FsZSgwLjMyMykiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0icmdiKDIyLDMyLDQzKSIvPjxsaW5lIHgxPSI2Ny45NzIiIHkxPSIxMi44NCIgeDI9IjY3Ljk3MiIgeTI9IjYuMiIgc3Ryb2tlPSJyZ2IoMjIsMzIsNDMpIiBzdHJva2Utd2lkdGg9IjAuMjYiLz48dGV4dCB4PSc2Ni41JyB5PScyMS40JyBmb250LXNpemU9JzUnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5mPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgwLjQxOCAxMi4yKSBzY2FsZSgwLjMyMykiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0icmdiKDIyLDMyLDQzKSIvPjxsaW5lIHgxPSI4My40NzIiIHkxPSIxMS44NCIgeDI9IjgzLjQ3MiIgeTI9IjUuMiIgc3Ryb2tlPSJyZ2IoMjIsMzIsNDMpIiBzdHJva2Utd2lkdGg9IjAuMjYiLz48dGV4dCB4PSc4MicgeT0nMjEuNCcgZm9udC1zaXplPSc1JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZzwvdGV4dD48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5NS45MTggMTEuMikgc2NhbGUoMC4zMjMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9InJnYigyMiwzMiw0MykiLz48bGluZSB4MT0iOTguOTcyIiB5MT0iMTAuODQiIHgyPSI5OC45NzIiIHkyPSI0LjIiIHN0cm9rZT0icmdiKDIyLDMyLDQzKSIgc3Ryb2tlLXdpZHRoPSIwLjI2Ii8+PHRleHQgeD0nOTcuNScgeT0nMjEuNCcgZm9udC1zaXplPSc1JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+YTwvdGV4dD48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTEuNDE4IDEwLjIpIHNjYWxlKDAuMzIzKSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSJyZ2IoMjIsMzIsNDMpIi8+PGxpbmUgeDE9IjExMS41MjgiIHkxPSIxMC41NiIgeDI9IjExMS41MjgiIHkyPSIxNy4yIiBzdHJva2U9InJnYigyMiwzMiw0MykiIHN0cm9rZS13aWR0aD0iMC4yNiIvPjx0ZXh0IHg9JzExMycgeT0nMjEuNCcgZm9udC1zaXplPSc1JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+aDwvdGV4dD48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjYuOTE4IDkuMikgc2NhbGUoMC4zMjMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9InJnYigyMiwzMiw0MykiLz48bGluZSB4MT0iMTI3LjAyOCIgeTE9IjkuNTYiIHgyPSIxMjcuMDI4IiB5Mj0iMTYuMiIgc3Ryb2tlPSJyZ2IoMjIsMzIsNDMpIiBzdHJva2Utd2lkdGg9IjAuMjYiLz48dGV4dCB4PScxMjguNScgeT0nMjEuNCcgZm9udC1zaXplPSc1JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+YzwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.1634,
+     "breite": 66,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Singt den Anfang von „Hänsel und Gretel“. Schreibe die Notennamen auf die Linien. Trage in die Kästchen W, S oder Sp ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "benennen",
+     "bis": "7",
+     "n": 11,
+     "wn": 6,
+     "oktave": false,
+     "erste": true,
+     "items": [
+      4,
+      2,
+      3,
+      4,
+      2,
+      0,
+      1,
+      1,
+      1,
+      2,
+      0
+     ],
+     "typ": "notennamen"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Sp",
+       "S",
+       "[S]",
+       "[Sp]",
+       "[Sp]",
+       "[S]",
+       "[W]",
+       "[W]",
+       "[S]",
+       "[Sp]",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 12,
+     "kopf": false,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "18.0,15.5,15.5,15.5,15.5,15.5,15.5,15.5,15.5,15.5,15.5,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Zeichne die Noten. Trage wieder W, S oder Sp ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "malen",
+     "bis": "7",
+     "n": 11,
+     "wn": 6,
+     "oktave": false,
+     "erste": true,
+     "items": [
+      0,
+      1,
+      2,
+      2,
+      4,
+      5,
+      3,
+      1,
+      1,
+      2,
+      0
+     ],
+     "typ": "notennamen"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "S",
+       "[S]",
+       "[W]",
+       "[Sp]",
+       "[S]",
+       "[Sp]",
+       "[Sp]",
+       "[W]",
+       "[S]",
+       "[Sp]",
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 12,
+     "kopf": false,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "18.0,15.5,15.5,15.5,15.5,15.5,15.5,15.5,15.5,15.5,15.5,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Erfinde eine Melodie aus 8 Tönen. Beginne und ende mit c. Baue genau 2 Sprünge und 1 Wiederholung ein, sonst nur Schritte.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMjInIHdpZHRoPSc5MTAnIGhlaWdodD0nMTEwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PGxpbmUgeDE9JzAnIHkxPSc2LjcnIHgyPScxODInIHkyPSc2LjcnIHN0cm9rZT0ncmdiKDc0LDg1LDk5KScgc3Ryb2tlLXdpZHRoPScwLjInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScwJyB5MT0nOC45JyB4Mj0nMTgyJyB5Mj0nOC45JyBzdHJva2U9J3JnYig3NCw4NSw5OSknIHN0cm9rZS13aWR0aD0nMC4yJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMCcgeTE9JzExLjEwMDAwMDAwMDAwMDAwMScgeDI9JzE4MicgeTI9JzExLjEwMDAwMDAwMDAwMDAwMScgc3Ryb2tlPSdyZ2IoNzQsODUsOTkpJyBzdHJva2Utd2lkdGg9JzAuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPScxMy4zJyB4Mj0nMTgyJyB5Mj0nMTMuMycgc3Ryb2tlPSdyZ2IoNzQsODUsOTkpJyBzdHJva2Utd2lkdGg9JzAuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPScxNS41JyB4Mj0nMTgyJyB5Mj0nMTUuNScgc3Ryb2tlPSdyZ2IoNzQsODUsOTkpJyBzdHJva2Utd2lkdGg9JzAuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC44OCAxMy4zKSBzY2FsZSgwLjM1NSkiIGQ9Ik05LjY5IC0zNy40MWMwLjA5IC0wLjA5IDAuMjQgLTAuMDYgMC4zNiAwYzAuMTIgMC4wOSAwLjU3IDAuNiAwLjk2IDEuMTFjMS43NyAyLjM0IDMuMjEgNS44NSAzLjU3IDguNzNjMC4yMSAxLjU2IDAuMDMgMy4yNyAtMC40NSA0Ljg2Yy0wLjY5IDIuMzEgLTEuOTIgNC40NyAtNC4yMyA3LjQ0Yy0wLjMgMC4zOSAtMC41NyAwLjcyIC0wLjYgMC43NWMtMC4wMyAwLjA2IDAgMC4xNSAwLjE4IDAuNzhjMC41NCAxLjY4IDEuMzggNC40NCAxLjY4IDUuNDlsMC4wOSAwLjQybDAuMzkgMGMxLjQ3IDAuMDkgMi43NiAwLjUxIDMuOTYgMS4yOWMxLjgzIDEuMjMgMy4wNiAzLjIxIDMuMzkgNS41MmMwLjA5IDAuNDUgMC4xMiAxLjI5IDAuMDYgMS43NGMtMC4wOSAxLjAyIC0wLjMzIDEuODMgLTAuNzUgMi43M2MtMC44NCAxLjcxIC0yLjI4IDMuMDYgLTQuMDIgMy43MmwtMC4zMyAwLjEybDAuMDMgMS4yNmMwIDEuNzQgLTAuMDYgMy42MyAtMC4yMSA0LjYyYy0wLjQ1IDMuMDYgLTIuMTkgNS40OSAtNC40NyA2LjIxYy0wLjU3IDAuMTggLTAuOSAwLjIxIC0xLjU5IDAuMjFjLTAuNjkgMCAtMS4wMiAtMC4wMyAtMS42NSAtMC4yMWMtMS4xNCAtMC4yNyAtMi4xMyAtMC44NCAtMi45NCAtMS42NWMtMC45OSAtMC45OSAtMS41NiAtMi4xNiAtMS43MSAtMy41NGMtMC4wOSAtMC44MSAwLjA2IC0xLjUzIDAuNDUgLTIuMTNjMC42MyAtMC45OSAxLjgzIC0xLjU2IDMgLTEuNTNjMS41IDAuMDkgMi42NCAxLjMyIDIuNzMgMi45NGMwLjA2IDEuNDcgLTAuOTMgMi43IC0yLjM3IDIuOTdjLTAuNDUgMC4wNiAtMC44NCAwLjAzIC0xLjI5IC0wLjA5bC0wLjIxIC0wLjA5bDAuMDkgMC4xMmMwLjM5IDAuNTQgMC43OCAwLjkzIDEuMzIgMS4yNmMxLjM1IDAuODcgMy4wNiAxLjAyIDQuMzUgMC4zNmMxLjQ0IC0wLjcyIDIuNTIgLTIuMjggMi45NyAtNC4zNWMwLjE1IC0wLjY2IDAuMjQgLTEuNSAwLjMgLTMuMDNjMC4wMyAtMC44NCAwLjAzIC0yLjk0IDAgLTNjLTAuMDMgMCAtMC4xOCAwIC0wLjM2IDAuMDNjLTAuNjYgMC4xMiAtMC45OSAwLjEyIC0xLjgzIDAuMTJjLTEuMDUgMCAtMS43MSAtMC4wNiAtMi42MSAtMC4zYy00LjAyIC0wLjk5IC03LjExIC00LjM1IC03LjggLTguNDZjLTAuMTIgLTAuNjYgLTAuMTIgLTAuOTkgLTAuMTIgLTEuODNjMCAtMC44NCAwIC0xLjE0IDAuMTUgLTEuOTJjMC4zNiAtMi4yOCAxLjQxIC00LjYyIDMuMyAtNy4yOWwyLjc5IC0zLjZjMC41NCAtMC42NiAwLjk2IC0xLjIgMC45NiAtMS4yM2MwIC0wLjAzIC0wLjA5IC0wLjMzIC0wLjE4IC0wLjY5Yy0wLjk2IC0zLjIxIC0xLjQxIC01LjI4IC0xLjU5IC03LjY4Yy0wLjEyIC0xLjM4IC0wLjE1IC0zLjA5IC0wLjA2IC0zLjk2YzAuMzMgLTIuNjcgMS4zOCAtNS4wNyAzLjEyIC03LjA4YzAuMzYgLTAuNDIgMC45OSAtMS4wNSAxLjE3IC0xLjE0em0yLjAxIDQuNzFjLTAuMTUgLTAuMyAtMC4zIC0wLjU0IC0wLjMgLTAuNTRjLTAuMDMgMCAtMC4xOCAwLjA5IC0wLjMgMC4yMWMtMi40IDEuNzQgLTMuODcgNC4yIC00LjI2IDcuMTFjLTAuMDYgMC41NCAtMC4wNiAxLjQxIC0wLjAzIDEuODljMC4wOSAxLjI5IDAuNDggMy4xMiAxLjA4IDUuMjJjMC4xNSAwLjQyIDAuMjQgMC43OCAwLjI0IDAuODFjMCAwLjAzIDAuODQgLTEuMTEgMS4yMyAtMS42OGMxLjg5IC0yLjczIDIuODggLTUuMDcgMy4xNSAtNy41M2MwLjA5IC0wLjU3IDAuMTIgLTEuNzQgMC4wNiAtMi4zN2MtMC4wOSAtMS4yMyAtMC4yNyAtMS45MiAtMC44NyAtMy4xMnptLTIuOTQgMjAuN2MtMC4yMSAtMC43MiAtMC4zOSAtMS4zMiAtMC40MiAtMS4zMmMwIDAgLTEuMiAxLjQ3IC0xLjg2IDIuMzdjLTIuNzkgMy42MyAtNC4wMiA2LjMgLTQuMzUgOS4zYy0wLjAzIDAuMjEgLTAuMDMgMC42OSAtMC4wMyAxLjA4YzAgMC42OSAwIDAuNzUgMC4wNiAxLjExYzAuMTIgMC41NCAwLjI3IDAuOTkgMC41MSAxLjQ3YzAuNjkgMS4zOCAxLjgzIDIuNTUgMy40MiAzLjQyYzAuOTYgMC41NCAyLjA3IDAuOSAzLjIxIDEuMDhjMC43OCAwLjEyIDIuMDQgMC4xMiAyLjk0IC0wLjAzYzAuNTEgLTAuMDYgMC40NSAtMC4wMyAwLjQyIC0wLjNjLTAuMjQgLTMuMzMgLTAuNzIgLTYuMzMgLTEuNjIgLTEwLjA4Yy0wLjA5IC0wLjM5IC0wLjE4IC0wLjc1IC0wLjE4IC0wLjc4Yy0wLjAzIC0wLjAzIC0wLjQyIDAgLTAuODEgMC4wOWMtMC45IDAuMTggLTEuNjUgMC41NyAtMi4yMiAxLjE0Yy0wLjcyIDAuNzIgLTEuMDggMS42NSAtMS4wNSAyLjY0YzAuMDYgMC45NiAwLjQ4IDEuODMgMS4yMyAyLjU4YzAuMzYgMC4zNiAwLjcyIDAuNjMgMS4xNyAwLjljMC4zMyAwLjE4IDAuMzYgMC4yMSAwLjQyIDAuMzNjMC4xOCAwLjQyIC0wLjE4IDAuOSAtMC42IDAuODdjLTAuMTggLTAuMDMgLTAuODQgLTAuMzYgLTEuMjYgLTAuNjNjLTAuNzggLTAuNTEgLTEuMzggLTEuMTEgLTEuODYgLTEuODNjLTEuNzcgLTIuNyAtMC45OSAtNi40MiAxLjcxIC04LjE5YzAuMyAtMC4yMSAwLjgxIC0wLjQ4IDEuMTcgLTAuNjNjMC4zIC0wLjA5IDEuMDIgLTAuMyAxLjE0IC0wLjNjMC4wNiAwIDAuMDkgMCAwLjA5IC0wLjAzYzAuMDMgLTAuMDMgLTAuNTEgLTEuOTIgLTEuMjMgLTQuMjZ6bTMuNzggNy40MWMtMC4xOCAtMC4wMyAtMC4zNiAtMC4wNiAtMC4zOSAtMC4wNmMtMC4wMyAwIDAgMC4yMSAwLjE4IDEuMDJjMC43NSAzLjE4IDEuMjYgNi4zIDEuNSA5LjA5YzAuMDYgMC43MiAwIDAuNjkgMC41MSAwLjQyYzAuNzggLTAuMzYgMS40NCAtMC45NiAxLjk4IC0xLjc3YzEuMDggLTEuNjIgMS4yIC0zLjY5IDAuMyAtNS41NWMtMC44MSAtMS42MiAtMi4zMSAtMi43OSAtNC4wOCAtMy4xNXoiIGZpbGw9InJnYigyMiwzMiw0MykiLz48L3N2Zz4=",
+     "ratio": 0.1209,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMjInIHdpZHRoPSc5MTAnIGhlaWdodD0nMTEwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PGxpbmUgeDE9JzAnIHkxPSc2LjcnIHgyPScxODInIHkyPSc2LjcnIHN0cm9rZT0ncmdiKDc0LDg1LDk5KScgc3Ryb2tlLXdpZHRoPScwLjInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScwJyB5MT0nOC45JyB4Mj0nMTgyJyB5Mj0nOC45JyBzdHJva2U9J3JnYig3NCw4NSw5OSknIHN0cm9rZS13aWR0aD0nMC4yJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMCcgeTE9JzExLjEwMDAwMDAwMDAwMDAwMScgeDI9JzE4MicgeTI9JzExLjEwMDAwMDAwMDAwMDAwMScgc3Ryb2tlPSdyZ2IoNzQsODUsOTkpJyBzdHJva2Utd2lkdGg9JzAuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPScxMy4zJyB4Mj0nMTgyJyB5Mj0nMTMuMycgc3Ryb2tlPSdyZ2IoNzQsODUsOTkpJyBzdHJva2Utd2lkdGg9JzAuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzAnIHkxPScxNS41JyB4Mj0nMTgyJyB5Mj0nMTUuNScgc3Ryb2tlPSdyZ2IoNzQsODUsOTkpJyBzdHJva2Utd2lkdGg9JzAuMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC44OCAxMy4zKSBzY2FsZSgwLjM1NSkiIGQ9Ik05LjY5IC0zNy40MWMwLjA5IC0wLjA5IDAuMjQgLTAuMDYgMC4zNiAwYzAuMTIgMC4wOSAwLjU3IDAuNiAwLjk2IDEuMTFjMS43NyAyLjM0IDMuMjEgNS44NSAzLjU3IDguNzNjMC4yMSAxLjU2IDAuMDMgMy4yNyAtMC40NSA0Ljg2Yy0wLjY5IDIuMzEgLTEuOTIgNC40NyAtNC4yMyA3LjQ0Yy0wLjMgMC4zOSAtMC41NyAwLjcyIC0wLjYgMC43NWMtMC4wMyAwLjA2IDAgMC4xNSAwLjE4IDAuNzhjMC41NCAxLjY4IDEuMzggNC40NCAxLjY4IDUuNDlsMC4wOSAwLjQybDAuMzkgMGMxLjQ3IDAuMDkgMi43NiAwLjUxIDMuOTYgMS4yOWMxLjgzIDEuMjMgMy4wNiAzLjIxIDMuMzkgNS41MmMwLjA5IDAuNDUgMC4xMiAxLjI5IDAuMDYgMS43NGMtMC4wOSAxLjAyIC0wLjMzIDEuODMgLTAuNzUgMi43M2MtMC44NCAxLjcxIC0yLjI4IDMuMDYgLTQuMDIgMy43MmwtMC4zMyAwLjEybDAuMDMgMS4yNmMwIDEuNzQgLTAuMDYgMy42MyAtMC4yMSA0LjYyYy0wLjQ1IDMuMDYgLTIuMTkgNS40OSAtNC40NyA2LjIxYy0wLjU3IDAuMTggLTAuOSAwLjIxIC0xLjU5IDAuMjFjLTAuNjkgMCAtMS4wMiAtMC4wMyAtMS42NSAtMC4yMWMtMS4xNCAtMC4yNyAtMi4xMyAtMC44NCAtMi45NCAtMS42NWMtMC45OSAtMC45OSAtMS41NiAtMi4xNiAtMS43MSAtMy41NGMtMC4wOSAtMC44MSAwLjA2IC0xLjUzIDAuNDUgLTIuMTNjMC42MyAtMC45OSAxLjgzIC0xLjU2IDMgLTEuNTNjMS41IDAuMDkgMi42NCAxLjMyIDIuNzMgMi45NGMwLjA2IDEuNDcgLTAuOTMgMi43IC0yLjM3IDIuOTdjLTAuNDUgMC4wNiAtMC44NCAwLjAzIC0xLjI5IC0wLjA5bC0wLjIxIC0wLjA5bDAuMDkgMC4xMmMwLjM5IDAuNTQgMC43OCAwLjkzIDEuMzIgMS4yNmMxLjM1IDAuODcgMy4wNiAxLjAyIDQuMzUgMC4zNmMxLjQ0IC0wLjcyIDIuNTIgLTIuMjggMi45NyAtNC4zNWMwLjE1IC0wLjY2IDAuMjQgLTEuNSAwLjMgLTMuMDNjMC4wMyAtMC44NCAwLjAzIC0yLjk0IDAgLTNjLTAuMDMgMCAtMC4xOCAwIC0wLjM2IDAuMDNjLTAuNjYgMC4xMiAtMC45OSAwLjEyIC0xLjgzIDAuMTJjLTEuMDUgMCAtMS43MSAtMC4wNiAtMi42MSAtMC4zYy00LjAyIC0wLjk5IC03LjExIC00LjM1IC03LjggLTguNDZjLTAuMTIgLTAuNjYgLTAuMTIgLTAuOTkgLTAuMTIgLTEuODNjMCAtMC44NCAwIC0xLjE0IDAuMTUgLTEuOTJjMC4zNiAtMi4yOCAxLjQxIC00LjYyIDMuMyAtNy4yOWwyLjc5IC0zLjZjMC41NCAtMC42NiAwLjk2IC0xLjIgMC45NiAtMS4yM2MwIC0wLjAzIC0wLjA5IC0wLjMzIC0wLjE4IC0wLjY5Yy0wLjk2IC0zLjIxIC0xLjQxIC01LjI4IC0xLjU5IC03LjY4Yy0wLjEyIC0xLjM4IC0wLjE1IC0zLjA5IC0wLjA2IC0zLjk2YzAuMzMgLTIuNjcgMS4zOCAtNS4wNyAzLjEyIC03LjA4YzAuMzYgLTAuNDIgMC45OSAtMS4wNSAxLjE3IC0xLjE0em0yLjAxIDQuNzFjLTAuMTUgLTAuMyAtMC4zIC0wLjU0IC0wLjMgLTAuNTRjLTAuMDMgMCAtMC4xOCAwLjA5IC0wLjMgMC4yMWMtMi40IDEuNzQgLTMuODcgNC4yIC00LjI2IDcuMTFjLTAuMDYgMC41NCAtMC4wNiAxLjQxIC0wLjAzIDEuODljMC4wOSAxLjI5IDAuNDggMy4xMiAxLjA4IDUuMjJjMC4xNSAwLjQyIDAuMjQgMC43OCAwLjI0IDAuODFjMCAwLjAzIDAuODQgLTEuMTEgMS4yMyAtMS42OGMxLjg5IC0yLjczIDIuODggLTUuMDcgMy4xNSAtNy41M2MwLjA5IC0wLjU3IDAuMTIgLTEuNzQgMC4wNiAtMi4zN2MtMC4wOSAtMS4yMyAtMC4yNyAtMS45MiAtMC44NyAtMy4xMnptLTIuOTQgMjAuN2MtMC4yMSAtMC43MiAtMC4zOSAtMS4zMiAtMC40MiAtMS4zMmMwIDAgLTEuMiAxLjQ3IC0xLjg2IDIuMzdjLTIuNzkgMy42MyAtNC4wMiA2LjMgLTQuMzUgOS4zYy0wLjAzIDAuMjEgLTAuMDMgMC42OSAtMC4wMyAxLjA4YzAgMC42OSAwIDAuNzUgMC4wNiAxLjExYzAuMTIgMC41NCAwLjI3IDAuOTkgMC41MSAxLjQ3YzAuNjkgMS4zOCAxLjgzIDIuNTUgMy40MiAzLjQyYzAuOTYgMC41NCAyLjA3IDAuOSAzLjIxIDEuMDhjMC43OCAwLjEyIDIuMDQgMC4xMiAyLjk0IC0wLjAzYzAuNTEgLTAuMDYgMC40NSAtMC4wMyAwLjQyIC0wLjNjLTAuMjQgLTMuMzMgLTAuNzIgLTYuMzMgLTEuNjIgLTEwLjA4Yy0wLjA5IC0wLjM5IC0wLjE4IC0wLjc1IC0wLjE4IC0wLjc4Yy0wLjAzIC0wLjAzIC0wLjQyIDAgLTAuODEgMC4wOWMtMC45IDAuMTggLTEuNjUgMC41NyAtMi4yMiAxLjE0Yy0wLjcyIDAuNzIgLTEuMDggMS42NSAtMS4wNSAyLjY0YzAuMDYgMC45NiAwLjQ4IDEuODMgMS4yMyAyLjU4YzAuMzYgMC4zNiAwLjcyIDAuNjMgMS4xNyAwLjljMC4zMyAwLjE4IDAuMzYgMC4yMSAwLjQyIDAuMzNjMC4xOCAwLjQyIC0wLjE4IDAuOSAtMC42IDAuODdjLTAuMTggLTAuMDMgLTAuODQgLTAuMzYgLTEuMjYgLTAuNjNjLTAuNzggLTAuNTEgLTEuMzggLTEuMTEgLTEuODYgLTEuODNjLTEuNzcgLTIuNyAtMC45OSAtNi40MiAxLjcxIC04LjE5YzAuMyAtMC4yMSAwLjgxIC0wLjQ4IDEuMTcgLTAuNjNjMC4zIC0wLjA5IDEuMDIgLTAuMyAxLjE0IC0wLjNjMC4wNiAwIDAuMDkgMCAwLjA5IC0wLjAzYzAuMDMgLTAuMDMgLTAuNTEgLTEuOTIgLTEuMjMgLTQuMjZ6bTMuNzggNy40MWMtMC4xOCAtMC4wMyAtMC4zNiAtMC4wNiAtMC4zOSAtMC4wNmMtMC4wMyAwIDAgMC4yMSAwLjE4IDEuMDJjMC43NSAzLjE4IDEuMjYgNi4zIDEuNSA5LjA5YzAuMDYgMC43MiAwIDAuNjkgMC41MSAwLjQyYzAuNzggLTAuMzYgMS40NCAtMC45NiAxLjk4IC0xLjc3YzEuMDggLTEuNjIgMS4yIC0zLjY5IDAuMyAtNS41NWMtMC44MSAtMS42MiAtMi4zMSAtMi43OSAtNC4wOCAtMy4xNXoiIGZpbGw9InJnYigyMiwzMiw0MykiLz48bGluZSB4MT0nMTYuMzUxMzcwOTY3NzQxOTQnIHkxPScxNy43JyB4Mj0nMjMuNjQ4NjI5MDMyMjU4MDYnIHkyPScxNy43JyBzdHJva2U9J3JnYig3NCw4NSw5OSknIHN0cm9rZS13aWR0aD0nMC4yNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTcuMzQxIDE3LjcpIHNjYWxlKDAuMzU1KSIgZD0iTTYuNTEgLTQuMDVjMC41MSAtMC4wMyAyLjAxIDAgMi41MiAwLjAzYzEuNDEgMC4xOCAyLjY0IDAuNTEgMy43MiAxLjA4YzEuMiAwLjYzIDEuOTUgMS40MSAyLjE5IDIuMzFjMC4wOSAwLjMzIDAuMDkgMC45IDAgMS4yM2MtMC4yNCAwLjkgLTAuOTkgMS42OCAtMi4xOSAyLjMxYy0xLjA4IDAuNTcgLTIuMjggMC45IC0zLjc1IDEuMDhjLTAuNjYgMC4wNiAtMi4zMSAwLjA2IC0yLjk3IDBjLTEuNDcgLTAuMTggLTIuNjcgLTAuNTEgLTMuNzUgLTEuMDhjLTEuMiAtMC42MyAtMS45NSAtMS40MSAtMi4xOSAtMi4zMWMtMC4wOSAtMC4zMyAtMC4wOSAtMC45IDAgLTEuMjNjMC4yNCAtMC45IDAuOTkgLTEuNjggMi4xOSAtMi4zMWMxLjIgLTAuNjMgMi42MSAtMC45OSA0LjIzIC0xLjExem0wLjU3IDAuNjZjLTAuODcgLTAuMTUgLTEuNTMgMCAtMi4wNCAwLjUxYy0wLjE1IDAuMTUgLTAuMjQgMC4yNyAtMC4zMyAwLjQ4Yy0wLjI0IDAuNTEgLTAuMzYgMS4wOCAtMC4zMyAxLjc3YzAuMDMgMC42OSAwLjE4IDEuMjYgMC40MiAxLjc3YzAuNiAxLjE3IDEuNzQgMS45OCAzLjE4IDIuMjJjMS4xMSAwLjIxIDEuOTUgLTAuMTUgMi4zNCAtMC45OWMwLjI0IC0wLjUxIDAuMzYgLTEuMDggMC4zMyAtMS44Yy0wLjA2IC0xLjExIC0wLjQ1IC0yLjA0IC0xLjE3IC0yLjc2Yy0wLjYzIC0wLjYzIC0xLjQ3IC0xLjA1IC0yLjQgLTEuMnoiIGZpbGw9InJnYigyMTAsNDcsMzkpIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzUuMzQxIDE2LjYpIHNjYWxlKDAuMzU1KSIgZD0iTTYuNTEgLTQuMDVjMC41MSAtMC4wMyAyLjAxIDAgMi41MiAwLjAzYzEuNDEgMC4xOCAyLjY0IDAuNTEgMy43MiAxLjA4YzEuMiAwLjYzIDEuOTUgMS40MSAyLjE5IDIuMzFjMC4wOSAwLjMzIDAuMDkgMC45IDAgMS4yM2MtMC4yNCAwLjkgLTAuOTkgMS42OCAtMi4xOSAyLjMxYy0xLjA4IDAuNTcgLTIuMjggMC45IC0zLjc1IDEuMDhjLTAuNjYgMC4wNiAtMi4zMSAwLjA2IC0yLjk3IDBjLTEuNDcgLTAuMTggLTIuNjcgLTAuNTEgLTMuNzUgLTEuMDhjLTEuMiAtMC42MyAtMS45NSAtMS40MSAtMi4xOSAtMi4zMWMtMC4wOSAtMC4zMyAtMC4wOSAtMC45IDAgLTEuMjNjMC4yNCAtMC45IDAuOTkgLTEuNjggMi4xOSAtMi4zMWMxLjIgLTAuNjMgMi42MSAtMC45OSA0LjIzIC0xLjExem0wLjU3IDAuNjZjLTAuODcgLTAuMTUgLTEuNTMgMCAtMi4wNCAwLjUxYy0wLjE1IDAuMTUgLTAuMjQgMC4yNyAtMC4zMyAwLjQ4Yy0wLjI0IDAuNTEgLTAuMzYgMS4wOCAtMC4zMyAxLjc3YzAuMDMgMC42OSAwLjE4IDEuMjYgMC40MiAxLjc3YzAuNiAxLjE3IDEuNzQgMS45OCAzLjE4IDIuMjJjMS4xMSAwLjIxIDEuOTUgLTAuMTUgMi4zNCAtMC45OWMwLjI0IC0wLjUxIDAuMzYgLTEuMDggMC4zMyAtMS44Yy0wLjA2IC0xLjExIC0wLjQ1IC0yLjA0IC0xLjE3IC0yLjc2Yy0wLjYzIC0wLjYzIC0xLjQ3IC0xLjA1IC0yLjQgLTEuMnoiIGZpbGw9InJnYigyMTAsNDcsMzkpIi8+PHRleHQgeD0nMjknIHk9JzIxLjQnIGZvbnQtc2l6ZT0nNCcgZmlsbD0ncmdiKDIxMCw0NywzOSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5TPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUzLjM0MSAxNS41KSBzY2FsZSgwLjM1NSkiIGQ9Ik02LjUxIC00LjA1YzAuNTEgLTAuMDMgMi4wMSAwIDIuNTIgMC4wM2MxLjQxIDAuMTggMi42NCAwLjUxIDMuNzIgMS4wOGMxLjIgMC42MyAxLjk1IDEuNDEgMi4xOSAyLjMxYzAuMDkgMC4zMyAwLjA5IDAuOSAwIDEuMjNjLTAuMjQgMC45IC0wLjk5IDEuNjggLTIuMTkgMi4zMWMtMS4wOCAwLjU3IC0yLjI4IDAuOSAtMy43NSAxLjA4Yy0wLjY2IDAuMDYgLTIuMzEgMC4wNiAtMi45NyAwYy0xLjQ3IC0wLjE4IC0yLjY3IC0wLjUxIC0zLjc1IC0xLjA4Yy0xLjIgLTAuNjMgLTEuOTUgLTEuNDEgLTIuMTkgLTIuMzFjLTAuMDkgLTAuMzMgLTAuMDkgLTAuOSAwIC0xLjIzYzAuMjQgLTAuOSAwLjk5IC0xLjY4IDIuMTkgLTIuMzFjMS4yIC0wLjYzIDIuNjEgLTAuOTkgNC4yMyAtMS4xMXptMC41NyAwLjY2Yy0wLjg3IC0wLjE1IC0xLjUzIDAgLTIuMDQgMC41MWMtMC4xNSAwLjE1IC0wLjI0IDAuMjcgLTAuMzMgMC40OGMtMC4yNCAwLjUxIC0wLjM2IDEuMDggLTAuMzMgMS43N2MwLjAzIDAuNjkgMC4xOCAxLjI2IDAuNDIgMS43N2MwLjYgMS4xNyAxLjc0IDEuOTggMy4xOCAyLjIyYzEuMTEgMC4yMSAxLjk1IC0wLjE1IDIuMzQgLTAuOTljMC4yNCAtMC41MSAwLjM2IC0xLjA4IDAuMzMgLTEuOGMtMC4wNiAtMS4xMSAtMC40NSAtMi4wNCAtMS4xNyAtMi43NmMtMC42MyAtMC42MyAtMS40NyAtMS4wNSAtMi40IC0xLjJ6IiBmaWxsPSJyZ2IoMjEwLDQ3LDM5KSIvPjx0ZXh0IHg9JzQ3JyB5PScyMS40JyBmb250LXNpemU9JzQnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+UzwvdGV4dD48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MS4zNDEgMTUuNSkgc2NhbGUoMC4zNTUpIiBkPSJNNi41MSAtNC4wNWMwLjUxIC0wLjAzIDIuMDEgMCAyLjUyIDAuMDNjMS40MSAwLjE4IDIuNjQgMC41MSAzLjcyIDEuMDhjMS4yIDAuNjMgMS45NSAxLjQxIDIuMTkgMi4zMWMwLjA5IDAuMzMgMC4wOSAwLjkgMCAxLjIzYy0wLjI0IDAuOSAtMC45OSAxLjY4IC0yLjE5IDIuMzFjLTEuMDggMC41NyAtMi4yOCAwLjkgLTMuNzUgMS4wOGMtMC42NiAwLjA2IC0yLjMxIDAuMDYgLTIuOTcgMGMtMS40NyAtMC4xOCAtMi42NyAtMC41MSAtMy43NSAtMS4wOGMtMS4yIC0wLjYzIC0xLjk1IC0xLjQxIC0yLjE5IC0yLjMxYy0wLjA5IC0wLjMzIC0wLjA5IC0wLjkgMCAtMS4yM2MwLjI0IC0wLjkgMC45OSAtMS42OCAyLjE5IC0yLjMxYzEuMiAtMC42MyAyLjYxIC0wLjk5IDQuMjMgLTEuMTF6bTAuNTcgMC42NmMtMC44NyAtMC4xNSAtMS41MyAwIC0yLjA0IDAuNTFjLTAuMTUgMC4xNSAtMC4yNCAwLjI3IC0wLjMzIDAuNDhjLTAuMjQgMC41MSAtMC4zNiAxLjA4IC0wLjMzIDEuNzdjMC4wMyAwLjY5IDAuMTggMS4yNiAwLjQyIDEuNzdjMC42IDEuMTcgMS43NCAxLjk4IDMuMTggMi4yMmMxLjExIDAuMjEgMS45NSAtMC4xNSAyLjM0IC0wLjk5YzAuMjQgLTAuNTEgMC4zNiAtMS4wOCAwLjMzIC0xLjhjLTAuMDYgLTEuMTEgLTAuNDUgLTIuMDQgLTEuMTcgLTIuNzZjLTAuNjMgLTAuNjMgLTEuNDcgLTEuMDUgLTIuNCAtMS4yeiIgZmlsbD0icmdiKDIxMCw0NywzOSkiLz48dGV4dCB4PSc2NScgeT0nMjEuNCcgZm9udC1zaXplPSc0JyBmaWxsPSdyZ2IoMjEwLDQ3LDM5KScgdGV4dC1hbmNob3I9J21pZGRsZScgPlc8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODkuMzQxIDEzLjMpIHNjYWxlKDAuMzU1KSIgZD0iTTYuNTEgLTQuMDVjMC41MSAtMC4wMyAyLjAxIDAgMi41MiAwLjAzYzEuNDEgMC4xOCAyLjY0IDAuNTEgMy43MiAxLjA4YzEuMiAwLjYzIDEuOTUgMS40MSAyLjE5IDIuMzFjMC4wOSAwLjMzIDAuMDkgMC45IDAgMS4yM2MtMC4yNCAwLjkgLTAuOTkgMS42OCAtMi4xOSAyLjMxYy0xLjA4IDAuNTcgLTIuMjggMC45IC0zLjc1IDEuMDhjLTAuNjYgMC4wNiAtMi4zMSAwLjA2IC0yLjk3IDBjLTEuNDcgLTAuMTggLTIuNjcgLTAuNTEgLTMuNzUgLTEuMDhjLTEuMiAtMC42MyAtMS45NSAtMS40MSAtMi4xOSAtMi4zMWMtMC4wOSAtMC4zMyAtMC4wOSAtMC45IDAgLTEuMjNjMC4yNCAtMC45IDAuOTkgLTEuNjggMi4xOSAtMi4zMWMxLjIgLTAuNjMgMi42MSAtMC45OSA0LjIzIC0xLjExem0wLjU3IDAuNjZjLTAuODcgLTAuMTUgLTEuNTMgMCAtMi4wNCAwLjUxYy0wLjE1IDAuMTUgLTAuMjQgMC4yNyAtMC4zMyAwLjQ4Yy0wLjI0IDAuNTEgLTAuMzYgMS4wOCAtMC4zMyAxLjc3YzAuMDMgMC42OSAwLjE4IDEuMjYgMC40MiAxLjc3YzAuNiAxLjE3IDEuNzQgMS45OCAzLjE4IDIuMjJjMS4xMSAwLjIxIDEuOTUgLTAuMTUgMi4zNCAtMC45OWMwLjI0IC0wLjUxIDAuMzYgLTEuMDggMC4zMyAtMS44Yy0wLjA2IC0xLjExIC0wLjQ1IC0yLjA0IC0xLjE3IC0yLjc2Yy0wLjYzIC0wLjYzIC0xLjQ3IC0xLjA1IC0yLjQgLTEuMnoiIGZpbGw9InJnYigyMTAsNDcsMzkpIi8+PHRleHQgeD0nODMnIHk9JzIxLjQnIGZvbnQtc2l6ZT0nNCcgZmlsbD0ncmdiKDIxMCw0NywzOSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5TcDwvdGV4dD48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDcuMzQxIDE0LjQpIHNjYWxlKDAuMzU1KSIgZD0iTTYuNTEgLTQuMDVjMC41MSAtMC4wMyAyLjAxIDAgMi41MiAwLjAzYzEuNDEgMC4xOCAyLjY0IDAuNTEgMy43MiAxLjA4YzEuMiAwLjYzIDEuOTUgMS40MSAyLjE5IDIuMzFjMC4wOSAwLjMzIDAuMDkgMC45IDAgMS4yM2MtMC4yNCAwLjkgLTAuOTkgMS42OCAtMi4xOSAyLjMxYy0xLjA4IDAuNTcgLTIuMjggMC45IC0zLjc1IDEuMDhjLTAuNjYgMC4wNiAtMi4zMSAwLjA2IC0yLjk3IDBjLTEuNDcgLTAuMTggLTIuNjcgLTAuNTEgLTMuNzUgLTEuMDhjLTEuMiAtMC42MyAtMS45NSAtMS40MSAtMi4xOSAtMi4zMWMtMC4wOSAtMC4zMyAtMC4wOSAtMC45IDAgLTEuMjNjMC4yNCAtMC45IDAuOTkgLTEuNjggMi4xOSAtMi4zMWMxLjIgLTAuNjMgMi42MSAtMC45OSA0LjIzIC0xLjExem0wLjU3IDAuNjZjLTAuODcgLTAuMTUgLTEuNTMgMCAtMi4wNCAwLjUxYy0wLjE1IDAuMTUgLTAuMjQgMC4yNyAtMC4zMyAwLjQ4Yy0wLjI0IDAuNTEgLTAuMzYgMS4wOCAtMC4zMyAxLjc3YzAuMDMgMC42OSAwLjE4IDEuMjYgMC40MiAxLjc3YzAuNiAxLjE3IDEuNzQgMS45OCAzLjE4IDIuMjJjMS4xMSAwLjIxIDEuOTUgLTAuMTUgMi4zNCAtMC45OWMwLjI0IC0wLjUxIDAuMzYgLTEuMDggMC4zMyAtMS44Yy0wLjA2IC0xLjExIC0wLjQ1IC0yLjA0IC0xLjE3IC0yLjc2Yy0wLjYzIC0wLjYzIC0xLjQ3IC0xLjA1IC0yLjQgLTEuMnoiIGZpbGw9InJnYigyMTAsNDcsMzkpIi8+PHRleHQgeD0nMTAxJyB5PScyMS40JyBmb250LXNpemU9JzQnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+UzwvdGV4dD48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjUuMzQxIDE2LjYpIHNjYWxlKDAuMzU1KSIgZD0iTTYuNTEgLTQuMDVjMC41MSAtMC4wMyAyLjAxIDAgMi41MiAwLjAzYzEuNDEgMC4xOCAyLjY0IDAuNTEgMy43MiAxLjA4YzEuMiAwLjYzIDEuOTUgMS40MSAyLjE5IDIuMzFjMC4wOSAwLjMzIDAuMDkgMC45IDAgMS4yM2MtMC4yNCAwLjkgLTAuOTkgMS42OCAtMi4xOSAyLjMxYy0xLjA4IDAuNTcgLTIuMjggMC45IC0zLjc1IDEuMDhjLTAuNjYgMC4wNiAtMi4zMSAwLjA2IC0yLjk3IDBjLTEuNDcgLTAuMTggLTIuNjcgLTAuNTEgLTMuNzUgLTEuMDhjLTEuMiAtMC42MyAtMS45NSAtMS40MSAtMi4xOSAtMi4zMWMtMC4wOSAtMC4zMyAtMC4wOSAtMC45IDAgLTEuMjNjMC4yNCAtMC45IDAuOTkgLTEuNjggMi4xOSAtMi4zMWMxLjIgLTAuNjMgMi42MSAtMC45OSA0LjIzIC0xLjExem0wLjU3IDAuNjZjLTAuODcgLTAuMTUgLTEuNTMgMCAtMi4wNCAwLjUxYy0wLjE1IDAuMTUgLTAuMjQgMC4yNyAtMC4zMyAwLjQ4Yy0wLjI0IDAuNTEgLTAuMzYgMS4wOCAtMC4zMyAxLjc3YzAuMDMgMC42OSAwLjE4IDEuMjYgMC40MiAxLjc3YzAuNiAxLjE3IDEuNzQgMS45OCAzLjE4IDIuMjJjMS4xMSAwLjIxIDEuOTUgLTAuMTUgMi4zNCAtMC45OWMwLjI0IC0wLjUxIDAuMzYgLTEuMDggMC4zMyAtMS44Yy0wLjA2IC0xLjExIC0wLjQ1IC0yLjA0IC0xLjE3IC0yLjc2Yy0wLjYzIC0wLjYzIC0xLjQ3IC0xLjA1IC0yLjQgLTEuMnoiIGZpbGw9InJnYigyMTAsNDcsMzkpIi8+PHRleHQgeD0nMTE5JyB5PScyMS40JyBmb250LXNpemU9JzQnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+U3A8L3RleHQ+PGxpbmUgeDE9JzE0Mi4zNTEzNzA5Njc3NDE5MycgeTE9JzE3LjcnIHgyPScxNDkuNjQ4NjI5MDMyMjU4MDcnIHkyPScxNy43JyBzdHJva2U9J3JnYig3NCw4NSw5OSknIHN0cm9rZS13aWR0aD0nMC4yNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQzLjM0MSAxNy43KSBzY2FsZSgwLjM1NSkiIGQ9Ik02LjUxIC00LjA1YzAuNTEgLTAuMDMgMi4wMSAwIDIuNTIgMC4wM2MxLjQxIDAuMTggMi42NCAwLjUxIDMuNzIgMS4wOGMxLjIgMC42MyAxLjk1IDEuNDEgMi4xOSAyLjMxYzAuMDkgMC4zMyAwLjA5IDAuOSAwIDEuMjNjLTAuMjQgMC45IC0wLjk5IDEuNjggLTIuMTkgMi4zMWMtMS4wOCAwLjU3IC0yLjI4IDAuOSAtMy43NSAxLjA4Yy0wLjY2IDAuMDYgLTIuMzEgMC4wNiAtMi45NyAwYy0xLjQ3IC0wLjE4IC0yLjY3IC0wLjUxIC0zLjc1IC0xLjA4Yy0xLjIgLTAuNjMgLTEuOTUgLTEuNDEgLTIuMTkgLTIuMzFjLTAuMDkgLTAuMzMgLTAuMDkgLTAuOSAwIC0xLjIzYzAuMjQgLTAuOSAwLjk5IC0xLjY4IDIuMTkgLTIuMzFjMS4yIC0wLjYzIDIuNjEgLTAuOTkgNC4yMyAtMS4xMXptMC41NyAwLjY2Yy0wLjg3IC0wLjE1IC0xLjUzIDAgLTIuMDQgMC41MWMtMC4xNSAwLjE1IC0wLjI0IDAuMjcgLTAuMzMgMC40OGMtMC4yNCAwLjUxIC0wLjM2IDEuMDggLTAuMzMgMS43N2MwLjAzIDAuNjkgMC4xOCAxLjI2IDAuNDIgMS43N2MwLjYgMS4xNyAxLjc0IDEuOTggMy4xOCAyLjIyYzEuMTEgMC4yMSAxLjk1IC0wLjE1IDIuMzQgLTAuOTljMC4yNCAtMC41MSAwLjM2IC0xLjA4IDAuMzMgLTEuOGMtMC4wNiAtMS4xMSAtMC40NSAtMi4wNCAtMS4xNyAtMi43NmMtMC42MyAtMC42MyAtMS40NyAtMS4wNSAtMi40IC0xLjJ6IiBmaWxsPSJyZ2IoMjEwLDQ3LDM5KSIvPjx0ZXh0IHg9JzEzNycgeT0nMjEuNCcgZm9udC1zaXplPSc0JyBmaWxsPSdyZ2IoMjEwLDQ3LDM5KScgdGV4dC1hbmNob3I9J21pZGRsZScgPlM8L3RleHQ+PHRleHQgeD0nMTgxJyB5PScyMS40JyBmb250LXNpemU9JzQnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyB0ZXh0LWFuY2hvcj0nZW5kJyA+KEJlaXNwaWVsKTwvdGV4dD48L3N2Zz4="
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

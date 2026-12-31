@@ -1,0 +1,592 @@
+{
+ "thema": "musik/komponisten",
+ "titel": "Unser erstes Werk: Komponieren, proben, verbessern",
+ "kurz": "Gruppen komponieren mit Rhythmuskarten ein Stück aus acht Schlägen, verbessern es und lassen es von einer anderen Gruppe aufführen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Rhythmen erfinden, verändern und nach Noten anderer Kinder spielen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "Rhythmuspatterns mit zunehmendem Schwierigkeitsgrad imitieren, variieren und erfinden."
+   }
+  },
+  "kinderziel": "Heute komponiere ich mit meiner Gruppe ein Stück, das andere Kinder spielen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Rhythmuskarten",
+     "mass": "in der Gruppe",
+     "inhalt": "einen Rhythmus aus acht Schlägen",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten „ta“ und „Pause“ und einem vorgegebenen ersten Takt",
+     "erw": "mit sechzehn Schlägen und einer Wiederholung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem ersten Vorspielen",
+     "mass": "an mindestens einer Stelle hörbar",
+     "inhalt": "die erste Fassung",
+     "op": "verändern"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Ideenkarte",
+     "erw": "mit einer Begründung, warum die neue Fassung besser klingt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Partitur einer anderen Gruppe",
+     "mass": "im gemeinsamen Grundschlag",
+     "inhalt": "ein fremdes Stück",
+     "op": "vortragen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit mitgesprochenen Rhythmussilben",
+     "erw": "mit zwei verschiedenen Klängen und verabredeter Lautstärke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Stück",
+     "mass": "mit passenden Fachwörtern",
+     "inhalt": "die Aufgaben von Komponist und Interpret",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Rollenkarten in der Hand",
+     "erw": "auch für den Fall, dass jemand das Stück bearbeitet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Stimmt das über Mozart?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt die Satzkarte auf und liest vor: „Mozart hat alles in einem Zug und ohne Korrekturen aufgeschrieben.“\nFragt: „Stimmt das? Stimmt ab.“ Zählt die Daumen und schreibt die Zahlen daneben, ohne aufzulösen.\nSagt: „Komponieren heißt: Musikstücke schreiben. Wir probieren heute selbst, wie das geht. Am Ende stimmen wir noch einmal ab.“",
+    "kinder": "Lesen mit und überlegen.\nStimmen mit dem Daumen ab, einzelne begründen ihre Meinung.\nNennen das Ziel mit eigenen Worten: „Wir erfinden ein Stück.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Behauptung für die Tafel"
+     }
+    ],
+    "kommentar": "Die offene Abstimmung gibt dem späteren Verbessern einen Sinn: Die Kinder prüfen am eigenen Arbeiten, ob Musik ohne Korrektur entsteht."
+   },
+   {
+    "phase": "Rhythmus-Echo mit drei Karten",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die drei Karten: „ta“ ist ein Schlag, „ti-ti“ sind zwei Töne auf einem Schlag, „Pause“ ist ein stiller Schlag.\nHält den Grundschlag mit dem Fuß und klatscht die fünf Echo-Rhythmen vor.\nLegt im Rhythmusbaukasten oder an der Tafel die Beispielpartitur und zeigt beim Spielen auf jede Karte.\nFragt: „Wie viele Schläge hat ein Takt? Wie viele das ganze Stück?“",
+    "kinder": "Sprechen „ta“ und „ti-ti“, bei der Pause öffnen sie leise die Hände.\nKlatschen jeden Rhythmus als Echo nach.\nSpielen die Beispielpartitur erst mit den Händen, dann auf dem Tisch.\nAntworten: „Vier in jedem Takt, acht im ganzen Stück.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rhythmuskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Echo-Rhythmen und Beispielpartitur"
+     },
+     {
+      "typ": "frei",
+      "name": "Rhythmusbaukasten der App (Bereich Musik) zum Anhören und Nachprüfen"
+     }
+    ],
+    "kommentar": "Jede Karte dauert genau einen Schlag. So kann beim Legen kein falscher Takt entstehen, und die Kinder hören auf den Klang statt zu rechnen."
+   },
+   {
+    "phase": "Erste Fassung: Wir komponieren",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Gruppe ein gefaltetes A3-Blatt mit acht Feldern, einen Kartensatz und einen Skizzenzettel.\nSagt: „Legt in jedes Feld eine Karte. Spielt nach jeder Reihe. Klebt noch nichts fest.“\nHört an jedem Tisch einmal zu und zählt den Grundschlag mit.\nErinnert: „Schreibt eure erste Fassung auf den Skizzenzettel.“",
+    "kinder": "Legen Karten, sprechen und klatschen den Rhythmus.\nEinigen sich, tauschen Karten und spielen noch einmal.\nSpielen das Stück der Lehrkraft vor.\nSchreiben „ta“, „ti-ti“ und „Pause“ auf den Skizzenzettel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rhythmuskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A3-Blatt mit acht Feldern, 1 Skizzenzettel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Lose Karten laden zum Umlegen ein. Der Skizzenzettel hält fest, womit die Gruppe begonnen hat, sonst ist die Verbesserung später nicht sichtbar.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt ein Stück aus acht Schlägen und spielt es zusammen.",
+     "In der Tischgruppe mit vier Kindern",
+     "Rhythmuskarten, Beispielpartitur an der Tafel",
+     "Fertig, wenn alle acht Felder belegt sind und ihr das Stück einmal ohne Halt gespielt habt.",
+     "Ein Kind zählt laut bis vier, die anderen spielen.",
+     "Erste Fassung auf dem A3-Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Der erste Takt liegt schon: ta, ta, ta, Pause. Die Gruppe erfindet den zweiten Takt mit „ta“ und „Pause“, später mit „ti-ti“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei A3-Blätter, also sechzehn Schläge. Eine Reihe soll wiederkehren."
+     }
+    ]
+   },
+   {
+    "phase": "Proben und verbessern",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Spielt eure erste Fassung zweimal. Danach verändert ihr mindestens eine Stelle.“\nGibt Gruppen ohne Idee eine Ideenkarte.\nFragt: „Was klingt jetzt anders? Welche Fassung gefällt euch besser und warum?“\nLässt die gültige Fassung aufkleben, Titel und Namen darüberschreiben.",
+    "kinder": "Spielen und hören sich selbst zu.\nTauschen Karten, wählen Klänge: Klatschen, Patschen, Stampfen, kleine Schlaginstrumente.\nBegründen zum Beispiel: „Die Pause am Ende macht den Schluss klar.“\nKleben die Karten auf und schreiben Titel und „komponiert von …“ dazu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ideenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Kleber, Stifte, kleine Schlaginstrumente, ersatzweise Tisch und Körper"
+     }
+    ],
+    "kommentar": "Verändern ist Pflicht, damit Überarbeiten nicht als Zeichen eines Fehlers gilt. Erst die Entscheidung zwischen zwei Fassungen macht aus Zufall eine Komposition.",
+    "auftrag": [
+     "12 Minuten",
+     "Verändert eine Stelle, vergleicht beide Fassungen und klebt die bessere auf.",
+     "In der Tischgruppe mit vier Kindern",
+     "Ideenkarten, Skizzenzettel",
+     "Fertig, wenn alles klebt und Titel und Namen dastehen.",
+     "Skizzenzettel und Partitur vergleichen: Was ist neu?",
+     "Partitur mit Titel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Ideenkarte ziehen, ausprobieren und mit dem Daumen über alte oder neue Fassung entscheiden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich laut und leise mit einem eigenen Zeichen in die Partitur eintragen und die Wahl begründen."
+     }
+    ]
+   },
+   {
+    "phase": "Tausch: Andere spielen unser Stück",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppentausch",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt die beiden Rollenkarten und liest sie vor.\nLässt je zwei Nachbargruppen die Partituren tauschen: „Ihr seid jetzt Interpretinnen und Interpreten. Die Komponisten verraten noch nichts.“\nGibt nach acht Minuten das Zeichen: „Spielt den Komponisten euer Ergebnis vor.“\nFragt die Komponisten: „Klingt es so, wie ihr es gedacht habt?“",
+    "kinder": "Sprechen die Fachwörter nach.\nLesen die fremde Partitur, sprechen die Silben und üben das Stück.\nSpielen es der Gruppe vor, die es komponiert hat.\nAntworten und klären höchstens eine Stelle in der Partitur.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "aufgeklebte Partituren"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Erst wenn andere nach dem Blatt spielen, zeigt sich, ob die Partitur verständlich ist. Der Unterschied zwischen Komponist und Interpret wird so erlebt.",
+    "auftrag": [
+     "8 Minuten Üben, 5 Minuten Vorspielen",
+     "Übt das Stück der Nachbargruppe nach ihrer Partitur.",
+     "In der Tischgruppe, dann zwei Gruppen zusammen",
+     "Rhythmussilben mitsprechen",
+     "Fertig, wenn ihr das Stück zweimal ohne Halt spielen könnt.",
+     "Die Komponistengruppe hört zu und vergleicht mit dem Blatt.",
+     "Partitur der Nachbargruppe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zuerst nur sprechen, dann sprechen und klatschen. Ein Kind zeigt auf die Karten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Klänge einsetzen und eine Lautstärke verabreden."
+     }
+    ]
+   },
+   {
+    "phase": "Konzert: Sechs Uraufführungen",
+    "min": 17,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Verabredet Regeln für das Publikum: still sein, zuhören, am Ende klatschen.\nRuft jede Komponistengruppe auf: „Nennt Titel und Namen. Wer sind eure Interpreten?“\nZählt „eins, zwei, drei, vier“ ein. Jedes Stück erklingt zweimal.\nFragt nach jedem Stück eine Gruppe im Publikum: „Woran habt ihr den Schluss gehört?“",
+    "kinder": "Einigen sich auf die Regeln.\nSagen an: „Unser Stück heißt … Es spielen für uns …“\nSpielen als Interpreten, die Komponisten zeigen an der Partitur mit.\nAntworten zum Beispiel: „Am Ende war eine Pause.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Partituren an der Tafel, Magnete"
+     },
+     {
+      "typ": "frei",
+      "name": "kleine Schlaginstrumente, ersatzweise Tisch und Körper"
+     }
+    ],
+    "kommentar": "Bei der Ansage benennen die Kinder beide Rollen am echten Fall. Das Mitzeigen hält auch die Komponisten aktiv."
+   },
+   {
+    "phase": "Reflexion: Noch einmal abstimmen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt auf die Satzkarte über Mozart: „Was meint ihr jetzt?“ Zählt noch einmal.\nLöst auf: „Von Mozart sind Skizzen erhalten. Sie zeigen, dass er abgewogen und überlegt gearbeitet hat.“\nFragt: „Was habt ihr an eurer ersten Fassung verändert?“\nLässt den Merksatz sprechen und mit den Rollenkarten erklären, wer was macht.",
+    "kinder": "Stimmen ab und vergleichen mit der ersten Zahl.\nSagen: „Er hat auch ausprobiert, wie wir.“\nZeigen Skizzenzettel und Partitur nebeneinander.\nSprechen: „Komponisten schaffen ein Stück, Interpreten bringen es zum Klingen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Behauptung für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die zweite Abstimmung macht den Lernweg sichtbar. Skizzenzettel und Partitur belegen, dass Verbessern zum Komponieren gehört."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen zu etwa 4 Kindern): 1 A3-Blatt mit acht gefalteten Feldern, 1 Skizzenzettel A5, 1 Satz Rhythmuskarten, Kleber\nFür Erweitert: je Gruppe ein zweites A3-Blatt und ein zweiter Satz Rhythmuskarten\nWenn vorhanden: Klanghölzer, Handtrommeln, Rasseln, ersatzweise Tisch, Stifte und Körper\nLehrkraft: Magnete, digitale Tafel für den Rhythmusbaukasten",
+  "notizen": "Plan B\n– Ohne Rhythmusbaukasten: Beispielpartitur mit großen Silben an die Tafel schreiben.\n– Zeit knapp: Im Konzert spielen je zwei Gruppen direkt nacheinander, die Rückfrage entfällt.\n– Eine Gruppe wird nicht fertig: Vier Schläge, zweimal gespielt, sind auch ein Stück.\n– Ungerade Zahl von Gruppen: Drei Gruppen tauschen im Kreis.\nErwartete Ergebnisse\n– Zwei Takte mit je vier Schlägen, zum Beispiel ta, ti-ti, ta, Pause und ti-ti, ti-ti, ta, Pause.\n– Häufige Änderungen: Pause am Schluss, Wiederholung, anderer Klang.\nOrganisation\n– A3-Blatt einmal längs und zweimal quer falten, das ergibt zwei Reihen mit vier Feldern.\n– Instrumente liegen bis zum Zeichen unter dem Stuhl. Proben mit leisen Händen, damit alle sich hören.",
+  "sachanalyse": "Wer an einem Musikstück beteiligt ist\n– Komponieren heißt, Musikwerke zu schreiben, etwa Sinfonien, Sonaten, Konzerte oder Opern [[mudkompv 1]]\n– Die Komponistin oder der Komponist schafft das Werk [[mudkompn 1]]\n– Interpretinnen und Interpreten geben ein Werk künstlerisch wieder [[mudinter 1]]\n– Bei Musik mit Text kommt die Textdichterin oder der Textdichter hinzu [[mudtextd 1]]\n– Wer die ursprüngliche Fassung eines Stücks bearbeitet, erstellt ein Arrangement [[mudarrm 1]]\nWie Mozart arbeitete\n– Falsch ist die Vorstellung, Mozart habe alles in einem Zug und ohne Korrekturen aufgeschrieben: Seine erhaltenen Skizzen zeigen eine abwägende und überlegte Arbeitsweise [[mudndmoz 1]]\n– Wolfgang Amadeus Mozart wurde am 27. Januar 1756 in Salzburg geboren [[mudndmoz 1]]\n– Sein Vater Leopold unterrichtete ihn ab dem vierten Lebensjahr im Klavierspiel und ab dem sechsten in Komposition [[mudndmoz 1]]",
+  "lernvoraussetzungen": "Die Kinder halten einen Grundschlag und klatschen kurze Rhythmen nach. Die Silben „ta“ und „ti-ti“ sind bekannt oder werden im Rhythmus-Echo eingeführt. In Gruppen arbeiten sie nach klaren Schritten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Grundschlag in der Gruppe halten",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich in einer Gruppe auf eine Lösung einigen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Zeichen von links nach rechts und Reihe für Reihe lesen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Verbreitete falsche Behauptung: Mozart hat alles in einem Zug und ohne Korrekturen aufgeschrieben.",
+     "b": [
+      "mudndmoz",
+      "1"
+     ]
+    },
+    {
+     "t": "Mögliche Schwierigkeit: Die Pause wird übersprungen statt gezählt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgegebener erster Takt und Ideenkarten für Gruppen, die Starthilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Sechzehn Schläge, Wiederholung und Lautstärke für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Komponist und Interpret mit den Rollenkarten sichern, Partitur am eigenen Blatt klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten schneiden, Blätter falten, Tauschpaare vorher festlegen: Gruppen mit gleich langen Stücken tauschen miteinander",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Rhythmuskarten für sechs Gruppen drucken und schneiden, für Erweitert zwei Sätze mehr",
+    "tage": 2
+   },
+   {
+    "t": "A3-Blätter in acht Felder falten",
+    "tage": 1
+   },
+   {
+    "t": "Beispielpartitur im Rhythmusbaukasten ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Gruppen und Tauschpaare festlegen, Instrumente bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Behauptung für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mozart hat alles in einem Zug und ohne Korrekturen aufgeschrieben. Stimmt das?"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rhythmuskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "ta",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><ellipse cx='29' cy='50' rx='7' ry='5' fill='black' transform='rotate(-20 29 50)'/><path d='M35.5 48V14' stroke='black' stroke-width='2.5' fill='none'/></svg>",
+      "n": 8
+     },
+     {
+      "v": "ti-ti",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><ellipse cx='16' cy='50' rx='7' ry='5' fill='black' transform='rotate(-20 16 50)'/><path d='M22.5 48V14' stroke='black' stroke-width='2.5' fill='none'/><ellipse cx='42' cy='50' rx='7' ry='5' fill='black' transform='rotate(-20 42 50)'/><path d='M48.5 48V14' stroke='black' stroke-width='2.5' fill='none'/><path d='M21.3 12h28.5v6H21.3z' fill='black'/></svg>",
+      "n": 8
+     },
+     {
+      "v": "Pause",
+      "bild": "zeichen:leise",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Echo-Rhythmen und Beispielpartitur",
+    "art": "text",
+    "text": "Echo-Rhythmen, jeder mit vier Schlägen\n1:   ta   ta   ta   ta\n2:   ta   ta   ti-ti   ta\n3:   ti-ti   ta   ti-ti   ta\n4:   ta   Pause   ta   Pause\n5:   ti-ti   ti-ti   ta   Pause\n\nBeispielpartitur mit acht Schlägen\nTakt 1:   ta   ta   ti-ti   ta\nTakt 2:   ti-ti   ti-ti   ta   Pause"
+   },
+   {
+    "id": "k4",
+    "name": "Ideenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Setzt an eine Stelle eine Pause."
+     },
+     {
+      "v": "Legt den zweiten Takt wie den ersten. Tauscht dann eine Karte."
+     },
+     {
+      "v": "Tauscht ein „ta“ gegen ein „ti-ti“."
+     },
+     {
+      "v": "Nehmt für den zweiten Takt einen anderen Klang."
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Komponistin, Komponist\nIch schaffe ein Musikstück."
+     },
+     {
+      "v": "Interpretin, Interpret\nIch bringe das Stück von jemandem zum Klingen."
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Stimmt das über Mozart?\nVorher:   ja ___   nein ___\nNachher:   ja ___   nein ___\n\nSo entsteht ein Stück\n1. erfinden\n2. ausprobieren\n3. verbessern\n4. aufschreiben\n\nMerksatz\nKomponisten schaffen ein Stück, Interpreten bringen es zum Klingen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Stücke werden eins",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Setzt euer Stück und das der Nachbargruppe zusammen. Welches kommt zuerst? Kommt eines am Ende noch einmal?“\nErklärt: „Wer ein Stück so bearbeitet, erstellt ein Arrangement.“\nLässt eine Fassung vorspielen.",
+   "kinder": "Probieren zwei Reihenfolgen aus und entscheiden sich.\nSpielen vor und nennen die Reihenfolge, zum Beispiel: „Erst unseres, dann eures, dann wieder unseres.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "beide Partituren der Tauschpaare"
+    }
+   ],
+   "kommentar": "Das Bearbeiten erweitert die beiden Rollen um eine dritte. Lohnt sich, wenn das Konzert zügig läuft, und fordert vor allem Gruppen mit sicherem Grundschlag."
+  },
+  "dida": {
+   "exemplar": "Acht Schläge aus drei Zeichen sind ein kleines, vollständiges Werk. Die Kinder erfinden, probieren, verändern und schreiben so auf, dass andere es spielen können. Mozarts Skizzen zeigen, dass auch er abwog und überlegte.",
+   "gegenwart": "Drittklässler erfinden auf dem Schulhof Klatschspiele und trommeln auf Tischen. Dass daraus ein Stück mit Titel und Namen werden kann, ist für viele neu. Beim Überarbeiten von Texten kennen sie schon erste und zweite Fassungen.",
+   "zukunft": "In Klasse 4 kommen weitere Notenwerte, Vortragszeichen und Komponisten mit ihren Lebenswegen dazu. Wer einmal selbst eine Partitur geschrieben hat, liest fremde Noten mit einer Frage: Wie war das gedacht?",
+   "struktur": "Zwischen der Idee und dem Klang für andere liegt die Aufzeichnung. Die Komponistin legt fest, die Interpretin entscheidet beim Spielen über Klang und Lautstärke. Ist die Partitur ungenau, klingt das Stück anders als gedacht.",
+   "zugang": "Die Karten sind sofort spielbar, auch ohne Instrument und ohne Notenlesen. Der Satz über Mozart weckt Widerspruch oder Bewunderung, beides lässt sich am Ende mit der eigenen Erfahrung vergleichen.",
+   "reduktion": "Komponiert wird nur Rhythmus, Tonhöhen bleiben weg. Drei Zeichen von je einem Schlag genügen, damit jeder Takt aufgeht. Von Mozart wird nur die Arbeitsweise genannt, sein Lebensweg kommt in einer anderen Stunde.",
+   "methodik": "Die Gruppe legt mit Karten statt sofort zu schreiben, weil sich Karten ohne Radieren umlegen lassen. Der Tausch steht vor dem Konzert, damit alle Kinder beide Rollen übernehmen. Eine Bewegungspause ist nicht nötig, da fast durchgehend mit dem Körper musiziert wird.",
+   "diff": "Alle erfinden, verändern und spielen ein fremdes Stück. Basis startet mit einem fertigen ersten Takt und Ideenkarten. Erweitert plant sechzehn Schläge mit Wiederholung und Lautstärke. Entschieden wird nach fünf Minuten: Liegt noch keine Reihe, bekommt die Gruppe den Starttakt.",
+   "schwierig": "Die Pause wird übersprungen: Hände hörbar öffnen lassen und „sch“ flüstern. Eine Gruppe streitet um Karten: Jedes Kind bestimmt zwei Felder. Eine Gruppe will nichts ändern: beide Fassungen vorspielen und die Nachbarn wählen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Rhythmuskarten in der Gruppe einen Rhythmus aus acht Schlägen erfinden.",
+   "Die Schülerinnen und Schüler können nach dem ersten Vorspielen an mindestens einer Stelle hörbar die erste Fassung verändern.",
+   "Die Schülerinnen und Schüler können nach der Partitur einer anderen Gruppe im gemeinsamen Grundschlag ein fremdes Stück vortragen.",
+   "Die Schülerinnen und Schüler können am eigenen Stück mit passenden Fachwörtern die Aufgaben von Komponist und Interpret erklären."
+  ]
+ },
+ "blaetter": []
+}

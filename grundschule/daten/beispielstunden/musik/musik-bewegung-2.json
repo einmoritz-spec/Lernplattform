@@ -1,0 +1,465 @@
+{
+ "thema": "musik/musik-bewegung",
+ "titel": "Gehen, trippeln, hüpfen: Wir legen einen Bewegungsweg",
+ "kurz": "Zum Lied und zu gesprochenen Rhythmen probieren die Kinder Gangarten aus, legen mit Karten einen Weg und führen ihn als Rätsel für die anderen auf.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Tempo und Pausen mit passenden Gangarten darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-1",
+    "t": "grafische und verbale Vorgaben in Bewegung umsetzen,"
+   }
+  },
+  "kinderziel": "Ich gehe, trippele, hüpfe und stoppe so, wie ich es höre oder auf den Karten sehe.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum Lied „Alle meine Entchen“",
+     "mass": "passend",
+     "inhalt": "langsames und schnelles Tempo mit den Füßen",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitgehen neben einem sicheren Kind",
+     "erw": "durch eine eigene Bewegung für das mittlere Tempo"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "in einer selbst gewählten Reihenfolge",
+     "inhalt": "einen Weg aus vier Gangartenkarten",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Gangarten Gehen, Trippeln und Stopp",
+     "erw": "mit allen vier Karten und einem doppelt langen Teil"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorführen",
+     "mass": "gemeinsam und im Tempo der sprechenden Stimme",
+     "inhalt": "den Kartenweg",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger auf die Karte zeigend und mitsprechend",
+     "erw": "ohne Blick auf die Karten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuschauen",
+     "mass": "mit den Wörtern „schnell“ und „langsam“",
+     "inhalt": "die Gangarten einer anderen Gruppe",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die passende Tafelkarte",
+     "erw": "mit dem Satz „Erst …, dann …, am Ende …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Stopptanz mit den Entchen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt vorher im Liederbuch „Vorzählen“ aus.\nZeigt das Stopp-Zeichen: offene Hand hoch und auf „Anhalten“ tippen.\nSpielt „Alle meine Entchen“ mit Tempo 70 Prozent, die Kinder gehen im Raum. Das Lied ist kurz. Ist es von selbst zu Ende, gleich wieder auf „Abspielen“ tippen und sagen: „Weiter.“ Stopp ist nur, wenn die Hand oben ist.\nHält das Lied mehrmals mitten drin an. Danach beginnt es wieder von vorn.\nStellt dann auf 120 Prozent und hält noch zweimal an.\nFragt: „Was haben eure Füße bei der schnellen Musik anders gemacht?“\nSagt das Ziel: „Wir legen heute einen Weg, auf dem man Gangarten hört und sieht.“",
+    "kinder": "Gehen im Raum mit Abstand.\nStehen beim Stopp wie Statuen.\nSagen: „Ich habe kleine Schritte gemacht“, „ich war schneller“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App (Musik, Lieder): „Alle meine Entchen“, D-Dur, 4/4-Takt, Regler Tempo"
+     },
+     {
+      "typ": "frei",
+      "name": "Lautsprecher"
+     }
+    ],
+    "kommentar": "Dasselbe Lied in zwei Tempi macht den Unterschied hörbar, ohne dass sich sonst etwas ändert. Der Stopp gibt der Stille eine eigene Bewegung."
+   },
+   {
+    "phase": "Vier Gangarten probieren",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Heftet die vier großen Karten an und spricht je ein Muster, während sie es vormacht:\nGehen: „tam, tam, tam, tam“ in ruhigem Tempo.\nTrippeln: „ti-ti, ti-ti, ti-ti, ti-ti“, doppelt so viele Schritte.\nHüpfen: „hop-sa, hop-sa, hop-sa, hop-sa“.\nStopp: still bleiben und leise bis 4 im Kopf zählen.\nMischt die Muster und zeigt dazu auf die Karte.",
+    "kinder": "Sprechen jedes Muster mit und bewegen sich dazu.\nZählen beim Stopp stumm mit.\nWechseln, wenn sich die Karte ändert.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Karten für die Tafel"
+     }
+    ],
+    "kommentar": "Sprechsilben tragen das Tempo, ohne dass Instrumente nötig sind. Das Zeichen auf der Karte wird mit Klang und Bewegung verbunden, bevor die Gruppen es selbst lesen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gehen, Trippeln und Stopp mitmachen. Wer nicht laufen kann, klopft die Silben auf die Knie."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beim Hüpfen die Silben selbst sprechen und den Wechsel ohne Vormachen ausführen."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Bewegungsweg",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernwerkstatt",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt Vierergruppen ein und gibt jeder Gruppe einen Kartensatz.\nSagt: „Wählt vier Karten und legt sie in eine Reihe. Eine Gangart darf zweimal vorkommen, Stopp einmal. Ein Kind spricht die Silben, drei bewegen sich. Jede Karte dauert viermal ihr Wort.“\nErinnert: „Gesprochen wird mit Zimmerstimme.“\nGibt nach der Hälfte das Zeichen: „Ein anderes Kind spricht.“\nHilft mit der Frage: „Woran hört man, wann ihr zur nächsten Karte geht?“",
+    "kinder": "Legen ihren Weg auf den Boden.\nSprechen die Silben und bewegen sich Karte für Karte.\nÄndern die Reihenfolge, wenn ein Wechsel nicht klappt.\nWechseln die Sprechrolle und üben den ganzen Weg zweimal ohne Halt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gangartenkarten"
+     }
+    ],
+    "kommentar": "Die Karten halten die Folge fest, sodass die Gruppe über Reihenfolge und Wechsel verhandeln kann. Die sprechende Stimme ersetzt das Instrument und hält den Raum leise genug.",
+    "auftrag": [
+     "13 Minuten",
+     "Legt vier Karten und bewegt euch dazu.",
+     "Zu viert: ein Kind spricht, drei bewegen sich",
+     "Große Karten an der Tafel",
+     "Fertig, wenn ihr den Weg zweimal ohne Halt schafft.",
+     "Die Lehrkraft schaut einen Durchgang an.",
+     "Bewegungsweg aus vier Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Drei Gangarten (Gehen, Trippeln, Stopp) legen und auf die Karte zeigen, die gerade dran ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle vier Gangarten verwenden, eine Karte doppelt so lang machen und dafür ein Zeichen vereinbaren."
+     }
+    ]
+   },
+   {
+    "phase": "Ratet unseren Weg",
+    "min": 8,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt je zwei Gruppen als Ratepaar zusammen, jedes Paar in eine eigene Ecke. Die erste Gruppe dreht ihre Karten um.\nSagt: „Eine Gruppe zeigt ihren Weg, die andere merkt sich die Gangarten. Was kam zuerst?“\nLässt nach dem Raten die Karten aufdecken und gibt nach drei Minuten das Zeichen zum Tauschen.\nBittet am Ende eine Gruppe, ihren Weg allen zu zeigen. Ein Kind legt die Folge mit den großen Karten an der Tafel nach.",
+    "kinder": "Führen ihren Weg der Partnergruppe vor, das Sprechkind beginnt mit „eins, zwei, los“.\nSchauen zu und nennen: „Erst langsam gegangen, dann schnell getrippelt.“\nDecken die Karten auf, vergleichen und tauschen.\nSehen eine Gruppe vor der Klasse und helfen beim Nachlegen an der Tafel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Karten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gangartenkarten"
+     }
+    ],
+    "kommentar": "Raten verlangt genaues Hinsehen und Hören und gibt jeder Vorführung ein Publikum mit Aufgabe. In Ratepaaren kommen alle sechs Gruppen in acht Minuten dran.",
+    "auftrag": [
+     "8 Minuten",
+     "Führt euren Weg vor und ratet den Weg der anderen.",
+     "Zwei Gruppen als Ratepaar",
+     "Große Karten an der Tafel",
+     "Fertig, wenn beide Gruppen gezeigt und geraten haben.",
+     "Karten aufdecken und vergleichen",
+     "Vorführung mit Rätsel"
+    ]
+   },
+   {
+    "phase": "Reflexion: Schnell, langsam, still",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Tafelbild entwickeln",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zieht drei Spalten an die Tafel: langsam, schnell, still.\nFragt: „Wohin gehört Gehen? Wohin Trippeln? Wohin Stopp?“ und lässt Kinder die Karten anheften.\nFragt: „Und Hüpfen?“ Lässt beide Meinungen gelten, wenn sie begründet werden.\nSpielt leise noch einmal „Alle meine Entchen“, die Kinder zeigen mit zwei Fingern auf dem Oberschenkel das Tempo.\nDaumenprobe: „Ich höre, ob ich gehen oder trippeln soll.“",
+    "kinder": "Heften die Karten in die Spalten und begründen: „Trippeln sind viele kleine Schritte.“\nÜberlegen zum Hüpfen: „Es ist lang und kurz.“\nGehen mit den Fingern im Tempo des Liedes.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Karten für die Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Alle meine Entchen“"
+     }
+    ],
+    "kommentar": "Die Ordnung nach Tempo sichert die Begriffe für alle und bleibt als Tafelbild sichtbar. Das Lied vom Anfang schließt den Bogen in Ruhe."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Kartensatz „Gangartenkarten“\nLehrkraft: große Karten für die Tafel (2 Sätze), 4 Magnete, Gerät mit der App und Lautsprecher\nFreier Platz im Klassenraum oder im Bewegungsraum",
+  "notizen": "Plan B\n– Ohne Gerät: selbst singen, erst langsam, dann schnell, und zum Stopp mitten im Wort anhalten. Danach wieder von vorn beginnen.\n– Raum zu eng: Die Gruppen üben nacheinander oder bewegen sich mit den Fingern auf dem Tisch.\nErwartetes Ergebnis\n– Wege wie Gehen, Trippeln, Stopp, Hüpfen mit hörbaren Wechseln.\n– Gehen gehört zu langsam, Trippeln zu schnell, Stopp zu still. Hüpfen darf begründet zugeordnet werden.\nSicherheit\n– Karten auf dem Boden rutschen: daneben gehen, nicht darauf treten. Abstand zwischen den Gruppen.\nOrganisation\n– Stopp: offene Hand hoch. Gruppen sprechen mit Zimmerstimme.\n– Wer nicht mittanzen kann, ist Sprechkind oder legt und zeigt die Karten.",
+  "sachanalyse": "Gangarten und Tempo\n– Eine Unterrichtsidee für die Klassen 1 und 2: Kinder setzen vorgegebene Rhythmen in Gangarten eines Pferdes um [[sddguvw 32]]\n– Den Rhythmus dafür geben Lehrkraft, ein Kind oder passende Musik vor [[sddguvw 32]]\n– Ausgangspunkt zum freien Bewegen können Gehen, Hüpfen und Drehen sein [[muawege 9]]\n– Gebunden bewegt sich, wer sich nach den gleichmäßigen Schlägen und dem Metrum der Musik richtet [[mubestup]]\nTreffen und Verfehlen\n– Kinder, die zum Metronom gingen, trafen den Takt in ihrem selbst gewählten Gehtempo am besten [[mubegoet]]\n– Ein um ein Zehntel langsameres Tempo gelang ihnen am schlechtesten [[mubegoet]]\nStopp als Signal\n– Auf den Musikstopp hin können Kinder eine Haltung einnehmen und bis zum nächsten Signal halten [[sddguvw 12–13]]\nDie Gruppe\n– Haben alle dasselbe Metrum im Kopf, fällt die gleichzeitige Bewegung leichter [[mubestup]]",
+  "lernvoraussetzungen": "Die Kinder können gehen, laufen und hüpfen und kennen ein Zeichen zum Stillwerden. Kurze Aufträge in einer Vierergruppe werden mit Hilfe befolgt. Lesen ist kaum nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sich auf ein Zeichen hin still hinstellen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Silben gleichmäßig mitsprechen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich in einer Vierergruppe auf eine Reihenfolge einigen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Schnell und laut sind dasselbe."
+    },
+    {
+     "t": "Jedes Kind nimmt sein eigenes Tempo, obwohl die Gruppe gemeinsam gehen soll."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Karten statt vier für die Basisgruppe",
+     "art": "diff"
+    },
+    {
+     "t": "Doppelt lange Karte mit eigenem Zeichen für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Gehen, trippeln, hüpfen beim Tun laut sagen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze vorher schneiden und je Gruppe bündeln",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum Lied „Alle meine Entchen“ passend langsames und schnelles Tempo mit den Füßen zeigen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe in einer selbst gewählten Reihenfolge einen Weg aus vier Gangartenkarten gestalten.",
+   "Die Schülerinnen und Schüler können beim Vorführen gemeinsam und im Tempo der sprechenden Stimme den Kartenweg ausführen.",
+   "Die Schülerinnen und Schüler können beim Zuschauen mit den Wörtern „schnell“ und „langsam“ die Gangarten einer anderen Gruppe benennen."
+  ],
+  "vorher": [
+   {
+    "t": "Gangartenkarten drucken und schneiden, je Gruppe einen Satz bündeln",
+    "tage": 1
+   },
+   {
+    "t": "Große Karten für die Tafel drucken",
+    "tage": 1
+   },
+   {
+    "t": "Lied in der App aufrufen und das Verstellen des Tempos ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Platz schaffen oder den Bewegungsraum buchen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gangartenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "gehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black'><circle cx='8' cy='32' r='6'/><circle cx='24' cy='32' r='6'/><circle cx='40' cy='32' r='6'/><circle cx='56' cy='32' r='6'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "trippeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black'><circle cx='4' cy='32' r='3'/><circle cx='12' cy='32' r='3'/><circle cx='20' cy='32' r='3'/><circle cx='28' cy='32' r='3'/><circle cx='36' cy='32' r='3'/><circle cx='44' cy='32' r='3'/><circle cx='52' cy='32' r='3'/><circle cx='60' cy='32' r='3'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "hüpfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round'><path d='M6 46q11-34 22 0q4-14 8 0q11-34 22 0'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "Stopp",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black'><rect x='16' y='16' width='32' height='32'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Große Karten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "gehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black'><circle cx='8' cy='32' r='6'/><circle cx='24' cy='32' r='6'/><circle cx='40' cy='32' r='6'/><circle cx='56' cy='32' r='6'/></svg>"
+     },
+     {
+      "v": "trippeln",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black'><circle cx='4' cy='32' r='3'/><circle cx='12' cy='32' r='3'/><circle cx='20' cy='32' r='3'/><circle cx='28' cy='32' r='3'/><circle cx='36' cy='32' r='3'/><circle cx='44' cy='32' r='3'/><circle cx='52' cy='32' r='3'/><circle cx='60' cy='32' r='3'/></svg>"
+     },
+     {
+      "v": "hüpfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round'><path d='M6 46q11-34 22 0q4-14 8 0q11-34 22 0'/></svg>"
+     },
+     {
+      "v": "Stopp",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black'><rect x='16' y='16' width='32' height='32'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Wege werden einer",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Erkunden",
+    "Präsentation"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Legt die Wege zweier Gruppen hintereinander: „Acht Karten, ein langer Weg. Was müsst ihr an der Nahtstelle verabreden?“",
+   "kinder": "Verabreden ein Zeichen für den Übergang und führen beide Wege nacheinander ohne Halt aus. Eine Gruppe beginnt, die andere übernimmt.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Gangartenkarten"
+    }
+   ],
+   "kommentar": "Der Übergang zwischen zwei Gruppen verlangt genaues Hören auf das Ende des anderen Teils. Lohnt sich, wenn alle Gruppen früh sicher sind."
+  },
+  "dida": {
+   "exemplar": "Gehen, Trippeln, Hüpfen und Stehen stehen für die Grundfrage jeder Bewegung zur Musik: Wie schnell ist sie, wie ist sie gegliedert, wo schweigt sie? Wer das an vier Gangarten erlebt, kann es auf andere Lieder und Tänze anwenden.",
+   "gegenwart": "Stopptanz kennen viele Kinder von Geburtstagen, und auf dem Schulhof wechseln sie ständig zwischen Gehen, Rennen und Hüpfen. In der Stunde entscheidet das Gehörte, welche dieser Bewegungen passt.",
+   "zukunft": "Aus Gehen und Trippeln werden später Viertel und Achtel und aus der Kartenreihe eine grafische Partitur. Kreis- und Gassentänze setzen voraus, dass eine Gruppe gleichzeitig beginnt, wechselt und endet.",
+   "struktur": "Tempo bestimmt, wie dicht die Schritte aufeinander folgen. Die Reihenfolge der Karten gliedert die Zeit in Abschnitte, und jeder Wechsel braucht ein gemeinsames Signal aus Stimme oder Musik. Die Pause ist ein eigener Abschnitt mit eigener Haltung.",
+   "zugang": "Ein bekanntes Lied, das plötzlich viel schneller läuft, bringt die Füße von selbst in Bedrängnis. Daraus entsteht die Frage, welche Schritte zu welcher Musik passen, und die Karten geben den Antworten eine Form.",
+   "reduktion": "Ausgewählt sind vier deutlich verschiedene Bewegungen. Notenwerte, Taktarten und das allmähliche Schnellerwerden bleiben weg. Die Zeichen auf den Karten sind Verabredungen der Klasse und keine Notenschrift, sie zeigen aber richtig, was dicht oder weit auseinander liegt.",
+   "methodik": "Erst alle gemeinsam mit Vormachen, dann die Gruppe mit eigenem Weg, dann das Raten. Die Gruppen sprechen Silben statt zu trommeln, weil sechs Trommeln in einem Raum jedes Tempo verwischen würden. Karten auf dem Boden lassen sich umlegen, ein aufgeschriebener Plan nicht so leicht.",
+   "diff": "Alle probieren die Gangarten, legen einen Weg und führen vor. Basis hat drei Karten und zeigt mit dem Finger mit. Erweitert nutzt vier Karten, verlängert eine und vereinbart dafür ein Zeichen. Entschieden wird beim Üben: Wer zweimal ohne Halt durchkommt, bekommt die Zusatzaufgabe.",
+   "schwierig": "Eine Gruppe hetzt beim Sprechen davon: Die Lehrkraft klatscht kurz das ruhige Tempo mit. Der Wechsel zur nächsten Karte bleibt aus: Das Sprechkind ruft vor jedem Wechsel „und“. Hüpfen gelingt nicht allen: ein Wippen in den Knien gilt ebenso."
+  }
+ },
+ "blaetter": []
+}

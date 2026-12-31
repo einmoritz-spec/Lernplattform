@@ -1,0 +1,561 @@
+{
+ "thema": "musik/vortragszeichen",
+ "quellenThemen": [
+  "musik/genau-hoeren"
+ ],
+ "titel": "Schnell heißt laut? Die Wanze macht die Probe",
+ "kurz": "Die Kinder prüfen einen Satz über schnell und laut, singen eine Liedzeile auf vier Arten und erraten in vier Ecken, was sie hören.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Laut und leise von schnell und langsam unterscheiden und beides mit Stimme und Punktbildern darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "musikalische Unterscheidungsmerkmale (Dynamik, Tempo, Klangfarbe) erkennen, körperlich und grafisch darstellen und mit eigenen Worten beschreiben (DS)."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, ob schnelle Musik immer laut sein muss.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach einer Punktekarte",
+     "mass": "im passenden Tempo und in der passenden Lautstärke",
+     "inhalt": "eine Liedzeile",
+     "op": "singen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zuerst mit Klatschen, dann mit Singen",
+     "erw": "mit zwei Karten direkt hintereinander"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören",
+     "mass": "durch die Wahl einer Ecke",
+     "inhalt": "vier Klangarten",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf Größe und Abstand der Punkte",
+     "erw": "mit einer Begründung in einem Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf einer eigenen Klangkarte",
+     "mass": "mit Punkten und einem Satz",
+     "inhalt": "eine Klangart",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich singe …“",
+     "erw": "mit einem zweiten Satz über das Gegenteil"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Kims Satz",
+     "mass": "mit einem gehörten Beispiel",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum schnelle Musik nicht laut sein muss"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Vormachen von schnell und leise",
+     "erw": "mit den Wörtern „immer“ und „auch“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kim behauptet etwas",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Klatscht mit mir.“ Beginnt langsam und klatscht nach und nach schneller. Stoppt mit erhobener Hand.\nFragt: „Wie war es am Anfang, wie am Ende?“\nHängt die Satzkarte auf und liest vor: „Kim sagt: Wer schnell klatscht, klatscht laut.“\nFragt: „Stimmt das? Zeigt mit dem Daumen, was ihr vermutet.“ Zählt die Daumen und schreibt die Zahlen an.\nNennt das Ziel: „Das prüfen wir heute mit einem Lied.“",
+    "kinder": "Klatschen mit und halten beim Stopp an.\nBeschreiben: „Erst langsam, dann schnell.“ Manche ergänzen: „Und lauter.“\nLesen den Satz mit und zeigen mit dem Daumen, ob sie zustimmen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Kims Satz"
+     }
+    ],
+    "kommentar": "Alle haben gerade selbst geklatscht und können sich ein Urteil bilden. Die gezählten Daumen machen neugierig auf die Probe."
+   },
+   {
+    "phase": "Eine Wanze, vier Arten",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt die erste Strophe von „Auf der Mauer, auf der Lauer“ vor und übt sie mit der Klasse.\nZeigt zwei Handzeichen: Hände eng oder weit für leise und laut. Zwei Finger gehen langsam oder schnell über den Unterarm.\nSingt nur die erste Zeile auf eine Art und fragt: „Laut oder leise? Schnell oder langsam?“ Hängt die passende Punktekarte auf. So kommen alle vier Karten an die Tafel.\nFragt: „Was zeigt die Größe der Punkte? Was zeigt der Abstand?“",
+    "kinder": "Singen das Lied mit.\nMachen die Handzeichen nach.\nAntworten immer mit zwei Wörtern, zum Beispiel: „Leise und schnell.“ Singen die Zeile auf dieselbe Art nach.\nErklären: „Große Punkte sind laut. Enge Punkte sind schnell.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Punktekarten"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Auf der Mauer, auf der Lauer“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Liedtext für die Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Zwei Fragen nach jedem Vorsingen trennen, was im Klang zusammen kommt. Größe und Abstand der Punkte halten diese Trennung im Bild fest."
+   },
+   {
+    "phase": "Punktekarten zu zweit",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Paar vier Punktekarten und liest die vier Schritte vor.\nMacht einen Durchgang mit einem Kind vor.\nHört bei den Paaren zu und fragt: „Was war leicht, was war schwer zusammen?“\nSagt nach fünf Minuten: „Halbzeit. Welche Karten fehlen euch noch?“",
+    "kinder": "Ziehen eine Karte und schauen auf Größe und Abstand der Punkte.\nKlatschen zuerst die Punkte von links nach rechts und singen dann die erste Zeile auf diese Art.\nPrüfen gemeinsam: „War es leise? War es schnell?“\nZiehen die nächste Karte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Punktekarten für Paare"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Vier Schritte zu zweit"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Zu zweit singt jedes Kind viel und niemand allein. Klatschen vor dem Singen klärt erst das Tempo und die Lautstärke, bevor Text und Melodie dazukommen.",
+    "auftrag": [
+     "10 Minuten",
+     "Zieht eine Karte, klatscht die Punkte und singt die Zeile so. Prüft gemeinsam.",
+     "Zu zweit",
+     "Vier Schritte an der Tafel, Handzeichen",
+     "Fertig, wenn ihr alle vier Karten gesungen habt.",
+     "Zwei Fragen: War es so laut, wie die Karte zeigt? War es so schnell?",
+     "Vier Arten, eine Zeile zu singen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klatscht jede Karte zweimal, bevor ihr singt. Beginnt mit „leise und langsam“ und mit „laut und schnell“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zieht zwei Karten und singt die Zeile zweimal ohne Pause, erst nach der ersten, dann nach der zweiten Karte."
+     }
+    ]
+   },
+   {
+    "phase": "Vier Ecken: Was habt ihr gehört?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vier Ecken",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Hängt den zweiten Satz der großen Punktekarten in die vier Ecken und stellt alle in die Mitte.\nSingt die erste Zeile auf eine Art: „Geht leise in die Ecke, die passt.“\nLässt danach vier Paare, die das möchten, je eine Karte ziehen und die Zeile singen. Wer lieber nicht singt, klatscht.\nFragt in einer Ecke: „Woran habt ihr es gehört?“",
+    "kinder": "Hören zu, gehen in eine Ecke und zeigen dort die beiden Handzeichen.\nBegründen: „Es war schnell, aber ganz leise.“\nSingen die Zeile in ihrer Ecke noch einmal so, wie die Karte es zeigt.\nKommen für die nächste Runde in die Mitte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Punktekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Punktekarten für Paare"
+     }
+    ],
+    "kommentar": "Jedes Kind entscheidet sich mit den Füßen. Wer in einer falschen Ecke steht, sieht an der Karte, ob es an der Größe oder am Abstand der Punkte lag."
+   },
+   {
+    "phase": "Meine Klangkarte",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt halbe Blätter: „Male eine Reihe Punkte und schreibe einen Satz dazu.“\nZeigt auf die Tafel: „Hier findest du die Wörter.“",
+    "kinder": "Wählen eine der vier Arten und malen die Punkte in passender Größe und mit passendem Abstand.\nSchreiben zum Beispiel: „Ich singe leise und schnell.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 halbes A4-Blatt mit Schreibzeile, Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Jedes Kind hält eine Klangart in zwei Formen fest. Passen Bild und Satz zusammen, sind die beiden Merkmale getrennt.",
+    "auftrag": [
+     "5 Minuten",
+     "Male eine Punktereihe und schreibe einen Satz dazu.",
+     "Allein",
+     "Wörter und Punktekarten an der Tafel",
+     "Fertig, wenn Punkte und Satz zusammenpassen.",
+     "Dein Nachbarkind liest den Satz und schaut auf die Punkte.",
+     "Klangkarte mit Punkten und Satz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibe den Satzanfang „Ich singe …“ von der Tafel ab und ergänze zwei Wörter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibe einen zweiten Satz über das Gegenteil, zum Beispiel: „Das Gegenteil ist laut und langsam.“"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Hat Kim recht?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hält zwei Klangkarten hoch, deren Kinder zugestimmt haben. Die Klasse singt sie.\nZeigt auf Kims Satz: „Stimmt er? Beweist es mir mit den Händen.“\nFragt: „Wie muss Kim den Satz ändern?“ Schreibt den neuen Satz an die Tafel.\nVergleicht mit den Daumen vom Anfang: „Wer hat heute etwas anderes herausgefunden, als er vermutet hat?“",
+    "kinder": "Prüfen zu zweit, ob Punkte und Satz auf der Karte zusammenpassen, und singen danach.\nKlatschen schnell und leise, dann langsam und laut.\nSchlagen vor: „Wer schnell klatscht, kann laut oder leise klatschen.“\nLesen den neuen Satz gemeinsam und erzählen, was sie überrascht hat.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Kims Satz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Klangkarten der Kinder"
+     }
+    ],
+    "kommentar": "Ein einziges Gegenbeispiel genügt, um Kims Satz zu widerlegen, und die Klasse kann es selbst vorführen. Der Blick auf die Daumen würdigt, dass man seine Meinung ändern darf."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Und dazwischen?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Tafelbild entwickeln"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Fragt: „Wie sehen Punkte aus, wenn wir mittellaut und mittelschnell singen?“\nZeichnet nach den Vorschlägen sechs mittelgroße Punkte an. Die Reihe ist so lang wie auf den anderen Karten.\nSingt mit der Klasse die Zeile dreimal: langsam, mittel und schnell. Die Lautstärke bleibt mittel.",
+   "kinder": "Beschreiben: „Nicht so groß und nicht so klein. Der Abstand ist auch dazwischen.“\nKlatschen die sechs Punkte und singen die Zeile.\nVergleichen, welche der drei Fassungen am besten zur Wanze passt, und sagen, warum.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Tafelbild"
+    },
+    {
+     "typ": "frei",
+     "name": "Kreide"
+    }
+   ],
+   "kommentar": "Zu den Gegensätzen kommt die mittlere Stufe, und die Kinder übertragen die Regeln für Größe und Abstand selbst. Das lohnt sich, wenn die vier Ecken sicher gelangen. Für das Stundenziel ist es nicht nötig."
+  },
+  "material": "Je Kind: 1 halbes A4-Blatt mit einer Schreibzeile in der Lineatur der Klasse 2, Bleistift\nLehrkraft: Magnete, Kreide, Klebestreifen für die Karten in den Ecken, Tafelgerät oder die eigene Stimme für das Lied",
+  "notizen": "Plan B\n– Ohne Tafelgerät: Die Lehrkraft singt vor. Es wird keine Aufnahme gebraucht.\n– Wird die Klasse beim schnellen Klatschen nicht lauter, bleibt Kims Satz trotzdem die Frage der Stunde.\n– Zu wenig Platz für vier Ecken: Alle zeigen am Platz beide Handzeichen.\n– Zeit knapp: Bei den Ecken singen nur zwei Paare.\nErwartete Ergebnisse\n– Der neue Satz lautet etwa: Wer schnell klatscht, kann laut oder leise klatschen.\nTöne und Tempo für die Lehrkraft\n– Das Lied steht in der App in C-Dur und beginnt mit c'. Ist das zu tief, beginnt es einen oder zwei Töne höher.\n– Die erste Zeile dauert acht Schläge. Langsam sind hier 60, schnell 120 Schläge in der Minute.\n– Vier langsame und acht schnelle Punkte dauern dann gleich lang: vier Sekunden. Die langsame Reihe reicht für die halbe Zeile, beim Mitklatschen kommt sie zweimal.\nOrganisation\n– Niemand muss allein vorsingen. Gesungen wird zu zweit oder mit allen.\n– Laut heißt kräftig und nicht geschrien.\n– In die Ecken wird gegangen, nicht gerannt.",
+  "sachanalyse": "Zwei verschiedene Dinge\n– Zeichen für den Vortrag betreffen unter anderem die Lautstärke und die Geschwindigkeit. Dynamik und Tempo sind zwei getrennte Bereiche [[mudomt]]\n– Leise ist das Gegenteil von laut und heißt, dass etwas nur schwach zu hören ist [[mudleise]]\n– Langsam ist das Gegenteil von schnell und heißt, dass etwas viel Zeit braucht [[mudlangs]]\n– Schnell und langsam gelten neben hoch und tief und laut und leise als eigenes Merkmal der Musik [[muaprim 106]]\nTempo und Lautstärke genauer\n– Das Tempo lässt sich in Schlägen je Minute angeben. 60 Viertel in der Minute bedeuten ein Viertel je Sekunde [[mudomt]]\n– Ein gleichbleibendes Tempo kann ein Metronom vorgeben, zum Beispiel mit hörbaren Impulsen [[mudmetro]]\n– Bei gleicher Tonhöhe wird der Schall lauter, wenn die Druckschwankungen größer werden [[muduba]]\n– Eine leicht gezupfte Saite schwingt wenig und klingt leise, eine kräftig angeschlagene schwingt stärker und klingt laut [[ubaknall]]\nWas Kinder vermischen\n– Sollten Kinder mit einer Spieluhr lauter spielen, drehten praktisch alle schneller an der Kurbel [[boeschl18 134]]",
+  "lernvoraussetzungen": "Gebraucht werden die Wörter laut, leise, schnell und langsam und das Lesen kurzer Sätze. Die Kinder arbeiten zu zweit nach vier Schritten. Das Lied wird in der Stunde vorgesungen und geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "laut und leise sowie schnell und langsam im Alltag richtig verwenden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "gleichmäßig klatschen und eine kurze Zeile nachsingen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit nach vorgegebenen Schritten arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Lauter spielen wird mit schneller drehen verbunden, so in einem Versuch mit einer Spieluhr.",
+     "b": [
+      "boeschl18",
+      "134"
+     ]
+    },
+    {
+     "t": "Geplante Schwierigkeit: Beim leisen Singen könnten die Paare auch langsamer werden."
+    },
+    {
+     "t": "Geplante Schwierigkeit: Viele kleine Punkte könnten als laut gelesen werden, weil es viele sind."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Jede Karte zweimal klatschen, Satzanfang an der Tafel",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Karten ohne Pause singen, zweiter Satz über das Gegenteil",
+     "art": "diff"
+    },
+    {
+     "t": "Immer mit zwei Wörtern antworten: laut oder leise, schnell oder langsam",
+     "art": "sprache"
+    },
+    {
+     "t": "Bei den Karten zuerst nach der Größe, dann nach dem Abstand fragen",
+     "art": "methode"
+    },
+    {
+     "t": "Wege zu den Ecken freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Punktekarten und Kims Satz drucken und schneiden, je Paar vier Karten",
+    "tage": 1
+   },
+   {
+    "t": "Halbe Blätter mit einer Schreibzeile vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Die erste Liedzeile auf alle vier Arten singen üben, besonders leise und schnell sowie laut und langsam",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Punktekarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "leise und langsam",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='8' cy='32' r='1.2'/><circle cx='24' cy='32' r='1.2'/><circle cx='40' cy='32' r='1.2'/><circle cx='56' cy='32' r='1.2'/></svg>"
+     },
+     {
+      "v": "leise und schnell",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='4' cy='32' r='1.2'/><circle cx='12' cy='32' r='1.2'/><circle cx='20' cy='32' r='1.2'/><circle cx='28' cy='32' r='1.2'/><circle cx='36' cy='32' r='1.2'/><circle cx='44' cy='32' r='1.2'/><circle cx='52' cy='32' r='1.2'/><circle cx='60' cy='32' r='1.2'/></svg>"
+     },
+     {
+      "v": "laut und langsam",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='8' cy='32' r='3.1'/><circle cx='24' cy='32' r='3.1'/><circle cx='40' cy='32' r='3.1'/><circle cx='56' cy='32' r='3.1'/></svg>"
+     },
+     {
+      "v": "laut und schnell",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='4' cy='32' r='3.1'/><circle cx='12' cy='32' r='3.1'/><circle cx='20' cy='32' r='3.1'/><circle cx='28' cy='32' r='3.1'/><circle cx='36' cy='32' r='3.1'/><circle cx='44' cy='32' r='3.1'/><circle cx='52' cy='32' r='3.1'/><circle cx='60' cy='32' r='3.1'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Punktekarten für Paare",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 14,
+    "liste": [
+     {
+      "v": "leise und langsam",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='8' cy='32' r='1.2'/><circle cx='24' cy='32' r='1.2'/><circle cx='40' cy='32' r='1.2'/><circle cx='56' cy='32' r='1.2'/></svg>"
+     },
+     {
+      "v": "leise und schnell",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='4' cy='32' r='1.2'/><circle cx='12' cy='32' r='1.2'/><circle cx='20' cy='32' r='1.2'/><circle cx='28' cy='32' r='1.2'/><circle cx='36' cy='32' r='1.2'/><circle cx='44' cy='32' r='1.2'/><circle cx='52' cy='32' r='1.2'/><circle cx='60' cy='32' r='1.2'/></svg>"
+     },
+     {
+      "v": "laut und langsam",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='8' cy='32' r='3.1'/><circle cx='24' cy='32' r='3.1'/><circle cx='40' cy='32' r='3.1'/><circle cx='56' cy='32' r='3.1'/></svg>"
+     },
+     {
+      "v": "laut und schnell",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='4' cy='32' r='3.1'/><circle cx='12' cy='32' r='3.1'/><circle cx='20' cy='32' r='3.1'/><circle cx='28' cy='32' r='3.1'/><circle cx='36' cy='32' r='3.1'/><circle cx='44' cy='32' r='3.1'/><circle cx='52' cy='32' r='3.1'/><circle cx='60' cy='32' r='3.1'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Kims Satz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kim sagt: Wer schnell klatscht, klatscht laut.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Muss schnell immer laut sein?\n\n(Die vier großen Punktekarten anhängen)\n\nGröße der Punkte:          klein = leise          groß = laut\nAbstand der Punkte:          weit = langsam          eng = schnell\n\nIch singe … und …\n\nNeuer Satz für Kim:\nWer schnell klatscht, kann laut oder leise klatschen."
+   },
+   {
+    "id": "k5",
+    "name": "Liedtext für die Lehrkraft",
+    "art": "text",
+    "text": "Auf der Mauer, auf der Lauer\n\nAuf der Mauer, auf der Lauer sitzt ’ne kleine Wanze.\nAuf der Mauer, auf der Lauer sitzt ’ne kleine Wanze.\nSeht euch mal die Wanze an, wie die Wanze tanzen kann!\nAuf der Mauer, auf der Lauer sitzt ’ne kleine Wanze.\n\nText und Melodie: Volksweise"
+   },
+   {
+    "id": "k6",
+    "name": "Vier Schritte zu zweit",
+    "art": "text",
+    "text": "So übt ihr zu zweit\n\n1. Zieht eine Karte.\n2. Klatscht die Punkte.\n3. Singt die erste Zeile so.\n4. Prüft: War es richtig laut? War es richtig schnell?"
+   }
+  ],
+  "dida": {
+   "gegenwart": "Laut, leise, schnell und langsam sind Wörter, mit denen Kinder der Klasse 2 jeden Tag umgehen, beim Rennen, Rufen und Singen. Kims Satz macht daraus eine Behauptung, über die sich streiten lässt. Mit einem Quatschlied über eine Wanze können die Kinder sie selbst überprüfen.",
+   "zukunft": "Später lernen die Kinder für laut und leise andere Zeichen und Wörter als für schnell und langsam. Wer beides schon getrennt gehört und gesungen hat, kann diese Zeichen besser auseinanderhalten. Das Prüfen einer Behauptung durch ein Gegenbeispiel hilft auch außerhalb der Musik.",
+   "struktur": "Laut oder leise und schnell oder langsam sind zwei Fragen, die sich unabhängig voneinander beantworten lassen. Aus zwei mal zwei Antworten entstehen vier Klangarten. Im Bild entspricht der ersten Frage die Größe der Punkte und der zweiten ihr Abstand.",
+   "exemplar": "Die eine Zeile von der Wanze steht für jede Musik, die sich auf verschiedene Arten vortragen lässt. Text und Töne bleiben gleich, nur zwei Dinge ändern sich. Deshalb ist gut zu hören, was laut und was schnell ausmacht.",
+   "zugang": "Am Anfang steht eine Behauptung, zu der jedes Kind mit dem Daumen Stellung nimmt. Die Neugier richtet sich auf die Frage, wer recht behält. Dass eine Wanze winzig leise huschen und riesig laut schleichen kann, macht das Ausprobieren lustig.",
+   "reduktion": "Ausgewählt sind nur die Gegensätze, also vier Klangarten. Die mittlere Stufe steht in der Reserve. Fachwörter, Buchstabenzeichen und Noten fehlen, weil sie erst später dran sind. Punkte statt Noten sind eine Vereinfachung: Sie zeigen Schläge und nicht die Töne des Liedes. Für Lautstärke und Tempo stimmen sie trotzdem.",
+   "methodik": "Erst klingen alle vier Arten mit der ganzen Klasse, dann üben Paare, dann wird geraten. So gehen alle mit Erfahrung in die Ecken. Die vier Ecken passen genau zu den vier Klangarten und ersetzen ein schriftliches Ankreuzen. Geschrieben wird spät und wenig, weil der Satz nur festhält, was vorher zu hören war.",
+   "diff": "Alle singen vier Karten und gestalten eine Klangkarte. Basis klatscht jede Karte zweimal, beginnt mit den leichteren Verbindungen und nutzt den Satzanfang. Erweitert verbindet zwei Karten ohne Pause und schreibt einen zweiten Satz. Die Lehrkraft entscheidet nach der zweiten Karte: Gelingt sie ohne Nachfrage, kommt der Wechsel dazu.",
+   "schwierig": "Leise wird auch langsam: Das Paar klatscht die acht kleinen Punkte mit zwei Fingern und singt erst dann. Laut und langsam zerfällt: Ein Kind geht die Schläge am Platz mit. In den Ecken laufen viele einem Kind nach: Erst mit geschlossenen Augen beide Handzeichen zeigen, dann losgehen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach einer Punktekarte im passenden Tempo und in der passenden Lautstärke eine Liedzeile singen.",
+   "Die Schülerinnen und Schüler können beim Hören durch die Wahl einer Ecke vier Klangarten unterscheiden.",
+   "Die Schülerinnen und Schüler können auf einer eigenen Klangkarte mit Punkten und einem Satz eine Klangart darstellen.",
+   "Die Schülerinnen und Schüler können an Kims Satz mit einem gehörten Beispiel begründen, warum schnelle Musik nicht laut sein muss."
+  ]
+ },
+ "blaetter": []
+}

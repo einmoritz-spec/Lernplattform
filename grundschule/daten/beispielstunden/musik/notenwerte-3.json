@@ -1,0 +1,980 @@
+{
+ "thema": "musik/notenwerte",
+ "titel": "Psst, die Stille spielt mit: Ein Körperstück mit Pausen",
+ "kurz": "Die Kinder erleben die Stille im Lied vom Reiter, lernen Pausenzeichen lesen und bauen zu viert ein zweistimmiges Körperstück, das sie aufführen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Noten- und Pausenwerte in einem eigenen Körperstück lesen und notieren",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-17",
+    "t": "Noten- und Pausenwerte in Verbindung mit der eigenen Musikpraxis lesen und notieren (BO)"
+   }
+  },
+  "kinderziel": "Heute baue ich mit meiner Gruppe ein Stück, in dem auch die Stille genau stimmt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen und Bewegen",
+     "mass": "geduldig und genau",
+     "inhalt": "die Länge einer Pause",
+     "op": "einhalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit leisem Mitzählen der Finger",
+     "erw": "ohne sichtbare Hilfe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Pausenkarten",
+     "mass": "mit der Zahl der Schläge",
+     "inhalt": "Viertelpause, halbe Pause und ganze Pause",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "für die Viertelpause und die halbe Pause",
+     "erw": "mit der Lage von halber und ganzer Pause an der Linie"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "passend zu vier Schlägen im Takt",
+     "inhalt": "fehlende Pausen in Rhythmen",
+     "op": "ergänzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Legekarten als Hilfe",
+     "erw": "mit zwei eigenen Takten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Legekarten in der Vierergruppe",
+     "mass": "nach drei Bauregeln",
+     "inhalt": "ein zweistimmiges Körperstück mit Pausen",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Viertelnote, zwei Achteln und Viertelpause",
+     "erw": "auch mit halber Note und halber Pause"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Partitur einer anderen Gruppe",
+     "mass": "freundlich und genau",
+     "inhalt": "",
+     "op": "prüfen",
+     "nach": "ob jeder Takt vier Schläge hat"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitzeigen auf den Schlägen",
+     "erw": "mit einem Tipp zur schwierigsten Stelle"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Reiter und die Stille",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt „Hoppe, hoppe Reiter“ und patscht dazu. Bleibt nach „fällt er in den Sumpf“ still, bis die Musik weitergeht.\nLässt es noch einmal gemeinsam singen: „Gebt acht, was nach ‚Sumpf‘ passiert.“\nFragt: „Woher wusstet ihr, wann es weitergeht?“\nLässt die Stille an den Fingern abzählen und nennt das Ziel: „Heute baut ihr ein Stück, in dem auch die Stille genau stimmt.“",
+    "kinder": "Hören zu, manche lachen in die Stille hinein.\nSingen mit und halten nach „Sumpf“ den Atem an.\nAntworten: „Ich habe innerlich weitergezählt.“\nZeigen drei Finger: Drei Schläge lang ist es still.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Hoppe, hoppe Reiter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Die Spannung vor „macht der Reiter“ entsteht nur, wenn alle die Stille gleich lang aushalten. Daraus ergibt sich die Frage, wie man Stille aufschreibt."
+   },
+   {
+    "phase": "Zeichen für die Stille",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Hängt die Pausenkarten auf: „Diese Zeichen sagen: Hier ist Stille. Wie lange, zeigt die Form.“\nZeigt die Lage: Die halbe Pause sitzt auf der Linie, die ganze Pause hängt darunter.\nFührt das Zeichen für Stille ein: beide Hände öffnen, Mund zu.\nLässt die Takte A, B und C sprechen und klatschen: „Welcher Takt ist am längsten still?“ Legt die Takte im Rhythmusbaukasten und lässt mit dem Grundschlag vergleichen.",
+    "kinder": "Vermuten die Längen und ordnen sie: ein, zwei, vier Schläge.\nZeigen mit der flachen Hand: oben sitzen, unten hängen.\nÜben das Öffnen der Hände auf jedem stillen Schlag.\nSpielen die Takte. Antworten: „A und C sind beide zwei Schläge still, B nur einen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pausenkarten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Takte A, B und C"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/notenwerte",
+      "name": "Rhythmusbaukasten: Takte A, B und C, „Mehr Bausteine“ an"
+     }
+    ],
+    "kommentar": "Eine Pause ohne Bewegung verschwindet leicht. Die offenen Hände geben ihr einen festen Platz im Körper, ohne dass ein Klang entsteht."
+   },
+   {
+    "phase": "Bewegungspause: Vier gehen, vier stehen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schlägt gleichmäßig auf eine Trommel oder den Tisch: „Vier Schläge gehen, dann eine ganze Pause stehen.“\nSchlägt nach zwei Durchgängen in der Pause nicht mehr mit.",
+    "kinder": "Gehen vier Schritte durch den Raum und stehen vier Schläge still.\nHalten die Stille nun allein aus und gehen gemeinsam wieder los.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel, Ersatz: Tisch"
+     }
+    ],
+    "kommentar": "Ohne den hörbaren Schlag zeigt sich, ob der Grundschlag innerlich weiterläuft. Gleichzeitig kommt Bewegung in die lange Stunde."
+   },
+   {
+    "phase": "Fehlende Pausen finden",
+    "min": 13,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt „Die Stille hat ihren Platz“ und liest Aufgabe 1 vor.\nErinnert: „Zählt, wie viele Schläge schon da sind. Der Rest ist Stille.“\nZeichnet die Viertelpause groß an die Tafel und lässt sie in der Luft nachfahren.\nLässt gelöste Takte zu zweit klatschen.",
+    "kinder": "Kreisen die Pausen im Lied vom Reiter ein.\nRechnen zum Beispiel: „Ein, zwei, drei Schläge sind da. Es fehlt eine Viertelpause.“\nÜben das Zeichen in der Luft und zeichnen es ein.\nKlatschen und öffnen auf den Pausen die Hände.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Legekarten für die Gruppen"
+     }
+    ],
+    "kommentar": "Hier wird gesichert, was die Gruppen gleich brauchen: Ein Takt ist erst voll, wenn auch die Stille mitgezählt ist.",
+    "auftrag": [
+     "13 Minuten",
+     "Zähle die Schläge und zeichne die fehlenden Pausen.",
+     "Allein, dann mit dem Nachbarkind klatschen",
+     "Legekarten, Pausenkarten an der Tafel",
+     "Fertig, wenn Aufgabe 1 und 2 gelöst sind.",
+     "Zu zweit klatschen: Jeder Takt hat 4 Schläge.",
+     "Blatt „Die Stille hat ihren Platz“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Takte von Aufgabe 2 zuerst mit Legekarten auf den Tisch legen, dann die fehlende Pause einzeichnen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 3 und 4: zwei eigene Takte mit je zwei stillen Schlägen erfinden, vorklatschen und einen Satz mit „weil“ schreiben."
+     }
+    ]
+   },
+   {
+    "phase": "Wir bauen ein Körperstück",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das Beispielstück an der Tafel und spielt es mit drei Kindern vor.\nNennt die Bauregeln: „Jeder Takt hat vier Schläge. Jede Stimme hat mindestens zwei Pausen. An einer Stelle sind alle gemeinsam still.“\nGibt nach zehn Minuten ein Zeichen: „Jetzt aufschreiben.“\nHört in jeder Gruppe zu und fragt: „Wo seid ihr alle still? Hält jemand den Grundschlag im Kopf?“",
+    "kinder": "Hören zu und finden die gemeinsame Stille im zweiten Takt.\nLegen zu zweit je eine Stimme und probieren sie aus.\nLegen um, bis beide Stimmen zusammenpassen, und übertragen sie in die Partitur.\nÜben mit Patschen, Klatschen oder Stampfen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Legekarten für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Beispielstück für die Tafel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Karten lassen sich schnell verschieben, darum wird zuerst gelegt und gespielt und erst danach geschrieben. Die gemeinsame Stille verlangt, dass beide Stimmen aufeinander hören.",
+    "auftrag": [
+     "22 Minuten",
+     "Legt zwei Stimmen, probiert sie aus und schreibt sie auf.",
+     "Zu viert, je zwei Kinder für eine Stimme",
+     "Beispielstück, Legekarten, Bauregeln auf der Partitur",
+     "Fertig, wenn ihr das Stück zweimal ohne Halt spielt.",
+     "Bauregeln auf der Partitur abhaken",
+     "Körperstück mit zwei Stimmen und zwei Takten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit Viertelnote, zwei Achteln und Viertelpause bauen. Stimme 2 darf einen Takt wiederholen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Auch halbe Note und halbe Pause einsetzen. Die halbe Note wird über den Oberschenkel gestrichen, damit sie zwei Schläge lang klingt. Beide Stimmen haben in jedem Takt einen anderen Rhythmus."
+     }
+    ]
+   },
+   {
+    "phase": "Prüfen und verbessern",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppentausch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Lässt je zwei Gruppen zusammenkommen: „Eine Gruppe spielt. Die andere liest in der Partitur mit und zählt die Schläge.“\nGibt den Satzanfang vor: „Eure Stille war genau, als …“ und „Prüft noch einmal Takt …“.\nSchlägt nach vier Minuten zum Wechsel.",
+    "kinder": "Spielen vor oder zeigen auf der Partitur mit.\nSagen zum Beispiel: „Eure Stille war genau, als alle die Hände offen hatten“ oder „Prüft noch einmal Takt 2, da sind es fünf Schläge.“\nTauschen und verbessern ihre Partitur.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Fremde Augen finden überzählige Schläge leichter. Die Partitur beweist sich daran, dass andere mit ihr mitlesen können.",
+    "auftrag": [
+     "9 Minuten",
+     "Spielt vor, lest mit und gebt einen Tipp.",
+     "Zwei Gruppen zusammen",
+     "Satzanfänge an der Tafel",
+     "Fertig, wenn beide Gruppen gespielt haben.",
+     "Alle Takte haben vier Schläge.",
+     "Partitur der Nachbargruppe"
+    ]
+   },
+   {
+    "phase": "Konzert der Stille",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Kündigt die Gruppen an und gibt vier leise Schläge vor.\nGibt den Hörauftrag: „Hebt die Hand, wenn alle gemeinsam still sind.“\nLässt zwischen den Stücken gemeinsam „fällt er in den Sumpf“ bis „Plumps“ singen.",
+    "kinder": "Spielen ihr Stück zweimal hintereinander.\nHören zu und heben die Hand an der stillen Stelle.\nSingen die Zeile als Überleitung und halten die drei stillen Schläge.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Hoppe, hoppe Reiter"
+     }
+    ],
+    "kommentar": "Der Hörauftrag richtet die Aufmerksamkeit auf den Kern. Die Liedzeile verbindet die Stücke und wiederholt die Pause vom Anfang."
+   },
+   {
+    "phase": "Reflexion: War die Stille genau?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Was ist eine Pause in der Musik? Sagt es jemandem, der meint, da sei einfach nichts.“\nZeigt die drei Pausenkarten: „Wie viele Schläge?“\nLässt auf der Zielscheibe einen Punkt setzen: „Unsere Stille war genau.“\nFasst zusammen: „Eine Pause ist eine gemessene Stille.“",
+    "kinder": "Antworten: „Man spielt nicht, aber man zählt weiter.“\nNennen einen, zwei und vier Schläge.\nSetzen ihren Punkt und begründen ihn.\nSprechen den Merksatz mit und halten danach vier Schläge Stille.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pausenkarten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Der Merksatz kommt am Schluss, weil die Kinder ihn nun mit eigener Erfahrung füllen. Die Zielscheibe fragt nach der Genauigkeit, nicht danach, welches Stück am besten gefiel."
+   }
+  ],
+  "material": "Hände, Oberschenkel, Füße und Stimme\n1 Handtrommel, Ersatz: Tisch\nWenn vorhanden: je Gruppe 2 kleine Schlaginstrumente für einen zweiten Durchgang, Ersatz: Körperklänge\nJe Gruppe 1 Partitur und Bleistifte",
+  "notizen": "Plan B\n– Keine Tafel mit Internet: „Hoppe, hoppe Reiter“ selbst singen, die Takte A, B und C mit den Karten zeigen.\n– Kind ohne Gruppe oder ungerade Zahl: Zu fünft hält ein Kind den Grundschlag.\n– Ungerade Zahl von Gruppen: Beim Prüfen gehen drei Gruppen zusammen und geben ihre Partitur im Kreis weiter.\n– Zeit knapp: Beim Konzert spielen je zwei Gruppen direkt nacheinander.\nErwartete Ergebnisse\n– Im Lied bleibt es nach „Sumpf“ drei Schläge still: eine Viertelpause und eine halbe Pause.\n– Beispielstück: gemeinsame Stille auf Schlag 3 und 4 im zweiten Takt.\nOrganisation\n– Bei 24 Kindern sechs Gruppen. Gruppen proben leise mit zwei Fingern, das volle Spiel kommt im Konzert.\n– Stampfen nur im Stehen und mit Abstand.",
+  "sachanalyse": "Gemessene Stille\n– Eine Pause ist eine gemessene Stille, zu jedem Notenwert gibt es einen gleich langen Pausenwert [[mudomtrh 1]]\n– Auch die Pausen halbieren sich von Stufe zu Stufe [[mudomtrh 1]]\n– Im Takt mit Viertelschlag dauert die ganze Pause vier Schläge, die halbe zwei, die Viertelpause einen und die Achtelpause einen halben [[mudomtrh 1]] [[mucomts 1]]\nPausenzeichen\n– Die ganze Pause hängt unter einer Notenlinie, die halbe Pause sitzt auf einer Linie [[mudomtrh 1]]\n– Die Viertelpause hat eine eigene, schwer zu zeichnende Form [[mudomtrh 1]]\nZählen und gestalten\n– Gezählt wird in gleichmäßig wiederkehrenden Schlägen, dem Grundschlag [[mucomts 1]]\n– Lange Noten werden beim lauten Zählen über mehrere Zahlen ausgehalten [[mucomts 1]]\n– Beim Arrangieren wird zuerst mit Körperinstrumenten gearbeitet: Rhythmen sprechen, klatschen, stampfen, Instrumente kommen danach nacheinander dazu [[muawege 9]]\n– Kinder notieren eigene Melodien und spielen sie, Metrum und Notenwerte ergänzt die Lehrkraft oder verbessert sie gemeinsam mit den Kindern [[muawege 9]]",
+  "lernvoraussetzungen": "Viertelnote, zwei Achtel und halbe Note sind mit ihrer Länge bekannt. Die Kinder patschen einen Grundschlag und haben schon in Vierergruppen gearbeitet. Pausenzeichen müssen noch nicht bekannt sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Länge von Viertelnote, zwei Achteln und halber Note nennen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "einen Grundschlag gemeinsam halten",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf eine Lösung einigen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "einen Hinweis freundlich geben und annehmen",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Für diese Stunde eingeplant: Pausen könnten verkürzt werden, weil in ihnen nichts zu tun scheint."
+    },
+    {
+     "t": "Für diese Stunde eingeplant: Halbe und ganze Pause könnten verwechselt werden, weil sie sich ähnlich sehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Legekarten als Hilfe zum Zählen und Probieren",
+     "art": "diff"
+    },
+    {
+     "t": "Halbe Note und halbe Pause als zusätzliche Bausteine",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für den Tipp an die andere Gruppe",
+     "art": "sprache"
+    },
+    {
+     "t": "Stilles Zeichen mit offenen Händen für jede Pause",
+     "art": "methode"
+    },
+    {
+     "t": "Je zwei Kinder teilen sich eine Stimme, niemand spielt allein",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Pausenkarten, Takte und Beispielstück drucken, für jede Gruppe einen Satz Legekarten schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Blatt „Die Stille hat ihren Platz“ für jedes Kind, die Partitur einmal je Gruppe kopieren",
+    "tage": 1
+   },
+   {
+    "t": "„Hoppe, hoppe Reiter“ mit der langen Stille nach „Sumpf“ üben",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Pausenkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Viertelpause\n1 Schlag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'><path transform='translate(14 20) scale(1)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z' fill='black'/></svg>"
+     },
+     {
+      "v": "halbe Pause\n2 Schläge",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 18'><rect x='6.3' y='7.9' width='7.44' height='3.1' fill='black'/><line x1='3.82' y1='11' x2='16.22' y2='11' stroke='black' stroke-width='0.558'/></svg>"
+     },
+     {
+      "v": "ganze Pause\n4 Schläge",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 18'><rect x='6.3' y='7' width='7.44' height='3.1' fill='black'/><line x1='3.82' y1='7' x2='16.22' y2='7' stroke='black' stroke-width='0.558'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Takte A, B und C",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(14.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='23.564' y1='30.884' x2='23.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(45.28 25.18) scale(1)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z' fill='black'/></g><g><path transform='translate(74.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='83.564' y1='30.884' x2='83.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(105.28 25.18) scale(1)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z' fill='black'/></g></svg>"
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(14.095 32) scale(1)' d='M7.44 -4.05c0.06 -0.03 0.27 -0.03 0.48 -0.03c1.05 0 1.71 0.24 2.1 0.81c0.42 0.6 0.45 1.35 0.18 2.4c-0.42 1.59 -1.14 2.73 -2.16 3.39c-1.41 0.93 -3.18 1.44 -5.4 1.53c-1.17 0.03 -1.89 -0.21 -2.28 -0.81c-0.42 -0.6 -0.45 -1.35 -0.18 -2.4c0.42 -1.59 1.14 -2.73 2.16 -3.39c0.63 -0.42 1.23 -0.72 1.98 -0.96c0.9 -0.3 1.65 -0.42 3.12 -0.54zm1.29 0.87c-0.27 -0.09 -0.63 -0.12 -0.9 -0.03c-0.72 0.24 -1.53 0.69 -3.27 1.8c-2.34 1.5 -3.3 2.25 -3.57 2.79c-0.36 0.72 -0.06 1.5 0.66 1.77c0.24 0.12 0.69 0.09 0.99 0c0.84 -0.3 1.92 -0.93 4.14 -2.37c1.62 -1.08 2.37 -1.71 2.61 -2.19c0.36 -0.72 0.06 -1.5 -0.66 -1.77z' fill='black'/><line x1='24.124' y1='30.884' x2='24.124' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(75.28 25.18) scale(1)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z' fill='black'/></g><g><path transform='translate(104.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='113.564' y1='30.884' x2='113.564' y2='10.3' stroke='black' stroke-width='0.806'/></g></svg>"
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(14.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='23.564' y1='30.884' x2='23.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(44.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='53.564' y1='30.884' x2='53.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><rect x='75.28' y='22.7' width='7.44' height='3.1' fill='black'/><line x1='72.8' y1='25.8' x2='85.2' y2='25.8' stroke='black' stroke-width='0.558'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Die Stille spielt mit\n\nViertelpause          1 Schlag\nhalbe Pause          2 Schläge, sitzt auf der Linie\nganze Pause          4 Schläge, hängt unter der Linie\n\nEine Pause ist eine gemessene Stille.\n\nSatzanfänge\nEure Stille war genau, als …\nPrüft noch einmal Takt …\n\nLösung zum Lied (jeder Takt hat 4 Schläge)\nfällt er in den: vier Viertel\nSumpf: Viertel, Viertelpause, halbe Pause\nmacht der Reiter: vier Viertel\nPlumps: ganze Note"
+   },
+   {
+    "id": "k4",
+    "name": "Legekarten für die Gruppen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "1 Schlag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'><path transform='translate(12 31) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='21.469' y1='29.884' x2='21.469' y2='9.3' stroke='black' stroke-width='0.806'/></svg>",
+      "n": 6
+     },
+     {
+      "v": "1 Schlag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 40'><g><path transform='translate(8.095 31) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='17.564' y1='29.884' x2='17.564' y2='9.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(28.095 31) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='37.564' y1='29.884' x2='37.564' y2='9.3' stroke='black' stroke-width='0.806'/></g><path d='M17.161 9.3L37.967 9.3V12.4L17.161 12.4z' fill='black'/></svg>",
+      "n": 5
+     },
+     {
+      "v": "1 Schlag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'><path transform='translate(14 20) scale(1)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z' fill='black'/></svg>",
+      "n": 6
+     },
+     {
+      "v": "2 Schläge",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'><path transform='translate(12 31) scale(1)' d='M7.44 -4.05c0.06 -0.03 0.27 -0.03 0.48 -0.03c1.05 0 1.71 0.24 2.1 0.81c0.42 0.6 0.45 1.35 0.18 2.4c-0.42 1.59 -1.14 2.73 -2.16 3.39c-1.41 0.93 -3.18 1.44 -5.4 1.53c-1.17 0.03 -1.89 -0.21 -2.28 -0.81c-0.42 -0.6 -0.45 -1.35 -0.18 -2.4c0.42 -1.59 1.14 -2.73 2.16 -3.39c0.63 -0.42 1.23 -0.72 1.98 -0.96c0.9 -0.3 1.65 -0.42 3.12 -0.54zm1.29 0.87c-0.27 -0.09 -0.63 -0.12 -0.9 -0.03c-0.72 0.24 -1.53 0.69 -3.27 1.8c-2.34 1.5 -3.3 2.25 -3.57 2.79c-0.36 0.72 -0.06 1.5 0.66 1.77c0.24 0.12 0.69 0.09 0.99 0c0.84 -0.3 1.92 -0.93 4.14 -2.37c1.62 -1.08 2.37 -1.71 2.61 -2.19c0.36 -0.72 0.06 -1.5 -0.66 -1.77z' fill='black'/><line x1='22.029' y1='29.884' x2='22.029' y2='9.3' stroke='black' stroke-width='0.806'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "2 Schläge",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 18'><rect x='6.3' y='7.9' width='7.44' height='3.1' fill='black'/><line x1='3.82' y1='11' x2='16.22' y2='11' stroke='black' stroke-width='0.558'/></svg>",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Beispielstück für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stimme 1, Takt 1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(14.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='23.564' y1='30.884' x2='23.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(45.28 25.18) scale(1)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z' fill='black'/></g><g><path transform='translate(74.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='83.564' y1='30.884' x2='83.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(105.28 25.18) scale(1)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z' fill='black'/></g></svg>"
+     },
+     {
+      "v": "Stimme 1, Takt 2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(7.345 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='16.814' y1='30.884' x2='16.814' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(22.345 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='31.814' y1='30.884' x2='31.814' y2='10.3' stroke='black' stroke-width='0.806'/></g><path d='M16.411 10.3L32.217 10.3V13.4L16.411 13.4z' fill='black'/><g><path transform='translate(44.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='53.564' y1='30.884' x2='53.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><rect x='75.28' y='22.7' width='7.44' height='3.1' fill='black'/><line x1='72.8' y1='25.8' x2='85.2' y2='25.8' stroke='black' stroke-width='0.558'/></g></svg>"
+     },
+     {
+      "v": "Stimme 2, Takt 1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(15.28 25.18) scale(1)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z' fill='black'/></g><g><path transform='translate(44.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='53.564' y1='30.884' x2='53.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(75.28 25.18) scale(1)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z' fill='black'/></g><g><path transform='translate(104.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='113.564' y1='30.884' x2='113.564' y2='10.3' stroke='black' stroke-width='0.806'/></g></svg>"
+     },
+     {
+      "v": "Stimme 2, Takt 2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(14.095 32) scale(1)' d='M7.44 -4.05c0.06 -0.03 0.27 -0.03 0.48 -0.03c1.05 0 1.71 0.24 2.1 0.81c0.42 0.6 0.45 1.35 0.18 2.4c-0.42 1.59 -1.14 2.73 -2.16 3.39c-1.41 0.93 -3.18 1.44 -5.4 1.53c-1.17 0.03 -1.89 -0.21 -2.28 -0.81c-0.42 -0.6 -0.45 -1.35 -0.18 -2.4c0.42 -1.59 1.14 -2.73 2.16 -3.39c0.63 -0.42 1.23 -0.72 1.98 -0.96c0.9 -0.3 1.65 -0.42 3.12 -0.54zm1.29 0.87c-0.27 -0.09 -0.63 -0.12 -0.9 -0.03c-0.72 0.24 -1.53 0.69 -3.27 1.8c-2.34 1.5 -3.3 2.25 -3.57 2.79c-0.36 0.72 -0.06 1.5 0.66 1.77c0.24 0.12 0.69 0.09 0.99 0c0.84 -0.3 1.92 -0.93 4.14 -2.37c1.62 -1.08 2.37 -1.71 2.61 -2.19c0.36 -0.72 0.06 -1.5 -0.66 -1.77z' fill='black'/><line x1='24.124' y1='30.884' x2='24.124' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><rect x='75.28' y='22.7' width='7.44' height='3.1' fill='black'/><line x1='72.8' y1='25.8' x2='85.2' y2='25.8' stroke='black' stroke-width='0.558'/></g></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Stille wächst",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Lässt vier Viertel klatschen und dabei „eins, zwei, drei, vier“ sprechen.\nErsetzt mit jeder Runde einen Schlag durch eine Viertelpause: erst Schlag 4, dann auch 3, dann auch 2, zuletzt alle.\nFragt vor der letzten Runde: „Welche Pause steht jetzt da?“ Danach klatschen alle wieder vier Viertel.",
+   "kinder": "Klatschen und sprechen, auf den Pausen öffnen sie stumm die Hände.\nHalten die wachsende Stille aus.\nAntworten: „Eine ganze Pause.“ Setzen danach gemeinsam auf der Eins ein.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Pausenkarten für die Tafel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Konzert früher endet. Vier Viertelpausen werden als eine ganze Pause erlebt, das vertieft das Verhältnis der Pausenwerte. Für das Stundenziel ist die Runde nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Die drei stillen Schläge nach „Sumpf“ stehen für jede Pause: Man hört nichts, und trotzdem ist festgelegt, wie lange. Am eigenen Körperstück erfahren die Kinder, dass Pausen gesetzt werden wie Töne und einem Stück erst seine Gestalt geben.",
+   "gegenwart": "Das Lied vom Reiter ist manchen Kindern vielleicht aus der Zeit vor der Schule vertraut, samt der Spannung vor dem Plumps. In der Klasse merken sie beim gemeinsamen Klatschen, wie schwer es ist, zusammen still zu sein.",
+   "zukunft": "Wer Pausen mitzählt, kann später in einer Begleitgruppe richtig einsetzen, auch wenn die eigene Stimme lange schweigt. Auf dieser Grundlage lassen sich in Klasse 4 Takte mit Pausen und punktierten Noten berechnen und prüfen.",
+   "struktur": "Zu jeder Note gehört eine gleich lange Pause, beide füllen zusammen den Takt. Der Grundschlag läuft unter Klang und Stille weiter und hält beides zusammen. Im zweistimmigen Stück kommt eine Beziehung hinzu: Während die eine Stimme schweigt, kann die andere klingen.",
+   "zugang": "Ein Lied, das mitten im Satz verstummt, macht neugierig. Die Kinder spüren, dass die Stille eine Länge hat, bevor sie ein Zeichen dafür sehen. Offene Hände zeigen jede Pause, sodass auch Zuschauende sie sehen können.",
+   "reduktion": "Behandelt werden Viertelpause, halbe und ganze Pause im Viervierteltakt. Die Achtelpause bleibt weg, weil sie genaues Spielen zwischen den Schlägen verlangt. In der Partitur stehen Rhythmen ohne Tonhöhen, das genügt für Körperklänge und bleibt fachlich richtig.",
+   "methodik": "Das Lied liefert das Problem, die Karten liefern das Zeichen, das Blatt sichert das Zählen, erst dann wird frei gebaut. Gelegt wird vor dem Schreiben, damit Änderungen leicht fallen. Körperklänge statt Instrumente halten den Aufwand klein und geben jedem Kind von Anfang an etwas zu spielen.",
+   "diff": "Alle bauen und spielen ein Stück nach denselben drei Regeln. Basis arbeitet mit Bausteinen von einem Schlag und darf einen Takt wiederholen. Erweitert nimmt halbe Note und halbe Pause dazu und erfindet auf dem Blatt eigene Takte. Wer in Aufgabe 2 die erste Zeile allein löst, braucht die Legekarten dort nicht.",
+   "schwierig": "Die Pause wird zu kurz: auf jedem stillen Schlag die Hände öffnen, eine Gruppe patscht leise weiter. Halbe und ganze Pause werden vertauscht: mit der Hand nachstellen, wie eine sitzt und eine hängt. Ein Takt hat fünf Schläge: die Karten mit der Zahl der Schläge auslegen und laut zusammenzählen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Singen und Bewegen geduldig und genau die Länge einer Pause einhalten.",
+   "Die Schülerinnen und Schüler können an den Pausenkarten mit der Zahl der Schläge Viertelpause, halbe Pause und ganze Pause unterscheiden.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt passend zu vier Schlägen im Takt fehlende Pausen in Rhythmen ergänzen.",
+   "Die Schülerinnen und Schüler können mit Legekarten in der Vierergruppe nach drei Bauregeln ein zweistimmiges Körperstück mit Pausen gestalten.",
+   "Die Schülerinnen und Schüler können mit der Partitur einer anderen Gruppe freundlich und genau prüfen, ob jeder Takt vier Schläge hat."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Stille hat ihren Platz",
+   "s": {
+    "titel": "Die Stille hat ihren Platz",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "Viertelpause: 1 Schlag still.\nHalbe Pause: 2 Schläge still. Sie sitzt auf der Linie.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Lies mit dem Finger: „Fällt er in den Sumpf, macht der Reiter Plumps!“ Kreise alle Pausen ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "lesen",
+     "takt": 4,
+     "takte": 4,
+     "n": 1,
+     "vorrat": "alle",
+     "pause": true,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "v",
+       "v",
+       "v",
+       "v",
+       "v",
+       "pv",
+       "ph",
+       "v",
+       "v",
+       "v",
+       "v",
+       "g"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      []
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Nach „Sumpf“ ist es [3] Schläge lang still.",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Jeder Takt hat 4 Schläge. In jedem Kasten fehlt eine Pause. Zeichne sie. Dann klatsche die Zeile.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "luecke",
+     "takt": 4,
+     "takte": 2,
+     "n": 2,
+     "vorrat": "alle",
+     "pause": true,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "v",
+       "pv",
+       "v",
+       "v",
+       "h",
+       "pv",
+       "v"
+      ],
+      [
+       "aa",
+       "v",
+       "ph",
+       "v",
+       "pv",
+       "h"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      [
+       1,
+       5
+      ],
+      [
+       2,
+       4
+      ]
+     ]
+    },
+    {
+     "anw": "Erfinde zwei Takte. In jedem Takt sind genau 2 Schläge still.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "erfinden",
+     "takt": 4,
+     "takte": 2,
+     "n": 1,
+     "vorrat": "alle",
+     "pause": true,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "v",
+       "pv",
+       "v",
+       "pv",
+       "h",
+       "ph"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "anw": "Klatsche deine Takte vor. Welcher klingt spannender? Schreibe einen Satz mit „weil“.",
+     "loesung": "Zum Beispiel: Takt 2, weil die Stille länger dauert.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Partitur: Unser Körperstück",
+   "s": {
+    "titel": "Partitur: Unser Körperstück",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Gebt eurem Stück einen Namen. Schreibt auf, wer mitspielt.",
+     "loesung": "Eigene Lösung der Gruppe",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibt Stimme 1 auf. Wir klatschen, patschen oder stampfen:",
+     "loesung": "Zum Beispiel: klatschen",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "erfinden",
+     "takt": 4,
+     "takte": 2,
+     "n": 1,
+     "vorrat": "alle",
+     "pause": true,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "v",
+       "pv",
+       "v",
+       "pv",
+       "aa",
+       "v",
+       "ph"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      [
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "anw": "Schreibt Stimme 2 auf. Wir klatschen, patschen oder stampfen:",
+     "loesung": "Zum Beispiel: patschen",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "erfinden",
+     "takt": 4,
+     "takte": 2,
+     "n": 1,
+     "vorrat": "alle",
+     "pause": true,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "pv",
+       "v",
+       "pv",
+       "v",
+       "h",
+       "ph"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      [
+       1,
+       4
+      ]
+     ]
+    },
+    {
+     "anw": "Prüft euer Stück. Hakt ab, was stimmt.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Bauregel",
+       "Wir",
+       "Prüfgruppe"
+      ],
+      [
+       "Jeder Takt hat 4 Schläge.",
+       "",
+       ""
+      ],
+      [
+       "Jede Stimme hat mindestens 2 Pausen.",
+       "",
+       ""
+      ],
+      [
+       "An einer Stelle sind alle gemeinsam still.",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,24,30",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "thema": "musik/bach",
+ "titel": "Bach zieht um: Fünf Orte, drei Berufe, 47 Schritte",
+ "kurz": "Die Kinder ordnen Bachs Arbeitsorte auf einem Zeitstreifen und gehen seine 47 Berufsjahre im Grundschlag durch den Raum.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Johann Sebastian Bach seinen Wirkungsstätten und Ämtern zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-19",
+    "t": "ausgewählte Komponistinnen und Komponisten ihren Wirkungsstätten zuordnen,"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wo Bach gearbeitet hat und wie lange er an jedem Ort blieb.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit drei Bewegungen",
+     "mass": "passend zum Ruf",
+     "inhalt": "die Ämter Organist, Kapellmeister und Kantor",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die Berufskarten an der Tafel",
+     "erw": "ohne Karten und mit einem Satz zur Tätigkeit"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Tabelle auf dem Arbeitsblatt",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "fünf Wirkungsorte Bachs in einen Zeitstreifen",
+     "op": "eintragen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Ortskarten zum Legen vor dem Schreiben",
+     "erw": "mit den Jahren, die Bach an jedem Ort blieb"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Gehen im Grundschlag",
+     "mass": "gemeinsam im gleichen Tempo",
+     "inhalt": "die 47 Berufsjahre Bachs",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "als Gehende, die auf das Zeichen der Gruppe achten",
+     "erw": "als Ansagende, die Ort und Beruf im richtigen Schritt rufen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Zeitstreifen",
+     "mass": "mit zwei Orten als Beleg",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "dass Bach verschieden lange an seinen Orten blieb"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „In … blieb er länger als in …“",
+     "erw": "mit den ausgerechneten Jahren"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Koffer, fünf Schilder",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt einen Koffer oder eine Tasche in die Mitte, zieht nacheinander fünf Ortskarten heraus und legt sie ungeordnet auf den Boden. Wartet.\nLegt den Namen „Johann Sebastian Bach“ dazu: „Dieser Koffer hätte ihm gehören können. Was erzählen die Schilder?“\nLiest den Vorstellungstext vor.\nNennt die Frage: „Wo war er zuerst, wo zuletzt? Und wo blieb er am längsten? Tippt einmal.“",
+    "kinder": "Lesen die Schilder und vermuten: „Er ist verreist.“ „Er ist oft umgezogen.“\nHören zu und merken sich, was Bach von Beruf war.\nZeigen auf den Ort, an dem Bach ihrer Meinung nach am längsten blieb.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Koffer oder Tasche"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ortskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vorstellungstext"
+     }
+    ],
+    "kommentar": "Die ungeordneten Schilder werfen die Frage nach der Reihenfolge von selbst auf. Der Tipp gibt jedem Kind etwas, das es später prüfen kann."
+   },
+   {
+    "phase": "Umzugslied mit drei Berufen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stimmt „Das Wandern ist des Müllers Lust“ an, erste Strophe. Alle gehen dazu am Platz. Sagt: „Dieses Lied ist nicht von Bach. Es ist unser Umzugslied.“\nZeigt nach der Strophe eine Berufskarte und macht die Bewegung vor. Organist: Finger spielen in der Luft, die Füße tippen. Kapellmeister: beide Hände dirigieren. Kantor: eine Hand gibt den Einsatz, dabei „laaa“ singen.\nSingt die Strophe dreimal und ruft am Ende jedes Mal einen anderen Beruf.",
+    "kinder": "Singen und gehen im Grundschlag auf der Stelle.\nMachen die drei Bewegungen nach.\nZeigen nach jeder Strophe den gerufenen Beruf und sagen: „Der Kantor leitet den Chor.“",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Das Wandern ist des Müllers Lust"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Berufskarten"
+     }
+    ],
+    "kommentar": "Die Bewegungen machen drei fremde Wörter unterscheidbar, bevor die Kinder sie lesen. Sie werden später beim Zeitgang gebraucht."
+   },
+   {
+    "phase": "Wann war Bach wo?",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt auf dem Arbeitsblatt den Zeitstreifen: „Ein kleiner Strich ist ein Jahr. Die Tabelle ist durcheinander. Sucht das kleinste Jahr.“\nTrägt Arnstadt gemeinsam mit den Kindern ein, danach arbeiten alle allein.\nFragt beim Herumgehen: „Woran siehst du, dass er hier nur kurz war?“\nLässt nach 8 Minuten zu zweit vergleichen. Danach sprechen alle die fünf Orte der Reihe nach im Chor und zeigen zu jedem Ort den Beruf.",
+    "kinder": "Suchen 1703 in der Tabelle und schreiben „Arnstadt“ in das erste Feld.\nErgänzen Mühlhausen, Weimar, Köthen und Leipzig und lösen Aufgabe 2.\nVergleichen die Orte mit dem Nachbarkind und verbessern. Sprechen die Reihenfolge im Chor und machen die Bewegungen dazu.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ortskarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Weil die Tabelle ungeordnet ist, müssen die Kinder die Jahreszahlen wirklich vergleichen. Das erste Feld gemeinsam auszufüllen klärt, wie der Streifen gelesen wird.",
+    "auftrag": [
+     "12 Minuten",
+     "Ordne die Orte nach den Jahren und schreibe sie in den Zeitstreifen.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Tabelle, Ortskarten, Striche zählen",
+     "Fertig, wenn alle fünf Felder und Aufgabe 2 ausgefüllt sind.",
+     "Vergleich mit dem Nachbarkind",
+     "Arbeitsblatt „Bach zieht um“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fünf Ortskarten zuerst nach den Jahren der Tabelle auf den Tisch legen, dann eintragen. Aufgaben 1 und 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgaben 1 bis 3 ohne Karten. Zusätzlich über jeden Ort schreiben, wie viele Jahre Bach dort blieb."
+     }
+    ]
+   },
+   {
+    "phase": "47 Schritte: Wir gehen Bachs Berufsjahre",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Teilt fünf Ortsgruppen ein und gibt jeder ihre Ortskarte: „Ein Schritt ist ein Jahr.“\nSchlägt ruhig den Grundschlag auf Tisch oder Trommel und zählt für jeden Ort die Schritte laut mit: Arnstadt 4, Mühlhausen 1, Weimar 9, Köthen 6, Leipzig 27.\nLässt nach dem ersten Durchgang fragen: „Welche Gruppe war kaum da? Welche wollte gar nicht aufhören?“\nStartet den zweiten Durchgang ohne lautes Zählen. Vorher wechseln in jeder Gruppe Ansagende und Gehende.",
+    "kinder": "Rufen beim ersten Schritt Ort und Beruf: „Arnstadt, Organist!“ und gehen auf der Stelle. Dabei zeigen sie die Bewegung des Berufs.\nBleiben stehen, wenn die nächste Gruppe ruft.\nStellen fest: „Mühlhausen war nur ein Schritt. Leipzig waren 27.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ortskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schrittplan für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Handtrommel, ersatzweise ein Tisch"
+     }
+    ],
+    "kommentar": "Ein Jahr als Schritt macht aus den Zahlen des Blatts eine Dauer, die man in den Beinen spürt. Der Wechsel der Bewegung verbindet Ort und Amt noch einmal.",
+    "auftrag": [
+     "11 Minuten",
+     "Geht für jedes Jahr einen Schritt und zeigt dabei den Beruf.",
+     "In fünf Ortsgruppen",
+     "Ortskarte, Trommelschlag, mitzählen",
+     "Fertig, wenn alle 47 Schritte gegangen sind.",
+     "Die nächste Gruppe setzt genau nach dem letzten Schritt ein",
+     "Zeitgang „47 Schritte“"
+    ],
+    "teile": [
+     {
+      "n": "Ansagende",
+      "t": "Zwei Kinder jeder Gruppe halten die Ortskarte hoch und rufen im ersten Schritt Ort und Beruf."
+     },
+     {
+      "n": "Gehende",
+      "t": "Die anderen gehen im Grundschlag und zeigen die Bewegung des Berufs, bis die nächste Gruppe ruft."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wo blieb der Koffer am längsten?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die Ortskarten mit den Kindern in die richtige Reihenfolge neben den Koffer.\nLiest Mias Satz aus Aufgabe 3 vor: „Bach blieb überall etwa gleich lang.“ Fragt: „Was antwortet ihr Mia?“\nErinnert an den Tipp vom Anfang: „Wer hat richtig getippt? Was hat dich überrascht?“\nDaumenprobe zum Kinderziel, danach singen alle noch einmal das Umzugslied.",
+    "kinder": "Ordnen: Arnstadt, Mühlhausen, Weimar, Köthen, Leipzig.\nAntworten: „Das stimmt nicht. In Mühlhausen blieb er 1 Jahr, in Leipzig 27 Jahre.“\nVergleichen mit ihrem Tipp und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ortskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Mias falscher Satz fordert eine Begründung statt einer Aufzählung. So hören auch Kinder die Lösung, die Aufgabe 3 nicht geschafft haben."
+   }
+  ],
+  "material": "1 Koffer oder Tasche, 1 Namensschild „Johann Sebastian Bach“\nHandtrommel, ersatzweise ein Tisch für den Grundschlag\nLiederbuch der App oder eigenes Liederbuch mit „Das Wandern ist des Müllers Lust“\nPlatz für alle Kinder zum Gehen auf der Stelle\nFür die Reserve: Ortskarten",
+  "notizen": "Plan B\n– Lied unbekannt: Die Lehrkraft singt vor, die Kinder gehen im Grundschlag mit und singen nur die Wörter „das Wandern“.\n– Kein Abspielgerät: ohne Begleitung singen.\n– Zeit knapp: Den Zeitgang nur einmal gehen, Aufgabe 3 nur mündlich in der Reflexion.\nErwartete Ergebnisse\n– Reihenfolge: Arnstadt, Mühlhausen, Weimar, Köthen, Leipzig.\n– Jahre: 4, 1, 9, 6 und 27, zusammen 47.\n– Aufgabe 2: Leipzig, Weimar, Köthen.\nOrganisation\n– Fünf Gruppen im Halbkreis aufstellen, in der Reihenfolge der Orte. Die Gruppe Leipzig geht am längsten, dort stehen Kinder, die Bewegung brauchen.",
+  "sachanalyse": "Leben\n– Johann Sebastian Bach war Komponist, Musiker und Organist, geboren 1685 in Eisenach, gestorben am 28. Juli 1750 in Leipzig [[mudndbach 485]]\n– Er stammte aus einer weit verzweigten Musikerfamilie [[mudbmag 3]]\nOrte und Ämter\n– 1703 wurde er Organist an der Neuen Kirche in Arnstadt [[mudbmag 16]]\n– 1707 wechselte er als Organist an die Kirche Divi Blasii in Mühlhausen [[mudbmag 22]]\n– 1708 ging er als Hoforganist und Kammermusiker nach Weimar [[mudndbach 485–488]]\n– 1714 wurde er in Weimar Konzertmeister, 1717 Hofkapellmeister in Köthen bei Fürst Leopold [[mudbmag 26]]\n– 1723 wurde er Kantor an der Thomasschule und städtischer Musikdirektor in Leipzig und blieb es bis zu seinem Tod 1750 [[mudndbach 485–488]]\nWas die Wörter bedeuten\n– Ein Organist spielt Orgel [[mudorgan 1]]\n– Ein Kapellmeister leitet ein Orchester oder eine Kapelle [[mudkapm 1]]\n– Kantor kommt von lateinisch cantor, Sänger, und bezeichnet vor allem den Leiter und Lehrer des Chorgesangs in Kirche und Schule [[mudkantor 1]]",
+  "lernvoraussetzungen": "Hilfreich ist, wenn die Kinder Jahreszahlen lesen und im Zahlenraum über 1000 vergleichen können. Der Grundschlag wird vorgegeben, das Lied kann in der Stunde durch Vorsingen gelernt werden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Jahreszahlen lesen und der Größe nach ordnen",
+     "kb": "methode",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "im Grundschlag gehen und auf ein Zeichen anhalten",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "wissen, dass man Musik als Beruf machen kann",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: Die Reihenfolge in der Tabelle wird für die Reihenfolge der Orte gehalten."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: Kapellmeister und Kantor werden verwechselt, weil beide etwas leiten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ortskarten zum Legen für Kinder, die beim Ordnen der Jahre Hilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Jahre an jedem Ort ausrechnen lassen, wenn der Streifen schnell gefüllt ist",
+     "art": "diff"
+    },
+    {
+     "t": "Berufswörter immer mit Bewegung und Satz sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Für den Zeitgang die Tische am Rand lassen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Ortskarten, Berufskarten und Arbeitsblätter drucken, Karten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Koffer oder Tasche und ein Namensschild „Johann Sebastian Bach“ bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Den Zeitgang einmal allein mitzählen: 4, 1, 9, 6 und 27 Schritte im ruhigen Tempo",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ortskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Arnstadt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mühlhausen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Weimar",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Köthen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Leipzig",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Berufskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Organist:\nspielt Orgel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kapellmeister:\nleitet ein Orchester",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kantor:\nleitet den Chor",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Vorstellungstext",
+    "art": "text",
+    "text": "Das ist Johann Sebastian Bach.\nEr wurde 1685 in Eisenach geboren. Eisenach liegt in Thüringen.\nViele in seiner Familie machten Musik.\nAuch er wurde Musiker. Er spielte Orgel, leitete Musiker und erfand selbst Musik.\nDabei blieb er nicht an einem Ort. An fünf Orten hat er gearbeitet.\n1750 starb er in Leipzig."
+   },
+   {
+    "id": "k4",
+    "name": "Schrittplan für die Lehrkraft",
+    "art": "text",
+    "text": "Ein Schritt ist ein Jahr.\n\nArnstadt      Organist           1703 bis 1707      4 Schritte\nMühlhausen    Organist           1707 bis 1708      1 Schritt\nWeimar        Organist           1708 bis 1717      9 Schritte\nKöthen        Kapellmeister      1717 bis 1723      6 Schritte\nLeipzig       Kantor             1723 bis 1750      27 Schritte\n\nZusammen 47 Schritte.\nIn Weimar wurde Bach 1714 auch Konzertmeister. Im Zeitgang bleibt es beim Organisten."
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wo arbeitete Johann Sebastian Bach?\n\n1703   Arnstadt       Organist\n1707   Mühlhausen     Organist\n1708   Weimar         Organist\n1717   Köthen         Kapellmeister\n1723   Leipzig        Kantor\n\nIn Leipzig blieb er am längsten: 27 Jahre."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo bin ich gerade?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Erklärt das Ratespiel: „Zieh verdeckt eine Ortskarte. Zeige den Beruf. Dein Partnerkind fragt nach dem Jahr und nennt den Ort.“\nFragt danach: „Bei welchem Beruf reicht die Bewegung allein nicht aus? Warum?“",
+   "kinder": "Zeigen eine Bewegung, nennen auf Nachfrage das Anfangsjahr und raten den Ort mit dem Arbeitsblatt.\nMerken: „Organist war er an drei Orten. Darum brauche ich das Jahr.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Ortskarten"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Klasse die Reihenfolge sicher hat. Das Spiel zeigt, dass Beruf und Jahr zusammen den Ort bestimmen. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Bachs Umzüge stehen dafür, dass ein Komponistenleben an Orte und Aufgaben gebunden ist. Drei Ämter an fünf Orten reichen, um das zu zeigen. Drei dieser Orte liegen in Thüringen und lassen sich auf einer Karte suchen.",
+   "gegenwart": "Umzüge, neue Schulen oder ein neuer Arbeitsplatz in der Familie sind Themen, zu denen Kinder etwas sagen können. In Thüringen begegnet ihnen Bach auch durch Orte wie Eisenach, Arnstadt, Mühlhausen und Weimar.",
+   "zukunft": "Auf dem Zeitstreifen lassen sich später weitere Komponistinnen und Komponisten eintragen. Wer weiß, was ein Organist oder ein Kantor tut, kann danach fragen, welche Musik zu welchem Amt gehört.",
+   "struktur": "Ort, Jahr und Amt hängen zusammen: Zu jedem neuen Ort gehört ein Anfangsjahr und eine Aufgabe. Das Anfangsjahr des nächsten Ortes beendet die Zeit am alten. Aus zwei benachbarten Jahren ergibt sich deshalb, wie lange Bach blieb.",
+   "zugang": "Koffer und Schilder machen aus einem Lebenslauf ein Rätsel. Der Schritt je Jahr übersetzt Zahlen in Bewegung. Ein einziger Schritt für Mühlhausen neben 27 Schritten für Leipzig wirft die Frage nach der Dauer von selbst auf.",
+   "reduktion": "Ausgewählt sind fünf Arbeitsorte und drei Ämter. Kindheit, Schulzeit, Familie und einzelne Werke bleiben weg. Dass Bach in Weimar 1714 auch Konzertmeister wurde, steht nur im Plan der Lehrkraft. Die Angabe „Organist in Weimar“ bleibt richtig, denn als Hoforganist fing er dort an.",
+   "methodik": "Die Berufe kommen vor den Jahreszahlen, damit das Blatt keine leeren Wörter enthält. Geordnet wird allein, weil jedes Kind die Zahlen selbst vergleichen soll. Gegangen wird erst danach: Vorher wäre der Zeitgang nur Bewegung, jetzt überprüft er das Blatt.",
+   "diff": "Alle füllen den Zeitstreifen und gehen mit. Basis legt zuerst die Ortskarten und löst Aufgabe 1 und 2. Erweitert arbeitet ohne Karten, rechnet die Jahre aus und begründet in Aufgabe 3. Wer nach drei Minuten erst einen Ort eingetragen hat, bekommt die Karten.",
+   "schwierig": "Die Tabelle wird von oben nach unten abgeschrieben: das kleinste Jahr einkreisen lassen. Kapellmeister und Kantor werden vertauscht: beide Bewegungen nebeneinander zeigen, Orchester und Chor dazu nennen. Beim Zeitgang wird das Tempo schneller: leiser schlagen und laut mitzählen, bis alle wieder zusammen sind."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit drei Bewegungen passend zum Ruf die Ämter Organist, Kapellmeister und Kantor darstellen.",
+   "Die Schülerinnen und Schüler können mit der Tabelle auf dem Arbeitsblatt in der richtigen Reihenfolge fünf Wirkungsorte Bachs in einen Zeitstreifen eintragen.",
+   "Die Schülerinnen und Schüler können beim Gehen im Grundschlag gemeinsam im gleichen Tempo die 47 Berufsjahre Bachs darstellen.",
+   "Die Schülerinnen und Schüler können am Zeitstreifen mit zwei Orten als Beleg begründen, dass Bach verschieden lange an seinen Orten blieb."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bach zieht um: Orte und Berufe",
+   "von": "ab:musik/bach#k3",
+   "s": {
+    "titel": "Bach zieht um",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Johann Sebastian Bach** wurde 1685 in Eisenach geboren. Er starb 1750 in Leipzig. An diesen fünf Orten arbeitete er:",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Ab",
+       "Ort",
+       "Beruf",
+       "Das tut er"
+      ],
+      [
+       "1717",
+       "Köthen",
+       "Kapellmeister",
+       "leitet ein Orchester"
+      ],
+      [
+       "1703",
+       "Arnstadt",
+       "Organist",
+       "spielt Orgel"
+      ],
+      [
+       "1723",
+       "Leipzig",
+       "Kantor",
+       "leitet den Chor in Kirche und Schule"
+      ],
+      [
+       "1708",
+       "Weimar",
+       "Organist",
+       "spielt Orgel"
+      ],
+      [
+       "1707",
+       "Mühlhausen",
+       "Organist",
+       "spielt Orgel"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "18,34,38,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Trage die Orte der Reihe nach ein. Ein kleiner Strich ist ein Jahr.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzcwIDMyNScgd2lkdGg9JzE3NzAnIGhlaWdodD0nMzI1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHJlY3QgeD0nNjAnIHk9JzUwJyB3aWR0aD0nMTQwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxsaW5lIHgxPScxMzAnIHkxPScxMzAnIHgyPScxNzAnIHkyPScyMDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzUnIHk9JzIwMCcgd2lkdGg9JzMzMCcgaGVpZ2h0PScxMjAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzIwMCcgeT0nNTAnIHdpZHRoPSczNScgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J3JnYigyMDUsMjEwLDIxNiknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxsaW5lIHgxPScyMTcuNScgeTE9JzEzMCcgeDI9JzUyMicgeTI9JzIwMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nMzU3JyB5PScyMDAnIHdpZHRoPSczMzAnIGhlaWdodD0nMTIwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PScyMzUnIHk9JzUwJyB3aWR0aD0nMzE1JyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxsaW5lIHgxPSczOTIuNScgeTE9JzEzMCcgeDI9Jzg3NCcgeTI9JzIwMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nNzA5JyB5PScyMDAnIHdpZHRoPSczMzAnIGhlaWdodD0nMTIwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc1NTAnIHk9JzUwJyB3aWR0aD0nMjEwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0ncmdiKDIwNSwyMTAsMjE2KScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PGxpbmUgeDE9JzY1NScgeTE9JzEzMCcgeDI9JzEyMjYnIHkyPScyMDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzEwNjEnIHk9JzIwMCcgd2lkdGg9JzMzMCcgaGVpZ2h0PScxMjAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9Jzc2MCcgeT0nNTAnIHdpZHRoPSc5NDUnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PGxpbmUgeDE9JzEyMzIuNScgeTE9JzEzMCcgeDI9JzE1NzgnIHkyPScyMDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzE0MTMnIHk9JzIwMCcgd2lkdGg9JzMzMCcgaGVpZ2h0PScxMjAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxsaW5lIHgxPSc2MCcgeTE9JzEwOCcgeDI9JzYwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nOTUnIHkxPScxMDgnIHgyPSc5NScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzEzMCcgeTE9JzEwOCcgeDI9JzEzMCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzE2NScgeTE9JzEwOCcgeDI9JzE2NScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzIwMCcgeTE9JzEwOCcgeDI9JzIwMCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzIzNScgeTE9JzEwOCcgeDI9JzIzNScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzI3MCcgeTE9JzEwOCcgeDI9JzI3MCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzMwNScgeTE9JzkwJyB4Mj0nMzA1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMzQwJyB5MT0nMTA4JyB4Mj0nMzQwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMzc1JyB5MT0nMTA4JyB4Mj0nMzc1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nNDEwJyB5MT0nMTA4JyB4Mj0nNDEwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nNDQ1JyB5MT0nMTA4JyB4Mj0nNDQ1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nNDgwJyB5MT0nMTA4JyB4Mj0nNDgwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nNTE1JyB5MT0nMTA4JyB4Mj0nNTE1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nNTUwJyB5MT0nMTA4JyB4Mj0nNTUwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nNTg1JyB5MT0nMTA4JyB4Mj0nNTg1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nNjIwJyB5MT0nMTA4JyB4Mj0nNjIwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nNjU1JyB5MT0nOTAnIHgyPSc2NTUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc2OTAnIHkxPScxMDgnIHgyPSc2OTAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc3MjUnIHkxPScxMDgnIHgyPSc3MjUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc3NjAnIHkxPScxMDgnIHgyPSc3NjAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc3OTUnIHkxPScxMDgnIHgyPSc3OTUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc4MzAnIHkxPScxMDgnIHgyPSc4MzAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc4NjUnIHkxPScxMDgnIHgyPSc4NjUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc5MDAnIHkxPScxMDgnIHgyPSc5MDAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc5MzUnIHkxPScxMDgnIHgyPSc5MzUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc5NzAnIHkxPScxMDgnIHgyPSc5NzAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxMDA1JyB5MT0nOTAnIHgyPScxMDA1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTA0MCcgeTE9JzEwOCcgeDI9JzEwNDAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxMDc1JyB5MT0nMTA4JyB4Mj0nMTA3NScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzExMTAnIHkxPScxMDgnIHgyPScxMTEwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTE0NScgeTE9JzEwOCcgeDI9JzExNDUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxMTgwJyB5MT0nMTA4JyB4Mj0nMTE4MCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzEyMTUnIHkxPScxMDgnIHgyPScxMjE1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTI1MCcgeTE9JzEwOCcgeDI9JzEyNTAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxMjg1JyB5MT0nMTA4JyB4Mj0nMTI4NScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzEzMjAnIHkxPScxMDgnIHgyPScxMzIwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTM1NScgeTE9JzkwJyB4Mj0nMTM1NScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzEzOTAnIHkxPScxMDgnIHgyPScxMzkwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTQyNScgeTE9JzEwOCcgeDI9JzE0MjUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxNDYwJyB5MT0nMTA4JyB4Mj0nMTQ2MCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzE0OTUnIHkxPScxMDgnIHgyPScxNDk1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTUzMCcgeTE9JzEwOCcgeDI9JzE1MzAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxNTY1JyB5MT0nMTA4JyB4Mj0nMTU2NScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzE2MDAnIHkxPScxMDgnIHgyPScxNjAwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTYzNScgeTE9JzEwOCcgeDI9JzE2MzUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxNjcwJyB5MT0nMTA4JyB4Mj0nMTY3MCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzE3MDUnIHkxPSc5MCcgeDI9JzE3MDUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzYwJyB5PSczOCcgZm9udC1zaXplPSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4xNzAzPC90ZXh0Pjx0ZXh0IHg9JzIwOCcgeT0nMzgnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdlbmQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTcwNzwvdGV4dD48dGV4dCB4PScyMjcnIHk9JzM4JyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTcwODwvdGV4dD48dGV4dCB4PSc1NTAnIHk9JzM4JyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE3MTc8L3RleHQ+PHRleHQgeD0nNzYwJyB5PSczOCcgZm9udC1zaXplPSc0MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4xNzIzPC90ZXh0Pjx0ZXh0IHg9JzE3MDUnIHk9JzM4JyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE3NTA8L3RleHQ+PC9zdmc+",
+     "ratio": 0.1836,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzcwIDMyNScgd2lkdGg9JzE3NzAnIGhlaWdodD0nMzI1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHJlY3QgeD0nNjAnIHk9JzUwJyB3aWR0aD0nMTQwJyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxsaW5lIHgxPScxMzAnIHkxPScxMzAnIHgyPScxNzAnIHkyPScyMDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzUnIHk9JzIwMCcgd2lkdGg9JzMzMCcgaGVpZ2h0PScxMjAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjx0ZXh0IHg9JzE3MCcgeT0nMjgwJyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdyZ2IoMjEwLDQ3LDM5KSc+QXJuc3RhZHQ8L3RleHQ+PHJlY3QgeD0nMjAwJyB5PSc1MCcgd2lkdGg9JzM1JyBoZWlnaHQ9JzgwJyByeD0nMCcgZmlsbD0ncmdiKDIwNSwyMTAsMjE2KScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PGxpbmUgeDE9JzIxNy41JyB5MT0nMTMwJyB4Mj0nNTIyJyB5Mj0nMjAwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSczNTcnIHk9JzIwMCcgd2lkdGg9JzMzMCcgaGVpZ2h0PScxMjAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjx0ZXh0IHg9JzUyMicgeT0nMjgwJyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdyZ2IoMjEwLDQ3LDM5KSc+TcO8aGxoYXVzZW48L3RleHQ+PHJlY3QgeD0nMjM1JyB5PSc1MCcgd2lkdGg9JzMxNScgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48bGluZSB4MT0nMzkyLjUnIHkxPScxMzAnIHgyPSc4NzQnIHkyPScyMDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzcwOScgeT0nMjAwJyB3aWR0aD0nMzMwJyBoZWlnaHQ9JzEyMCcgcng9JzE0JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHRleHQgeD0nODc0JyB5PScyODAnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYigyMTAsNDcsMzkpJz5XZWltYXI8L3RleHQ+PHJlY3QgeD0nNTUwJyB5PSc1MCcgd2lkdGg9JzIxMCcgaGVpZ2h0PSc4MCcgcng9JzAnIGZpbGw9J3JnYigyMDUsMjEwLDIxNiknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxsaW5lIHgxPSc2NTUnIHkxPScxMzAnIHgyPScxMjI2JyB5Mj0nMjAwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PScxMDYxJyB5PScyMDAnIHdpZHRoPSczMzAnIGhlaWdodD0nMTIwJyByeD0nMTQnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48dGV4dCB4PScxMjI2JyB5PScyODAnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYigyMTAsNDcsMzkpJz5Lw7Z0aGVuPC90ZXh0PjxyZWN0IHg9Jzc2MCcgeT0nNTAnIHdpZHRoPSc5NDUnIGhlaWdodD0nODAnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PGxpbmUgeDE9JzEyMzIuNScgeTE9JzEzMCcgeDI9JzE1NzgnIHkyPScyMDAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzE0MTMnIHk9JzIwMCcgd2lkdGg9JzMzMCcgaGVpZ2h0PScxMjAnIHJ4PScxNCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjx0ZXh0IHg9JzE1NzgnIHk9JzI4MCcgZm9udC1zaXplPSc1MicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0ncmdiKDIxMCw0NywzOSknPkxlaXB6aWc8L3RleHQ+PGxpbmUgeDE9JzYwJyB5MT0nMTA4JyB4Mj0nNjAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc5NScgeTE9JzEwOCcgeDI9Jzk1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTMwJyB5MT0nMTA4JyB4Mj0nMTMwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTY1JyB5MT0nMTA4JyB4Mj0nMTY1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMjAwJyB5MT0nMTA4JyB4Mj0nMjAwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMjM1JyB5MT0nMTA4JyB4Mj0nMjM1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMjcwJyB5MT0nMTA4JyB4Mj0nMjcwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMzA1JyB5MT0nOTAnIHgyPSczMDUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSczNDAnIHkxPScxMDgnIHgyPSczNDAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSczNzUnIHkxPScxMDgnIHgyPSczNzUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc0MTAnIHkxPScxMDgnIHgyPSc0MTAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc0NDUnIHkxPScxMDgnIHgyPSc0NDUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc0ODAnIHkxPScxMDgnIHgyPSc0ODAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc1MTUnIHkxPScxMDgnIHgyPSc1MTUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc1NTAnIHkxPScxMDgnIHgyPSc1NTAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc1ODUnIHkxPScxMDgnIHgyPSc1ODUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc2MjAnIHkxPScxMDgnIHgyPSc2MjAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc2NTUnIHkxPSc5MCcgeDI9JzY1NScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzY5MCcgeTE9JzEwOCcgeDI9JzY5MCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzcyNScgeTE9JzEwOCcgeDI9JzcyNScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9Jzc2MCcgeTE9JzEwOCcgeDI9Jzc2MCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9Jzc5NScgeTE9JzEwOCcgeDI9Jzc5NScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzgzMCcgeTE9JzEwOCcgeDI9JzgzMCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9Jzg2NScgeTE9JzEwOCcgeDI9Jzg2NScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzkwMCcgeTE9JzEwOCcgeDI9JzkwMCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzkzNScgeTE9JzEwOCcgeDI9JzkzNScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9Jzk3MCcgeTE9JzEwOCcgeDI9Jzk3MCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzEwMDUnIHkxPSc5MCcgeDI9JzEwMDUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxMDQwJyB5MT0nMTA4JyB4Mj0nMTA0MCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzEwNzUnIHkxPScxMDgnIHgyPScxMDc1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTExMCcgeTE9JzEwOCcgeDI9JzExMTAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxMTQ1JyB5MT0nMTA4JyB4Mj0nMTE0NScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzExODAnIHkxPScxMDgnIHgyPScxMTgwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTIxNScgeTE9JzEwOCcgeDI9JzEyMTUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxMjUwJyB5MT0nMTA4JyB4Mj0nMTI1MCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzEyODUnIHkxPScxMDgnIHgyPScxMjg1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTMyMCcgeTE9JzEwOCcgeDI9JzEzMjAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxMzU1JyB5MT0nOTAnIHgyPScxMzU1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTM5MCcgeTE9JzEwOCcgeDI9JzEzOTAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxNDI1JyB5MT0nMTA4JyB4Mj0nMTQyNScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzE0NjAnIHkxPScxMDgnIHgyPScxNDYwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTQ5NScgeTE9JzEwOCcgeDI9JzE0OTUnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxNTMwJyB5MT0nMTA4JyB4Mj0nMTUzMCcgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzE1NjUnIHkxPScxMDgnIHgyPScxNTY1JyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTYwMCcgeTE9JzEwOCcgeDI9JzE2MDAnIHkyPScxMzAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPScxNjM1JyB5MT0nMTA4JyB4Mj0nMTYzNScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzE2NzAnIHkxPScxMDgnIHgyPScxNjcwJyB5Mj0nMTMwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nMTcwNScgeTE9JzkwJyB4Mj0nMTcwNScgeTI9JzEzMCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nNjAnIHk9JzM4JyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE3MDM8L3RleHQ+PHRleHQgeD0nMjA4JyB5PSczOCcgZm9udC1zaXplPSc0MCcgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4xNzA3PC90ZXh0Pjx0ZXh0IHg9JzIyNycgeT0nMzgnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4xNzA4PC90ZXh0Pjx0ZXh0IHg9JzU1MCcgeT0nMzgnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTcxNzwvdGV4dD48dGV4dCB4PSc3NjAnIHk9JzM4JyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE3MjM8L3RleHQ+PHRleHQgeD0nMTcwNScgeT0nMzgnIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTc1MDwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.1836
+      }
+     ]
+    },
+    {
+     "anw": "Wo ist Bach gerade? Beachte Beruf und Jahr. Schreibe den Ort.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Bach übt mit einem Schulchor.",
+       "[Leipzig]"
+      ],
+      [
+       "Es ist das Jahr 1710. Bach spielt Orgel.",
+       "[Weimar]"
+      ],
+      [
+       "Bach probt mit dem Orchester eines Fürsten.",
+       "[Köthen]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "122,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mia sagt: „Bach blieb überall etwa gleich lang.“ Stimmt das? Begründe mit zwei Orten.",
+     "loesung": "Nein. In Mühlhausen blieb er nur 1 Jahr. In Leipzig waren es 27 Jahre.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,572 @@
+{
+ "thema": "musik/bach",
+ "quellenThemen": [
+  "musik/orchester"
+ ],
+ "titel": "Tut, siii, la, plim: Was der kleine Bach alles lernte",
+ "kurz": "Die Kinder ahmen mit Stimme und Händen Blasen, Streichen, Singen und Tastenspiel nach und singen ein Lied über Bach als Kind.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Klänge vom Blasen, Streichen, Singen und Tastenspiel unterscheiden und mit Stimme und Körper darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "musikalische Unterscheidungsmerkmale (Dynamik, Tempo, Klangfarbe) erkennen, körperlich und grafisch darstellen und mit eigenen Worten beschreiben (DS)"
+   }
+  },
+  "kinderziel": "Heute spiele ich nach, wie der kleine Bach Musik gelernt hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Stimme und Händen",
+     "mass": "deutlich unterscheidbar",
+     "inhalt": "die Klänge von Blasen, Streichen, Singen und Tastenspiel",
+     "op": "nachahmen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitmachen neben einem sicheren Kind",
+     "erw": "mit einem eigenen Klang für jede Art"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Klangrätsel",
+     "mass": "nur nach dem Gehör",
+     "inhalt": "den gehörten Klang der passenden Bildkarte",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine von vier Karten",
+     "erw": "mit einem Satz dazu, woran der Klang zu hören war"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Klasse",
+     "mass": "mit den passenden Bewegungen",
+     "inhalt": "das Lied vom kleinen Bach",
+     "op": "singen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Klangsilben „tut“ und „la“ und den Bewegungen",
+     "erw": "mit dem ganzen Text der vier Strophen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Tafelbild",
+     "mass": "richtig",
+     "inhalt": "",
+     "op": "nennen",
+     "nach": "was Bach beim Vater, in der Schule und beim Bruder lernte"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Heften einer Klangkarte an den richtigen Platz",
+     "erw": "mit einem ganzen Satz"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer macht da Musik?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Vorlesen"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hält ein Tuch vor das Gesicht und macht nacheinander vier Klänge mit der Stimme: „tut, tut, tut“, ein gleitendes „siii-saaa“, „la, la, la“ und ein schnelles „plim, plim, plim“. Fragt nach jedem: „Was macht dieser Mensch wohl gerade?“\nDeckt an der Tafel die passende Klangkarte auf und zeigt die Bewegung dazu.\nLiest die Geschichte vom kleinen Bach vor und nennt das Ziel.",
+    "kinder": "Lauschen und raten: „Der trompetet!“ „Das ist eine Geige.“ „Da singt jemand.“ „Das ist ein Klavier.“\nMachen die vier Bewegungen nach: Hände am Mund, Arm hin und her, Hand auf dem Bauch, laufende Finger.\nHören zu und zeigen bei „blasen“, „streichen“, „singen“ und „Tasten“ die Bewegung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangkarten für Tafel und Ecken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geschichte zum Vorlesen"
+     }
+    ],
+    "kommentar": "Das Tuch lenkt die Aufmerksamkeit ganz auf das Ohr. Beim Vorlesen haben die Hände schon etwas zu tun, darum hören auch unruhige Kinder zu."
+   },
+   {
+    "phase": "Ein Lied für den kleinen Bach",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Singt die erste Strophe mit Bewegung vor. Sagt: „Die Melodie ist nicht von Bach. Sie gehört zum Lied von den Handwerkern.“\nSingt die erste Zeile vor und lässt sie nachsingen. Sie bleibt in allen Strophen gleich.\nNimmt eine Strophe nach der anderen dazu und zeigt dabei auf die Klangkarte.",
+    "kinder": "Hören zu und machen die Bewegung mit.\nSingen die erste Zeile nach, dann mit.\nSingen zuerst nur die zweite Zeile, zum Beispiel „Tut, tut, tut“ oder „Hin und her“, danach auch die letzte Zeile jeder Strophe.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Die Handwerker“ (für die Melodie)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lied: Der kleine Bach"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangkarten für Tafel und Ecken"
+     }
+    ],
+    "kommentar": "Die kurze zweite Zeile kann jedes Kind sofort mitsingen. Die Bewegung erinnert an den Text, den noch niemand ablesen kann."
+   },
+   {
+    "phase": "Vier Musikecken",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vier Ecken",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Hängt in jede Ecke eine Klangkarte und macht jeden Auftrag einmal vor.\nTeilt vier Gruppen ein und zeigt, wohin nach dem Gong gewechselt wird.\nGibt nach je 2 Minuten den Gong. Geht mit und stimmt die Strophe der Ecke an, wenn eine Gruppe stockt.",
+    "kinder": "Gehen in ihre Ecke und probieren den Klang gemeinsam aus.\nSingen die Strophe ihrer Ecke mit Bewegung.\nWechseln beim Gong, bis sie in allen vier Ecken waren.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangkarten für Tafel und Ecken"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong oder Triangel"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Lineale oder Stifte für die Ecke Streichen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "In kleinen Gruppen klingt jede Stimme mit, ohne dass ein Kind allein vor allen steht. Der Wechsel nach 2 Minuten bringt Bewegung in die Mitte der Stunde.",
+    "auftrag": [
+     "Je Ecke 2 Minuten",
+     "Macht den Klang der Ecke nach und singt eure Strophe.",
+     "In vier Gruppen",
+     "Klangkarte, Lehrkraft singt mit",
+     "Fertig, wenn der Gong klingt.",
+     "Passen Klang und Bewegung zur Karte?",
+     "Vier Musikecken"
+    ],
+    "teile": [
+     {
+      "n": "Blasen",
+      "t": "Alle legen die Fäuste wie ein Rohr an den Mund und singen „tut“. Ein Kind macht eine kurze Folge vor, die anderen antworten."
+     },
+     {
+      "n": "Streichen",
+      "t": "Alle führen ein Lineal langsam über den Unterarm und singen dazu „siii“ beim Hin und „saaa“ beim Her."
+     },
+     {
+      "n": "Singen",
+      "t": "Alle singen leise „la“ auf einem Ton. Dann finden sie einen höheren und einen tieferen Ton."
+     },
+     {
+      "n": "Tasten",
+      "t": "Die Finger laufen auf der Tischkante nach rechts und zurück. Dazu klingt „plim“ nach rechts immer höher, zurück immer tiefer."
+     },
+     {
+      "n": "Basis und Erweitert",
+      "t": "Basis: Den Klang der Gruppe mitmachen. Erweitert: Einen eigenen Klang für die Ecke erfinden und den anderen beibringen."
+     }
+    ]
+   },
+   {
+    "phase": "Klangrätsel hinter dem Tuch",
+    "min": 9,
+    "soz": [
+     "ga",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Verteilt an je zwei Kinder einen Satz kleiner Klangkarten.\nLässt zwei Kinder ein großes Tuch halten und flüstert einer Gruppe dahinter einen Klang zu: „Alle zusammen, nur mit der Stimme.“\nFragt: „Welche Karte passt? Woran habt ihr es gehört?“\nZeigt nach jedem Rätsel auf die drei Plätze an der Tafel: „Bei wem hat Bach das gelernt?“",
+    "kinder": "Eine Gruppe klingt gemeinsam hinter dem Tuch, die anderen lauschen.\nHalten zu zweit eine Karte hoch und antworten mit der Bewegung.\nSagen zum Beispiel: „Das war Streichen, weil der Ton gerutscht ist.“\nHeften Blasen und Streichen zum Vater, Singen zur Schule und Tasten zum großen Bruder.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 großes Tuch oder eine Decke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Kleine Klangkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangkarten für Tafel und Ecken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Platzkarten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Ohne Bewegung zu sehen, müssen die Kinder wirklich hören. Mit den Karten antworten alle gleichzeitig, und an der Tafel entsteht nebenbei die Sicherung.",
+    "auftrag": [
+     "9 Minuten, vier Rätsel",
+     "Höre genau und zeige die passende Karte.",
+     "Eine Gruppe klingt, die anderen raten zu zweit",
+     "Kleine Klangkarten",
+     "Fertig, wenn jede Gruppe einmal hinter dem Tuch war.",
+     "Die Gruppe hinter dem Tuch zeigt ihre Bewegung",
+     "Klangrätsel und Tafelbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die vier Karten offen hinlegen und auf die passende zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Mit einem Satz sagen, woran der Klang zu hören war."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was möchtest du lernen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stimmt das ganze Lied an und zeigt zu jeder Strophe auf die Tafel.\nZeigt auf das Tafelbild: „Heute wolltet ihr nachspielen, wie der kleine Bach Musik gelernt hat. Bei wem hat er was gelernt?“\nSagt: „Stell dich zu der Karte, die du selbst gern lernen möchtest.“ Fragt in jeder Ecke zwei Kinder nach dem Grund.\nLässt zum Schluss jede Ecke ihren Klang einmal zusammen machen.",
+    "kinder": "Singen alle vier Strophen mit Bewegung.\nErzählen: „Beim Vater hat er Blasen und Streichen gelernt.“ „Beim großen Bruder Tasten.“\nGehen in eine Ecke und sagen: „Ich möchte Trompete lernen, weil die so laut ist.“\nLassen ihren Klang noch einmal hören.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lied: Der kleine Bach"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangkarten für Tafel und Ecken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Vom Kind Bach geht der Blick zum eigenen Wunsch. Die Wahl der Ecke gibt auch Kindern eine Antwort, die wenig sprechen."
+   }
+  ],
+  "material": "1 großes Tuch oder eine Decke\nGong oder Triangel, ersatzweise ein Klatschzeichen\n8 Lineale oder Stifte für die Ecke Streichen\nMagnete und Klebeband für die Karten\nPlatz in den vier Ecken, in der Ecke Tasten ein Tisch\nTafelgerät für das Liederbuch oder die eigene Stimme",
+  "notizen": "Plan B\n– Kein Abspielgerät: Die Lehrkraft singt vor, eine Aufnahme ist nicht nötig.\n– Das Lied sitzt noch nicht: nur die zweite Zeile und die Bewegungen mitmachen, die Lehrkraft singt den übrigen Text.\n– Kein Platz für Ecken: Alle bleiben im Halbkreis und machen die vier Aufträge gemeinsam.\nErwartete Ergebnisse\n– Vater: Blasen und Streichen. Schule: Singen. Großer Bruder: Tasten.\nOrganisation\n– Niemand muss allein vorsingen. Hinter dem Tuch klingt immer die ganze Gruppe. Wer nicht singen mag, macht die Bewegung oder hält das Tuch.\n– Wechsel der Ecken immer in derselben Richtung und einmal ohne Klang üben.\nSicherheit\n– Leise klingen und zwischendurch atmen, damit niemandem schwindlig wird. Das Lineal liegt flach auf dem eigenen Arm.",
+  "sachanalyse": "Bachs Kindheit\n– In den Schülerchören in Eisenach bekam Bach den ersten Unterricht im Kirchengesang [[mudndbach 485–488]]\n– In der Stadtpfeiferei des Vaters lernte er erste Griffe auf Blas- und Streichinstrumenten [[mudndbach 485–488]]\n– Nach dem frühen Tod der Eltern nahm ihn sein älterer Bruder Johann Christoph in Ohrdruf auf [[mudndbach 485–488]]\n– Der Bruder, ein Organist, unterrichtete ihn im Orgel- und Klavierspiel und in der Komposition [[mudndbach 485–488]]\nFamilie\n– Johann Sebastian Bach wurde 1685 in Eisenach geboren [[mudndbach 485]]\n– Er stammte aus einer weit verzweigten Musikerfamilie [[mudbmag 3]]\n– Der Vater Johann Ambrosius Bach war Stadtpfeifer in Erfurt und Eisenach und dort auch Hofmusiker [[mudndbach 485]]\n– Heute erinnert unter anderem das Bachhaus in Eisenach an ihn [[mudmizmus 1]]\nWie es klingt\n– Bläser bringen die Luft in ihrem Rohr zum Schwingen [[muawid 89]]\n– Beim Streichen bleibt die Saite an den Haaren des Bogens haften, gleitet zurück und wird von Neuem erfasst [[muawid 112–113]]\n– Ein Luftstrom bringt die Pfeifen der Orgel zum Klingen, gespielt wird sie mit Tasten für Hände und Füße [[mudorgel 1]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Melodien nachsingen und Bewegungen nachmachen. Lesen und Schreiben sind nicht nötig, alle Aufträge kommen mündlich und mit Bildkarten. Über Bach muss niemand etwas wissen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine kurze Zeile nachsingen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "auf ein Zeichen anfangen, aufhören und wechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Geige, Flöte oder Klavier schon einmal gehört haben",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: „Tut“ und „la“ werden gleich gesungen und sind hinter dem Tuch kaum zu unterscheiden."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: Vater und großer Bruder werden beim Zuordnen verwechselt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Klangkarten mit Bildzeichen für Kinder, die ohne Worte antworten",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Klänge und Begründungen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Blasen, streichen, singen und Tasten immer mit Bewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Vier Ecken mit fester Laufrichtung",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Das Lied „Die Handwerker“ mit der Klasse singen, damit die Melodie bekannt ist",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden, die kleinen Klangkarten zu Sätzen bündeln",
+    "tage": 1
+   },
+   {
+    "t": "Die vier Klänge und Strophen einmal selbst ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Klangkarten verdeckt an die Tafel hängen, die drei Platzkarten daneben legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Klangkarten für Tafel und Ecken",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Blasen",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Streichen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 30H90M22 18L10 30L22 42M78 18L90 30L78 42'/></svg>"
+     },
+     {
+      "v": "Singen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Tasten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='10.0' cy='50' r='5' fill='black' stroke='none'/><circle cx='23.3' cy='36' r='5' fill='black' stroke='none'/><circle cx='36.6' cy='22' r='5' fill='black' stroke='none'/><circle cx='49.900000000000006' cy='10' r='5' fill='black' stroke='none'/><circle cx='63.2' cy='22' r='5' fill='black' stroke='none'/><circle cx='76.5' cy='36' r='5' fill='black' stroke='none'/><circle cx='89.80000000000001' cy='50' r='5' fill='black' stroke='none'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Platzkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Vater",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Schule",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Bruder",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Geschichte zum Vorlesen",
+    "art": "text",
+    "text": "Vor langer, langer Zeit lebte in Eisenach ein Junge. Er hieß Johann Sebastian Bach.\nSein Vater machte Musik in der Stadt. Beim Vater lernte der Junge die ersten Griffe: auf Instrumenten zum Blasen und auf Instrumenten zum Streichen.\nIn der Schule lernte er singen. Er sang dort im Chor.\nSpäter wohnte er bei seinem großen Bruder. Der zeigte ihm, wie man auf Tasten spielt.\nSo wurde aus dem kleinen Bach ein großer Musiker. In Eisenach gibt es heute ein Haus, das an ihn erinnert."
+   },
+   {
+    "id": "k4",
+    "name": "Lied: Der kleine Bach",
+    "art": "text",
+    "text": "Melodie: „Die Handwerker“ (Volksweise). Der Text ist für diese Stunde erfunden.\nDie zweite und dritte Zeile werden zusammen einmal wiederholt.\nAnfangston g', tiefster Ton d', höchster Ton d''.\n\n1. Wer will fleißige Musiker sehn, der muss zu uns Kindern gehn!\nTut, tut, tut, tut, tut, tut,\nder kleine Bach übt voller Mut.\n(Fäuste wie ein Rohr an den Mund)\n\n2. Wer will fleißige Musiker sehn, der muss zu uns Kindern gehn!\nHin und her, hin und her,\ndas Streichen ist am Anfang schwer.\n(Arm hin und her führen)\n\n3. Wer will fleißige Musiker sehn, der muss zu uns Kindern gehn!\nLa, la, la, la, la, la,\nder Schülerchor ist heute da.\n(Hand auf den Bauch, aufrecht stehen)\n\n4. Wer will fleißige Musiker sehn, der muss zu uns Kindern gehn!\nTipp, tipp, tapp, tipp, tipp, tapp,\ndie Finger laufen auf und ab.\n(Finger laufen in der Luft)"
+   },
+   {
+    "id": "k5",
+    "name": "Kleine Klangkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Blasen",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Streichen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 30H90M22 18L10 30L22 42M78 18L90 30L78 42'/></svg>"
+     },
+     {
+      "v": "Singen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Tasten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='10.0' cy='50' r='5' fill='black' stroke='none'/><circle cx='23.3' cy='36' r='5' fill='black' stroke='none'/><circle cx='36.6' cy='22' r='5' fill='black' stroke='none'/><circle cx='49.900000000000006' cy='10' r='5' fill='black' stroke='none'/><circle cx='63.2' cy='22' r='5' fill='black' stroke='none'/><circle cx='76.5' cy='36' r='5' fill='black' stroke='none'/><circle cx='89.80000000000001' cy='50' r='5' fill='black' stroke='none'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was der kleine Bach lernte\n\n(Unter jede Platzkarte die Klangkarten heften)\n\nVater               Schule          Bruder\nBlasen              Singen          Tasten\nStreichen"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Alle vier zusammen",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Gibt jeder der vier Gruppen einen Klang. Zeigt auf eine Karte: Die Gruppe klingt, bis die Hand sich schließt.\nZeigt erst eine, dann zwei, dann alle Karten.\nLässt ein Kind das Zeigen übernehmen und fragt: „Wen konntest du gut hören, wen kaum?“",
+   "kinder": "Klingen nur, wenn ihre Karte dran ist, und hören auf das Zeichen auf.\nMerken: „Wenn alle spielen, müssen die Lauten leiser sein.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Klangkarten für Tafel und Ecken"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Klangrätsel schnell gelöst ist. Die Kinder hören die vier Klänge nun gleichzeitig und müssen sie auseinanderhalten. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Bachs Kindheit steht dafür, dass auch berühmte Musiker einmal angefangen haben und dabei Menschen brauchten, die ihnen etwas zeigten. An einem einzigen Jungen kommen vier Arten vor, Musik zu machen: blasen, streichen, singen und auf Tasten spielen.",
+   "gegenwart": "Kinder der ersten Klasse lernen selbst gerade viel Neues, in der Schule, bei Eltern oder bei älteren Geschwistern. Manche haben ein Instrument zu Hause oder sehen anderen beim Spielen zu. Daran kann die Frage „Was möchtest du lernen?“ anknüpfen.",
+   "zukunft": "Wer Klänge danach unterscheidet, wie sie gemacht werden, kann später Instrumente ordnen und benennen. Der Name Bach ist dann schon mit einem Kind verbunden, wenn in Klasse 3 und 4 seine Orte, Berufe und Werke folgen.",
+   "struktur": "Zwei Beziehungen tragen die Stunde. Die Art des Spielens bestimmt den Klang: Geblasen klingt es anders als gestrichen. Außerdem gehört zu jeder Art ein Mensch oder Ort, bei dem Bach sie lernte: Vater, Schule und Bruder.",
+   "zugang": "Hinter dem Tuch wird aus einem Klang ein Rätsel, das ohne Vorwissen und ohne Lesen zu lösen ist. Danach macht jedes Kind den Klang mit dem eigenen Körper. Fragwürdig wird es dadurch, dass ein einziger Junge das alles gelernt haben soll.",
+   "reduktion": "Ausgewählt sind vier Tätigkeiten und drei Lernorte. Jahreszahlen, Berufsnamen und Werke bleiben weg, ebenso die Namen der Instrumentengruppen. „Tasten“ steht für das Orgel- und Klavierspiel. Die Stimmklänge sind Nachahmungen und keine echten Instrumente. Das ist zulässig, weil es um den Unterschied der Spielarten geht. Dass die Eltern früh starben, erzählt die Lehrkraft nur auf Nachfrage.",
+   "methodik": "Erst raten, dann singen, dann in Ecken ausprobieren: So haben die Kinder beim Klangrätsel alle vier Klänge selbst gemacht. Echte Instrumente vorzuführen läge nahe, doch dann spielte nur eine Person. Mit Stimme und Händen klingen alle zugleich, und jede Schule kann die Stunde halten.",
+   "diff": "Alle singen, gehen durch vier Ecken und raten mit. Basis macht Klänge und Bewegungen nach und antwortet mit der Karte. Erweitert erfindet eigene Klänge, singt den ganzen Text und begründet beim Raten. Wer beim ersten Rätsel keine Karte hebt, legt danach alle vier offen vor sich hin.",
+   "schwierig": "Die Klänge ähneln sich: „tut“ kurz und mit runden Lippen, „la“ lang und weich singen lassen. In den Ecken wird es zu laut: Der Gong heißt auch still sein, danach leiser beginnen. Ein Kind fragt, warum Bach beim Bruder wohnte: kurz und ehrlich antworten, dass seine Eltern gestorben waren, und auf das Kind achten."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Stimme und Händen deutlich unterscheidbar die Klänge von Blasen, Streichen, Singen und Tastenspiel nachahmen.",
+   "Die Schülerinnen und Schüler können beim Klangrätsel nur nach dem Gehör den gehörten Klang der passenden Bildkarte zuordnen.",
+   "Die Schülerinnen und Schüler können in der Klasse mit den passenden Bewegungen das Lied vom kleinen Bach singen.",
+   "Die Schülerinnen und Schüler können am Tafelbild richtig nennen, was Bach beim Vater, in der Schule und beim Bruder lernte."
+  ]
+ },
+ "blaetter": []
+}

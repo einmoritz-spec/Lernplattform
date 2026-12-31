@@ -1,0 +1,491 @@
+{
+ "thema": "musik/stimme",
+ "titel": "Hoch, tief und im Wandel: Unser Stimmen-Rondo",
+ "kurz": "Die Kinder singen „Bruder Jakob“ mit Grundton, klären Fragen zu Stimmlagen und Stimmwechsel und führen Lied und Antworten im Wechsel auf.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Hohe und tiefe Stimmen beschreiben und ein Lied mit Grundton als Rondo aufführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-24",
+    "t": "Gesang: Solo, mehrstimmige Gesangsformen (Kanon, Quodlibet, Duett, Quartett usw.), Chor; Kinder-, Frauen-, Männerstimmen: Sopran, Alt, Tenor, Bass"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum Stimmen hoch oder tief sind und sich verändern.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum gesungenen Lied „Bruder Jakob“",
+     "mass": "gleichmäßig und in gemeinsamem Tempo",
+     "inhalt": "einen Grundton",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "auf dem Stabspiel oder gesummt zusammen mit anderen",
+     "erw": "singend und gegen die Melodie der anderen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mithilfe einer Infokarte",
+     "mass": "sachlich richtig und ohne Aussagen über einzelne Personen",
+     "inhalt": "eine Frage zu Stimmlagen oder Stimmwechsel",
+     "op": "beantworten"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgegebenen Satzanfang",
+     "erw": "mit einem Vergleich und einem eigenen Beispielsatz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Stimmen-Rondo",
+     "mass": "deutlich und im Wechsel mit dem Lied",
+     "inhalt": "die Antwort der Gruppe",
+     "op": "vortragen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satz oder als Teil der Gruppe",
+     "erw": "frei sprechend und mit dem Einsatzzeichen für das Lied"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlussgespräch",
+     "mass": "in eigenen Worten",
+     "inhalt": "den Rat, die Stimme im Stimmwechsel nicht zu überlasten,",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zustimmen zu einem von zwei Sätzen",
+     "erw": "mit dem Zusammenhang von Wachstum und Belastbarkeit"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Hoch oder tief?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Spielt auf dem Stabspiel nacheinander tiefe und hohe Töne, die Kinder zeigen mit der Hand unten oder oben.\nLässt alle gleichzeitig auf „uuu“ gleiten, von bequem tief nach bequem hoch: „Geht nur so weit, wie es leicht ist.“\nHängt die Frage an: „Warum klingen Stimmen verschieden hoch, und warum ändern sie sich?“\nSagt: „Heute spricht niemand über die eigene Stimme, außer er oder sie möchte.“",
+    "kinder": "Zeigen hoch und tief mit der Hand.\nGleiten gemeinsam mit der Stimme.\nVermuten: „Erwachsene sind größer“, „Bei manchen wird die Stimme tiefer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stabspiel mit Schlägel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Frage für die Tafel"
+     }
+    ],
+    "kommentar": "Hoch und tief werden gehört und selbst erzeugt, bevor darüber gesprochen wird. Die Zusage schützt Kinder, bei denen der Wandel schon beginnt."
+   },
+   {
+    "phase": "Bruder Jakob bekommt ein Fundament",
+    "min": 13,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt den Anfangston f (App, „Bruder Jakob“, F-Dur) und singt das Lied mit allen.\nMacht den Grundton vor: „dong“ auf f, zwei lange Töne je Takt, dazu mit der Hand auf den Schenkel.\nTeilt die Klasse nach Sitzplätzen in zwei Gruppen, nie nach Stimme oder Geschlecht: Melodie und Grundton. Stabspiele verdoppeln den Grundton.\nZeigt Einsatz mit beiden Händen: erst Grundton allein, vier Takte, dann Melodie. Schluss mit geschlossener Hand.\nTauscht die Aufgaben. Wer möchte, wählt selbst.",
+    "kinder": "Singen das Lied einmal gemeinsam.\nÜben den Grundton, erst gesummt, dann auf „dong“.\nDie Grundtongruppe beginnt, die Melodie setzt ein, beide hören aufeinander.\nTauschen und vergleichen: „Jetzt klingt es voller.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied „Bruder Jakob“ in der App unter Musik, Lieder, F-Dur, 4/4"
+     },
+     {
+      "typ": "frei",
+      "name": "2 bis 4 Stabspiele mit dem Ton f, Schlägel"
+     }
+    ],
+    "kommentar": "Der liegende Grundton gibt den Klang von unten und ist auch für unsichere Kinder singbar. Der Tausch lässt jedes Kind beide Ebenen erleben.",
+    "teile": [
+     {
+      "n": "Grundton",
+      "t": "Summt oder singt „dong“ auf f oder schlägt ihn auf dem Stabspiel, zwei Schläge je Takt."
+     },
+     {
+      "n": "Melodie",
+      "t": "Singt „Bruder Jakob“ und hört dabei auf den Grundton."
+     }
+    ]
+   },
+   {
+    "phase": "Stimmen-Sprechstunde",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Recherche"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder der sechs Gruppen eine Fragekarte und die passende Infokarte.\nSagt: „Lest, klärt, und schreibt eine Antwort in höchstens zwei Sätzen auf euren Zettel. Keine Namen, nichts über Personen aus der Klasse.“\nMacht das Stopp-Zeichen und die Vorlesestimme vor: ruhig und deutlich.\nPrüft jede Antwort an der Infokarte, bevor sie auf das Plakat kommt.",
+    "kinder": "Lesen Frage und Infokarte, klären unbekannte Wörter.\nSchreiben die Antwort groß auf ein Blatt und kleben es auf das Plakat.\nVerteilen, wer liest (wer mag, sonst spricht die Gruppe gemeinsam), und proben leise.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Infokarten"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Zettel A5, 1 Plakat, Filzstifte, Kleber"
+     }
+    ],
+    "kommentar": "Jede Gruppe wird für eine Frage zuständig und muss die Information in eigene Worte bringen. Das Prüfen vor dem Aufkleben sichert die Richtigkeit.",
+    "auftrag": [
+     "9 Minuten",
+     "Beantwortet eure Frage mit der Infokarte.",
+     "In der Vierergruppe",
+     "Infokarte, Satzanfang auf der Fragekarte",
+     "Fertig, wenn die Antwort aufgeklebt ist und jemand sie lesen kann.",
+     "Lehrkraft vergleicht mit der Infokarte",
+     "Antwortzettel für den Stimmen-Ratgeber"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Den Satzanfang der Fragekarte ergänzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich vergleichen oder ein eigenes Beispiel nennen."
+     }
+    ]
+   },
+   {
+    "phase": "Das Stimmen-Rondo",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Erklärt: „Das Lied kommt immer wieder, dazwischen eine Antwort. So eine Form heißt Rondo.“\nStellt die Gruppen in der Reihenfolge 1 bis 6 auf.\nZeigt den Einsatz für Grundton und Lied, nach jedem Durchgang zwei Antworten: Lied, Antwort 1 und 2, Lied, Antwort 3 und 4, Lied, Antwort 5 und 6, Lied.\nBeim letzten Lied leiser werden lassen.",
+    "kinder": "Singen und spielen das Lied mit Grundton.\nZwei Gruppen lesen jeweils ihre Antwort, alle hören zu.\nSetzen auf das Zeichen wieder gemeinsam ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit den sechs Antworten, Stabspiele"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ablauf des Rondos"
+     }
+    ],
+    "kommentar": "Die Antworten werden gehört, weil sie zwischen der Musik stehen. Die wiederkehrende Liedzeile gibt jedem Kind Sicherheit."
+   },
+   {
+    "phase": "Reflexion: Was braucht eine Stimme im Wandel?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Liest zwei Sätze vor: „Im Stimmwechsel übt man laut hohe Töne.“ und „Im Stimmwechsel passt man auf die Stimme auf.“ Fragt: „Welcher passt? Warum?“\nLegt einen Fragekasten hin: „Eine Frage darfst du ohne Namen hineinlegen.“\nSummt mit allen noch einmal den Grundton.",
+    "kinder": "Entscheiden sich und begründen: „Die Stimme ist dann empfindlich.“\nSchreiben auf Wunsch eine Frage oder ein Wort auf einen Zettel.\nSummen und werden still.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fragekasten und kleine Zettel für alle"
+     }
+    ],
+    "kommentar": "Der Vergleich zweier Sätze verlangt ein begründetes Urteil. Der Kasten gibt Raum für Fragen, die niemand vor anderen stellt."
+   }
+  ],
+  "material": "2 bis 4 Stabspiele mit dem Ton f und je 1 bis 2 Schlägeln\n1 Plakat, 6 Zettel A5, Filzstifte, Kleber\n1 Fragekasten, je Kind 1 kleiner Zettel\n1 Gerät mit der App und Lautsprecher",
+  "notizen": "Plan B\n– Ohne Stabspiele: Im Einstieg hoch und tief selbst vorsingen, den Grundton summen und dazu auf die Schenkel patschen.\n– Ohne Gerät: f auf dem Stabspiel anschlagen, ansummen, Lied selbst anstimmen.\n– Zeit knapp: Lied, Antworten 1 bis 3, Lied, Antworten 4 bis 6, Lied.\nErwartetes Ergebnis\n– Ein Plakat mit sechs richtigen Antworten und ein Rondo aus Lied und Antworten.\nOrganisation\n– Stopp-Zeichen: erhobene flache Hand, Schlägel liegen dann auf dem Tisch.\n– Stabspiele leise schlagen, damit die Stimmen hörbar bleiben.\n– Kein Kind wird einer Stimmlage zugeordnet oder nach seiner Stimme gefragt. Lachen über Stimmen sofort freundlich und klar stoppen.\n– Fragekasten nach der Stunde allein lesen und Antworten später für alle geben.",
+  "sachanalyse": "Stimmlagen\n– Singstimmen werden nach ihrer Höhe in Stimmlagen eingeteilt [[mubst9]]\n– Sopran ist die höchste und Bass die tiefste menschliche Stimmlage [[mubst9]] [[mubst14]]\n– Frauen und Kinder singen Sopran, Mezzosopran oder Alt, den Alt auch manche Männer [[mubst9]] [[mubst10]] [[mubst11]]\n– Männer singen Tenor, Bariton oder Bass [[mubst12]] [[mubst13]] [[mubst14]]\nVor und im Stimmwechsel\n– Im Kindesalter sind die Stimmlippen von Jungen und Mädchen gleich lang [[mubst1]]\n– In der Pubertät wächst der Kehlkopf, die Stimmlippen werden länger und die Stimme wird tiefer [[mubst1]]\n– Vor allem bei Jungen ist das deutlich als Stimmbruch zu hören, fachlich heißt der Wechsel Mutation [[mubst1]] [[mubst26 169]]\n– Bei Mädchen sinkt die Sprechstimme nur wenig [[mubst23 580]]\n– Wie weit die Stimme gesunken ist, hängt mit der körperlichen Reife zusammen [[mubst23 580]]\n– Männer haben in der Regel die tiefere Stimme, weil ihr Kehlkopf deutlich größer ist als der von Frauen [[mubst1]]\nBelastbarkeit\n– Der Stimmwechsel ist eine empfindliche Phase [[mubst25 10]]\n– Vor allem bei Jungen ist die Stimme dann beim Singen weniger belastbar [[mubst7 977]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Sachtexte lesen, in Gruppen eine Antwort formulieren und ein bekanntes Lied mitsingen. Sachliches Sprechen über den Körper ist vereinbart.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einem Text eine Antwort auf eine Frage entnehmen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen gleichmäßigen Schlag halten",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "über Veränderungen des Körpers sachlich sprechen und niemanden auslachen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur Jungen erleben eine Veränderung der Stimme."
+    },
+    {
+     "t": "Wer viel übt, behält seine hohe Stimme."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Grundton auf dem Stabspiel und Satzanfang für Kinder, die Unterstützung brauchen"
+    },
+    {
+     "art": "diff",
+     "t": "Vergleichsfragen und Einsatzzeichen für sichere Kinder"
+    },
+    {
+     "art": "sprache",
+     "t": "Stimmlippen, Kehlkopf, Stimmlage und Mutation an der Tafel sammeln"
+    },
+    {
+     "art": "orga",
+     "t": "Stabspiele vor der Stunde bereitlegen, Frage- und Infokarten gleich nummerieren"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum gesungenen Lied „Bruder Jakob“ gleichmäßig und in gemeinsamem Tempo einen Grundton ausführen.",
+   "Die Schülerinnen und Schüler können mithilfe einer Infokarte sachlich richtig und ohne Aussagen über einzelne Personen eine Frage zu Stimmlagen oder Stimmwechsel beantworten.",
+   "Die Schülerinnen und Schüler können im Stimmen-Rondo deutlich und im Wechsel mit dem Lied die Antwort der Gruppe vortragen.",
+   "Die Schülerinnen und Schüler können im Abschlussgespräch in eigenen Worten den Rat, die Stimme im Stimmwechsel nicht zu überlasten, begründen."
+  ],
+  "vorher": [
+   {
+    "t": "Fragekarten, Infokarten und Ablauf drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Stabspiele ausleihen und den Ton f prüfen",
+    "tage": 2
+   },
+   {
+    "t": "Grundton zu „Bruder Jakob“ einmal mit der App ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Fragekasten basteln und kleine Zettel schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Frage für die Tafel",
+    "art": "text",
+    "text": "Warum klingen Stimmen verschieden hoch?\nUnd warum ändern sie sich?"
+   },
+   {
+    "id": "k2",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1: Welches sind die höchste und die tiefste Stimmlage? Die höchste …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2: Welche Stimmlagen singen Frauen und Kinder? Sie singen …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3: Welche Stimmlagen singen Männer? Männer singen …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4: Was passiert beim Stimmwechsel im Körper? In der Pubertät …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5: Verändert sich die Stimme bei allen gleich? Bei Jungen … , bei Mädchen …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6: Wie viel hält die Stimme im Stimmwechsel aus? Die Stimme ist dann …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Infokarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1: Sopran ist die höchste Stimmlage, Bass die tiefste. Singstimmen werden nach ihrer Höhe eingeteilt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2: Frauen und Kinder singen Sopran (hoch), Mezzosopran (mittel) oder Alt (tief). Auch manche Männer singen Alt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3: Männer singen Tenor (hoch), Bariton (mittel) oder Bass (tief). Selten singen auch Frauen Tenor.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4: In der Pubertät wächst der Kehlkopf. Die Stimmlippen werden länger, die Stimme wird tiefer. Das heißt Stimmwechsel oder Mutation.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5: Bei Jungen sinkt die Stimme deutlich, man nennt es Stimmbruch. Bei Mädchen sinkt sie nur wenig. Wie weit, hängt mit der körperlichen Reife zusammen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6: Der Stimmwechsel ist eine empfindliche Zeit. Vor allem bei Jungen hält die Stimme dann beim Singen weniger aus.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ablauf des Rondos",
+    "art": "text",
+    "text": "Lied mit Grundton\nAntwort 1 und 2\nLied mit Grundton\nAntwort 3 und 4\nLied mit Grundton\nAntwort 5 und 6\nLied mit Grundton, leise ausklingen"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rondo mit Leitung",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Überlässt einem Kind, das möchte, die Leitung: „Zeige den Einsatz für den Grundton, dann für die Melodie, und den Schluss.“",
+   "kinder": "Ein Kind leitet mit vereinbarten Handzeichen, alle reagieren darauf und singen das Lied noch einmal.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Stabspiele, Lied „Bruder Jakob“"
+    }
+   ],
+   "kommentar": "Die Leitung verlangt, die beiden Ebenen zu überblicken. Lohnt sich, wenn das Rondo flüssig gelungen ist."
+  },
+  "dida": {
+   "exemplar": "An hohen und tiefen Stimmen zeigt sich, wie Körper und Klang zusammenhängen. Das Lied mit Grundton steht für Musik in zwei Ebenen, das Rondo für eine Form, in der ein Teil immer wiederkehrt.",
+   "gegenwart": "Viertklässler hören tiefe Stimmen bei Erwachsenen und älteren Geschwistern, bei manchen Kindern beginnt die Pubertät. Das Thema beschäftigt sie, wird aber leicht zum Anlass für Spott. Die Stunde bietet eine sachliche Sprache.",
+   "zukunft": "Stimmlagen begegnen später im Chor und in Noten. Der Grundton ist der erste Schritt zu Begleitungen mit mehreren Tönen. Wer weiß, dass die Stimme im Wandel Schonung braucht, kann darauf zurückgreifen.",
+   "struktur": "Größe von Kehlkopf und Stimmlippen hängt mit der Tonhöhe zusammen, Wachstum verändert darum die Stimme, und im Stimmwechsel ist die Stimme vor allem bei Jungen weniger belastbar. In der Musik tragen Grundton und Melodie gemeinsam den Klang.",
+   "zugang": "Das gemeinsame Gleiten macht hoch und tief am eigenen Körper erfahrbar, ohne dass jemand einzeln zu hören ist. Fragekarten lenken das Gespräch von Personen weg auf die Sache.",
+   "reduktion": "Zahlen zur Tonhöhe und das Alter des stärksten Wandels bleiben weg, damit sich niemand vergleicht. „Länger“ statt genauer Maße reicht für den Zusammenhang. Eine zweite Melodiestimme wird nicht verlangt, der Grundton genügt für das mehrstimmige Erleben.",
+   "methodik": "Das Lied steht vor den Texten, weil so eine Klangerfahrung da ist, auf die sich die Fragen beziehen. Die Rondoform verbindet Sicherung und Musik, statt die Antworten nur vorzulesen. Auf ein Blatt wird verzichtet, das Plakat bleibt als gemeinsames Ergebnis.",
+   "diff": "Alle singen, beantworten eine Frage und wirken im Rondo mit. Basis: Grundton mit Stabspiel oder Summen, Satzanfang. Erweitert: Melodie gegen Grundton halten, vergleichen, leiten. Ob gesummt oder auf dem Stabspiel, wählt jedes Kind selbst. Wird der Grundton in der Gruppe unsicher, spielt die Lehrkraft ihn lauter mit.",
+   "schwierig": "Jemand kichert bei hohen oder tiefen Tönen: kurz stoppen und an die Zusage erinnern. Die Grundtongruppe rutscht in die Melodie: Stabspiel lauter mitspielen. Ein Kind fragt nach der eigenen Stimme: freundlich auf ein Gespräch nach der Stunde verweisen."
+  }
+ },
+ "blaetter": []
+}

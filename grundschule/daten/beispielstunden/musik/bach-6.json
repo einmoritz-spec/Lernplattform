@@ -1,0 +1,622 @@
+{
+ "thema": "musik/bach",
+ "quellenThemen": [
+  "musik/formen"
+ ],
+ "titel": "Bach schaffte 30: Wie oft können wir ein Lied verändern?",
+ "kurz": "Zu zweit verändern die Kinder den Anfang von „Summ, summ, summ“. Die Klasse errät jede Veränderung und füllt damit ein Plakat mit 30 Feldern.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein bekanntes Lied in Tempo, Lautstärke und Tonhöhe verändern und Veränderungen hörend benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "eine Dreistufigkeit in Dynamik (leise – mittel – laut) und Tempo (langsam – mittel – schnell) beim Musizieren anwenden."
+   }
+  },
+  "kinderziel": "Heute verändere ich ein Lied so, dass man es trotzdem noch erkennt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den Bildern der Karten",
+     "mass": "deutlich hörbar",
+     "inhalt": "den Anfang des Liedes auf verschiedene Arten",
+     "op": "singen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Veränderung auf einmal",
+     "erw": "mit zwei Veränderungen gleichzeitig"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit",
+     "mass": "mit gemeinsamem Anfang und Schluss",
+     "inhalt": "eine eigene Liedveränderung",
+     "op": "vorführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Lehrkraft, die leise mitsingt",
+     "erw": "mit einer selbst erfundenen Bewegung dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuhören",
+     "mass": "mit einem passenden Wort",
+     "inhalt": "die Veränderung",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die Karten an der Tafel",
+     "erw": "mit beiden Veränderungen und einem ganzen Satz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem Beispiel",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "woran das veränderte Lied noch zu erkennen ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Gleich bleibt …“",
+     "erw": "mit dem Vergleich zum Summen auf einem einzigen Ton"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kennt ihr das?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vorlesen"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Summt den Anfang von „Summ, summ, summ“ sehr langsam und tief, dann schnell und hüpfend. Fragt: „Welches Lied war das? Was war anders?“\nSingt die erste Strophe mit allen so, wie sie im Liederbuch steht.\nLiest die Geschichte von den 30 Veränderungen vor.\nZeigt das Plakat mit 30 leeren Feldern: „Wie viele Felder füllen wir heute? Schätzt.“",
+    "kinder": "Erkennen das Lied: „Das war die Biene!“ „Einmal ganz langsam.“\nSingen gemeinsam die erste Strophe.\nHören zu und staunen über die Zahl.\nNennen ihre Schätzung.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Summ, summ, summ“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geschichte zum Vorlesen"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit 30 Feldern, 3 Spalten zu 10"
+     }
+    ],
+    "kommentar": "Die Kinder erkennen das Lied trotz der Veränderung und erleben damit den Kern der Stunde. Das leere Plakat gibt der Klasse ein gemeinsames Vorhaben."
+   },
+   {
+    "phase": "Was kann man verändern?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Heftet die neun Bildkarten nacheinander an. Gibt den Anfangston und singt mit allen jedes Mal nur die erste Zeile.\nSagt: „Laut heißt kräftig singen, nicht schreien.“\nSummt den Rhythmus der ersten Zeile auf einem einzigen Ton: „Ist das noch unser Lied? Was fehlt?“\nNennt die Regel: „Verändert etwas. Aber man muss das Lied noch erkennen.“",
+    "kinder": "Deuten die Bilder: „Kleine Punkte sind leise.“\nSingen die erste Zeile auf neun Arten.\nVergleichen: „Die Töne gehen nicht mehr hinunter. Die Melodie fehlt.“\nSprechen die Regel mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Liedtext und Töne für die Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Summ, summ, summ“"
+     }
+    ],
+    "kommentar": "Alle probieren jede Karte aus, bevor sie allein damit arbeiten. Das Summen auf einem Ton zeigt die Grenze: Zu viel darf nicht verschwinden."
+   },
+   {
+    "phase": "Werkstatt zu zweit",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt jedes Paar eine Loskarte ziehen: „Zeigt sie niemandem.“\nMacht die drei Schritte vor: ausprobieren, dreimal üben, Satz schreiben.\nGeht herum und hört jedem Paar kurz zu. Fragt: „Wie zeigt ihr euch, wann es losgeht?“\nGibt nach 6 Minuten das Zeichen zum Schreiben.",
+    "kinder": "Lesen ihre Karte und probieren die erste Zeile damit aus.\nVereinbaren ein Zeichen für den Anfang und üben dreimal.\nSchreiben den Satz auf den Streifen, zum Beispiel: „Unser Lied klingt langsam.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Loskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Paar hat eine andere Karte, darum wird jede Vorführung gebraucht. Ein vereinbartes Zeichen ersetzt das Einzählen durch die Lehrkraft.",
+    "auftrag": [
+     "10 Minuten, davon 4 zum Schreiben",
+     "Verändert die erste Zeile so, wie es auf der Karte steht.",
+     "Zu zweit",
+     "Bildkarten an der Tafel, Lehrkraft gibt den Ton",
+     "Fertig, wenn ihr dreimal geübt habt und der Satz geschrieben ist.",
+     "Erkennt ihr das Lied noch?",
+     "Loskarte und Satzstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Loskarte mit einer Veränderung ziehen. Das Wort von der Karte in den Satzstreifen übertragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine Loskarte mit zwei Veränderungen ziehen, beide zugleich singen und den Satzstreifen mit zwei Lücken füllen."
+     }
+    ]
+   },
+   {
+    "phase": "Die Kette der Veränderungen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Erklärt den Ablauf: „Ein Paar singt. Ihr ratet. Dann singen wir es alle genauso nach.“\nFragt nach jedem Paar nur: „Was war anders?“\nLässt den Satzstreifen in das nächste Feld kleben und zählt mit.\nHält das Tempo hoch: Das nächste Paar steht schon bereit.",
+    "kinder": "Ein Paar singt die erste Zeile auf seine Art.\nDie anderen nennen die Veränderung: „Tiefer und laut!“\nSingen die Veränderung gemeinsam nach.\nKleben den Streifen auf und zählen das Feld.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten für die Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit 30 Feldern, 3 Spalten zu 10"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebestift"
+     }
+    ],
+    "kommentar": "Raten und Nachsingen geben allen zu tun, während ein Paar vorführt. So bleibt die Klasse zwölf Minuten lang beim Hören und Singen.",
+    "auftrag": [
+     "12 Minuten, je Paar etwa 45 Sekunden",
+     "Hört zu, nennt die Veränderung und singt sie nach.",
+     "Ein Paar singt vor, dann alle",
+     "Bildkarten an der Tafel",
+     "Fertig, wenn alle Streifen auf dem Plakat kleben.",
+     "Das Paar sagt, ob richtig geraten wurde",
+     "Plakat „Unser Lied verändert sich“"
+    ],
+    "teile": [
+     {
+      "n": "Vorführende",
+      "t": "Zu zweit die erste Zeile singen. Wer lieber nicht vorführt, bittet ein anderes Paar oder die Lehrkraft mitzusingen."
+     },
+     {
+      "n": "Zuhörende",
+      "t": "Still zuhören, die Veränderung nennen und sie danach mit allen nachsingen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was blieb gleich?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt auf das Plakat: „Wie viele Felder sind voll? Wie viele fehlen bis 30?“\nFragt: „Wir haben so viel verändert. Warum haben wir das Lied trotzdem erkannt?“ Ergänzt den Merksatz an der Tafel.\nZeigt auf das Ziel: „War euer Lied noch zu erkennen? Daumen.“\nLässt die Klasse drei Felder auswählen und singt sie mit allen direkt hintereinander.",
+    "kinder": "Zählen und rechnen, zum Beispiel: „12 sind voll, 18 fehlen noch.“\nErklären: „Die Melodie war noch da.“ „Gleich bleibt, wie es hinauf und hinunter geht.“\nZeigen mit dem Daumen.\nSingen drei Veränderungen ohne Pause nacheinander.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat mit 30 Feldern, 3 Spalten zu 10"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Abstand bis 30 macht spürbar, wie viel 30 Veränderungen sind. Die Frage nach dem Gleichen führt von den vielen Fassungen zurück zum einen Lied."
+   }
+  ],
+  "material": "1 Plakat, mindestens 65 cm breit und 45 cm hoch, mit 30 Feldern in 3 Spalten zu 10. Jedes Feld ist 20 cm breit und 4 cm hoch, damit ein Satzstreifen hineinpasst.\nMagnete, Klebestift, je Paar ein Bleistift\nTafelgerät für das Liederbuch oder die eigene Stimme\nGlockenspiel oder Stimme zum Angeben der Anfangstöne",
+  "notizen": "Plan B\n– Kein Abspielgerät: Die Lehrkraft singt vor. Das Lied hat nur vier kurze Zeilen.\n– Kein Platz für das Plakat: 30 Striche an die Tafel zeichnen und für jede Veränderung einen Strich durchkreuzen.\n– Zeit knapp: Nach dem Raten nicht mehr jede Veränderung nachsingen, sondern jede zweite.\nErwartete Ergebnisse\n– Bei 24 Kindern sind 12 Felder voll, 18 fehlen. Die Loskarten reichen für 14 Paare.\n– Gleich bleiben die Melodie und meist der Text. Auch „Der Rhythmus“ ist eine gute Antwort.\nOrganisation\n– Niemand muss allein vorsingen. Bei ungerader Zahl arbeiten drei Kinder zusammen.\n– Laut heißt kräftig, nie schreien.\n– Das Plakat hängen lassen und an anderen Tagen weiterfüllen.",
+  "sachanalyse": "Bach und die 30 Veränderungen\n– Eine „Aria mit 30 Veränderungen“ Bachs ist als Goldberg-Variationen bekannt [[mudndgold 603]]\n– Johann Gottlieb Goldberg war ein Schüler Bachs [[mudndgold 603]]\n– Beim Cembalo werden Saiten angezupft, nicht angeschlagen [[mudoecemb 1]]\n– Johann Sebastian Bach war Komponist, Musiker und Organist. Er wurde 1685 in Eisenach geboren und starb 1750 in Leipzig [[mudndbach 485]]\n– In Köthen wandte er sich vor allem der Orchester-, Kammer- und Klaviermusik zu [[mudndbach 485–488]]\nVerändern als Bauweise\n– Variation heißt Veränderung. Sie wandelt ein Thema in Melodie, Harmonie, Rhythmus oder Ähnlichem ab und bleibt nah an der Vorlage [[muadvaria 1]]\n– Bei einem Thema mit Variationen wird je nach Art die Melodie abgewandelt, oder Harmonien oder eine Bassfigur bleiben als Grundlage gleich [[muarausch 1]]\n– Mehrteilige Formen leben davon, dass etwas wiederkehrt und dass sich etwas abhebt [[muafeybl 1]]",
+  "lernvoraussetzungen": "Die erste Strophe von „Summ, summ, summ“ ist bekannt. Die Kinder lesen einzelne Wörter und füllen eine Lücke in einem Satz. Notenkenntnisse sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die erste Strophe auswendig singen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "laut und leise, langsam und schnell unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich mit einem Partnerkind auf einen Anfang einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: „Tiefer“ wird mit „leiser“ verwechselt und „höher“ mit „lauter“."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: Beim langsamen Singen wird die Zeile zum Ende hin wieder schneller."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Loskarten mit einer Veränderung und Bildzeichen",
+     "art": "diff"
+    },
+    {
+     "t": "Loskarten mit zwei Veränderungen und Satz mit zwei Lücken",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter der Karten beim Singen sprechen und an der Tafel hängen lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Paare nach Sitzordnung vorführen lassen, damit keine Pausen entstehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die erste Strophe von „Summ, summ, summ“ mit der Klasse singen",
+    "tage": 3
+   },
+   {
+    "t": "Plakat mit 30 Feldern vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Bildkarten, Loskarten und Satzstreifen drucken und schneiden, Loskarten nach Basis und Erweitert trennen",
+    "tage": 1
+   },
+   {
+    "t": "Die erste Zeile langsam, tiefer und auf einem einzigen Ton selbst ausprobieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "langsam",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='14' cy='30' r='6' fill='black' stroke='none'/><circle cx='50' cy='30' r='6' fill='black' stroke='none'/><circle cx='86' cy='30' r='6' fill='black' stroke='none'/></svg>"
+     },
+     {
+      "v": "schnell",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='8' cy='30' r='5' fill='black' stroke='none'/><circle cx='20' cy='30' r='5' fill='black' stroke='none'/><circle cx='32' cy='30' r='5' fill='black' stroke='none'/><circle cx='44' cy='30' r='5' fill='black' stroke='none'/><circle cx='56' cy='30' r='5' fill='black' stroke='none'/><circle cx='68' cy='30' r='5' fill='black' stroke='none'/><circle cx='80' cy='30' r='5' fill='black' stroke='none'/><circle cx='92' cy='30' r='5' fill='black' stroke='none'/></svg>"
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='14' cy='30' r='3' fill='black' stroke='none'/><circle cx='38' cy='30' r='3' fill='black' stroke='none'/><circle cx='62' cy='30' r='3' fill='black' stroke='none'/><circle cx='86' cy='30' r='3' fill='black' stroke='none'/></svg>"
+     },
+     {
+      "v": "laut",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='14' cy='30' r='11' fill='black' stroke='none'/><circle cx='38' cy='30' r='11' fill='black' stroke='none'/><circle cx='62' cy='30' r='11' fill='black' stroke='none'/><circle cx='86' cy='30' r='11' fill='black' stroke='none'/></svg>"
+     },
+     {
+      "v": "hüpfend",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 46Q22 4 36 46Q50 4 64 46Q78 4 92 46'/></svg>"
+     },
+     {
+      "v": "höher",
+      "r": "",
+      "bild": "zeichen:oben"
+     },
+     {
+      "v": "tiefer",
+      "r": "",
+      "bild": "zeichen:unten"
+     },
+     {
+      "v": "mit Klatschen",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "mit Klopfen",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Loskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "langsam",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='14' cy='30' r='6' fill='black' stroke='none'/><circle cx='50' cy='30' r='6' fill='black' stroke='none'/><circle cx='86' cy='30' r='6' fill='black' stroke='none'/></svg>"
+     },
+     {
+      "v": "schnell",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='8' cy='30' r='5' fill='black' stroke='none'/><circle cx='20' cy='30' r='5' fill='black' stroke='none'/><circle cx='32' cy='30' r='5' fill='black' stroke='none'/><circle cx='44' cy='30' r='5' fill='black' stroke='none'/><circle cx='56' cy='30' r='5' fill='black' stroke='none'/><circle cx='68' cy='30' r='5' fill='black' stroke='none'/><circle cx='80' cy='30' r='5' fill='black' stroke='none'/><circle cx='92' cy='30' r='5' fill='black' stroke='none'/></svg>"
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='14' cy='30' r='3' fill='black' stroke='none'/><circle cx='38' cy='30' r='3' fill='black' stroke='none'/><circle cx='62' cy='30' r='3' fill='black' stroke='none'/><circle cx='86' cy='30' r='3' fill='black' stroke='none'/></svg>"
+     },
+     {
+      "v": "laut",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='14' cy='30' r='11' fill='black' stroke='none'/><circle cx='38' cy='30' r='11' fill='black' stroke='none'/><circle cx='62' cy='30' r='11' fill='black' stroke='none'/><circle cx='86' cy='30' r='11' fill='black' stroke='none'/></svg>"
+     },
+     {
+      "v": "hüpfend",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 46Q22 4 36 46Q50 4 64 46Q78 4 92 46'/></svg>"
+     },
+     {
+      "v": "höher",
+      "r": "",
+      "bild": "zeichen:oben"
+     },
+     {
+      "v": "tiefer",
+      "r": "",
+      "bild": "zeichen:unten"
+     },
+     {
+      "v": "mit Klatschen",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "mit Klopfen",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "langsam und leise",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schnell und hüpfend",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "tiefer und laut",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "höher und leise",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "langsam und mit Klopfen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Geschichte zum Vorlesen",
+    "art": "text",
+    "text": "Johann Sebastian Bach war ein Musiker. Er lebte vor langer Zeit.\nEr dachte sich viel Musik aus. Ein Stück heißt Aria. Dazu gehören Veränderungen.\nEs ist nicht nur eine. Es sind auch nicht zwei. Es sind 30!\nBis heute ist dieses Stück bekannt.\nWie oft können wir wohl ein Lied verändern?"
+   },
+   {
+    "id": "k4",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 9,
+    "liste": [
+     {
+      "v": "Unser Lied klingt ____________________.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Unser Lied klingt ____________ und ____________.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Bach schaffte 30 Veränderungen. Und wir?\n\nRegel: Wir verändern etwas. Man muss das Lied noch erkennen.\n\n(Bildkarten anheften)\n\nWir haben unser Lied ____ mal verändert.\nGleich blieb: die Melodie."
+   },
+   {
+    "id": "k6",
+    "name": "Liedtext und Töne für die Lehrkraft",
+    "art": "text",
+    "text": "Summ, summ, summ, Bienchen summ herum.\nEi, wir tun dir nichts zu Leide,\nflieg nur aus in Wald und Heide.\nSumm, summ, summ, Bienchen summ herum.\n\nVerändert wird nur die erste Zeile. Sie dauert acht Schläge.\n\nAnfangston im Liederbuch      c''\nhöher                                     d''\ntiefer                                      a'\n\nTöne der ersten Zeile im Liederbuch:\nc'' b' a'   g' a' b' g' f'\n\nAuf einem einzigen Ton: den Rhythmus der ersten Zeile nur auf a' summen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Veränderung ohne Karte",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt gibt es keine Karte. Erfindet eine Veränderung, die noch nicht auf dem Plakat steht.“\nGibt 2 Minuten Zeit und lässt freiwillige Paare vorführen.\nFragt die Klasse: „Neu oder schon da? Ist das Lied noch zu erkennen?“",
+   "kinder": "Erfinden zum Beispiel eine Fassung mit Pausen, mit Brummen oder mit einem anderen Text.\nEntscheiden gemeinsam, ob die Veränderung ein neues Feld bekommt, und singen sie nach.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Plakat mit 30 Feldern, 3 Spalten zu 10"
+    },
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Satzstreifen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Kette zügig läuft. Ohne Karte müssen die Kinder selbst überlegen, was sich an Musik noch verändern lässt, und die Regel anwenden. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Die „Aria mit 30 Veränderungen“ steht für eine Grundidee vieler Musikstücke: Aus einem Einfall wird durch Verändern etwas Neues. An einem Kinderlied lässt sich diese Idee mit der eigenen Stimme erproben, ohne Bachs Stück spielen zu müssen.",
+   "gegenwart": "Lieder lassen sich zum Spaß anders singen, etwa mit verstellter Stimme oder besonders schnell. Hier wird aus diesem Spiel eine Aufgabe mit einer Regel. Das Lied von der Biene ist kurz und in der Klasse bekannt.",
+   "zukunft": "Aus dem Verändern und Wiedererkennen entsteht später das Verständnis für Formen, in denen ein Teil verändert wiederkehrt. Die Wörter für Tempo, Lautstärke und Tonhöhe helfen, wenn in Klasse 3 eigene Zeichen und Fachwörter dafür dazukommen.",
+   "struktur": "Zwei Seiten gehören zusammen: Etwas ändert sich, und etwas bleibt. Tempo, Lautstärke und Tonhöhe lassen sich einzeln oder gemeinsam verändern. Solange der Verlauf der Melodie bleibt, ist das Lied zu erkennen. Fällt er weg, bleibt nur der Rhythmus übrig.",
+   "zugang": "Die Zahl 30 fordert heraus, denn die Klasse will wissen, wie weit sie selbst kommt. Das Raten macht jede Vorführung spannend. Fragwürdig wird es beim Summen auf einem einzigen Ton: Hier müssen die Kinder entscheiden, ob das noch dasselbe Lied ist.",
+   "reduktion": "Ausgewählt sind einfache Veränderungen an der ersten Liedzeile. Von Bachs Stück kommen nur der Name Aria und die Zahl 30 vor. Wie er im Einzelnen verändert hat, wird nicht behauptet, denn in Variationen können statt der Melodie auch Harmonien oder eine Bassfigur gleich bleiben. Das Wort Variation fällt nicht. „Veränderung“ ist richtig, so steht es im Titel „Aria mit 30 Veränderungen“.",
+   "methodik": "Zuerst singen alle jede Karte, dann üben Paare, dann führt ein Paar vor und alle singen nach. So ist niemand mit einer unbekannten Aufgabe allein. Eine Aufnahme von Bachs Stück am Anfang läge nahe, doch die Kinder kennen die Aria nicht und könnten die Veränderungen schwer daran messen.",
+   "diff": "Alle verändern dieselbe Liedzeile und schreiben einen Satz. Basis zieht eine Karte mit einer Veränderung und einem Bildzeichen. Erweitert zieht zwei Veränderungen auf einmal und schreibt beide auf. Gelingt einem Paar die Doppelkarte nach drei Versuchen nicht, lässt es eine Hälfte weg.",
+   "schwierig": "Tiefer wird leiser gesungen: den Anfangston angeben und die Hand tief halten, dabei kräftig weitersingen. Das langsame Lied wird schneller: einen ruhigen Schlag auf den Oberschenkel mitgeben. In der Kette kommt Unruhe auf: Das nächste Paar stellt sich schon beim Nachsingen auf."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach den Bildern der Karten deutlich hörbar den Anfang des Liedes auf verschiedene Arten singen.",
+   "Die Schülerinnen und Schüler können zu zweit mit gemeinsamem Anfang und Schluss eine eigene Liedveränderung vorführen.",
+   "Die Schülerinnen und Schüler können beim Zuhören mit einem passenden Wort die Veränderung benennen.",
+   "Die Schülerinnen und Schüler können an einem Beispiel mit eigenen Worten erklären, woran das veränderte Lied noch zu erkennen ist."
+  ]
+ },
+ "blaetter": []
+}

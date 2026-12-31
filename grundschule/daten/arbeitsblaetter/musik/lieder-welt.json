@@ -1,0 +1,563 @@
+{
+ "thema": "musik/lieder-welt",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Gleiche Melodie, andere Wörter",
+   "kurz": "Vorsingen: 1 Frère Jacques, 2 Entchen, 3 Are you sleeping, 4 Hänsel und Gretel. Aufgabe 2: französische Zeilen 3, 1, 4, 2.",
+   "s": {
+    "titel": "Wie Bruder Jakob?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** jemanden, der vorsingt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Singt „Bruder Jakob“. Hört dann vier Lieder. Klingt die Melodie gleich? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "ankreuzen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Lied",
+       "gleich",
+       "anders"
+      ],
+      [
+       "1",
+       "[X]",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "[X]"
+      ],
+      [
+       "3",
+       "[X]",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "[X]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Jetzt hörst du Französisch. In welcher Reihenfolge kommen die Zeilen? Schreibe 1, 2, 3, 4.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMzc4JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzM3OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc4OTAnIGhlaWdodD0nODgnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMjInIHk9JzU2JyBmb250LXNpemU9JzM4JyA+QnJ1ZGVyIEpha29iPC90ZXh0PjxjaXJjbGUgY3g9JzUyMCcgY3k9JzUyJyByPSc5JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzU2NCcgY3k9JzQ1JyByPSc5JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzYwOCcgY3k9JzM4JyByPSc5JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzY1MicgY3k9JzUyJyByPSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzgwNicgeT0nMTAnIHdpZHRoPSc2NicgaGVpZ2h0PSc2Nicgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHJlY3QgeD0nNCcgeT0nOTgnIHdpZHRoPSc4OTAnIGhlaWdodD0nODgnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMjInIHk9JzE1MCcgZm9udC1zaXplPSczOCcgPlNjaGzDpGZzdCBkdSBub2NoPzwvdGV4dD48Y2lyY2xlIGN4PSc1MjAnIGN5PScxMzInIHI9JzknIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNTY0JyBjeT0nMTI1JyByPSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzU5OScgeT0nMTA5JyB3aWR0aD0nNDQnIGhlaWdodD0nMTgnIHJ4PSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzgwNicgeT0nMTA0JyB3aWR0aD0nNjYnIGhlaWdodD0nNjYnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxyZWN0IHg9JzQnIHk9JzE5Micgd2lkdGg9Jzg5MCcgaGVpZ2h0PSc4OCcgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PScyMicgeT0nMjQ0JyBmb250LXNpemU9JzM4JyA+SMO2cnN0IGR1IG5pY2h0IGRpZSBHbG9ja2VuPzwvdGV4dD48Y2lyY2xlIGN4PSc1MjAnIGN5PScyMTInIHI9JzknIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNTY0JyBjeT0nMjA1JyByPSc5JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzYwOCcgY3k9JzIxMicgcj0nOScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2NTInIGN5PScyMTknIHI9JzknIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNjk2JyBjeT0nMjI2JyByPSc5JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9Jzc0MCcgY3k9JzI0MCcgcj0nOScgZmlsbD0nYmxhY2snLz48cmVjdCB4PSc4MDYnIHk9JzE5OCcgd2lkdGg9JzY2JyBoZWlnaHQ9JzY2JyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc0JyB5PScyODYnIHdpZHRoPSc4OTAnIGhlaWdodD0nODgnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMjInIHk9JzMzOCcgZm9udC1zaXplPSczOCcgPkRpbmcgZGFuZyBkb25nITwvdGV4dD48Y2lyY2xlIGN4PSc1MjAnIGN5PSczMzQnIHI9JzknIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNTY0JyBjeT0nMzU1JyByPSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzU5OScgeT0nMzI1JyB3aWR0aD0nNDQnIGhlaWdodD0nMTgnIHJ4PSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzgwNicgeT0nMjkyJyB3aWR0aD0nNjYnIGhlaWdodD0nNjYnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjwvc3ZnPg==",
+     "ratio": 0.42,
+     "breite": 71,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMzc4JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzM3OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc4OTAnIGhlaWdodD0nODgnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMjInIHk9JzU2JyBmb250LXNpemU9JzM4JyA+QnJ1ZGVyIEpha29iPC90ZXh0PjxjaXJjbGUgY3g9JzUyMCcgY3k9JzUyJyByPSc5JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzU2NCcgY3k9JzQ1JyByPSc5JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzYwOCcgY3k9JzM4JyByPSc5JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzY1MicgY3k9JzUyJyByPSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzgwNicgeT0nMTAnIHdpZHRoPSc2NicgaGVpZ2h0PSc2Nicgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nODM5JyB5PSc1OScgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMzkyYic+MjwvdGV4dD48cmVjdCB4PSc0JyB5PSc5OCcgd2lkdGg9Jzg5MCcgaGVpZ2h0PSc4OCcgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PScyMicgeT0nMTUwJyBmb250LXNpemU9JzM4JyA+U2NobMOkZnN0IGR1IG5vY2g/PC90ZXh0PjxjaXJjbGUgY3g9JzUyMCcgY3k9JzEzMicgcj0nOScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc1NjQnIGN5PScxMjUnIHI9JzknIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nNTk5JyB5PScxMDknIHdpZHRoPSc0NCcgaGVpZ2h0PScxOCcgcng9JzknIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nODA2JyB5PScxMDQnIHdpZHRoPSc2NicgaGVpZ2h0PSc2Nicgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nODM5JyB5PScxNTMnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDM5MmInPjQ8L3RleHQ+PHJlY3QgeD0nNCcgeT0nMTkyJyB3aWR0aD0nODkwJyBoZWlnaHQ9Jzg4JyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzIyJyB5PScyNDQnIGZvbnQtc2l6ZT0nMzgnID5Iw7Zyc3QgZHUgbmljaHQgZGllIEdsb2NrZW4/PC90ZXh0PjxjaXJjbGUgY3g9JzUyMCcgY3k9JzIxMicgcj0nOScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc1NjQnIGN5PScyMDUnIHI9JzknIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNjA4JyBjeT0nMjEyJyByPSc5JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzY1MicgY3k9JzIxOScgcj0nOScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2OTYnIGN5PScyMjYnIHI9JzknIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNzQwJyBjeT0nMjQwJyByPSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzgwNicgeT0nMTk4JyB3aWR0aD0nNjYnIGhlaWdodD0nNjYnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzgzOScgeT0nMjQ3JyBmb250LXNpemU9JzQ0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAzOTJiJz4xPC90ZXh0PjxyZWN0IHg9JzQnIHk9JzI4Nicgd2lkdGg9Jzg5MCcgaGVpZ2h0PSc4OCcgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PScyMicgeT0nMzM4JyBmb250LXNpemU9JzM4JyA+RGluZyBkYW5nIGRvbmchPC90ZXh0PjxjaXJjbGUgY3g9JzUyMCcgY3k9JzMzNCcgcj0nOScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc1NjQnIGN5PSczNTUnIHI9JzknIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nNTk5JyB5PSczMjUnIHdpZHRoPSc0NCcgaGVpZ2h0PScxOCcgcng9JzknIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nODA2JyB5PScyOTInIHdpZHRoPSc2NicgaGVpZ2h0PSc2Nicgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nODM5JyB5PSczNDEnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDM5MmInPjM8L3RleHQ+PC9zdmc+"
+      }
+     ]
+    },
+    {
+     "anw": "Erfinde drei Quatschwörter für den Schluss. Schreibe und singe.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxjaXJjbGUgY3g9JzE0MCcgY3k9JzQyJyByPSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzMwJyB5PSc4NCcgd2lkdGg9JzI0MCcgaGVpZ2h0PScxMTAnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzUwJyB5MT0nMTY0JyB4Mj0nMjUwJyB5Mj0nMTY0JyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjxjaXJjbGUgY3g9JzQ0MCcgY3k9JzY2JyByPSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzMzMCcgeT0nODQnIHdpZHRoPScyNDAnIGhlaWdodD0nMTEwJyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSczNTAnIHkxPScxNjQnIHgyPSc1NTAnIHkyPScxNjQnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nNzMxJyB5PSczMycgd2lkdGg9JzQ0JyBoZWlnaHQ9JzE4JyByeD0nOScgZmlsbD0nYmxhY2snLz48cmVjdCB4PSc2MzAnIHk9Jzg0JyB3aWR0aD0nMjQwJyBoZWlnaHQ9JzExMCcgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48bGluZSB4MT0nNjUwJyB5MT0nMTY0JyB4Mj0nODUwJyB5Mj0nMTY0JyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjwvc3ZnPg==",
+     "ratio": 0.2222222222222222,
+     "breite": 56,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMjAwJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxjaXJjbGUgY3g9JzE0MCcgY3k9JzQyJyByPSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzMwJyB5PSc4NCcgd2lkdGg9JzI0MCcgaGVpZ2h0PScxMTAnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PGxpbmUgeDE9JzUwJyB5MT0nMTY0JyB4Mj0nMjUwJyB5Mj0nMTY0JyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzE1MCcgeT0nMTYwJyBmb250LXNpemU9JzUyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAzOTJiJz5iaW08L3RleHQ+PHRleHQgeD0nNDYnIHk9JzExMicgZm9udC1zaXplPScyNCcgZmlsbD0nI2MwMzkyYic+enVtIEJlaXNwaWVsPC90ZXh0PjxjaXJjbGUgY3g9JzQ0MCcgY3k9JzY2JyByPSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzMzMCcgeT0nODQnIHdpZHRoPScyNDAnIGhlaWdodD0nMTEwJyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSczNTAnIHkxPScxNjQnIHgyPSc1NTAnIHkyPScxNjQnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nNDUwJyB5PScxNjAnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDM5MmInPmJhbTwvdGV4dD48cmVjdCB4PSc3MzEnIHk9JzMzJyB3aWR0aD0nNDQnIGhlaWdodD0nMTgnIHJ4PSc5JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzYzMCcgeT0nODQnIHdpZHRoPScyNDAnIGhlaWdodD0nMTEwJyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjxsaW5lIHgxPSc2NTAnIHkxPScxNjQnIHgyPSc4NTAnIHkyPScxNjQnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nNzUwJyB5PScxNjAnIGZvbnQtc2l6ZT0nNTInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDM5MmInPmJ1bTwvdGV4dD48L3N2Zz4="
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "So kräht der Hahn in vielen Sprachen",
+   "kurz": "Sprich jeden Hahnenruf so vor, wie er in der Spalte „So klingt es“ steht. Die Kinder klatschen Silben und vergleichen Laute.",
+   "s": {
+    "titel": "Der Hahn ruft",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** jemanden, der vorspricht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Sprich und klatsche. Male je Silbe einen Punkt.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "sprechen",
+      "malen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Sprache",
+       "geschrieben",
+       "So klingt es",
+       "Silben"
+      ],
+      [
+       "Deutsch",
+       "kikeriki",
+       "kikeriki",
+       "● ● ● ●"
+      ],
+      [
+       "Französisch",
+       "cocorico",
+       "kokoriko",
+       "[● ● ● ●]"
+      ],
+      [
+       "Spanisch",
+       "quiquiriquí",
+       "kikiriki",
+       "[● ● ● ●]"
+      ],
+      [
+       "Polnisch",
+       "kukuryku",
+       "kukuriku",
+       "[● ● ● ●]"
+      ],
+      [
+       "Englisch",
+       "cock-a-doodle-doo",
+       "kockeduudelduu",
+       "[● ● ● ● ●]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8.5,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "35,52,45,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe die Selbstlaute auf, so wie der Ruf klingt.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "So klingt es",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "kikeriki",
+       "i",
+       "e",
+       "i",
+       "i"
+      ],
+      [
+       "kokoriko",
+       "[o]",
+       "[o]",
+       "[i]",
+       "[o]"
+      ],
+      [
+       "kikiriki",
+       "[i]",
+       "[i]",
+       "[i]",
+       "[i]"
+      ],
+      [
+       "kukuriku",
+       "[u]",
+       "[u]",
+       "[i]",
+       "[u]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "zh": 8.5,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "45,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welche Silbe ist in Aufgabe 2 immer gleich? Warum klingen die anderen verschieden?",
+     "loesung": "Zum Beispiel: Die dritte Silbe heißt immer ri. Jede Sprache macht den Hahn mit ihren eigenen Lauten nach.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Ein Lied, vier Sprachen",
+   "kurz": "Die Klasse singt „Bruder Jakob“ in vier Sprachen (Lieder der App), zählt Silben und dichtet eine Zeile nach.",
+   "s": {
+    "titel": "Ein Lied, vier Sprachen",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMzcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzM3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc0NDInIGhlaWdodD0nMTc4JyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzIwJyB5PSczNicgZm9udC1zaXplPSczMCcgZm9udC13ZWlnaHQ9J2JvbGQnPkRldXRzY2g8L3RleHQ+PHRleHQgeD0nMjAnIHk9JzcyJyBmb250LXNpemU9JzI5JyA+QnJ1ZGVyIEpha29iLDwvdGV4dD48dGV4dCB4PScyMCcgeT0nMTA0JyBmb250LXNpemU9JzI5JyA+c2NobMOkZnN0IGR1IG5vY2g/PC90ZXh0Pjx0ZXh0IHg9JzIwJyB5PScxMzYnIGZvbnQtc2l6ZT0nMjknID5Iw7Zyc3QgZHUgbmljaHQgZGllIEdsb2NrZW4sPC90ZXh0Pjx0ZXh0IHg9JzIwJyB5PScxNjgnIGZvbnQtc2l6ZT0nMjknID5EaW5nIGRhbmcgZG9uZyE8L3RleHQ+PHJlY3QgeD0nNDU0JyB5PSc0JyB3aWR0aD0nNDQyJyBoZWlnaHQ9JzE3OCcgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc0NzAnIHk9JzM2JyBmb250LXNpemU9JzMwJyBmb250LXdlaWdodD0nYm9sZCc+RnJhbnrDtnNpc2NoPC90ZXh0Pjx0ZXh0IHg9JzQ3MCcgeT0nNzInIGZvbnQtc2l6ZT0nMjknID5GcsOocmUgSmFjcXVlcyw8L3RleHQ+PHRleHQgeD0nNDcwJyB5PScxMDQnIGZvbnQtc2l6ZT0nMjknID5Eb3JtZXotdm91cyw8L3RleHQ+PHRleHQgeD0nNDcwJyB5PScxMzYnIGZvbnQtc2l6ZT0nMjknID5Tb25uZXogbGVzIG1hdGluZXMsPC90ZXh0Pjx0ZXh0IHg9JzQ3MCcgeT0nMTY4JyBmb250LXNpemU9JzI5JyA+RGluZyBkaW5nIGRvbmchPC90ZXh0PjxyZWN0IHg9JzQnIHk9JzE5MCcgd2lkdGg9JzQ0MicgaGVpZ2h0PScxNzgnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMjAnIHk9JzIyMicgZm9udC1zaXplPSczMCcgZm9udC13ZWlnaHQ9J2JvbGQnPkVuZ2xpc2NoPC90ZXh0Pjx0ZXh0IHg9JzIwJyB5PScyNTgnIGZvbnQtc2l6ZT0nMjknID5BcmUgeW91IHNsZWVwaW5nLDwvdGV4dD48dGV4dCB4PScyMCcgeT0nMjkwJyBmb250LXNpemU9JzI5JyA+YnJvdGhlciBKb2huPzwvdGV4dD48dGV4dCB4PScyMCcgeT0nMzIyJyBmb250LXNpemU9JzI5JyA+TW9ybmluZyBiZWxscyBhcmUgcmluZ2luZyw8L3RleHQ+PHRleHQgeD0nMjAnIHk9JzM1NCcgZm9udC1zaXplPScyOScgPkRpbmcgZGFuZyBkb25nITwvdGV4dD48cmVjdCB4PSc0NTQnIHk9JzE5MCcgd2lkdGg9JzQ0MicgaGVpZ2h0PScxNzgnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nNDcwJyB5PScyMjInIGZvbnQtc2l6ZT0nMzAnIGZvbnQtd2VpZ2h0PSdib2xkJz5TcGFuaXNjaDwvdGV4dD48dGV4dCB4PSc0NzAnIHk9JzI1OCcgZm9udC1zaXplPScyOScgPkZyYXkgU2FudGlhZ28sPC90ZXh0Pjx0ZXh0IHg9JzQ3MCcgeT0nMjkwJyBmb250LXNpemU9JzI5JyA+ZHVlcm1lIHVzdGVkPzwvdGV4dD48dGV4dCB4PSc0NzAnIHk9JzMyMicgZm9udC1zaXplPScyOScgPlN1ZW5hbiBsYXMgY2FtcGFuYXMsPC90ZXh0Pjx0ZXh0IHg9JzQ3MCcgeT0nMzU0JyBmb250LXNpemU9JzI5JyA+RGluIGRpbiBkb24hPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.41333333333333333,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Suche bei jeder Sprache den Namen. Schreibe ihn auf.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Deutsch",
+       "Französisch",
+       "Englisch",
+       "Spanisch"
+      ],
+      [
+       "Jakob",
+       "[Jacques]",
+       "[John]",
+       "[Santiago]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Singt die dritte Zeile jeder Sprache. Klatscht jede Silbe. Schreibt die Zahl auf und erklärt sie.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "sprechen",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Deutsch",
+       "Französisch",
+       "Englisch",
+       "Spanisch"
+      ],
+      [
+       "[6]",
+       "[6]",
+       "[6]",
+       "[6]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "",
+     "loesung": "Zum Beispiel: Alle singen dieselbe Melodie. Jeder Ton bekommt eine Silbe.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": []
+    },
+    {
+     "anw": "**Nachdichten** heißt: frei neu dichten. Dichte die dritte Zeile neu. Jedes Feld bekommt eine Silbe. Singe sie.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "[Komm,]",
+       "[wir]",
+       "[spie]",
+       "[len]",
+       "[drau]",
+       "[ßen]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 6,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Schreiben, wie es klingt",
+   "kurz": "Zu Aufgabe 2 nur vorsprechen, noch nicht zeigen: „Fray Santiago“, „duerme usted?“, „Suenan las campanas“ (Bruder Jakob, spanisch).",
+   "s": {
+    "titel": "Schreiben, wie es klingt",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Aussprachehilfe",
+     "text": "Eine **Aussprachehilfe** zeigt mit unseren Buchstaben, wie Wörter einer anderen Sprache klingen. Sie folgt dem **Klang**, nicht der richtigen Schreibweise.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "**Du brauchst:** jemanden, der die spanischen Zeilen vorspricht, und ein Partnerkind.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Diese Zeilen stammen aus „Bruder Jakob“. Sprich die Aussprachehilfen leise. Verbinde.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "sprechen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Frère Jacques = frär-e schak\nDormez-vous? = dor-meh wu\nSonnez les matines = so-neh leh ma-ti-ne\nAre you sleeping = ar ju slie-ping",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Hör die spanischen Zeilen. Schreibe eine eigene Aussprachehilfe. Dann liest dein Partnerkind sie laut vor.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben",
+      "partner"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Zeile",
+       "So schreibe ich den Klang"
+      ],
+      [
+       "1",
+       "[frai san-tja-go]"
+      ],
+      [
+       "2",
+       "[duer-me us-ted]"
+      ],
+      [
+       "3",
+       "[sue-nan las kam-pa-nas]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "20,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Vergleiche in Aufgabe 1 Schrift und Klang. Nenne zwei Buchstaben, die man schreibt, aber nicht spricht. Erkläre, warum man Französisch nicht einfach Buchstabe für Buchstabe lesen kann.",
+     "loesung": "Zum Beispiel: das z in Dormez und das s in vous. Im Französischen gehören Buchstaben und Laute anders zusammen als im Deutschen.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

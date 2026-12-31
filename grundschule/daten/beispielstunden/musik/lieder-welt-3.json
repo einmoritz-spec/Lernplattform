@@ -1,0 +1,530 @@
+{
+ "thema": "musik/lieder-welt",
+ "titel": "Ein Lied, vier Sprachen: Unser Sprachenkonzert",
+ "kurz": "Die Kinder singen „Bruder Jakob“ nach Gehör in vier Sprachen, vergleichen die Silben, dichten eine Zeile neu und geben ein Konzert.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Kanonlied in vier Sprachen nach Gehör singen und gemeinsam vortragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-4",
+    "t": "ein altersgerechtes Repertoire an Sprechstücken, Kinder- und Volksliedern (DS) sowie Liedern verschiedener Stilrichtungen, Herkunft, Sprachen und Tongeschlechter (BNE) imitieren und auswendig vortragen"
+   }
+  },
+  "kinderziel": "Heute singe ich ein Lied auf Deutsch, Französisch, Englisch und Spanisch.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vor- und Nachsingen",
+     "mass": "möglichst deutlich",
+     "inhalt": "vier Strophen von „Bruder Jakob“",
+     "op": "singen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der deutschen und einer weiteren Strophe sicher",
+     "erw": "mit allen vier Strophen ohne Textkarte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der dritten Zeile jeder Sprache",
+     "mass": "durch Klatschen und Zählen",
+     "inhalt": "die Silbenzahl",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Sprachen neben einem Partnerkind",
+     "erw": "und erklären, warum sie gleich sein muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für die dritte Zeile",
+     "mass": "passend zur Melodie",
+     "inhalt": "eine eigene deutsche Fassung",
+     "op": "dichten"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Austauschen einzelner Wörter",
+     "erw": "mit einem eigenen Gedanken und richtiger Betonung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Sprachenkonzert",
+     "mass": "aufmerksam auf das Einsatzzeichen",
+     "inhalt": "die Strophe der eigenen Gruppe",
+     "op": "vortragen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitsingen der wiederholten Wörter",
+     "erw": "mit eigenem Einsatzzeichen für die Gruppe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Melodie, welches Lied?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt im Liederbuch der App „Bruder Jakob“ ab oder summt die Melodie ohne Text.\nLässt alle die deutsche Strophe singen.\nSpricht dann „Frère Jacques“ und fragt: „Zu welcher Zeile gehört das?“\nNennt das Ziel: ein Konzert in vier Sprachen.",
+    "kinder": "Erkennen das Lied und singen die deutsche Strophe.\nSagen: „Das ist die erste Zeile.“\nWer das Lied in einer weiteren Sprache kennt, darf davon erzählen oder singen, muss aber nicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Bruder Jakob“ mit allen vier Strophen"
+     }
+    ],
+    "kommentar": "Die vertraute Melodie trägt die fremden Wörter, niemand beginnt bei null."
+   },
+   {
+    "phase": "Drei neue Strophen nach Gehör",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt Französisch, Englisch und Spanisch Zeile für Zeile vor, die Kinder singen nach. Jede Zeile kommt im Lied zweimal.\nNutzt die Aussprachehilfe auf der Karte.\nZeigt danach den Text groß: „Was sieht anders aus, als es klingt?“\nSingt jede Strophe einmal ganz.",
+    "kinder": "Singen Zeile für Zeile nach.\nVergleichen Schrift und Klang: „Bei Dormez hört man das z nicht.“\nSingen die Strophen ganz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "t1",
+      "name": "Aussprachehilfe"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Bruder Jakob“, Strophen an der Tafel"
+     }
+    ],
+    "kommentar": "Erst der Klang, dann die Schrift: So prägt die deutsche Leseweise die fremden Wörter nicht vor."
+   },
+   {
+    "phase": "Silben zählen und eine Zeile dichten",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt und erklärt die drei Aufgaben.\nSingt bei Bedarf die dritte Zeile noch einmal vor.\nHilft beim Nachdichten: „Singt eure Zeile. Holpert es?“",
+    "kinder": "Schreiben die Namen auf, singen und klatschen die dritte Zeile in vier Sprachen.\nStellen fest: jedes Mal sechs.\nDichten zum Beispiel „Komm, wir spielen draußen“ und singen die Zeile.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k3"
+     }
+    ],
+    "kommentar": "Das Zählen erklärt, warum die Fassungen auf dieselbe Melodie passen, und liefert die Regel für die eigene Zeile.",
+    "auftrag": [
+     "11 Minuten",
+     "Schreibt die Namen auf, zählt die Silben und dichtet eine Zeile.",
+     "Zu zweit",
+     "Liedtext an der Tafel, Partnerkind",
+     "Fertig, wenn die eigene Zeile gesungen ist.",
+     "Partnerkind klatscht die Silben mit",
+     "Blatt „Ein Lied, vier Sprachen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und 2 mit zwei Sprachen. In Aufgabe 3 nur ein oder zwei Wörter austauschen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle Aufgaben. Prüft zusätzlich beim Singen, ob die betonten Silben auf den schweren Tönen liegen."
+     }
+    ]
+   },
+   {
+    "phase": "Das Sprachenkonzert",
+    "min": 7,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Präsentation"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Teilt vier Gruppen ein, jede bekommt eine Sprache.\nÜbt kurz die Reihenfolge: Deutsch, Französisch, Englisch, Spanisch, am Schluss alle gemeinsam Deutsch.\nGibt Anfangston und Einsatz. Die Hand zur Faust heißt Schluss.\nSingt das Konzert zweimal.",
+    "kinder": "Üben leise ihre Strophe.\nSetzen auf das Zeichen ein, hören den anderen Gruppen zu und singen am Ende zusammen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "t1",
+      "name": "Aussprachehilfe"
+     }
+    ],
+    "kommentar": "Jede Gruppe verantwortet eine Sprache und hört die anderen als Teil desselben Liedes."
+   },
+   {
+    "phase": "Reflexion: Gleich und verschieden",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Fragt: „Was war in allen vier Strophen gleich, was verschieden?“\nLässt zwei eigene Zeilen vorsingen oder von allen singen.\nFragt: „Welche Strophe möchtest du noch einmal singen? Warum?“",
+    "kinder": "Sagen: „Die Melodie und die sechs Silben waren gleich. Die Wörter und Laute waren verschieden.“\nSingen eigene Zeilen.\nNennen eine Strophe mit Grund.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k3"
+     }
+    ],
+    "kommentar": "Die eigene Vorliebe zu begründen verbindet das Lied mit den Kindern, ohne jemandem eine Herkunft zuzuschreiben."
+   }
+  ],
+  "material": "Je Kind 1 Blatt „Ein Lied, vier Sprachen“ und 1 Stift\nLiederbuch der App mit Lautsprecher und Tafelbild (Plan B: Lehrkraft singt, Strophen auf Plakat)\nKarte „Aussprachehilfe“\nKeine Instrumente",
+  "notizen": "Plan B\n– Spanisch oder Französisch zu schwer: nur die ersten beiden Zeilen singen.\n– Unsicher in einer Sprache: vorher eine Lehrkraft fragen, die sie spricht.\nOrganisation\n– Stopp-Zeichen: Faust. Gruppen proben halblaut.\n– Kein Kind wird als Fachkraft für eine Sprache aufgerufen. Niemand muss allein singen.\nErwartetes Ergebnis\n– Silbenzahl der dritten Zeile: viermal 6.",
+  "sachanalyse": "Fassungen eines Liedes\n– Neben der französischen Fassung von „Bruder Jakob“ gibt es zum Beispiel eine englische, eine italienische, eine türkische und eine russische [[mucblgs 14]]\n– Bei der russischen Fassung hilft eine Aussprachehilfe in lateinischen Buchstaben, den kyrillisch geschriebenen Text zu singen [[mucblgs 14]]\nKlang und Schrift\n– Umschrift meint auch die Lautschrift, die die einzelnen Sprachlaute wiedergibt, oder die lautgetreue Übertragung in eine andere Schrift [[mublwums]]\n– Transliteration überträgt eine Schrift buchstabengetreu in eine andere [[mublwtsl]]\n– Transkription ist die Übertragung aus einem Schriftsystem oder Zeichensystem in ein anderes, auch das Aufschreiben gesprochener Äußerungen [[mublwtsk]]\nSingen und Behalten\n– Forschende schließen aus einem Versuch mit Erwachsenen, dass Nachsingen das wörtliche Behalten gesprochener Wendungen erleichtern kann [[mublwlud]]\n– Das Ergebnis stammt aus einer Lernzeit von 15 Minuten und prüfte nur Erwachsene [[mublwlud]]\nHerkunft achtsam behandeln\n– Die Musikpädagogin Dorothee Barth warnt davor, Kinder als Geschöpfe „ihrer“ Kultur zu behandeln [[mublwbar 38]]\n– Problematisch ist es, wenn eine als typisch empfundene Musikpraxis für ein ganzes Land oder eine Region steht und alle anderen ausgeblendet werden [[mublwbar 38]]",
+  "lernvoraussetzungen": "Die Kinder singen ein bekanntes Lied sicher mit, klatschen Silben und lesen kurze Texte. Erste Erfahrungen mit Englisch können da sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Melodie von „Bruder Jakob“ singen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Silben klatschen und zählen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "auf ein Einsatzzeichen warten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Fassung sagt wörtlich dasselbe wie die deutsche."
+    },
+    {
+     "t": "Fremde Wörter spricht man so, wie man sie auf Deutsch lesen würde."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Sprachen und Wörtertausch für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Betonung prüfen und Einsatz zeigen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Jede Zeile erst hören, dann lesen",
+     "art": "sprache"
+    },
+    {
+     "t": "Aussprache vorher üben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die vier Strophen mit der Aussprachehilfe selbst singen, bei Unsicherheit eine sprachkundige Person fragen",
+    "tage": 3
+   },
+   {
+    "t": "Blatt für jedes Kind kopieren, Liederbuch der App an der Tafel ausprobieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "t1",
+    "name": "Aussprachehilfe",
+    "art": "text",
+    "text": "Französisch\nFrère Jacques = frär-e schak (sch mit Stimme, wie in „Garage“)\nDormez-vous? = dor-meh wu\nSonnez les matines = ßo-neh leh ma-ti-ne\nDing ding dong\n\nEnglisch\nAre you sleeping = ar ju slie-ping\nbrother John = bra-ther dschonn (kurzes a; th mit Stimme, Zungenspitze an den oberen Zähnen)\nMorning bells are ringing = mor-ning bels ar ring-ing\nDing dang dong\n\nSpanisch\nFray Santiago = frai ßan-tja-go\nduerme usted = duer-me us-ted (me und us auf einem Ton)\nSuenan las campanas = ßue-nan las kam-pa-nas\nDin din don\n\nß heißt: scharfes s wie in „Fuß“.\nBeim Singen hat „Frè-re Jac-ques“ vier Töne."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kanon mit zwei Sprachen",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Teilt in zwei Hälften: Eine singt Deutsch, die andere Französisch. Die zweite setzt ein, wenn die erste mit „schläfst du noch“ beginnt. Zeigt den Einsatz mit der Hand.",
+   "kinder": "Singen ihre Strophe zweimal durch und hören, wie beide Sprachen zusammenklingen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Liederbuch der App: „Bruder Jakob“, Kanon mit 2 Stimmen"
+    }
+   ],
+   "kommentar": "Der Kanon zeigt hörbar, dass beide Fassungen auf dieselbe Melodie passen. Lohnt sich, wenn die Strophen sicher sind."
+  },
+  "dida": {
+   "exemplar": "„Bruder Jakob“ steht für Lieder, die in mehreren Sprachen gesungen werden. Kurze, wiederholte Zeilen machen es möglich, in einer Stunde drei neue Fassungen zu singen und sie am selben Gerüst zu vergleichen.",
+   "gegenwart": "Drittklässler hören Lieder in Sprachen, die sie nicht verstehen, und manche haben im Unterricht oder zu Hause mit mehreren Sprachen zu tun. Hier singen sie selbst mit, statt nur zuzuhören.",
+   "zukunft": "Das Hinhören auf unbekannte Laute, das Vergleichen von Fassungen und das Prüfen einer eigenen Zeile bereiten das Übersetzen und Nachdichten in Klasse 4 und das mehrsprachige Kanonsingen vor.",
+   "struktur": "Melodie, Zeilenfolge und die Zahl der Töne verbinden die vier Fassungen, Laute und Wörter unterscheiden sie. Meist bekommt jeder Ton eine Silbe, bei „duerme usted“ teilen sich zwei Silben einen Ton. Wie ein Wort geschrieben wird, sagt wenig darüber, wie es klingt, wenn man die Sprache nicht kennt.",
+   "zugang": "Die gesummte Melodie ist sofort vertraut. Die Frage, zu welcher Zeile „Frère Jacques“ gehört, führt vom Bekannten zum Unbekannten. Alle kommen über das Nachsingen hinein.",
+   "reduktion": "Gesungen werden die vier Fassungen aus der App. Eine wörtliche Übersetzung wird nicht behauptet und Länder werden nicht vorgestellt. Die Aussprachehilfe in deutschen Buchstaben ist ungenau, genügt aber, um mitzusingen.",
+   "methodik": "Die Kinder singen nach Gehör, bevor sie die Schrift sehen, damit sie nicht nach deutschen Leseregeln sprechen. Das Blatt folgt erst, wenn die Zeilen im Ohr sind. Das Konzert verteilt die Sprachen auf Gruppen, so muss keine Gruppe alles allein können.",
+   "diff": "Alle singen, zählen und wirken im Konzert mit. Basis: zwei Sprachen beim Zählen, Wörtertausch in der eigenen Zeile. Erweitert: Betonung prüfen und den Einsatz zeigen. Die Lehrkraft entscheidet beim Nachsingen, welche Gruppe welche Sprache übernimmt.",
+   "schwierig": "Die spanische Zeile „duerme usted“ hat scheinbar eine Silbe zu viel: me und us auf einem Ton vormachen. Kinder lachen über fremde Klänge: gemeinsam noch einmal probieren und loben, wer sich traut. Die eigene Zeile holpert: klatschen und ein Wort tauschen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Vor- und Nachsingen möglichst deutlich vier Strophen von „Bruder Jakob“ singen.",
+   "Die Schülerinnen und Schüler können an der dritten Zeile jeder Sprache durch Klatschen und Zählen die Silbenzahl vergleichen.",
+   "Die Schülerinnen und Schüler können für die dritte Zeile passend zur Melodie eine eigene deutsche Fassung dichten.",
+   "Die Schülerinnen und Schüler können beim Sprachenkonzert aufmerksam auf das Einsatzzeichen die Strophe der eigenen Gruppe vortragen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Ein Lied, vier Sprachen",
+   "kurz": "Die Klasse singt „Bruder Jakob“ in vier Sprachen (Lieder der App), zählt Silben und dichtet eine Zeile nach.",
+   "s": {
+    "titel": "Ein Lied, vier Sprachen",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMzcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzM3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPSc0NDInIGhlaWdodD0nMTc4JyByeD0nMTAnIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzIwJyB5PSczNicgZm9udC1zaXplPSczMCcgZm9udC13ZWlnaHQ9J2JvbGQnPkRldXRzY2g8L3RleHQ+PHRleHQgeD0nMjAnIHk9JzcyJyBmb250LXNpemU9JzI5JyA+QnJ1ZGVyIEpha29iLDwvdGV4dD48dGV4dCB4PScyMCcgeT0nMTA0JyBmb250LXNpemU9JzI5JyA+c2NobMOkZnN0IGR1IG5vY2g/PC90ZXh0Pjx0ZXh0IHg9JzIwJyB5PScxMzYnIGZvbnQtc2l6ZT0nMjknID5Iw7Zyc3QgZHUgbmljaHQgZGllIEdsb2NrZW4sPC90ZXh0Pjx0ZXh0IHg9JzIwJyB5PScxNjgnIGZvbnQtc2l6ZT0nMjknID5EaW5nIGRhbmcgZG9uZyE8L3RleHQ+PHJlY3QgeD0nNDU0JyB5PSc0JyB3aWR0aD0nNDQyJyBoZWlnaHQ9JzE3OCcgcng9JzEwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc0NzAnIHk9JzM2JyBmb250LXNpemU9JzMwJyBmb250LXdlaWdodD0nYm9sZCc+RnJhbnrDtnNpc2NoPC90ZXh0Pjx0ZXh0IHg9JzQ3MCcgeT0nNzInIGZvbnQtc2l6ZT0nMjknID5GcsOocmUgSmFjcXVlcyw8L3RleHQ+PHRleHQgeD0nNDcwJyB5PScxMDQnIGZvbnQtc2l6ZT0nMjknID5Eb3JtZXotdm91cyw8L3RleHQ+PHRleHQgeD0nNDcwJyB5PScxMzYnIGZvbnQtc2l6ZT0nMjknID5Tb25uZXogbGVzIG1hdGluZXMsPC90ZXh0Pjx0ZXh0IHg9JzQ3MCcgeT0nMTY4JyBmb250LXNpemU9JzI5JyA+RGluZyBkaW5nIGRvbmchPC90ZXh0PjxyZWN0IHg9JzQnIHk9JzE5MCcgd2lkdGg9JzQ0MicgaGVpZ2h0PScxNzgnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMjAnIHk9JzIyMicgZm9udC1zaXplPSczMCcgZm9udC13ZWlnaHQ9J2JvbGQnPkVuZ2xpc2NoPC90ZXh0Pjx0ZXh0IHg9JzIwJyB5PScyNTgnIGZvbnQtc2l6ZT0nMjknID5BcmUgeW91IHNsZWVwaW5nLDwvdGV4dD48dGV4dCB4PScyMCcgeT0nMjkwJyBmb250LXNpemU9JzI5JyA+YnJvdGhlciBKb2huPzwvdGV4dD48dGV4dCB4PScyMCcgeT0nMzIyJyBmb250LXNpemU9JzI5JyA+TW9ybmluZyBiZWxscyBhcmUgcmluZ2luZyw8L3RleHQ+PHRleHQgeD0nMjAnIHk9JzM1NCcgZm9udC1zaXplPScyOScgPkRpbmcgZGFuZyBkb25nITwvdGV4dD48cmVjdCB4PSc0NTQnIHk9JzE5MCcgd2lkdGg9JzQ0MicgaGVpZ2h0PScxNzgnIHJ4PScxMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nNDcwJyB5PScyMjInIGZvbnQtc2l6ZT0nMzAnIGZvbnQtd2VpZ2h0PSdib2xkJz5TcGFuaXNjaDwvdGV4dD48dGV4dCB4PSc0NzAnIHk9JzI1OCcgZm9udC1zaXplPScyOScgPkZyYXkgU2FudGlhZ28sPC90ZXh0Pjx0ZXh0IHg9JzQ3MCcgeT0nMjkwJyBmb250LXNpemU9JzI5JyA+ZHVlcm1lIHVzdGVkPzwvdGV4dD48dGV4dCB4PSc0NzAnIHk9JzMyMicgZm9udC1zaXplPScyOScgPlN1ZW5hbiBsYXMgY2FtcGFuYXMsPC90ZXh0Pjx0ZXh0IHg9JzQ3MCcgeT0nMzU0JyBmb250LXNpemU9JzI5JyA+RGluIGRpbiBkb24hPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.41333333333333333,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Suche bei jeder Sprache den Namen. Schreibe ihn auf.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Deutsch",
+       "Französisch",
+       "Englisch",
+       "Spanisch"
+      ],
+      [
+       "Jakob",
+       "[Jacques]",
+       "[John]",
+       "[Santiago]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Singt die dritte Zeile jeder Sprache. Klatscht jede Silbe. Schreibt die Zahl auf und erklärt sie.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "sprechen",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Deutsch",
+       "Französisch",
+       "Englisch",
+       "Spanisch"
+      ],
+      [
+       "[6]",
+       "[6]",
+       "[6]",
+       "[6]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "",
+     "loesung": "Zum Beispiel: Alle singen dieselbe Melodie. Jeder Ton bekommt eine Silbe.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": []
+    },
+    {
+     "anw": "**Nachdichten** heißt: frei neu dichten. Dichte die dritte Zeile neu. Jedes Feld bekommt eine Silbe. Singe sie.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "[Komm,]",
+       "[wir]",
+       "[spie]",
+       "[len]",
+       "[drau]",
+       "[ßen]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 6,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ],
+   "von": "ab:musik/lieder-welt#k3"
+  }
+ ]
+}

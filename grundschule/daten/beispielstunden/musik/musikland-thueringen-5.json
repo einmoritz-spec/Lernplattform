@@ -1,0 +1,524 @@
+{
+ "thema": "musik/musikland-thueringen",
+ "quellenThemen": [
+  "musik/genau-hoeren",
+  "musik/klanggeschichten"
+ ],
+ "titel": "Pst, unser Ort spielt Musik! Ein Klangweg von hier",
+ "kurz": "Die Kinder lauschen draußen, machen Klänge ihres Ortes mit Stimme und Körper nach und spielen sie als Klangweg mit einem eigenen Lied.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Gehörtes aus dem eigenen Ort mit Stimme, Körper und Gegenständen verklanglichen",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "Alltagssituationen, Bilder oder Bewegungen verklanglichen (BNE)"
+   }
+  },
+  "kinderziel": "Heute höre ich, wie unser Ort klingt, und mache mit euch Musik daraus.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Lauschen am offenen Fenster oder auf dem Schulhof",
+     "mass": "in eigenen Worten oder mit einer Bewegung",
+     "inhalt": "mindestens einen Klang des eigenen Ortes",
+     "op": "wiedergeben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen in die Richtung oder durch Nachmachen",
+     "erw": "mit zwei Klängen und einem Wort dazu, wie sie klingen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "mit gemeinsamem Anfang und Schluss",
+     "inhalt": "einen Klang ihres Ortes mit Stimme, Körper oder Gegenständen",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Bildkarte als Idee und einer festen Spielweise",
+     "erw": "mit einer Veränderung, zum Beispiel erst leise, dann laut"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Wechsel mit den Gruppenklängen",
+     "mass": "im gemeinsamen Grundschlag",
+     "inhalt": "das Lied vom Klangweg",
+     "op": "singen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Patschen im Grundschlag und Mitsingen des Schlusses",
+     "erw": "mit dem Vorzählen für alle"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was klingt denn da?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt den Finger auf die Lippen: „Augen zu, Ohren auf!“ Spielt mit Fingern und Stimme drei Klangrätsel vor.\nLässt nach jedem Rätsel erst alle nachmachen und fragt dann: „Was war das? Hast du das hier schon gehört?“\nSagt: „Unser Ort hat eigene Klänge. Heute sammeln wir sie und machen daraus Musik.“",
+    "kinder": "Hören mit geschlossenen Augen zu.\nTippen, singen und klopfen nach und raten: „Regen!“, „Eine Glocke!“, „Ein Specht!“ Andere gute Ideen gelten auch.\nNennen erste Klänge aus dem Ort, zum Beispiel den Bus oder den Bach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangrätsel zum Vorspielen"
+     }
+    ],
+    "kommentar": "Die Rätsel zeigen ohne Erklärung, was später zu tun ist: hören, nachmachen, erraten lassen."
+   },
+   {
+    "phase": "Lauschen: Wie klingt es hier?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Erzählkreis"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Geht leise mit der Klasse auf den Schulhof oder öffnet im Raum die Fenster.\nZeigt die Karte „Lauschen“ und sagt: „Augen zu. Für jeden neuen Klang klappst du einen Finger aus.“ Gibt nach einer Minute ein Zeichen.\nLässt eine zweite Minute lauschen: „Such dir jetzt einen Klang aus, den du mitnimmst.“\nSammelt: „Mach deinen Klang vor. Wir machen ihn nach.“",
+    "kinder": "Stehen still, lauschen und zählen mit den Fingern.\nZeigen, woher ein Klang kommt.\nMachen Klänge vor, zum Beispiel „sch“ für Autos, Tippen für Schritte, Pfeifen für einen Vogel. Wer nicht allein vormachen will, macht mit den anderen mit.\nMerken sich einen Klang und gehen leise zurück.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Schulhof oder offene Fenster"
+     }
+    ],
+    "kommentar": "In der zweiten Minute wird aus dem Zählen eine Auswahl. So hat jedes Kind einen eigenen Klang im Ohr, bevor die Gruppen entstehen."
+   },
+   {
+    "phase": "Unser Lied für den Klangweg",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Patscht einen ruhigen Grundschlag und singt das Lied zweimal vor.\nSingt jede Zeile einzeln vor und zeigt mit der Hand, dass die zweite Zeile am Ende nach unten geht.\nSingt das Lied mit allen dreimal, einmal davon im Stehen.\nZeigt, wie das Vorzählen geht: „Eins, zwei, drei, vier.“",
+    "kinder": "Patschen mit und hören zu.\nSingen jede Zeile nach.\nSingen das ganze Lied gemeinsam. Wer noch unsicher ist, singt „klingt es so“ und „weißt du, wo“ mit.\nZählen einmal alle zusammen vor.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lied mit Tönen"
+     }
+    ],
+    "kommentar": "Zwei kurze Zeilen mit gleichem Anfang sind schnell im Ohr. Das Lied kann dann die Gruppen verbinden, ohne neue Aufmerksamkeit zu brauchen."
+   },
+   {
+    "phase": "Einen Klang finden und malen",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet sechs Gruppen mit etwa vier Kindern und zeigt nacheinander die Karten „Ausprobieren“, „Zusammen spielen“ und „Malen“.\nSagt: „Einigt euch auf einen Klang. Er bleibt geheim. Probiert Stimme, Hände, Tisch und Papier aus.“\nHebt nach sieben Minuten die Hand und gibt jeder Gruppe eine leere Klangkarte: „Malt, wie es klingt. Kurz, lang, leise oder laut?“\nFragt beim Herumgehen: „Woran merken alle, dass ihr anfangt und aufhört?“",
+    "kinder": "Machen ihre Klänge reihum vor und wählen einen aus.\nProbieren verschiedene Spielweisen und entscheiden sich.\nÜben Anfang und Schluss mit einem Zeichen, mindestens dreimal.\nMalen gemeinsam Punkte, Striche oder ein kleines Bild auf die Klangkarte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ideenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Spieltipps zu den Ideenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Leere Klangkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Papier zum Rascheln, Tischplatte, wenn vorhanden kleine Schlaginstrumente"
+     },
+     {
+      "typ": "frei",
+      "name": "Wachsmalstifte"
+     }
+    ],
+    "kommentar": "Erst wird geprobt, dann gemalt. Die Karte hält so einen fertigen Klang fest und bleibt eine Hilfe für den Klangweg.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Ideenkarte ziehen, den Klang zusammen so spielen, wie es die Lehrkraft einmal vormacht, und viermal gleich wiederholen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Den Klang verändern: erst weit weg und leise, dann nah und laut. Die Karte zeigt beides."
+     }
+    ],
+    "auftrag": [
+     "7 Minuten spielen, 4 Minuten malen",
+     "Findet einen Klang aus unserem Ort, spielt ihn zusammen und malt ihn.",
+     "In der Gruppe mit etwa vier Kindern",
+     "Auftragskarten mit Bildern, Ideenkarten",
+     "Fertig, wenn alle zusammen anfangen und aufhören und eure Karte bemalt ist.",
+     "Ein Kind hört zu und zeigt mit dem Daumen, ob alle zusammen waren.",
+     "Klang und Klangkarte der Gruppe"
+    ]
+   },
+   {
+    "phase": "Der Klangweg",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die sechs Klangkarten als Weg auf den Boden, die Gruppen sitzen dahinter.\nErste Runde: Singt mit allen das Lied, dann spielt eine Gruppe. Fragt: „Was klingt da bei uns?“\nZweite Runde: Lässt ein Kind den Weg gehen, ohne Raten. Steht es an einer Karte, klingt sie. Geht es weiter, ist sie still.\nLobt genau: „Ihr habt alle im selben Moment aufgehört.“",
+    "kinder": "Singen vor jedem Klang das Lied.\nSpielen ihren Klang als Gruppe. Die anderen lauschen und raten.\nSchauen auf das gehende Kind und spielen nur, solange es an ihrer Karte steht.\nSingen am Ende das Lied noch einmal gemeinsam.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lied mit Tönen"
+     },
+     {
+      "typ": "frei",
+      "name": "die bemalten Klangkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "freier Boden für den Weg"
+     }
+    ],
+    "kommentar": "In der zweiten Runde fällt das Raten weg. Aus einzelnen Rätseln wird ein Stück mit einer festen Reihenfolge."
+   },
+   {
+    "phase": "Reflexion: So klingt es bei uns",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt auf die Klangkarten: „Welchen Klang hättest du auch mit geschlossenen Augen erkannt? Warum?“\nFragt: „Und wo hört man bei uns Musik?“ Nennt selbst ein Beispiel, wenn keines kommt.\nSagt: „Klänge und Musik gehören zu einem Ort. Achte auf dem Heimweg auf einen neuen Klang.“\nDaumenprobe: „Ich habe gehört und gespielt, wie unser Ort klingt.“ Alle singen das Lied zum Schluss ganz leise.",
+    "kinder": "Zeigen auf eine Karte und sagen zum Beispiel: „Die Glocke, weil sie so lange klingt.“\nErzählen, wo sie Musik gehört haben, etwa beim Fest, in der Kirche oder aus einem Fenster.\nNehmen sich einen Klang für den Heimweg vor.\nZeigen mit dem Daumen und singen leise.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die bemalten Klangkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lied mit Tönen"
+     }
+    ],
+    "kommentar": "Die Frage nach der Musik im Ort führt von den Geräuschen zum Thema Musikland. Der Hörauftrag für den Heimweg setzt das Lauschen fort."
+   }
+  ],
+  "material": "Schulhof oder Fenster, die sich öffnen lassen\nJe Gruppe (6 Gruppen): einige Blätter Schmierpapier zum Rascheln, Wachsmalstifte\nWenn vorhanden: Klanghölzer, Triangel, Handtrommel, sonst Tisch, Hände und Stimme\nWenn vorhanden: ein Stabspiel für den Anfangston c''\nFreier Boden für sechs Karten\nDrei der neun leeren Klangkarten bleiben für die Reserve oder als Ersatz",
+  "notizen": "Plan B\n– Regen oder Sturm: Fenster öffnen, das Wetter ist dann selbst ein Klang des Ortes.\n– Es ist sehr still: Auch wenige Klänge reichen. Klänge vom Schulweg aus der Erinnerung ergänzen.\n– Zeit knapp: Die zweite Runde auf dem Klangweg ohne Lied dazwischen spielen.\nErwartete Ergebnisse\n– Häufig zu erwarten sind Autos, Schritte, Stimmen, Wind, Vögel oder eine Glocke. Es gibt keine falschen Klänge, wenn ein Kind sie gehört hat.\n– Zwei Gruppen dürfen denselben Klang wählen. Dann wird verglichen, wie verschieden er gespielt wird.\nSicherheit und Organisation\n– Draußen bleibt die Klasse auf dem Schulgelände und in Sichtweite. Der Lauschplatz ist höchstens eine Minute entfernt, Jacken werden vor der Stunde angezogen. Ist der Weg weiter, wird am offenen Fenster gelauscht.\n– Niemand muss allein vorsingen oder vormachen. Gesungen und gespielt wird immer in der Klasse oder Gruppe.\n– Stimmen aus dem Ort werden als Murmeln gespielt. Kein Mensch und keine Sprache wird nachgeäfft.",
+  "sachanalyse": "Musik gehört zu Orten in Thüringen\n– Der mitteldeutsche, sächsisch-thüringische Raum spielt seit der Reformation in der Musikgeschichte eine Rolle [[mudrehm 2]]\n– In Thüringen gibt es rund 2000 Orgeln aus sechs Jahrhunderten [[mudbmag 44]]\n– Das Deutsche Musikinformationszentrum verzeichnet neun öffentlich finanzierte Sinfonie- und Theaterorchester in Thüringen (Stand: Dezember 2026) [[mudmizorc 1]]\n– Zum Musikleben der Stadt Weimar gehören auch die Musikhochschule und Festivals wie die Thüringer Bachwochen [[mudweimar 1]]\n– Mehrere Museen in Thüringen bewahren den Nachlass bedeutender Musikerpersönlichkeiten (Stand: Dezember 2026) [[mudmizmus 1]]\n– Friedrich Fröbel, der in Griesheim bei Arnstadt eine Schule gründete, sammelte volkstümliche Reime und deutete sie pädagogisch [[mudndfroe 643–644]]\nLauschen\n– Ganz geräuschlos ist Stille meist nicht: Wer bei offenem Fenster eine Weile schweigt, hört zum Beispiel Stimmen, Schritte, Regen, Autos oder Vögel [[muaubah 27]]\n– Stille bewusst wahrzunehmen gehört zum Hören im Musikunterricht ebenso wie das Unterscheiden von Geräuschen und Klängen [[muaprim 106]]\nAus Gehörtem wird Musik\n– Verklanglichen heißt, etwas in Klang umzusetzen, das geht auch mit Alltagssituationen [[mudgoll 10]]\n– Ein Geräusch muss nicht vom echten Vorbild stammen, man kann es mit anderen Dingen nachahmen [[mucaxdg 17]]\n– Auch beim Nachahmen von Geräuschen soll die musikalische Qualität nicht verloren gehen [[mucpezz 303]]\n– Schon in Klasse 1 und 2 können Kinder gehörte Klänge auf Karten malen und aus den Karten ein Stück legen [[muaschil 51]]",
+  "lernvoraussetzungen": "Die Kinder können kurz still sein und auf ein Handzeichen reagieren. Sie patschen einen Grundschlag mit und singen kurze Zeilen nach. Lesen und Schreiben ist nicht nötig, Vorwissen über den Ort auch nicht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "etwa eine Minute still lauschen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Melodien im Chor nachsingen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich in einer kleinen Gruppe auf eine Idee einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Geplant wird mit der Schwierigkeit, dass Kinder nennen, was sie sehen, und nicht, was sie hören."
+    },
+    {
+     "t": "Einzelne Kinder könnten meinen, nur Lieder und Instrumente seien Musik. Der Klangweg gibt ihnen ein Gegenbeispiel."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ideenkarte und vorgemachte Spielweise für Gruppen, die sich nicht einigen",
+     "art": "diff"
+    },
+    {
+     "t": "Klang verändern von fern und leise zu nah und laut",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter wie leise, laut, kurz und lang immer mit einer Handbewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Lauschplatz auf dem Schulhof vorher aussuchen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Selbst zwei Minuten am Lauschplatz hören und notieren, was dort klingt",
+    "tage": 1
+   },
+   {
+    "t": "Überlegen, wo im Ort Musik zu hören ist, zum Beispiel beim Fest, in der Musikschule oder an einer Orgel",
+    "tage": 1
+   },
+   {
+    "t": "Das Lied mit den Tönen auf der Karte üben",
+    "tage": 1
+   },
+   {
+    "t": "Auftragskarten, Ideenkarten und leere Klangkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Papier und Wachsmalstifte auf sechs Tische legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Klangrätsel zum Vorspielen",
+    "art": "text",
+    "text": "Rätsel 1: Regen\nMit den Fingerspitzen auf den Boden oder Tisch tippen. Erst einzelne Tropfen, dann viele, dann wieder wenige.\n\nRätsel 2: Glocke\n„Dong“ auf einem tiefen Ton singen und lange ausklingen lassen. Dreimal, mit Ruhe dazwischen.\n\nRätsel 3: Specht\nMit dem Knöchel schnell auf Holz klopfen. Pause. Noch einmal."
+   },
+   {
+    "id": "k2",
+    "name": "Lied mit Tönen",
+    "art": "text",
+    "text": "Lied für unseren Klangweg\n(Text und Melodie sind für diese Stunde geschrieben.)\n\n4/4-Takt. Jede Silbe dauert einen Schlag, die letzte Silbe jeder Zeile zwei Schläge.\n\nZeile 1\nWo (c'')   wir (a')   woh- (c'')   nen (a')   |   klingt (d'')   es (d'')   so (c''),\n\nZeile 2\nhör (c'')   gut (a')   hin, (c'')   dann (a')   |   weißt (g')   du, (g')   wo! (f')\n\nAnfangston: c''. Grundton: f'.\nVorzählen: „Eins, zwei, drei, vier.“"
+   },
+   {
+    "id": "k3",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Lauschen",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Ausprobieren",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Zusammen spielen",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Malen",
+      "r": "",
+      "bild": "zeichen:malen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ideenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wind",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Bach",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Schritte",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Stimmen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Baustelle",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Leere Klangkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 9,
+    "liste": [
+     {
+      "v": "Unser Klang",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Spieltipps zu den Ideenkarten",
+    "art": "text",
+    "text": "Zum Vormachen durch die Lehrkraft\n\nWind: auf „sch“ und „hu“ blasen, die Hand zeigt stärker und schwächer.\nBach: mit den Handflächen auf Papier reiben, zwei Kinder machen leise „blubb“.\nSchritte: abwechselnd mit beiden Händen patschen, gleichmäßig wie beim Gehen.\nStimmen: leise „rhabarber“ murmeln, niemand macht eine Person nach.\nBaustelle: mit der Faust auf den Tisch klopfen, dazwischen lang „rrr“."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Klang von anderswo",
+   "min": 5,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Erzählkreis",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Viele kennen noch einen anderen Ort: bei Oma und Opa, im Urlaub oder dort, wo sie früher gewohnt haben. Welcher Klang gehört dorthin?“\nGibt eine Minute zum Austauschen und lässt zwei oder drei Paare einen Klang vorspielen.\nLegt für jeden Klang eine leere Klangkarte neben den Weg: „Dieser Weg führt weiter.“",
+   "kinder": "Erzählen dem Nachbarkind von einem Ort und machen seinen Klang nach.\nSpielen ihn zu zweit vor, wenn sie möchten.\nVergleichen: „Das Meer gibt es bei uns nicht. Aber den Wind gibt es dort auch.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Leere Klangkarten"
+    }
+   ],
+   "kommentar": "Der Vergleich macht deutlicher, was am eigenen Ort besonders ist und was es überall gibt. Er lohnt sich, wenn der Klangweg schnell gelingt. Niemand wird nach seiner Herkunft gefragt, jedes Kind wählt den Ort selbst."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder hören ihren Ort jeden Tag auf dem Schulweg, meist ohne darauf zu achten. In Klasse 1 wird der Weg zur Schule gerade erst vertraut. Autos, Schritte oder eine Glocke sind Klänge, zu denen jedes Kind etwas sagen kann, auch wenn es erst seit Kurzem hier wohnt.",
+   "zukunft": "Später lernen die Kinder Musiker, Lieder und Orchester aus Thüringen kennen. Dafür brauchen sie die Erfahrung, dass Klang und Ort zusammengehören. Auch die gemalten Klangkarten tragen weiter, denn aus ihnen können längere gemalte Stücke werden.",
+   "struktur": "Ein Ort klingt auf seine Weise, weil dort bestimmte Dinge geschehen. Aus dem Gehörten wird Musik, wenn Menschen auswählen, gestalten und ordnen. Auf dem Klangweg ist das zu sehen: Die Karten legen die Reihenfolge fest, das Lied verbindet die Klänge, ein Zeichen regelt Anfang und Schluss.",
+   "exemplar": "Der eigene Schulort steht für jeden Ort in Thüringen und anderswo. Er eignet sich, weil die Klasse ihn sofort hören kann und keine Bilder oder Aufnahmen braucht. Sechs Klänge genügen, um zu erleben, dass jeder Ort eine eigene Mischung hat.",
+   "zugang": "Drei Klangrätsel wecken die Neugier ohne lange Erklärung. Mit geschlossenen Augen wird Bekanntes auf dem Schulhof plötzlich spannend. Die Finger zählen mit, darum können sich auch stille Kinder und Kinder mit wenig Deutsch von Anfang an beteiligen.",
+   "reduktion": "Ausgewählt ist nur, was die Kinder selbst hören. Musiker, Museen und Orchester aus Thüringen bleiben für die Kinder weg, weil Namen und Jahreszahlen in Klasse 1 leer blieben. Ton, Klang und Geräusch werden nicht unterschieden, alles heißt hier Klang. Das ist als Alltagswort vertretbar, die genaue Trennung kommt später.",
+   "methodik": "Gelauscht wird vor dem Spielen, damit die Klänge vom Ort kommen und nicht aus einer Liste. Eine fertige Aufnahme mit Stadtgeräuschen läge nahe, würde aber einen fremden Ort zeigen. Das Lied wird vor der Gruppenarbeit gelernt, dann steht es beim Klangweg sicher bereit. Kleine Gruppen schützen Kinder, die nicht allein spielen möchten.",
+   "diff": "Alle lauschen, singen und spielen einen Gruppenklang. Basis hat eine Ideenkarte und eine vorgemachte Spielweise, die gleich bleibt. Erweitert lässt den Klang von fern nach nah kommen und zählt das Lied für alle vor. Entschieden wird nach zwei Minuten Gruppenarbeit: Wer dann noch keinen gemeinsamen Klang hat, zieht eine Ideenkarte.",
+   "schwierig": "Ein Kind sagt „Ich sehe ein Auto“: nachfragen, wie es klingt, und den Klang gemeinsam machen. In der Gruppe wollen alle ihren eigenen Klang: reihum vormachen und den nehmen, den alle mitspielen können. Der Klangweg wird unruhig: Das gehende Kind bleibt stehen, bis es wieder still ist, erst dann geht es weiter."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Lauschen am offenen Fenster oder auf dem Schulhof in eigenen Worten oder mit einer Bewegung mindestens einen Klang des eigenen Ortes wiedergeben.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit gemeinsamem Anfang und Schluss einen Klang ihres Ortes mit Stimme, Körper oder Gegenständen spielen.",
+   "Die Schülerinnen und Schüler können im Wechsel mit den Gruppenklängen im gemeinsamen Grundschlag das Lied vom Klangweg singen."
+  ]
+ },
+ "blaetter": []
+}

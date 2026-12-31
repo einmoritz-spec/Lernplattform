@@ -1,0 +1,563 @@
+{
+ "thema": "musik/kanon",
+ "titel": "Erst summt einer mit: Unser Weg zum Kanon mit „Bruder Jakob“",
+ "kurz": "Vom Lied mit Gesten über zwei wiederholte Teile bis zum zweistimmigen Kanon: Die Kinder wandern selbst in die zweite Gruppe.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das Lied „Bruder Jakob“ als einfachen zweistimmigen Kanon singen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-4",
+    "t": "einfache zweistimmige Kanons singen."
+   }
+  },
+  "kinderziel": "Heute singe ich meine Stimme weiter, auch wenn die anderen gerade etwas anderes singen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit vier Gesten zu den Liedteilen",
+     "mass": "auswendig und in gleichem Tempo",
+     "inhalt": "das Lied „Bruder Jakob“",
+     "op": "singen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Teilkarten als Gedächtnisstütze",
+     "erw": "die Gesten beim Singen ohne Vormachen zeigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in zwei Gruppen",
+     "mass": "ohne Wechsel in die Melodie der anderen",
+     "inhalt": "den eigenen Liedteil beim Wiederholen",
+     "op": "halten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "den ersten Teil nahe bei der Lehrkraft",
+     "erw": "den dritten oder vierten Teil gegen den ersten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im zweistimmigen Kanon",
+     "mass": "vom Anfang bis zum eigenen Schluss",
+     "inhalt": "die eigene Stimme",
+     "op": "durchsingen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in der ersten Gruppe, die beginnt",
+     "erw": "in der zweiten Gruppe, deren Einsatz das Kind selbst gibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der eigenen Tabelle",
+     "mass": "mit den Zahlen der Liedteile",
+     "inhalt": "",
+     "op": "aufschreiben",
+     "nach": "wann die zweite Gruppe einsetzt"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen des passenden Bildes",
+     "erw": "mit der Antwort, welche Teile Gruppe B allein singt und warum"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was ist mit dem Lied passiert?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt nur: „Hört zu.“ Spielt im Liederbuch „Bruder Jakob“ mit dem Kanon-Knopf „2“ ab.\nFragt: „Was ist mit dem Lied passiert?“ Spielt es noch einmal, die Kinder heben die Hand, sobald etwas Neues beginnt.\nSchreibt die Frage an die Tafel: „Wie schaffen wir das selbst?“",
+    "kinder": "Hören zu und beschreiben, zum Beispiel: „Es klingt doppelt“, „Einer ist später“, „Die singen durcheinander, aber es passt“.\nHeben beim zweiten Hören die Hand, wenn die zweite Melodie beginnt.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "musik/kanon",
+      "name": "Liederbuch: Bruder Jakob, Kanon-Knopf 2"
+     }
+    ],
+    "kommentar": "Die Kinder hören zuerst das Ziel. Die eigene Beschreibung macht daraus eine Frage, die die Stunde beantwortet."
+   },
+   {
+    "phase": "Jeder Teil bekommt eine Geste",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt jeden der vier Teile vor und zeigt dazu eine Geste: 1 winken, 2 Wange auf die Hände legen, 3 Hand ans Ohr, 4 mit dem Arm eine Glocke schwingen.\nLässt Teil für Teil nachsingen, dann das ganze Lied zweimal. Hängt die Teilkarten in eine Reihe und tippt beim Singen den laufenden Teil an.",
+    "kinder": "Singen im Echo und machen die Gesten mit.\nSingen dann das ganze Lied alle zusammen mit Gesten und sehen, welche Karte dran ist.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vier Teilkarten"
+     }
+    ],
+    "kommentar": "Die Geste gibt jedem Teil ein Gesicht. Später sehen die Kinder an den Händen der anderen, wo diese gerade sind.",
+    "auftrag": [
+     "9 Minuten",
+     "Singt jeden Teil mit seiner Geste.",
+     "Alle zusammen",
+     "Teilkarten, Vorsingen",
+     "Fertig, wenn das Lied zweimal ohne Vormachen klingt.",
+     "Die Lehrkraft hört zu und singt nur noch leise mit",
+     "Lied mit Gesten"
+    ]
+   },
+   {
+    "phase": "Zwei Teile gleichzeitig, dann wandern",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "1. Gruppe A singt nur Teil 1 immer wieder, Gruppe B nur Teil 2, beide beginnen zugleich. Danach Teil 1 gegen Teil 3.\n2. Jetzt singt die ganze Klasse das Lied, die Lehrkraft beginnt als zweite Stimme, wenn die Klasse Teil 2 anfängt. Zweimal.\n3. „Wer sich sicher fühlt, kommt zu mir.“ Kinder wandern hinüber, bis beide Gruppen etwa gleich groß sind.\n4. Kanon ohne Lehrkraft als zweite Stimme, jede Gruppe singt das Lied zweimal. Schlusszeichen: offene Hand schließt sich.",
+    "kinder": "Halten ihren Teil und zeigen dabei die Geste.\nSingen als große Gruppe, während die Lehrkraft nachkommt.\nWandern nach und nach zur zweiten Gruppe und singen zuletzt den Kanon selbst.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vier Teilkarten"
+     }
+    ],
+    "kommentar": "Beim Wiederholen eines einzigen Teils ist wenig zu behalten, die Ohren sind frei für die andere Gruppe. Das Wandern lässt jedes Kind den Schritt selbst wählen.",
+    "auftrag": [
+     "12 Minuten",
+     "Bleib bei deinem Lied, auch wenn du die anderen hörst.",
+     "In zwei Gruppen",
+     "Gesten, Teilkarten, Lehrkraft als Stütze",
+     "Fertig, wenn beide Gruppen das Lied zweimal zu Ende singen.",
+     "Gruppe A ist zuerst still, Gruppe B singt noch einen Teil allein",
+     "„Bruder Jakob“ zu zweit"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bleiben in Gruppe A, die beginnt, und schauen auf die Gesten der Kinder neben sich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wechseln früh in Gruppe B und geben dort mit einem Atemzug den Einsatz."
+     }
+    ]
+   },
+   {
+    "phase": "Wer fängt wann an?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt auf dem Blatt die vier Teile und Gruppe A und B. Lässt Aufgabe 1 still ankreuzen und mit dem Partnerkind vergleichen.\nZu Aufgabe 2: „Jetzt wartet B länger.“ Lässt jedes Paar seine Zeile leise summen und dabei mit dem Finger mitgehen: eine Gruppe ist das eine Kind, die andere das zweite.",
+    "kinder": "Kreuzen das passende Bild an, füllen die Zeile für Gruppe B und prüfen sie summend zu zweit.\nBeantworten, wer zuletzt fertig ist.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Nacheinander einsetzen"
+     }
+    ],
+    "kommentar": "Die Tabelle hält fest, was eben zu hören war. Das längere Warten prüft, ob die Kinder die Regel auf einen neuen Abstand übertragen.",
+    "auftrag": [
+     "10 Minuten",
+     "Trage ein, wann Gruppe B singt.",
+     "Erst allein, dann zu zweit",
+     "Zeile von Gruppe A, Teilkarten an der Tafel",
+     "Fertig, wenn Aufgabe 1 und 2 gelöst sind.",
+     "Leise zu zweit summen und mit dem Finger mitgehen",
+     "Arbeitsblatt „Nacheinander einsetzen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und 2 mit dem Finger auf Zeile A, die Zahlen für B nachschieben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 3 mit Begründung."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was hat beim Durchhalten geholfen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Singen und Musizieren",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was hat dir geholfen, bei deiner Stimme zu bleiben?“ Sammelt drei Tipps an der Tafel.\nLässt den Kanon noch einmal singen, jede Gruppe das Lied einmal. Gruppe B wartet wie in Aufgabe 2, bis A bei Teil 3 ist.\nZurück zur Frage vom Anfang: „Schaffen wir das selbst?“ Daumenprobe.",
+    "kinder": "Nennen Tipps, zum Beispiel: „Auf meine Gruppe hören“, „Die Geste mitmachen“, „Nicht lauter werden“.\nSingen den Kanon mit dem neuen Abstand und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Nacheinander einsetzen"
+     }
+    ],
+    "kommentar": "Die Tipps kommen aus der eigenen Erfahrung und lassen sich gleich beim letzten Singen erproben."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Leise Glocken dazu",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt zwei Kindern je ein Stabspiel mit den Tönen f und c: „Ihr wechselt euch ab: Du spielst f, dann du c, immer so weiter. Ganz ruhig, bei jedem zweiten Schlag ein Ton.“ Die beiden Gruppen singen dazu den Kanon.",
+   "kinder": "Zwei Kinder spielen die beiden Töne, die anderen singen zweistimmig und achten darauf, dass man die Glocken noch hört.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2 Stabspiele mit den Tönen f und c, je 1 Schlägel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Kanon sicher steht. Die liegenden Töne geben Halt und zeigen, dass noch mehr zugleich klingen kann. f und c passen, wenn die Klasse wie im Liederbuch in F-Dur singt."
+  },
+  "material": "Gerät mit Lautsprecher für das Liederbuch\nJe Kind: Arbeitsblatt, Stift\n4 Teilkarten (gedruckt), Magnete\nFür die Reserve: 2 Stabspiele, 2 Schlägel",
+  "notizen": "Plan B\n– Kein Gerät: Die Lehrkraft singt mit einem sicheren Kind vor, oder sie singt selbst die zweite Stimme zur Klasse.\n– Der Kanon fällt zusammen: zurück zu zwei wiederholten Teilen, dann noch einmal mit der Lehrkraft als zweiter Stimme.\nOrganisation\n– Gruppen mit zwei Schritten Abstand, mittlere Lautstärke. Stopp: offene Hand schließt sich.\n– Wer nicht singen möchte, zeigt die Gesten oder tippt an der Tafel mit.\nErwartetes Ergebnis\n– Aufgabe 1: Bild 2. Aufgabe 2: B wartet 1 und 2 und singt 1 bis 4 ab Spalte 3. Aufgabe 3: B ist zuletzt fertig und singt 3 und 4 allein.",
+  "sachanalyse": "Was ein Kanon ist\n– Ein Kanon ist Musik, bei der Stimmen in festen Abständen mit derselben Melodie nacheinander einsetzen können [[mucdkano]]\n– Das Wort Kanon meint zuerst eine Regel für die Ausführung eines mehrstimmigen Satzes, dann auch den Satz selbst [[mubkaraus]]\n– Die erste Stimme heißt Dux, die nachfolgende Comes [[mubkaraus]]\nSchritte zum Singen\n– Scheinkanon: Jede Gruppe wiederholt nur ihren Abschnitt ständig, bevor der ganze Kanon gesungen wird [[mubkahejo]]\n– Kinder können nach und nach in die zweite Gruppe wandern, während anfangs die Lehrkraft den zweiten Einsatz übernimmt [[mubkaquo 3]]\n– Ein Melodieinstrument in jeder Gruppe kann den Gesang stützen, auch ein Akkordinstrument ist möglich [[mubkaquo 3]]\nStimmen und Ende\n– „Bruder Jakob“ lässt sich vierstimmig singen [[mucblgs 15]]\n– Bei einem Zirkelkanon fängt jede Stimme nach dem Schluss der Melodie von vorn an [[mubkazirk]]",
+  "lernvoraussetzungen": "Die Kinder können ein kurzes Lied im Echo lernen und Gesten nachmachen. „Bruder Jakob“ ist vielen bekannt, wird aber in der Stunde gesichert. Zahlen bis 4 werden in eine Tabelle geschrieben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein kurzes Lied auswendig mitsingen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in einer Gruppe auf ein Zeichen beginnen und aufhören",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Zeilen einer Tabelle lesen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zweistimmig heißt, möglichst laut gegen die anderen zu singen."
+    },
+    {
+     "t": "Wenn die zweite Gruppe einsetzt, fängt die erste noch einmal von vorn an."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gruppenwahl durch Wandern, Start in der sichereren Gruppe",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzaufgabe mit Begründung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Gruppe, Einsatz, warten beim Singen verwenden",
+     "art": "sprache"
+    },
+    {
+     "t": "Liederbuch vorher öffnen und Lautstärke prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lied mit den vier Gesten selbst singen und den Kanon im Liederbuch einmal anhören",
+    "tage": 1
+   },
+   {
+    "t": "Teilkarten drucken, Arbeitsblatt je Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Liederbuch auf dem Gerät öffnen, Kanon-Knopf 2 wählen, Lautstärke prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vier Teilkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1  Bruder Jakob",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2  Schläfst du noch?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3  Hörst du nicht die Glocken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4  Ding dang dong",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "„Bruder Jakob“ steht für Lieder, die mit sich selbst zusammenklingen, wenn man sie versetzt singt. Vier gleich lange Teile, die sich jeweils wiederholen, machen den Bau besonders durchschaubar.",
+   "gegenwart": "Viele Kinder kennen das Lied aus Kita oder Familie, haben es aber vielleicht nur gemeinsam gesungen oder beim Versuch zu zweit den Faden verloren. Genau dieses Durcheinander wird zur Aufgabe, die sie lösen wollen.",
+   "zukunft": "Wer eine eigene Stimme gegen eine zweite halten kann, kann später drei- und vierstimmig singen, ein Lied begleiten und in einer Gruppe musizieren, in der nicht alle dasselbe tun. Die Zahlentabelle bereitet den Fahrplan der Klasse 3 vor.",
+   "struktur": "Melodie und Tempo sind für beide Gruppen gleich, verschieden ist der Zeitpunkt des Beginns. Deshalb treffen verschiedene Liedteile aufeinander, und die später begonnene Gruppe ist am Ende allein. Je größer der Abstand, desto länger singt sie allein.",
+   "zugang": "Am Anfang steht ein Klang, den die Kinder noch nicht selbst erzeugen können. Ihre Beschreibung wird zur Frage. Die Gesten machen sichtbar, wo die andere Gruppe gerade ist, auch wenn man sie beim Singen schwer heraushört.",
+   "reduktion": "Gesungen wird zweistimmig mit einem Abstand von einem Liedteil. Noten, Dux und Comes und die Frage, warum die Töne zusammenpassen, bleiben weg. „Teil“ ersetzt den Takt; ein Teil entspricht hier zwei Takten, was fürs Singen nichts ändert.",
+   "methodik": "Zwischen Lied und Kanon liegen kleine Schritte: erst zwei wiederholte Teile, dann die Lehrkraft als zweite Stimme, dann wandernde Kinder. Direkt in zwei Hälften zu teilen, überfordert oft die Gruppe ohne Stütze. Das Blatt kommt erst nach dem Klang.",
+   "diff": "Alle lernen das Lied mit Gesten, singen in einer Gruppe und füllen die Tabelle. Basis: Gruppe A, Finger auf Zeile A, Aufgaben 1 und 2. Erweitert: Gruppe B, Einsatz geben, zusätzlich Aufgabe 3. Entschieden wird beim Wandern, das Kind wählt selbst, die Lehrkraft rät zu oder bremst.",
+   "schwierig": "Eine Gruppe wird immer lauter: stoppen und halb so laut neu beginnen. Gruppe B springt in den Teil von A: die Lehrkraft stellt sich zu B und zeigt deren Geste groß. In der Tabelle beginnt B trotzdem in Spalte 1: Teil 3 von A antippen und dort die 1 von B suchen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit vier Gesten zu den Liedteilen auswendig und in gleichem Tempo das Lied „Bruder Jakob“ singen.",
+   "Die Schülerinnen und Schüler können in zwei Gruppen ohne Wechsel in die Melodie der anderen den eigenen Liedteil beim Wiederholen halten.",
+   "Die Schülerinnen und Schüler können im zweistimmigen Kanon vom Anfang bis zum eigenen Schluss die eigene Stimme durchsingen.",
+   "Die Schülerinnen und Schüler können an der eigenen Tabelle mit den Zahlen der Liedteile aufschreiben, wann die zweite Gruppe einsetzt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bruder Jakob im Kanon: nacheinander einsetzen",
+   "von": "ab:musik/kanon#k2",
+   "s": {
+    "titel": "Nacheinander einsetzen",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Singt „Bruder Jakob“ im Kanon: Gruppe A beginnt. Gruppe B kommt später dazu.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "Bruder Jakob",
+       "Schläfst du noch?",
+       "Hörst du nicht die Glocken",
+       "Ding dang dong"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ihr habt im **Kanon** gesungen. Welches Bild passt dazu? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%20250%22%20width%3D%221000%22%20height%3D%22250%22%20font-family%3D%22sans-serif%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22160%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%201%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%2248.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2274.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22100.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22126.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22152.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22178.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22204.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22230.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%2248.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2274.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22100.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22126.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22152.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22178.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22204.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22230.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22141%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22342%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%202%3C/text%3E%3Ctext%20x%3D%22364%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%22388.0%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22413.6%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22439.2%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22464.8%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22490.4%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22516.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22541.6%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22567.2%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22364%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%22439.2%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22464.8%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22490.4%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22516.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22541.6%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22567.2%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22592.8%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22618.4%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22481%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22682%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22840%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%203%3C/text%3E%3Ctext%20x%3D%22704%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%22728.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22744.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22760.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22776.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22792.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22808.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22824.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22840.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22704%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%22856.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22872.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22888.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22904.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22920.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22936.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22952.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22968.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22821%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
+     "ratio": 0.25,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%20250%22%20width%3D%221000%22%20height%3D%22250%22%20font-family%3D%22sans-serif%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22160%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%201%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%2248.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2274.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22100.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22126.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22152.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22178.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22204.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22230.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%2248.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2274.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22100.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22126.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22152.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22178.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22204.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22230.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22141%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22342%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%202%3C/text%3E%3Ctext%20x%3D%22364%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%22388.0%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22413.6%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22439.2%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22464.8%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22490.4%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22516.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22541.6%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22567.2%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22364%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%22439.2%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22464.8%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22490.4%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22516.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22541.6%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22567.2%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22592.8%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22618.4%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22481%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M486%20199L516%20229M516%20199L486%20229%22%20stroke%3D%22%23c0262d%22%20stroke-width%3D%227%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%22682%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22840%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%203%3C/text%3E%3Ctext%20x%3D%22704%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%22728.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22744.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22760.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22776.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22792.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22808.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22824.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22840.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22704%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%22856.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22872.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22888.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22904.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22920.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22936.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22952.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22968.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22821%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    },
+    {
+     "anw": "Jetzt wartet B länger: B beginnt, wenn A bei **3** ist. Schreibe die Zahlen für B. Wo B wartet, male einen Strich.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Gruppe A",
+       "1",
+       "2",
+       "3",
+       "4",
+       "fertig",
+       "fertig"
+      ],
+      [
+       "Gruppe B",
+       "[—]",
+       "[—]",
+       "[1]",
+       "[2]",
+       "[3]",
+       "[4]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 7,
+     "kopf": false,
+     "zh": 15,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "32,0,0,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Singt wie in deiner Tabelle. Welche Gruppe ist zuletzt fertig? Welche Teile singt sie ganz allein? Warum?",
+     "loesung": "Gruppe B. Sie singt 3 und 4 allein,\nweil sie später begonnen hat.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

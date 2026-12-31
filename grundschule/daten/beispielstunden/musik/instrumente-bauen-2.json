@@ -1,0 +1,601 @@
+{
+ "thema": "musik/instrumente-bauen",
+ "titel": "Lang klingt tief: Unsere Flöten aus Trinkhalmen",
+ "kurz": "Die Kinder vergleichen lange und kurze Halme, bauen eine Flöte mit drei Tönen und spielen zu zweit eine Melodie aus Tonkarten.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Auf einer selbst gebauten Strohhalm-Flöte kurze Melodien mit tiefen, mittleren und hohen Tönen spielen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "auf Instrumenten leichte Rhythmen und Melodien spielen,"
+   }
+  },
+  "kinderziel": "Heute baue ich eine Flöte aus Halmen und spiele mit einem Partnerkind eine eigene kleine Melodie.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei verschieden langen Halmen",
+     "mass": "durch Blasen und Vergleichen",
+     "inhalt": "den Zusammenhang zwischen Länge und Tonhöhe",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der lange Halm klingt …“",
+     "erw": "und mit dem Wort Luft begründen, warum der kurze Halm höher klingt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit drei Halmen, Holzspatel, Klebeband und Knete",
+     "mass": "nach den Längenmarken",
+     "inhalt": "eine Strohhalm-Flöte",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit fertig aufgezeichneten Schnittmarken",
+     "erw": "und die Halme selbst mit dem Lineal abmessen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der eigenen Flöte",
+     "mass": "leicht schräg und mit ruhigem Atem",
+     "inhalt": "tiefe, mittlere und hohe Töne",
+     "op": "spielen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "zuerst nur den tiefen und den hohen Halm",
+     "erw": "und alle drei Halme im Wechsel sicher treffen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Tonkarten zu zweit",
+     "mass": "in der gelegten Reihenfolge",
+     "inhalt": "eine eigene Melodie aus vier Karten",
+     "op": "spielen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei verschiedenen Tonkarten, tief und hoch",
+     "erw": "mit allen drei Tönen, einer Pausenkarte und einer Antwort zur eigenen Melodie"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine sehr alte Flöte",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt ohne ein Wort auf einer fertigen Halmflöte: tief, hoch, tief.\nErzählt nach der Karte „Die Flöte aus der Höhle“.\nSpielt danach nur mit dem langen und dem kurzen Halm und sagt: „Hand nach oben, wenn der Ton hoch ist, Hand auf den Boden, wenn er tief ist.“\nSpielt sechs Töne einzeln, mit Pause dazwischen.\nSagt das Ziel: „Am Ende spielt jedes Paar eine eigene Melodie.“",
+    "kinder": "Lauschen und schauen, woher der Ton kommt.\nHören die Geschichte und fragen nach.\nHeben die Hand hoch oder legen sie auf den Boden.\nSagen, was sie heute vorhaben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 vorbereitete Halmflöte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Die Flöte aus der Höhle"
+     }
+    ],
+    "kommentar": "Die Geschichte gibt der Halmflöte Gewicht: Flöten gehören zu den ältesten bekannten Instrumenten. Die Handzeichen zeigen sofort, wer hoch und tief schon sicher hört."
+   },
+   {
+    "phase": "Ein Halm, ein Ton",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Gibt jedem Kind einen Halm, unten mit Knete verschlossen.\nMacht vor: Halm ans Kinn, oberes Ende an die Unterlippe, sanft quer darüber blasen.\nSpielt Echo im Viererschlag: „tu, tu, tu, Pause“, dann „tuuu, tu, tu, Pause“. Zählt ruhig mit den Fingern vor.\nSagt: „Bei Schwindel Halm ablegen und normal atmen.“",
+    "kinder": "Probieren allein leise, bis ein Ton kommt.\nSpielen das Echo nach.\nZeigen dem Nachbarkind, wie sie den Halm halten.\nLegen bei Armen hoch den Halm ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Halm mit Knete"
+     }
+    ],
+    "kommentar": "Das Anblasen ist die eigentliche Schwierigkeit und wird geübt, bevor drei Halme dazukommen. Das Echo macht aus dem Probieren sofort Musizieren."
+   },
+   {
+    "phase": "Lang oder kurz: Was klingt höher?",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Partnerinterview"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt jedem Kind neben seinen langen Halm einen eigenen kurzen Halm: „Vermutet zuerst. Zeigt mit der Hand, welcher höher klingt.“\nLässt in den Paaren abwechselnd blasen.\nFragt: „Was ist in dem Halm, das beim Blasen klingt?“\nSchreibt an die Tafel: lang klingt tief, kurz klingt hoch, und ergänzt: „Im kurzen Halm ist nur ein kurzes Stück Luft.“",
+    "kinder": "Vermuten mit der Hand.\nBlasen abwechselnd in ihren langen und ihren kurzen Halm und vergleichen.\nSagen: „Der kurze klingt höher.“\nVermuten: „Die Luft.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 kurzer Halm mit Knete, etwa 8 cm"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst vermuten, dann hören: So fällt der Unterschied auf. Die Frage nach dem Inneren führt zur Luft, die man nicht sieht.",
+    "auftrag": [
+     "7 Minuten",
+     "Blast in beide Halme und vergleicht.",
+     "Zu zweit abwechselnd",
+     "Tafelbild mit zwei Satzanfängen",
+     "Fertig, wenn beide den Unterschied gesagt haben.",
+     "Partnerkind sagt den Satz nach",
+     "Vergleich lang und kurz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt mit der Hand hoch oder tief und spricht den Satzanfang „Der lange Halm klingt …“ nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vermutet, wie ein mittellanger Halm klingt, und begründet mit dem Wort Luft."
+     }
+    ]
+   },
+   {
+    "phase": "Meine Flöte aus drei Halmen",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt die Baukarten und macht jeden Schritt vor.\nLegt die Längen fest: A wird 18 cm lang, B 12 cm, C 8 cm. Gekürzt wird unten.\nGeht herum, prüft die Knete an jedem Halmende und lässt jede Flöte einzeln anblasen.\nWer fertig ist, spielt leise A, B, C und C, B, A.",
+    "kinder": "Messen und markieren mit dem Lineal.\nSchneiden alle drei Halme an der Marke ab.\nVerschließen alle drei Halme unten mit Knete.\nKleben die Halme oben bündig nebeneinander auf den Spatel und schreiben A, B, C darunter.\nBlasen die drei Töne und sagen: tief, mittel, hoch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 3 dickere Trinkhalme, 1 Holzspatel, 1 Folienstift, 2 Streifen Gewebeklebeband, Knete; je Tisch Scheren, Lineale, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Baukarten Halmflöte"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/instrumente-bauen?abschnitt=versuche",
+      "name": "Bauanleitungen der Themenseite"
+     }
+    ],
+    "kommentar": "Feste Längen sorgen dafür, dass die drei Töne hörbar verschieden werden. Das Anblasen gleich nach dem Kleben zeigt undichte Knete, solange sie sich noch richten lässt.",
+    "auftrag": [
+     "20 Minuten",
+     "Baue deine Flöte Schritt für Schritt.",
+     "Jedes Kind baut, das Partnerkind hält",
+     "Baukarten, Längen an der Tafel",
+     "Fertig, wenn alle drei Halme klingen.",
+     "Partnerkind hört drei verschiedene Töne",
+     "Halmflöte mit drei Tönen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt Halme mit aufgezeichneten Schnittmarken und eine Reihenfolge der Bilder zum Abhaken."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Misst selbst ab und prüft nach dem Bauen, ob das Partnerkind die drei Töne blind ordnen kann."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Hoch und tief mit dem Körper",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt auf der eigenen Flöte: Bei hoch strecken, bei mittel Hände an die Hüfte, bei tief in die Hocke.\nSpielt erst langsam, dann mit Überraschungen.",
+    "kinder": "Legen die Flöten ab, hören mit geschlossenen Augen und bewegen sich passend.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Flöte der Lehrkraft"
+     }
+    ],
+    "kommentar": "Nach dem Sitzen und Schneiden tut Bewegung gut, und das Hören der drei Lagen wird dabei gleich geübt."
+   },
+   {
+    "phase": "Flötengespräch",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Singen und Musizieren",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Spielt ein Frage-Motiv aus vier Schlägen und lässt die Klasse mit demselben antworten: A A B Pause, C C B Pause, A B C Pause.\nSagt dann: „Nun fragt ein Kind, das andere antwortet. Beginnt auf meinen Gong, hört auf die erhobenen Arme.“",
+    "kinder": "Antworten als Klasse im Echo.\nFragen und antworten zu zweit, tauschen nach jeder Runde.\nLegen bei Armen hoch die Flöten ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Flöten, Gong"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Echo sichert, dass jedes Kind die Halme findet, bevor es eigene Töne wählt. Die Pause im vierten Schlag gibt Zeit zum Atmen."
+   },
+   {
+    "phase": "Unsere Melodie aus Tonkarten",
+    "min": 17,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar einen Satz Tonkarten und zeigt: Punkt oben heißt C, Punkt in der Mitte B, Punkt unten A. Vier Karten sind eine Melodie, eine Karte ist ein Schlag.\nZeigt ein Beispiel: tief, mittel, hoch, Pause.\nGeht herum und lässt spielen: „Zeig beim Spielen mit dem Finger auf die Karte.“",
+    "kinder": "Legen vier Karten von links nach rechts.\nEin Kind zeigt, das andere spielt auf seiner eigenen Flöte, dann tauschen.\nÄndern Karten, bis es ihnen gefällt.\nÜben die Melodie dreimal ohne Stocken.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tonkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Flöten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Karten machen die Melodie sichtbar und veränderbar, ohne Noten zu brauchen. Zeigen und Spielen im Wechsel lässt beide Kinder etwas tun.",
+    "auftrag": [
+     "14 Minuten",
+     "Legt eine Melodie aus vier Karten und übt sie.",
+     "Zu zweit, abwechselnd zeigen und spielen",
+     "Tonkarten und Tafelbild",
+     "Fertig, wenn ihr sie dreimal gleich spielt.",
+     "Ein anderes Paar hört zu und zeigt mit der Hand hoch und tief",
+     "Melodie aus Tonkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt mit den Karten tief und hoch und spielt auf den Halmen A und C."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt alle drei Töne und die Pause und erfindet zur Melodie eine Antwort aus vier weiteren Karten."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Das Flötenkonzert",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Bittet vier Paare, ihre Melodie vorzuspielen. Niemand muss.\nLässt die anderen bei jedem Ton die Hand hoch, mittel oder tief halten und die Karten danach zum Vergleich zeigen.\nFragt: „Warum klingt euer kurzer Halm höher?“\nBlickt zurück: „Was war beim Blasen schwer, was hat geholfen?“",
+    "kinder": "Spielen vor oder hören zu.\nZeigen mit der Hand, was sie hören.\nAntworten: „Weil da weniger Luft drin ist. Die ist kürzer.“\nSagen: „Leise blasen hat geholfen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Flöten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tonkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Hörenden prüfen, ob die Töne wirklich unterscheidbar sind. Die Frage nach dem kurzen Halm holt die Entdeckung vom Anfang zurück."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ton-Rätsel",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Ein Kind dreht sich um und spielt nicht. Das andere bläst einen Halm. Rate: A, B oder C?“",
+   "kinder": "Raten den Halm nach dem Gehör, prüfen durch Umdrehen und tauschen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Flöten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Melodien früh stehen. Ohne Hinsehen muss die Tonhöhe allein über das Ohr erkannt werden."
+  },
+  "material": "Je Kind (24 Kinder): 5 dickere Trinkhalme aus Kunststoff von etwa 20 cm (3 für die Flöte, 1 langer für den ersten Ton, 1 auf 8 cm gekürzter zum Vergleichen, zusammen 120 und einige Ersatzhalme), 1 Holzspatel, 2 Streifen Gewebeklebeband, 1 Kugel Knete\nJe Tisch: Kinderscheren, Lineale, Folienstifte\nJe Kind 1 Tüte für Flöte und Halme, je Paar 1 Satz Tonkarten\nLehrkraft: 1 fertige Halmflöte, Gong, Ersatzhalme",
+  "notizen": "Plan B\n– Kein Ton kommt: Halm senkrecht an die Unterlippe, sanfter und flacher blasen. Knete auf Dichtheit prüfen.\n– Keine passenden Halme: Tonhöhen mit Stimme („tu“) und Körper zeigen, Karten legen und singen.\nOrganisation und Lautstärke\n– Stopp-Zeichen: beide Arme hoch, Flöte auf den Tisch. Halmtöne sind leise, darum spielt beim Vorspielen nur ein Paar.\nSicherheit\n– Jedes Kind bläst nur in seine eigenen Halme, auch beim Abwechseln zu zweit. Nichts wird getauscht. Die Flöte geht in eine Tüte mit Namen.\n– Nicht mit dem Halm im Mund aufstehen. Scheren bleiben am Tisch, abgeschnittene Stücke gleich einsammeln. Knete nicht in den Mund. Bei Schwindel Pause.\nErwartetes Ergebnis\n– A (18 cm) klingt am tiefsten, C (8 cm) am höchsten.",
+  "sachanalyse": "Die Flöte als Luftklinger\n– Bläst man etwas an, gerät die Luft selbst in Schwingung [[kintsch 12]]\n– Die Panflöte zählt zu den Luftklingern, weil in erster Linie die Luft schwingt [[muahs 1]]\n– In einem längeren Rohr ist die Luftsäule länger, sie schwingt langsamer und der Ton ist tiefer [[kintsch 12]]\n– Mehr Schwingungen in der Sekunde ergeben einen höheren Ton, die Zahl heißt Frequenz [[kintsch 12]] [[boeschl18 126]]\nBau\n– Die Halme liegen nebeneinander auf einem Holzspatel und werden festgeklebt [[mucdhilf 13–14]]\n– Jeder weitere Halm wird etwas stärker gekürzt, die abgeschnittenen Enden verschließt Knete [[mucdhilf 14]]\nWas Kinder mitbringen\n– Dass die Luft selbst schwingt, ist für Kinder schwer zu verstehen, weil man es weder sieht noch fühlt [[boeschl18 132]]\nSehr alte Flöten\n– Im Hohle Fels auf der Schwäbischen Alb wurde eine Flöte aus einem Flügelknochen eines Gänsegeiers mit fünf Fingerlöchern gefunden [[mucfloete 1]]\n– Nach Angaben der Universität Tübingen von 2009 sind die Flöten vom Hohle Fels älter als 35 000 Jahre [[mucfloete 2]]",
+  "lernvoraussetzungen": "Echo-Spiele und die Wörter hoch und tief sind aus dem Musikunterricht bekannt. Schneiden entlang einer Marke und Arbeiten zu zweit gelingen. Kurze Sätze können gelesen werden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "hoch und tief beim Hören mit der Hand zeigen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit Schere und Lineal an einer Marke arbeiten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich beim Spielen mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "In der Flöte macht das Blasen oder ein Plättchen den Ton.",
+     "b": [
+      "boeschl18",
+      "132"
+     ]
+    },
+    {
+     "t": "Hoch und laut sind dasselbe."
+    },
+    {
+     "t": "Je fester man bläst, desto besser klingt der Halm."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schnittmarken und zwei Tonkarten für Kinder, die beim Messen oder Treffen Mühe haben",
+     "art": "diff"
+    },
+    {
+     "t": "Selbst messen und eine Antwortmelodie erfinden für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Der lange Halm klingt …“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Halme vorher an einem Muster ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Etwa 130 dickere Kunststoffhalme zum Wiederverwenden besorgen, die sich mit der Kinderschere schneiden lassen (Papierhalme weichen durch), dazu Holzspatel, Knete, Gewebeklebeband und Tüten",
+    "tage": 7
+   },
+   {
+    "t": "Eine Halmflöte mit 18, 12 und 8 cm bauen und prüfen, ob die drei Töne deutlich verschieden sind",
+    "tage": 3
+   },
+   {
+    "t": "Für jedes Kind einen langen und einen auf 8 cm gekürzten Halm unten mit Knete verschließen",
+    "tage": 1
+   },
+   {
+    "t": "Tonkarten und Baukarten drucken, Schnittmarken für die Basiskinder aufzeichnen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Baukarten Halmflöte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Miss ab: 18, 12 und 8 cm.",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "2. Schneide unten an den Marken ab.",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "3. Drücke unten in jeden Halm Knete.",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "4. Klebe sie oben gerade auf. Schreibe A, B, C.",
+      "r": "",
+      "bild": "zeichen:kleben"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Die Flöte aus der Höhle",
+    "art": "text",
+    "text": "Vor sehr, sehr langer Zeit lebten Menschen auf der Schwäbischen Alb.\nIn einer Höhle, sie heißt Hohle Fels, hat man eine Flöte gefunden.\nSie ist aus dem Flügelknochen eines großen Vogels gemacht, eines Gänsegeiers.\nSie hat fünf Löcher für die Finger.\nForscher sagen: Sie ist über 35 000 Jahre alt.\nSo lange bauen Menschen also schon Flöten.\nWir bauen heute unsere eigene, aus Halmen."
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "lang      klingt tief\nkurz      klingt hoch\nIm Halm schwingt die Luft.\n\nA  tief      18 cm\nB  mittel    12 cm\nC  hoch      8 cm"
+   },
+   {
+    "id": "k4",
+    "name": "Tonkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "tief",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3'><path d='M6 14h52M6 32h52M6 50h52' stroke-width='1.5'/><circle cx='32' cy='50' r='9' fill='black'/></svg>",
+      "n": 3
+     },
+     {
+      "v": "mittel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3'><path d='M6 14h52M6 32h52M6 50h52' stroke-width='1.5'/><circle cx='32' cy='32' r='9' fill='black'/></svg>",
+      "n": 3
+     },
+     {
+      "v": "hoch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3'><path d='M6 14h52M6 32h52M6 50h52' stroke-width='1.5'/><circle cx='32' cy='14' r='9' fill='black'/></svg>",
+      "n": 3
+     },
+     {
+      "v": "Pause",
+      "r": "",
+      "bild": "zeichen:leise",
+      "n": 2
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "gegenwart": "Halme kennen die Kinder vom Trinken, und viele haben schon einmal über eine Flasche oder eine Stiftkappe gepustet und dabei einen Ton erwischt. Dass aus drei Stückchen Halm ein Instrument mit verschiedenen Tönen wird, ist für sie neu.",
+   "zukunft": "Lang klingt tief, kurz klingt hoch: Diese Erfahrung wird bei Flöten mit Tonlöchern, beim Glockenspiel und später bei der Erklärung mit der schwingenden Luftsäule wieder gebraucht. Die Tonkarten bahnen das Lesen von Noten an, bei dem oben ebenfalls hoch bedeutet.",
+   "struktur": "Die Länge des Halms bestimmt, wie lang die Luft darin ist, und diese bestimmt die Tonhöhe. Wie stark man bläst, ändert dagegen vor allem, ob und wie laut der Ton kommt. Die drei Halme ordnen sich so in eine Reihe von tief nach hoch.",
+   "exemplar": "Die Halmflöte steht für alle Blasinstrumente, bei denen Luft in einem Rohr schwingt. An ihr lässt sich der Zusammenhang von Länge und Tonhöhe an drei festen Stufen hören und sehen.",
+   "zugang": "Die Geschichte von der Knochenflöte und der erste eigene Ton wecken den Wunsch, selbst zu bauen. Hoch und tief werden mit Hand, Körper und Punktkarten sichtbar gemacht.",
+   "reduktion": "Gebaut werden nur drei Töne mit festen Längen, Tonnamen und eine genaue Stimmung bleiben weg. Von Frequenz und Hertz wird nicht gesprochen. Gesagt wird, dass die Luft schwingt, mehr braucht es in Klasse 2 nicht.",
+   "methodik": "Ein einzelner Halm kommt vor dem Bau, weil das Anblasen geübt werden muss und ein misslungener Ton sonst dem Bau angelastet wird. Die Tonkarten folgen erst nach dem freien Frage-und-Antwort-Spiel, damit die Halme schon gefunden werden. Zu zweit kann eines zeigen und eines spielen, das gibt Atempausen.",
+   "diff": "Alle bauen und spielen eine Flöte. Basis hat Schnittmarken und die Karten tief und hoch, Erweitert misst selbst, nutzt drei Töne und Pause und antwortet auf eine Melodie. Ob ein Kind zu den drei Tönen wechselt, entscheidet sich beim Flötengespräch: Wer A und C sicher trifft, nimmt B dazu.",
+   "schwierig": "Manche Kinder bekommen keinen Ton: Halm an der Unterlippe ruhen lassen, sanft wie beim Pusten auf heißen Tee, Partnerkind zeigt es. Die Knete ist undicht: Ende noch einmal fest zudrücken. Hoch wird mit laut verwechselt: denselben Halm leise und laut spielen und fragen, was gleich bleibt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an zwei verschieden langen Halmen durch Blasen und Vergleichen den Zusammenhang zwischen Länge und Tonhöhe beschreiben.",
+   "Die Schülerinnen und Schüler können mit drei Halmen, Holzspatel, Klebeband und Knete nach den Längenmarken eine Strohhalm-Flöte bauen.",
+   "Die Schülerinnen und Schüler können auf der eigenen Flöte leicht schräg und mit ruhigem Atem tiefe, mittlere und hohe Töne spielen.",
+   "Die Schülerinnen und Schüler können mit Tonkarten zu zweit in der gelegten Reihenfolge eine eigene Melodie aus vier Karten spielen."
+  ]
+ },
+ "blaetter": []
+}

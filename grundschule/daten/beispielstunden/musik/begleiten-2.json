@@ -1,0 +1,584 @@
+{
+ "thema": "musik/begleiten",
+ "titel": "Die Glocken läuten: „Bruder Jakob“ mit drei Stimmen begleiten",
+ "kurz": "Die Kinder begleiten „Bruder Jakob“ mit Grundschlag, Ostinato und dem Bordun f und c und setzen die drei Stimmen nacheinander zusammen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "„Bruder Jakob“ mit einem Ostinato und einem Bordun auf Rhythmus- und Melodieinstrumenten begleiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "einfache Ostinatobegleitungen auf Rhythmus- und Melodieinstrumenten spielen."
+   }
+  },
+  "kinderziel": "Heute begleiten wir „Bruder Jakob“ mit drei Stimmen, die immer gleich bleiben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum gesungenen Lied „Bruder Jakob“",
+     "mass": "gleichmäßig",
+     "inhalt": "den Grundschlag",
+     "op": "patschen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die Lehrkraft, die gegenüber mitpatscht",
+     "erw": "und dabei selbst mitsingen, auch bei den langen Tönen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Körperklängen und Klanghölzern",
+     "mass": "ohne Änderung über das ganze Lied",
+     "inhalt": "ein Ostinato aus vier Schlägen",
+     "op": "wiederholen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Ostinato „patsch, klatsch, patsch, klatsch“",
+     "erw": "mit dem Ostinato „stampf, stampf, klatsch, klatsch“ und gleichzeitigem Singen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf den Klangbausteinen f und c",
+     "mass": "gleichzeitig und leise",
+     "inhalt": "einen Bordun zum Lied",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit beiden Tönen auf jedem ersten Schlag im Takt",
+     "erw": "mit selbst gewähltem Wechsel zwischen jedem Schlag, jedem zweiten und jedem vierten Schlag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Hörvergleich von zwei Tonpaaren",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "welches Paar zu „Bruder Jakob“ passt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf „klingt gut“ oder „klingt schief“",
+     "erw": "mit einem Satz dazu, was beim anderen Paar zu hören ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Welches Lied läutet hier?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Augen zu. Was hört ihr?“ Schlägt die Klangbausteine f und c gleichzeitig an, langsam, achtmal.\nFragt: „Woran erinnert euch das?“ und dann: „In welchem Lied, das ihr kennt, läuten Glocken?“\nNennt das Ziel: „Wir bauen dem Lied eine Begleitung aus drei Stimmen.“",
+    "kinder": "Hören mit geschlossenen Augen.\nSagen: „Glocken“, „Eine Kirche“, „Das klingt immer gleich“.\nRaten: „Bruder Jakob!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klangbausteine f und c, 2 Schlägel"
+     }
+    ],
+    "kommentar": "Die Kinder hören den Bordun, bevor er einen Namen hat. Die Glocken führen ohne Umweg zum Lied."
+   },
+   {
+    "phase": "Lied und Grundschlag",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt den Anfangston f und singt „Bruder Jakob“ Zeile für Zeile vor (F-Dur, 4/4). Alle singen nach.\nPatscht beim zweiten Durchgang gleichmäßig auf die Oberschenkel, auch bei den langen Tönen wie „noch“.\nVerteilt das Blatt: „Patsche und male bei Aufgabe 1 für jeden Schlag einen Punkt.“\nFragt: „Warum gibt es bei „noch“ zwei Punkte?“",
+    "kinder": "Singen jede Zeile nach.\nPatschen zum ganzen Lied.\nMalen Punkte in die Kästchen, auch unter „(lang)“.\nAntworten: „Der Ton ist lang, der Schlag geht weiter.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k2",
+      "name": "Bruder Jakob begleiten, Aufgabe 1"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/begleiten",
+      "name": "Themenseite Begleiten, Liederwerkzeug mit „Bruder Jakob“, Begleitung ausgeschaltet"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lied, Muster und Zeichen"
+     }
+    ],
+    "kommentar": "Der Grundschlag ist der Halt für beide anderen Stimmen. Beim langen Ton wird sichtbar, dass Schlag und Silbe nicht dasselbe sind."
+   },
+   {
+    "phase": "Unser Ostinato",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erklärt an einem Beispiel: „Ein Ostinato wird immer gleich wiederholt.“\nSagt: „Sprecht und spielt die vier Zeilen. Kreuzt an, welche ein Ostinato sind.“\nBespricht kurz: Zeile 1 und 3 haben zwei gleiche Hälften.\nLässt jedes Paar ein Ostinato zum Lied spielen, das Partnerkind prüft.",
+    "kinder": "Sprechen und spielen die Zeilen mit dem Körper.\nVergleichen die erste und die zweite Hälfte jeder Zeile.\nKreuzen Zeile 1 und 3 an.\nEines spielt das Ostinato zum leise gesungenen Lied, das andere prüft, ob es gleich bleibt. Dann tauschen sie.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k2",
+      "name": "Bruder Jakob begleiten, Aufgabe 2"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen Muster an der Wiederholung und probieren sie gleich aus. Das Wort Ostinato steht so für etwas, das sie gerade gespielt haben.",
+    "auftrag": [
+     "7 Minuten",
+     "Finde das Ostinato und spiele es zum Lied.",
+     "Zu zweit",
+     "Die Zeilen laut mitsprechen",
+     "Fertig, wenn beide einmal das ganze Lied lang gespielt haben.",
+     "Das Partnerkind zeigt Daumen",
+     "Aufgabe 2 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kinder spielen „patsch, klatsch“ durch das ganze Lied, das Partnerkind singt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Kinder spielen „stampf, stampf, klatsch, klatsch“ und singen selbst dazu."
+     }
+    ]
+   },
+   {
+    "phase": "Hörprobe: Welches Paar passt?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Holt zwei Kinder nach vorn. Alle singen, ein Kind schlägt auf jeden ersten Schlag f, das andere c.\nWiederholt mit e und h an derselben Stelle.\nFragt: „Was hört ihr? Zeigt: Daumen hoch für „klingt gut“.“\nNennt den Namen: „f und c sind hier unser Bordun.“\nLässt Aufgabe 3 auf dem Blatt ausfüllen.",
+    "kinder": "Singen, zwei Kinder spielen.\nHören den Unterschied und zeigen den Daumen.\nSagen: „Bei e und h klingt es schief.“\nKreuzen „f und c“ an und schreiben, was sie beim anderen Paar hören.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k2",
+      "name": "Bruder Jakob begleiten, Aufgabe 3"
+     },
+     {
+      "typ": "frei",
+      "name": "Klangbausteine f, c, e, h"
+     }
+    ],
+    "kommentar": "Beide Paare klingen zum selben Lied, nur eines passt. So wählen die Kinder den Bordun mit dem Ohr und nicht nach Ansage."
+   },
+   {
+    "phase": "Unsere Glockenbegleitung",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Bildet drei Gruppen und heftet die Rollenkarten an: Gruppe A singt und patscht den Grundschlag, Gruppe B das Ostinato „stampf, stampf, klack, klack“ mit Füßen und Klanghölzern, Gruppe C den Bordun f und c.\nÜbt den Einsatz: Erst spielt C einen Takt lang allein (vier Schläge). Dann beginnt A mit Lied und Patschen. Nach der Zeile „Bruder Jakob, Bruder Jakob“ (zwei Takte) setzt B ein.\nSchluss: Sie hebt die Hand, alle enden nach dem letzten „dong“.\nLässt die Gruppen zweimal weiterwandern.",
+    "kinder": "Nehmen ihre Instrumente und warten auf den Einsatz.\nBeginnen nacheinander und hören aufeinander.\nLegen beim Schlusszeichen die Instrumente ab und geben sie weiter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Paar Klanghölzer, 4 Klangbausteine f und 4 c oder Glockenspiele"
+     }
+    ],
+    "kommentar": "Jede Gruppe hält ihre Stimme gegen zwei andere. Beim Wechsel erlebt jedes Kind alle drei Aufgaben der Begleitung.",
+    "auftrag": [
+     "9 Minuten",
+     "Spiele deine Stimme immer gleich.",
+     "Drei Gruppen, zweimal Wechsel",
+     "Rollenkarten an der Tafel",
+     "Fertig, wenn jede Gruppe jede Stimme einmal gespielt hat.",
+     "Alle zusammen: Wer war gut zu hören?",
+     "Bruder Jakob mit drei Stimmen"
+    ],
+    "teile": [
+     {
+      "n": "Gruppe A: Grundschlag",
+      "t": "Singt und patscht gleichmäßig auf die Oberschenkel."
+     },
+     {
+      "n": "Gruppe B: Ostinato",
+      "t": "Spielt immer „stampf, stampf, klack, klack“: zweimal mit den Füßen, zweimal mit den Klanghölzern."
+     },
+     {
+      "n": "Gruppe C: Bordun",
+      "t": "Schlägt f und c gleichzeitig an, Basis auf jeden ersten Schlag, Erweitert mit eigenem Wechsel."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was hält alles zusammen?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Stimme war am schwersten durchzuhalten?“\n„Was passiert, wenn der Grundschlag fehlt?“ Probiert es mit einer Zeile aus.\n„Warum haben wir f und c genommen und nicht e und h?“\nSchreibt an die Tafel: Grundschlag, Ostinato, Bordun.",
+    "kinder": "Nennen ihre schwerste Stimme.\nSpielen eine Zeile ohne Grundschlag und hören, ob sie zusammenbleiben.\nSagen: „f und c klingen gut zum Lied, e und h schief.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lied, Muster und Zeichen"
+     }
+    ],
+    "kommentar": "Am Schluss ordnen die Kinder den drei Wörtern das zu, was sie selbst gespielt haben, und begründen die Wahl der Töne mit dem Gehörten."
+   }
+  ],
+  "material": "10 Schlägel, je 4 Klangbausteine f und c (oder 4 Glockenspiele), je 1 Klangbaustein e und h\n8 Paar Klanghölzer\nJe Kind: Blatt „Bruder Jakob begleiten“, Stift\nTafel mit den drei Rollenkarten\nTablet oder Rechner mit Lautsprecher (nicht nötig, wenn die Lehrkraft selbst singt)",
+  "notizen": "Plan B\n– Keine Instrumente: Bordun mit der Stimme auf „ding“ (tiefe Gruppe f, hohe c), Ostinato mit Klatschen.\n– Gruppen kommen durcheinander: erst nur Bordun und Gesang, dann Grundschlag, zuletzt Ostinato.\nErwartetes Ergebnis\n– Das Lied hat 8 Takte, also 32 Grundschläge. Ankreuzen: Zeile 1 und 3. Bordun: f und c.\nOrganisation\n– Instrumente erst zum Spielen nehmen, sonst liegen sie vor den Füßen.\n– Stoppzeichen ist die erhobene Hand. Beim Proben leise spielen, damit man den Gesang hört.\n– Wer nicht singen will, übernimmt Ostinato oder Bordun.",
+  "sachanalyse": "Ostinato und Bordun\n– Ein Ostinato ist eine melodische oder rhythmische Figur, die stetig und unverändert wiederholt wird [[mucblgs 42]]\n– Der Bordun ist ein liegender Ton in der Tiefe [[mucbordun 1]]\n– In der Liedbegleitung ist mit Bordun auch ein Intervall gemeint, zwei ständig mitklingende Töne, oft tief, etwa auf Bass-Klangbausteinen [[mucblgs 42]]\nBruder Jakob\n– Zu „Bruder Jakob“ passt zum Beispiel ein Bordun aus f und c im Abstand einer Quinte [[mucblgs 14–15]]\n– Die Quinte eines Grundtons ist der fünfte Ton der Tonleiter [[mucdquin 1]]\n– Kinder können beim Bordun frei zwischen Viertel-, halben und ganzen Noten wechseln, auf Glockenspiel oder Metallofon klingt das wie Glocken [[mucblgs 14–15]]\n– Weil einem Bordun aus Grundton und Quinte die Terz fehlt, legt er allein weder Dur noch Moll fest [[musdrei 1]]\n– Beim Kanon setzen mehrere Stimmen nacheinander in bestimmten Abständen mit derselben Melodie ein [[mucdkano 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen „Bruder Jakob“ oder lernen es in wenigen Minuten. Sie können einen Klang nachmachen, kurze Sätze lesen und zu zweit nach Schritten arbeiten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Lied im Chor mitsingen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "vier Schläge eines Musters nachsprechen und nachklatschen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Klangbaustein locker anschlagen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder spielen den Rhythmus der Silben statt den gleichmäßigen Schlag."
+    },
+    {
+     "t": "Beim Singen verändern Kinder ihr Muster."
+    },
+    {
+     "t": "Manche halten alle Töne für passend, solange sie im Takt sind."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Muster mit zwei Klängen und Bordun auf dem ersten Schlag für Kinder, die noch unsicher sind",
+     "art": "diff"
+    },
+    {
+     "t": "Längeres Ostinato mit Gesang und freiem Wechsel beim Bordun für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Ostinato und Bordun am Gespielten erklären und die Wörter anschreiben",
+     "art": "sprache"
+    },
+    {
+     "t": "Klangbausteine vor der Stunde nach Buchstaben sortiert bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lied mit Bordun selbst ausprobieren, auch mit e und h",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren und Rollenkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Klangbausteine f, c, e, h heraussuchen und bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A: Grundschlag\npatschen und singen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/></svg>"
+     },
+     {
+      "v": "B: Ostinato\nFüße und Hölzer",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "C: Bordun\nf und c",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lied, Muster und Zeichen",
+    "art": "text",
+    "text": "Bruder Jakob (F-Dur, 4/4, Anfangston f)\n\nBruder Jakob, Bruder Jakob,\nschläfst du noch? Schläfst du noch?\nHörst du nicht die Glocken, hörst du nicht die Glocken?\nDing dang dong, ding dang dong!\n\nGrundschlag: patsch, patsch, patsch, patsch\nOstinato: stampf, stampf, klack, klack\nBordun: f und c gleichzeitig\n\nEinsatz: Bordun allein vier Schläge, dann Gesang und Grundschlag. Nach „Bruder Jakob, Bruder Jakob“ kommt das Ostinato.\nSchluss: Hand hoch, nach dem letzten „dong“ still.\nTafel: Grundschlag, Ostinato, Bordun"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Glocken im Kanon",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Lässt den Bordun f und c weiterklingen und teilt die übrigen Kinder in zwei Singgruppen.\nDie zweite Gruppe beginnt, wenn die erste mit „schläfst du noch“ anfängt, also nach zwei Takten.",
+   "kinder": "Spielen den Bordun leise.\nSingen im Kanon und patschen dabei den Grundschlag.\nSagen: „Die Glocken klingen die ganze Zeit.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Klangbausteine f und c"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die drei Stimmen sicher stehen. Der Bordun hält den Kanon zusammen, weil er nicht mitwandert. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "An „Bruder Jakob“ zeigen sich zwei Grundformen der Begleitung, die ohne Noten spielbar sind: eine Figur, die sich wiederholt, und zwei Töne, die mitklingen. Beide lassen sich auf viele Kinderlieder übertragen.",
+   "gegenwart": "„Bruder Jakob“ kennen viele Kinder schon, manche vielleicht auch in einer anderen Sprache. Glockengeläut kann man im Alltag hören. In der Stunde merken sie, dass beides zusammenpasst, und bauen selbst mit.",
+   "zukunft": "In Klasse 3 wechseln die Begleittöne mit den Akkorden. Dafür muss ein Kind erfahren haben, was es heißt, eine Stimme gegen den Gesang zu halten und mit dem Ohr zu prüfen, ob ein Ton passt.",
+   "struktur": "Drei Schichten liegen übereinander: Der Grundschlag gibt die Zeit, das Ostinato wiederholt darin eine Figur, der Bordun hält den Klang. Keine Schicht ändert sich, nur die Melodie bewegt sich.",
+   "zugang": "Zwei angeschlagene Töne bei geschlossenen Augen lassen an Glocken denken. Die Frage nach dem Lied mit den Glocken führt hinein, und die schiefe Probe mit e und h macht das Passen fragwürdig.",
+   "reduktion": "Der Bordun bleibt das ganze Lied gleich, Akkordwechsel werden nicht besprochen. Dass im Liedblatt der App neben F auch C7 steht, bleibt unbesprochen, weil f und c als Bordun das ganze Lied durchklingen dürfen. Quinte und Tonleiter werden nicht benannt.",
+   "methodik": "Jede Stimme wird erst einzeln geübt, dann werden sie nacheinander geschichtet. Die Hörprobe findet im Halbkreis mit zwei Spielkindern statt, damit alle dasselbe hören. Vierundzwanzig Kinder an Klangbausteinen zugleich könnten nichts vergleichen.",
+   "diff": "Alle singen dasselbe Lied und spielen jede der drei Stimmen. Basis: zwei Klänge im Ostinato, Bordun auf dem ersten Schlag. Erweitert: Muster mit Stampfen und Gesang, freier Wechsel beim Bordun. Die Lehrkraft entscheidet in der Partnerphase: Wer das Basismuster ein Lied lang hält, bekommt das schwerere.",
+   "schwierig": "Kinder klatschen die Silben statt des Schlags: Die Lehrkraft patscht groß mit und zeigt auf die Punktreihe. Die Gruppen ziehen sich gegenseitig mit: Gruppen weiter auseinander setzen und leiser spielen. Der Bordun wird zu laut: nur jeden zweiten Schlag spielen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum gesungenen Lied „Bruder Jakob“ gleichmäßig den Grundschlag patschen.",
+   "Die Schülerinnen und Schüler können mit Körperklängen und Klanghölzern ohne Änderung über das ganze Lied ein Ostinato aus vier Schlägen wiederholen.",
+   "Die Schülerinnen und Schüler können auf den Klangbausteinen f und c gleichzeitig und leise einen Bordun zum Lied spielen.",
+   "Die Schülerinnen und Schüler können nach dem Hörvergleich von zwei Tonpaaren mit eigenen Worten beschreiben, welches Paar zu „Bruder Jakob“ passt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "k2",
+   "name": "Bruder Jakob begleiten: Grundschlag, Ostinato, Bordun",
+   "s": {
+    "titel": "Bruder Jakob begleiten",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** das Lied „Bruder Jakob“ und die Klangbausteine f, c, e und h.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Patsche den **Grundschlag** zum Lied. Male für jeden Schlag einen Punkt, auch beim langen Ton.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Bru",
+       "der",
+       "Ja",
+       "kob"
+      ],
+      [
+       "[●]",
+       "[●]",
+       "[●]",
+       "[●]"
+      ],
+      [
+       "schläfst",
+       "du",
+       "noch?",
+       "(lang)"
+      ],
+      [
+       "[●]",
+       "[●]",
+       "[●]",
+       "[●]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ein **Ostinato** ist ein Muster, das immer gleich wiederholt wird. Kreuze jedes Ostinato an. Spiele eines zum Lied.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "ankreuzen",
+      "spielen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "\n+ patsch klatsch patsch klatsch,   patsch klatsch patsch klatsch\n- patsch patsch klatsch klatsch,   stampf klatsch patsch patsch\n+ stampf stampf klatsch klatsch,   stampf stampf klatsch klatsch\n- klatsch klatsch stampf stampf,   stampf stampf klatsch klatsch",
+     "nebeneinander": false,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Ein **Bordun** sind hier zwei Töne, die immer mitklingen. Spiele zum Lied erst f und c, dann e und h. Welches Paar passt? Schreibe auf, was du beim anderen hörst.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "spielen",
+      "ankreuzen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "\n+ f und c\n- e und h",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "",
+     "loesung": "Zum Beispiel: e und h klingen schief.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/begleiten#k2"
+  }
+ ]
+}

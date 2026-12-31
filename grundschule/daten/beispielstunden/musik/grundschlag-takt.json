@@ -1,0 +1,511 @@
+{
+ "thema": "musik/grundschlag-takt",
+ "titel": "Tipp tapp: Der Schlag läuft weiter, die Silben hüpfen",
+ "kurz": "Die Kinder gehen zur Trommel, patschen den Grundschlag zu „Alle meine Entchen“, klatschen die Silben und halten beides mit Kreisen und Punkten fest.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Den Grundschlag in Bewegung halten und Silben eines Liedes klatschen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-23",
+    "t": "Grundschlag, Betonung, Grundton"
+   }
+  },
+  "kinderziel": "Heute gehe ich im gleichen Schlag und klatsche die Silben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum Spiel der Handtrommel",
+     "mass": "in gleichmäßigen Schritten",
+     "inhalt": "den Grundschlag",
+     "op": "gehen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an der Hand eines Partnerkindes",
+     "erw": "auch nach einem Tempowechsel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen von „Alle meine Entchen“",
+     "mass": "Silbe für Silbe",
+     "inhalt": "den Rhythmus der Wörter",
+     "op": "klatschen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit langsam vorgesprochenen Silben",
+     "erw": "während das Partnerkind den Grundschlag patscht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "mit Kreisen und Punkten",
+     "inhalt": "Schlag und Silben",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an den Kreisen für die Schritte und der ersten Zeile mit Punkten",
+     "erw": "mit einer eigenen Punktreihe zum Vorklatschen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Gehen wie die Trommel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt ohne Worte auf der Handtrommel, etwa so schnell wie gemütliches Gehen, und geht selbst dazu.\nVerabredet das Stopp-Zeichen: „Trommel still und Hand oben heißt: alle stehen wie Statuen.“\nLässt alle losgehen und stoppt drei Mal.\nSpielt dann langsamer (wie ein müder Bär), später schneller (wie eine eilige Maus), nie so schnell, dass gerannt wird.\nFragt: „Woher wusstet ihr, wann der Fuß dran ist?“",
+    "kinder": "Gehen durch den freien Raum, ein Schritt bei jedem Schlag.\nFrieren beim Stopp-Zeichen ein.\nGehen langsamer und schneller mit.\nAntworten: „Die Trommel macht immer gleich.“ oder „Bumm, bumm, immer weiter.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel"
+     }
+    ],
+    "kommentar": "Die Kinder spüren den Puls mit dem ganzen Körper, bevor ein Wort dafür fällt. Das Einfrieren übt zugleich das Stopp-Zeichen für die ganze Stunde."
+   },
+   {
+    "phase": "Ein Lied mit festem Schlag",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Heute behalten unsere Hände den Schlag, auch wenn wir singen.“\nPatscht gleichmäßig auf die Oberschenkel, zählt leise „eins, zwei, drei, vier“ und lässt alle einsteigen.\nSingt dazu „Alle meine Entchen“ vor oder spielt es im Liederbuch der App mit „Grundschlag“ ab, Tempo auf 80 Prozent. Die App zählt vor, erst danach beginnt das Lied.\nSingt das Lied zweimal mit allen. Bei der Pause nach „See“ sagt sie: „Weiter patschen!“\nSagt: „Dieser Schlag, der immer gleich weiterläuft, heißt Grundschlag.“",
+    "kinder": "Patschen auf die Oberschenkel und steigen nach dem Vorzählen ein.\nSingen mit oder summen.\nPatschen in der Pause nach „See“ weiter.\nSprechen das Wort nach: „Grundschlag“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Alle meine Entchen“ (#/musik/lieder/alle-meine-entchen)"
+     }
+    ],
+    "kommentar": "Das Wort kommt erst, nachdem alle den Schlag getan haben. Die Pause macht hörbar, dass der Schlag auch ohne Gesang weiterläuft."
+   },
+   {
+    "phase": "Silben klatschen, Schlag patschen",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Spricht „Al-le mei-ne Ent-chen“ und klatscht bei jeder Silbe einmal. Alle sprechen und klatschen nach, Zeile für Zeile.\nFragt: „Klatscht ihr jetzt so wie vorhin beim Patschen?“\nTeilt ein: Kind A patscht den Schlag, Kind B klatscht die Silben, dann Wechsel. Zeigt dazu die beiden Zeichenkarten, bei „Stopp“ die dritte. Zählt jedes Mal „eins, zwei, drei, los“.\nHört bei zwei Paaren genau hin und klopft bei Bedarf leise mit.",
+    "kinder": "Klatschen zu jeder Silbe und merken: „Bei Al-le klatsche ich zweimal, aber ich habe nur einmal gepatscht.“\nSingen leise zu zweit, A patscht, B klatscht.\nTauschen beim zweiten Durchgang.\nStoppen mit der Hand oben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stimme und Hände, noch ohne Blatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten Patschen und Klatschen"
+     }
+    ],
+    "kommentar": "Schlag und Silben werden erst nacheinander, dann gleichzeitig mit einem Partner gemacht. So muss kein Kind beides allein leisten.",
+    "auftrag": [
+     "10 Minuten",
+     "Erst alle klatschen, dann zu zweit: einer patscht den Schlag, einer klatscht die Silben.",
+     "Mit dem Nachbarkind",
+     "Zeichenkarten, Vorsprechen",
+     "Fertig, wenn jedes Kind einmal Schlag und einmal Silben gespielt hat.",
+     "Ein Paar macht es vor",
+     "Lied „Alle meine Entchen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klatscht die Silben mit, während die Lehrkraft sie langsam vorspricht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Klatscht die Silben, während das Partnerkind den Schlag patscht, und hält ohne Vorsprechen durch."
+     }
+    ]
+   },
+   {
+    "phase": "Kreise für den Schlag, Punkte für die Silben",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt das Blatt aus. Singt die erste Liedzeile und tippt dabei auf die Kreise an der Tafel: ein Kreis für jeden Schritt.\nErklärt die zweite Aufgabe an einem Kästchen: „Al-le hat zwei Silben, also zwei Punkte. Und hinter See ist es still.“\nLässt beim Malen leise singen oder summen.\nHilft bei den Kreisen zuerst und fragt Schnelle: „Klatsch mir deine Punkte vor, dein Partner klopft den Schlag.“",
+    "kinder": "Singen leise und malen bei jedem Schlag einen Kreis an.\nSetzen Punkte: „Al-le zwei, mei-ne zwei, Ent eins, chen eins.“\nLassen das letzte Kästchen leer.\nSchnelle erfinden eine Reihe mit 0, 1 oder 2 Punkten und klatschen sie.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Schlag und Silben"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Die Zeichen halten fest, was vorher gehört und getan wurde. Kreis und Punkt nebeneinander zeigen den Unterschied ohne ein weiteres Fachwort.",
+    "auftrag": [
+     "12 Minuten",
+     "Male für jeden Schlag einen Kreis an und für jede Silbe einen Punkt.",
+     "Allein, die dritte Aufgabe mit dem Partnerkind",
+     "Kästchen mit Liedsilben, leises Mitsingen",
+     "Fertig, wenn alle acht Kästchen bei Aufgabe 2 bearbeitet sind.",
+     "Mit dem Partnerkind vergleichen und nachklatschen",
+     "Arbeitsblatt „Schlag und Silben“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Kreise anmalen und die erste Zeile mit Punkten füllen, mit leisem Vorsingen der Lehrkraft."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Aufgaben, am Ende die eigene Punktreihe dem Partnerkind vorklatschen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Zwei Dinge, ein Lied",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Teilt den Kreis: eine Hälfte patscht den Schlag, die andere klatscht die Silben. Beide singen, danach Wechsel.\nFragt: „Was blieb immer gleich?“ und „Wobei habt ihr öfter geklatscht?“\nDaumenprobe: „Ich kann den Schlag halten, auch wenn ich singe.“\nBeendet leise: Der Schlag wird immer leiser, dann Hand oben.",
+    "kinder": "Musizieren in zwei Hälften.\nSagen: „Der Schlag blieb gleich.“ und „Bei den Silben klatscht man öfter, weil manchmal zwei Silben sind.“\nZeigen den Daumen.\nPatschen leiser bis zur Stille.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Kreisen und Punkten"
+     }
+    ],
+    "kommentar": "Der Rückbezug läuft über Hören: Die beiden Hälften klingen gleichzeitig und lassen den Unterschied noch einmal erleben."
+   }
+  ],
+  "material": "1 Handtrommel, Tafel mit 8 Kästchen wie auf dem Blatt\nAbspielgerät für das Liederbuch der App (nicht nötig, wenn selbst vorgesungen wird)\nJe Kind: Arbeitsblatt, 1 Buntstift rot, 1 Buntstift gelb\nFreie Fläche zum Gehen (Stühle an die Seite oder Turnraum)",
+  "notizen": "Plan B\n– Ohne Handtrommel: mit der flachen Hand auf den Tisch klopfen oder mit zwei Stiften klacken.\n– Zu wenig Platz: auf der Stelle gehen.\n– Liederbuch nicht verfügbar: selbst vorsingen und patschen.\nErwartete Ergebnisse\n– Blatt Aufgabe 1: acht Kreise angemalt. Aufgabe 2: 2, 2, 1, 1 und 2, 2, 1, kein Punkt. Aufgabe 3: frei.\nOrganisation und Sicherheit\n– Gehen, nicht rennen. Stopp-Zeichen: Trommel still, Hand oben.\n– Die Trommel spielt nur die Lehrkraft, leise genug, dass man die Füße hört.\n– Wer nicht singen will, summt oder patscht nur.",
+  "sachanalyse": "Grundschlag\n– Der Grundschlag ist ein gleichmäßiger Puls aus regelmäßigen Akzenten und die Grundlage des Metrums [[mudgrund]]\n– Gefunden hat ihn, wer im passenden Tempo mit dem Fuß tippen oder tanzen kann [[mucfitch]]\n– Wer zum Schlag klatscht, sagt den nächsten Schlag voraus und reagiert nicht erst hinterher [[mucfitch]]\nSchlag und Silben\n– Klatscht man zu „Alle meine Entchen“ in Vierteln, bleibt der Schlag gleich, während der Rhythmus den Silben folgt [[mucfitch]]\n– Bei „Al-le mei-ne“ kommen zwei Silben auf jeden Schlag, bei „Ent-chen“ eine [[mucfitch]]\n– Nach „See“ wird nichts gesungen, der Schlag läuft in der Pause weiter [[mucfitch]]\nKinder und Puls\n– Gleichmäßigkeit und Genauigkeit beim Mitklopfen nehmen von der Kindheit bis ins Erwachsenenalter zu [[mucthomp]]\n– In einer Studie trommelten Kinder von zweieinhalb bis viereinhalb Jahren mit einem Menschen genauer im Takt als zu einer Trommelmaschine oder zum Lautsprecher [[muckirsch]]",
+  "lernvoraussetzungen": "Die Kinder können im Raum gehen, ohne anzustoßen, und kurze mündliche Aufträge befolgen. „Alle meine Entchen“ kennen viele schon. Lesen ist nicht nötig, die Silben unter den Kästchen werden vorgesungen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Stopp-Zeichen beachten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "ein bekanntes Lied mitsingen oder summen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Kreise anmalen und Punkte in Kästchen setzen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Schlag und Silben sind dasselbe: Man klatscht einfach mit dem Lied."
+    },
+    {
+     "t": "Der Schlag kann anfangs noch ungleichmäßig sein.",
+     "b": [
+      "mucthomp"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gehen an der Hand eines Partnerkindes und Vorsprechen der Silben",
+     "art": "diff"
+    },
+    {
+     "t": "Partneraufgabe und eigene Punktreihe",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter „Schlag“ und „Silbe“ immer mit der passenden Bewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stühle vorher zur Seite stellen und das Stopp-Zeichen vor dem ersten Trommelschlag verabreden",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Das Lied einmal selbst singen und dazu patschen, auch über die Pause nach „See“",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren, Zeichenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Acht Kästchen mit den Liedsilben an die Tafel zeichnen und Platz zum Gehen schaffen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten Patschen und Klatschen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schlag patschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/></svg>"
+     },
+     {
+      "v": "Silben klatschen",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "Stopp",
+      "r": "",
+      "bild": "zeichen:leise"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schlag mit neuem Lied",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Singt mit allen die erste Zeile von „Bruder Jakob“ und lässt zuerst den Schlag patschen, dann die Silben klatschen.\nFragt: „Wo hatte jeder Schlag nur eine Silbe?“",
+   "kinder": "Patschen und klatschen zum neuen Lied.\nNennen „Bru-der Ja-kob“: hier passt ein Klatschen auf jedes Patschen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Liederbuch der App: „Bruder Jakob“ (#/musik/lieder/bruder-jakob)"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Blätter früh fertig sind. Die Kinder merken, dass Schlag und Silben manchmal zusammenfallen und manchmal nicht."
+  },
+  "dida": {
+   "exemplar": "„Alle meine Entchen“ zeigt an wenigen Silben, was für jedes Lied gilt: Ein Schlag läuft gleichmäßig, die Silben sind mal schneller und mal genauso schnell. Am Ende jeder Zeile schweigt das Lied, der Schlag aber nicht.",
+   "gegenwart": "Ein gleichmäßiger Schlag läuft beim Abzählreim, beim Seilspringen und beim Wippen zu Musik aus dem Radio mit. In dieser Stunde achten die Kinder darauf, dass er etwas anderes ist als der Text.",
+   "zukunft": "Wer den Schlag halten kann, kann später die betonte Eins hören, Takte zählen und ein Ostinato gegen eine Melodie spielen. Auch die Sprechsilben für Rhythmen bauen auf diesem gleichmäßigen Schlag auf.",
+   "struktur": "Der Grundschlag bleibt unabhängig vom Text gleich. Der Rhythmus richtet sich nach den Silben und verteilt sich auf die Schläge: zwei Silben, eine Silbe oder keine. Beides klingt gleichzeitig und ist doch verschieden.",
+   "zugang": "Die Trommel gibt ein Spiel vor, in das alle ohne Erklärung einsteigen. Über Gehen, Patschen und Klatschen wird der Unterschied am eigenen Körper spürbar, erst dann erscheint er als Kreis und Punkt.",
+   "reduktion": "Ausgewählt sind Grundschlag und Silbenrhythmus. Takt, Betonung, Notenwerte und die Wörter Rhythmus und Viertel bleiben weg. Vereinfacht wird, dass der Schlag immer gleich ist: In Liedern kann er leicht schwanken, in Klasse 1 zählt die Gleichmäßigkeit.",
+   "methodik": "Zuerst wird gegangen, weil große Bewegungen den Puls leichter tragen als kleine. Silben und Schlag werden zunächst einzeln geübt und erst dann auf zwei Kinder verteilt. Ein Blatt zuerst wäre ein Ratespiel ohne Klang.",
+   "diff": "Alle gehen, singen und bearbeiten das Blatt. Basis: Partnerhand beim Gehen, Vorsprechen der Silben, Kreise und erste Zeile. Erweitert: Silben klatschen gegen den Partnerschlag und eigene Punktreihe. Entschieden wird beim Zuhören im Kreis: Wer die Silben allein hält, bekommt die Partnerrolle.",
+   "schwierig": "Kinder werden mit der Zeit schneller: Lehrkraft spielt die Trommel leise weiter. Beim Klatschen der Silben rutscht der Schlag mit: A sitzt dann neben der Lehrkraft und patscht mit ihr. In der Pause nach „See“ hören manche auf: vorher ankündigen und deutlich mitpatschen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum Spiel der Handtrommel in gleichmäßigen Schritten den Grundschlag gehen.",
+   "Die Schülerinnen und Schüler können beim Singen von „Alle meine Entchen“ Silbe für Silbe den Rhythmus der Wörter klatschen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt mit Kreisen und Punkten Schlag und Silben unterscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Entchen: Der Schlag bleibt gleich",
+   "von": "ab:musik/grundschlag-takt#k1",
+   "s": {
+    "titel": "Schlag und Silben",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Buntstifte. Singt „Alle meine Entchen“.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Die Füße gehen. Male bei jedem Schritt einen Kreis an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMzE4JyB3aWR0aD0nODk2JyBoZWlnaHQ9JzMxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+QWwtbGU8L3RleHQ+PGNpcmNsZSBjeD0nMTExJyBjeT0nNTInIHI9JzM2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nMjI4JyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0OCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSczMzUnIHk9JzEzNicgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgPm1laS1uZTwvdGV4dD48Y2lyY2xlIGN4PSczMzUnIGN5PSc1Micgcj0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc0NTInIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzU1OScgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+RW50LTwvdGV4dD48Y2lyY2xlIGN4PSc1NTknIGN5PSc1Micgcj0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc2NzYnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9Jzc4MycgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+Y2hlbjwvdGV4dD48Y2lyY2xlIGN4PSc3ODMnIGN5PSc1Micgcj0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc0JyB5PScxNjYnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMjk4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+c2Nod2ltLW1lbjwvdGV4dD48Y2lyY2xlIGN4PScxMTEnIGN5PScyMTQnIHI9JzM2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nMjI4JyB5PScxNjYnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzMzNScgeT0nMjk4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+YXVmIGRlbTwvdGV4dD48Y2lyY2xlIGN4PSczMzUnIGN5PScyMTQnIHI9JzM2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nNDUyJyB5PScxNjYnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzU1OScgeT0nMjk4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+U2VlPC90ZXh0PjxjaXJjbGUgY3g9JzU1OScgY3k9JzIxNCcgcj0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc2NzYnIHk9JzE2Nicgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDgnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nNzgzJyBjeT0nMjE0JyByPSczNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjwvc3ZnPg==",
+     "ratio": 0.3549107142857143,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMzE4JyB3aWR0aD0nODk2JyBoZWlnaHQ9JzMxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+QWwtbGU8L3RleHQ+PGNpcmNsZSBjeD0nMTExJyBjeT0nNTInIHI9JzM2JyBmaWxsPScjZmZkNTRmJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PScyMjgnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzMzNScgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+bWVpLW5lPC90ZXh0PjxjaXJjbGUgY3g9JzMzNScgY3k9JzUyJyByPSczNicgZmlsbD0nI2ZmZDU0Zicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nNDUyJyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0OCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc1NTknIHk9JzEzNicgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgPkVudC08L3RleHQ+PGNpcmNsZSBjeD0nNTU5JyBjeT0nNTInIHI9JzM2JyBmaWxsPScjZmZkNTRmJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc2NzYnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9Jzc4MycgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+Y2hlbjwvdGV4dD48Y2lyY2xlIGN4PSc3ODMnIGN5PSc1Micgcj0nMzYnIGZpbGw9JyNmZmQ1NGYnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzQnIHk9JzE2Nicgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDgnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMTExJyB5PScyOTgnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5zY2h3aW0tbWVuPC90ZXh0PjxjaXJjbGUgY3g9JzExMScgY3k9JzIxNCcgcj0nMzYnIGZpbGw9JyNmZmQ1NGYnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzIyOCcgeT0nMTY2JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0OCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSczMzUnIHk9JzI5OCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgPmF1ZiBkZW08L3RleHQ+PGNpcmNsZSBjeD0nMzM1JyBjeT0nMjE0JyByPSczNicgZmlsbD0nI2ZmZDU0Zicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nNDUyJyB5PScxNjYnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzU1OScgeT0nMjk4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+U2VlPC90ZXh0PjxjaXJjbGUgY3g9JzU1OScgY3k9JzIxNCcgcj0nMzYnIGZpbGw9JyNmZmQ1NGYnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzY3NicgeT0nMTY2JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0OCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PSc3ODMnIGN5PScyMTQnIHI9JzM2JyBmaWxsPScjZmZkNTRmJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48L3N2Zz4="
+      }
+     ]
+    },
+    {
+     "anw": "Male für jede Silbe einen Punkt. Ohne Silbe bleibt es leer.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMzAyJyB3aWR0aD0nODk2JyBoZWlnaHQ9JzMwMicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMTI4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+QWwtbGU8L3RleHQ+PHJlY3QgeD0nMjI4JyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0MCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSczMzUnIHk9JzEyOCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgPm1laS1uZTwvdGV4dD48cmVjdCB4PSc0NTInIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzU1OScgeT0nMTI4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+RW50LTwvdGV4dD48cmVjdCB4PSc2NzYnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9Jzc4MycgeT0nMTI4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+Y2hlbjwvdGV4dD48cmVjdCB4PSc0JyB5PScxNTgnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMjgyJyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+c2Nod2ltLW1lbjwvdGV4dD48cmVjdCB4PScyMjgnIHk9JzE1OCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMzM1JyB5PScyODInIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5hdWYgZGVtPC90ZXh0PjxyZWN0IHg9JzQ1MicgeT0nMTU4JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0MCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc1NTknIHk9JzI4MicgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgPlNlZTwvdGV4dD48cmVjdCB4PSc2NzYnIHk9JzE1OCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PC9zdmc+",
+     "ratio": 0.33705357142857145,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMzAyJyB3aWR0aD0nODk2JyBoZWlnaHQ9JzMwMicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMTI4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+QWwtbGU8L3RleHQ+PGNpcmNsZSBjeD0nNzYuMCcgY3k9JzUwJyByPScyMicgZmlsbD0nI2MwMzkyYicgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PScxNDYuMCcgY3k9JzUwJyByPScyMicgZmlsbD0nI2MwMzkyYicgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScyMjgnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzMzNScgeT0nMTI4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+bWVpLW5lPC90ZXh0PjxjaXJjbGUgY3g9JzMwMC4wJyBjeT0nNTAnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzM3MC4wJyBjeT0nNTAnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzQ1MicgeT0nNCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nNTU5JyB5PScxMjgnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5FbnQtPC90ZXh0PjxjaXJjbGUgY3g9JzU1OS4wJyBjeT0nNTAnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzY3NicgeT0nNCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nNzgzJyB5PScxMjgnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5jaGVuPC90ZXh0PjxjaXJjbGUgY3g9Jzc4My4wJyBjeT0nNTAnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzQnIHk9JzE1OCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMTExJyB5PScyODInIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5zY2h3aW0tbWVuPC90ZXh0PjxjaXJjbGUgY3g9Jzc2LjAnIGN5PScyMDQnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzE0Ni4wJyBjeT0nMjA0JyByPScyMicgZmlsbD0nI2MwMzkyYicgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScyMjgnIHk9JzE1OCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMzM1JyB5PScyODInIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5hdWYgZGVtPC90ZXh0PjxjaXJjbGUgY3g9JzMwMC4wJyBjeT0nMjA0JyByPScyMicgZmlsbD0nI2MwMzkyYicgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PSczNzAuMCcgY3k9JzIwNCcgcj0nMjInIGZpbGw9JyNjMDM5MmInIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDUyJyB5PScxNTgnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzU1OScgeT0nMjgyJyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+U2VlPC90ZXh0PjxjaXJjbGUgY3g9JzU1OS4wJyBjeT0nMjA0JyByPScyMicgZmlsbD0nI2MwMzkyYicgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc2NzYnIHk9JzE1OCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PC9zdmc+"
+      }
+     ]
+    },
+    {
+     "anw": "Male in jedes Kästchen 1, 2 oder keinen Punkt. Klatsche deine Punkte. Dein Partner klopft den Schlag.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen",
+      "partner"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMTI4JyB3aWR0aD0nODk2JyBoZWlnaHQ9JzEyOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTIwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA3Jy8+PHJlY3QgeD0nMjI4JyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzEyMCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzkgNycvPjxyZWN0IHg9JzQ1MicgeT0nNCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxMjAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDcnLz48cmVjdCB4PSc2NzYnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTIwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA3Jy8+PC9zdmc+",
+     "ratio": 0.14285714285714285,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel: 1, 2, 0, 2 Punkte.",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMTI4JyB3aWR0aD0nODk2JyBoZWlnaHQ9JzEyOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTIwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA3Jy8+PGNpcmNsZSBjeD0nMTExLjAnIGN5PSc2NCcgcj0nMjInIGZpbGw9JyNjMDM5MmInIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMjI4JyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzEyMCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzkgNycvPjxjaXJjbGUgY3g9JzMwMC4wJyBjeT0nNjQnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzM3MC4wJyBjeT0nNjQnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzQ1MicgeT0nNCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxMjAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDcnLz48cmVjdCB4PSc2NzYnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTIwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA3Jy8+PGNpcmNsZSBjeD0nNzQ4LjAnIGN5PSc2NCcgcj0nMjInIGZpbGw9JyNjMDM5MmInIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nODE4LjAnIGN5PSc2NCcgcj0nMjInIGZpbGw9JyNjMDM5MmInIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPScwJy8+PC9zdmc+"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,518 @@
+{
+ "thema": "musik/orchester",
+ "titel": "Psst, hinter dem Tuch! Welche Orchesterfamilie klingt da?",
+ "kurz": "Die Kinder erzeugen Klänge auf vier Arten, lernen die Orchestergruppen kennen und stellen sich gegenseitig Klangrätsel.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die vier Orchestergruppen nach der Art ihrer Tonerzeugung unterscheiden und beim Spielen und Hören zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "ausgewählte Instrumente verschiedener Instrumentengruppen unterscheiden, benennen (DS) und an ihrem Klang erkennen."
+   }
+  },
+  "kinderziel": "Heute höre ich, wie ein Ton entsteht, und finde die passende Orchesterfamilie.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören hinter dem Tuch",
+     "mass": "durch Zeigen auf die passende Karte",
+     "inhalt": "vier Arten der Klangerzeugung",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Gegenständen als Muster vor Augen",
+     "erw": "und ohne Muster sagen, was dort schwingt oder wie gespielt wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Gummiband, Flasche, Lippen und Tisch",
+     "mass": "nach Anleitung und vorsichtig",
+     "inhalt": "vier Klänge",
+     "op": "erzeugen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Vormachen durch ein Partnerkind",
+     "erw": "indem sie jeden Klang laut und leise spielen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "mit Blick auf die Art der Tonerzeugung",
+     "inhalt": "genannte Instrumente den vier Gruppen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Gruppenkarten als Hilfe",
+     "erw": "und begründen, warum die Harfe nicht ganz zu den Streichern passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "hinter oder vor dem Tuch",
+     "mass": "leise wartend und nacheinander",
+     "inhalt": "mit anderen Kindern Klangrätsel",
+     "op": "stellen und lösen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Klang, den sie sicher können",
+     "erw": "mit zwei Klängen nacheinander"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was war das?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt zwei Kinder ein Tuch hochhalten, liest den Vorlesetext und macht hinter dem Tuch nacheinander vier Klänge: Gummiband zupfen, über die Flasche blasen, mit den Lippen brummen, auf den Tisch klopfen.\nSagt jedes Mal nur: „Augen zu. Was hast du gehört?“\nZeigt danach die vier Dinge und fragt: „Was bewegt sich, damit es klingt?“\nSagt: „Im Orchester, einer großen Musikgruppe, gibt es vier Familien. Heute lernt ihr sie kennen.“",
+    "kinder": "Hören mit geschlossenen Augen und vermuten: „Ein Gummi!“, „Jemand pustet.“, „Klopfen.“\nSagen: „Das Gummiband wackelt.“ „Die Lippen zittern.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Tuch, 1 Gummiband, 1 leere Glasflasche"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vorlesetext zum Einstieg"
+     }
+    ],
+    "kommentar": "Ohne Bild müssen die Kinder genau hinhören. Die Frage, was sich bewegt, lenkt früh auf die Tonerzeugung."
+   },
+   {
+    "phase": "Selbst zum Klingen bringen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Versuch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Macht jeden Klang langsam vor und nennt die Regeln: Gummiband weg vom Gesicht, nur in die eigene Flasche blasen.\nSagt: „Probiert alle vier. Was schwingt jedes Mal?“\nGeht herum und lässt die Kinder einen Finger leicht an das Gummiband und an die Lippen halten.\nStoppt mit dem Stillezeichen.",
+    "kinder": "Zupfen, blasen, brummen und klopfen abwechselnd mit dem Partner.\nSpüren mit dem Finger: „Es kitzelt.“\nLegen beim Stillezeichen alles ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Gummiband über einer offenen Schachtel, je Kind 1 eigene Flasche"
+     }
+    ],
+    "kommentar": "Wer selbst zupft und bläst, verbindet die Gruppe später mit einer Bewegung und einem Gefühl im Körper.",
+    "auftrag": [
+     "10 Minuten",
+     "Bringt alle vier Klänge selbst hervor.",
+     "Zu zweit",
+     "Vormachen, Partnerkind",
+     "Fertig, wenn jedes Kind alle vier probiert hat.",
+     "Zeigt eurem Nachbarpaar einen Klang.",
+     "Klangversuche"
+    ]
+   },
+   {
+    "phase": "Vier Familien mit Zeichen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Sagt: „Gummiband und Flasche sind keine Orchesterinstrumente. Sie klingen nur auf ähnliche Art.“\nLegt zu jedem Klang eine Gruppenkarte: Streicher, Holzbläser, Blechbläser, Schlagwerk. Nennt je ein Instrument: Geige, Klarinette, Trompete, Pauke.\nMacht zu jeder Familie eine Bewegung vor: streichen, Flöte halten, Trompete an den Mund, trommeln.\nSingt „Summ, summ, summ“ und hält nach jeder Zeile eine andere Karte hoch.",
+    "kinder": "Sprechen die Namen nach und machen die Bewegung.\nSingen und wechseln die Bewegung, sobald eine neue Karte kommt.\nWer nicht singen möchte, spielt nur die Bewegung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gruppenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Summ, summ, summ“"
+     }
+    ],
+    "kommentar": "Lied und Bewegung wiederholen die vier Namen oft, ohne dass gelesen oder geschrieben werden muss."
+   },
+   {
+    "phase": "Auf dem Blatt ordnen",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest die Aufträge vor.\nSagt: „Frage dich immer: Wie entsteht der Ton?“\nFragt bei der Querflöte: „Sie ist aus Metall. Was zählt trotzdem?“",
+    "kinder": "Verbinden die Klänge mit den Gruppen und tragen die Gruppen ein.\nAntworten zur Querflöte: „Die Luft trifft auf eine Kante.“\nSchnelle Kinder schreiben zur Harfe.\nVergleichen mit dem Partner.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gruppenkarten"
+     }
+    ],
+    "kommentar": "Das Blatt hält fest, woran man eine Gruppe erkennt. Die Querflöte zeigt, dass das Material nicht entscheidet.",
+    "auftrag": [
+     "9 Minuten",
+     "Ordne die Klänge und Instrumente den Gruppen zu.",
+     "Allein, dann zu zweit vergleichen",
+     "Gruppenkarten an der Tafel",
+     "Fertig, wenn alle Felder gefüllt sind.",
+     "Vergleich mit dem Partnerkind",
+     "Blatt „So entsteht der Ton“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Klangrätsel",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lädt freiwillige Paare hinter das Tuch: „Spielt einen Klang. Die anderen zeigen auf die Familie.“\nFragt nach jedem Rätsel: „Woran hast du es gehört?“\nSchließt mit dem Blitzlicht: „Meine Familie heute war …, weil …“",
+    "kinder": "Spielen hinter dem Tuch.\nZeigen auf die Gruppenkarte und sagen: „Holzbläser, da hat jemand gepustet.“\nSagen einen Satz oder geben das Wort weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch und die vier Klangdinge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gruppenkarten"
+     }
+    ],
+    "kommentar": "Im Rätsel wenden die Kinder das Gelernte nur mit den Ohren an. Das Blitzlicht führt zum Stundenziel zurück."
+   }
+  ],
+  "material": "Je Kind: 1 leere Glasflasche, 1 Blatt, Stift\nJe Paar: 1 Gummiband, 1 offene Schachtel\n1 Tuch, Lautsprecher für die App",
+  "notizen": "Plan B\n– Keine Glasflaschen: Kunststoffflaschen nehmen.\n– Unruhe beim Erkunden: nur ein Klang zur Zeit auf Zeichen.\nErwartete Ergebnisse\n– Gummiband zu Streicher, Flasche zu Holzbläser, Lippen zu Blechbläser, Tisch zu Schlagwerk.\nSicherheit\n– Gummiband vom Gesicht weg zupfen. Flaschen stehen beim Gehen auf dem Tisch. Niemand bläst in die Flasche eines anderen.\nOrganisation\n– Niemand muss allein singen oder vorspielen. Paare hinter dem Tuch sind freiwillig.",
+  "sachanalyse": "Die vier Gruppen\n– Den Kern des Orchesters bilden die Streicher, dazu kommen Holzbläser, Blechbläser und Schlagwerk [[muaorch 1]]\n– Ein Orchester ist eine größere Gemeinschaft von Instrumentalisten, die gemeinsam unter der Leitung eines Dirigenten Musik aufführen [[muaorchw 1]]\nWie der Ton entsteht\n– Bei den Saiteninstrumenten schwingt die Saite, bei den Blasinstrumenten die Luftsäule im Rohr [[muawid 89]]\n– Holzbläser regen die Luft an einer Kante oder durch ein Rohrblatt an [[muawid 103]]\n– Bei den Blechbläsern öffnen und schließen sich die Lippen regelmäßig wie ein Ventil [[muawid 90]]\n– Bei Schlaginstrumenten entsteht der Klang durch Schlagen oder Klopfen [[muaschl 1]]\nWas man leicht verwechselt\n– Flöten werden heute meist aus Metall gebaut und zählen trotzdem zu den Holzblasinstrumenten [[muaholz 1]]\n– Die Harfe hat Saiten, wird aber gezupft und nicht gestrichen [[muaharfe 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen Klatschen, Klopfen und einfache Lieder. Sie können kurze Sätze lesen und auf ein Zeichen still werden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf ein Stillezeichen aufhören",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich eine Bewegung zu einem Zeichen merken",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles aus Metall ist ein Blechblasinstrument."
+    },
+    {
+     "t": "Wer Saiten hat, wird immer gestrichen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vier Gegenstände als sichtbare Muster beim Hören",
+     "art": "diff"
+    },
+    {
+     "t": "Harfe und Doppelrätsel für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Gruppennamen mit Bewegung und Karte sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Flaschen und Gummibänder vorher auf den Tischen verteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören hinter dem Tuch durch Zeigen auf die passende Karte vier Arten der Klangerzeugung unterscheiden.",
+   "Die Schülerinnen und Schüler können mit Gummiband, Flasche, Lippen und Tisch nach Anleitung und vorsichtig vier Klänge erzeugen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt mit Blick auf die Art der Tonerzeugung genannte Instrumente den vier Gruppen zuordnen.",
+   "Die Schülerinnen und Schüler können hinter oder vor dem Tuch leise wartend und nacheinander mit anderen Kindern Klangrätsel stellen und lösen."
+  ],
+  "vorher": [
+   {
+    "t": "Die vier Klänge selbst ausprobieren, besonders das Blasen über die Flasche",
+    "tage": 2
+   },
+   {
+    "t": "Leere Glasflaschen sammeln und spülen, Gummibänder und Schachteln bereitlegen",
+    "tage": 7
+   },
+   {
+    "t": "„Summ, summ, summ“ in der App anhören",
+    "tage": 1
+   },
+   {
+    "t": "Gruppenkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gruppenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Streicher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><path d='M8 16v32M56 16v32'/><path d='M8 32h48'/><path d='M8 32q24-20 48 0M8 32q24 20 48 0' stroke-dasharray='5 5'/></svg>"
+     },
+     {
+      "v": "Holzbläser",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Blechbläser",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Schlagwerk",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Vorlesetext zum Einstieg",
+    "art": "text",
+    "text": "Hinter meinem Tuch versteckt sich ein Orchester.\nIhr seht nichts. Ihr habt nur eure Ohren.\nAugen zu. Was hört ihr?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Familien-Echo",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt: „Ich zeige nur eine Bewegung, ganz ohne Ton. Ihr ruft die Familie und macht den passenden Klang mit dem Mund.“\nÜbergibt das Zeigen an ein Kind, das möchte.",
+   "kinder": "Rufen „Streicher!“ und ahmen den Klang mit der Stimme nach. Ein Kind zeigt die nächste Bewegung.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Gruppenkarten"
+    }
+   ],
+   "kommentar": "Hier geht der Weg umgekehrt, von der Spielbewegung zum Namen und zum Klang. Lohnt sich, wenn die Rätsel schnell gelöst sind. Für das Ziel ist es nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Die vier selbst erzeugten Klänge stehen für die vier Gruppen des Orchesters. An ihnen lässt sich zeigen, dass man Instrumente danach ordnen kann, was schwingt und wie man es anregt, und nicht nach Farbe, Größe oder Material.",
+   "gegenwart": "Gummiband, Flasche, Lippenbrummen und Tischklopfen kennen die Kinder aus Spiel und Pause. Orchesterinstrumente sehen manche bei Konzerten, in der Musikschule oder in Filmen, andere noch gar nicht.",
+   "zukunft": "Die vier Gruppen sind das Gerüst für alle weiteren Stunden zum Orchester. In Klasse 3 wird gefragt, warum große Instrumente tiefer klingen, in Klasse 4, wo die Gruppen auf der Bühne sitzen.",
+   "struktur": "Zu jeder Gruppe gehören eine Art der Anregung und ein schwingender Teil: Saite, Luft an Kante oder Rohrblatt, Lippen, geschlagener Körper. Das Material allein entscheidet nicht, wie die Querflöte aus Metall zeigt.",
+   "zugang": "Das Tuch nimmt den Augen die Arbeit ab und macht die Ohren neugierig. Danach handelt jedes Kind selbst, und die Bewegungen zum Lied geben auch Kindern ohne Vorwissen einen Weg zu den Namen.",
+   "reduktion": "Ausgewählt sind vier Gruppen und je ein Beispielklang. Tasteninstrumente, Harfe als eigene Gruppe und die Fachsystematik bleiben weg. Flasche und Gummiband sind Stellvertreter, keine Orchesterinstrumente, das wird den Kindern auch gesagt.",
+   "methodik": "Zuerst hören, dann selbst tun, dann benennen: So kommt jeder Name zu einer Erfahrung. Das Blatt folgt erst danach. Ein Lehrervortrag mit Bildern wäre ohne Instrumentenfotos und ohne Klang wenig wert.",
+   "diff": "Alle hören, erzeugen und ordnen. Basis: Gegenstände liegen als Muster da, Zuordnen mit Gruppenkarten. Erweitert: zur Harfe schreiben, im Rätsel zwei Klänge nacheinander spielen. Die Lehrkraft entscheidet beim Erkunden, wer schon ohne Muster benennt.",
+   "schwierig": "Die Flasche bleibt stumm: Lippe flach an den Rand legen und quer darüber blasen, sonst hilft ein Partner. Kinder ordnen die Querflöte nach dem Metall ein: auf die Kante zeigen. Es wird zu laut: ein Zeichen vereinbaren und nur gruppenweise spielen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wie entsteht der Ton? Vier Gruppen im Orchester",
+   "s": {
+    "titel": "So entsteht der Ton",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Gummiband und leere Flasche. Zupfe weg vom Gesicht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Probiere jeden Klang aus. Verbinde ihn mit der Gruppe.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Gummiband zupfen = Streicher (Saiten)\nüber die Flasche blasen = Holzbläser (Kante)\nmit den Lippen brummen = Blechbläser (Lippen)\nauf den Tisch klopfen = Schlagwerk (Schlagen)",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Zu welcher Gruppe gehört das Instrument? Schreibe.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Instrument",
+       "Gruppe"
+      ],
+      [
+       "Horn: Die Lippen schwingen.",
+       "[Blechbläser]"
+      ],
+      [
+       "Bratsche: Der Bogen streicht Saiten.",
+       "[Streicher]"
+      ],
+      [
+       "Becken: Man schlägt damit.",
+       "[Schlagwerk]"
+      ],
+      [
+       "Querflöte aus Metall: Luft trifft eine Kante.",
+       "[Holzbläser]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 13,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "108,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Die Harfe hat Saiten. Man zupft sie. Warum passt sie nicht ganz zu den Streichern?",
+     "loesung": "Zum Beispiel: Streicher streichen die Saiten mit dem Bogen. Die Harfe wird gezupft.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ],
+   "von": "ab:musik/orchester#k2"
+  }
+ ]
+}

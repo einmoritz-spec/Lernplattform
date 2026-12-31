@@ -1,0 +1,190 @@
+{
+ "thema": "musik/genau-hoeren",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Psst! Was hörst du, wenn alle still sind?",
+   "kurz": "Ohne Aufnahme: Bei offenem Fenster still sein, Geräusche hören, ihre Richtung finden und auch ganz leise entdecken.",
+   "s": {
+    "titel": "Psst! Was hörst du?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Stille und ein offenes Fenster.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Sei eine Minute still. Was hörst du? Kreuze an.",
+     "loesung": "Richtig ist, was zu hören war.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "\n+ [Bild 1] Vogel\n+ [Bild 2] Auto\n- [Bild 3] Stimmen\n- [Bild 4] Hund",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/vogel.svg",
+       "ratio": 0.6667
+      },
+      {
+       "src": "bilder/blaetter/symbole/om-auto.webp",
+       "ratio": 0.62
+      },
+      {
+       "src": "bilder/deutsch/sprechblasen.svg",
+       "ratio": 0.6667
+      },
+      {
+       "src": "bilder/sachunterricht/haustiere/hund-freundlich.webp",
+       "ratio": 0.6667
+      }
+     ],
+     "bh": 14,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Augen zu. Woher kommt ein Geräusch? Male es dorthin.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMzAwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzMwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzMnIHk9JzMnIHdpZHRoPSc3MTQnIGhlaWdodD0nMjk0JyByeD0nMTYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzM2MCcgY3k9JzE0MCcgcj0nMzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSczNTAnIGN5PScxMzQnIHI9JzMnLz48Y2lyY2xlIGN4PSczNzAnIGN5PScxMzQnIHI9JzMnLz48cGF0aCBkPSdNMzQ4IDE1MSBxMTIgOSAyNCAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSczNjAnIHk9JzIwMCcgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPkljaDwvdGV4dD48dGV4dCB4PSczNjAnIHk9JzM0JyBmb250LXNpemU9JzMyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+dm9yIG1pcjwvdGV4dD48dGV4dCB4PSczNjAnIHk9JzI4MycgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPmhpbnRlciBtaXI8L3RleHQ+PHRleHQgeD0nMjAnIHk9JzE0OCcgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjayc+bGlua3M8L3RleHQ+PHRleHQgeD0nNzAwJyB5PScxNDgnIGZvbnQtc2l6ZT0nMzInIHRleHQtYW5jaG9yPSdlbmQnIGZpbGw9J2JsYWNrJz5yZWNodHM8L3RleHQ+PC9zdmc+",
+     "ratio": 0.4167,
+     "breite": 72,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel: Auto links.",
+     "typ": "bild"
+    },
+    {
+     "anw": "Was hörst du erst in der Stille? Male.",
+     "loesung": "Zum Beispiel: Immer: Autos. Erst jetzt: die Uhr.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 36,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Das höre ich immer.\nDas höre ich erst jetzt.",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Hoch und tief ist nicht laut und leise",
+   "kurz": "Mit Klängen vom Lineal an der Tischkante zwei Versuche machen und Tonhöhe und Lautstärke sauber trennen.",
+   "s": {
+    "titel": "Hoch oder laut?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Lineal und Tisch. Biege das Lineal nur wenig.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3NjAgMjAwJyB3aWR0aD0nNzYwJyBoZWlnaHQ9JzIwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzEwJyB5PSc5Micgd2lkdGg9JzE2MCcgaGVpZ2h0PScyMCcgZmlsbD0nIzk5OScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHJlY3QgeD0nMzAnIHk9JzExMicgd2lkdGg9JzE2JyBoZWlnaHQ9JzQ4JyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc4MCcgeT0nNzgnIHdpZHRoPScyNjAnIGhlaWdodD0nMTQnIGZpbGw9JyNlZWUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxyZWN0IHg9JzEwMCcgeT0nNTAnIHdpZHRoPSc2MicgaGVpZ2h0PScyOCcgcng9JzEyJyBmaWxsPScjY2NjJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNMzMyIDM2IFY3MCBNMzIzIDYwIEwzMzIgNzIgTDM0MSA2MCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nMTAwJyB5PSczOCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPmRyw7xja2VuPC90ZXh0Pjx0ZXh0IHg9JzE4MCcgeT0nMTkyJyBmb250LXNpemU9JzMwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+dmllbCBzdGVodCDDvGJlcjwvdGV4dD48cmVjdCB4PSc0MTAnIHk9JzkyJyB3aWR0aD0nMTYwJyBoZWlnaHQ9JzIwJyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc0MzAnIHk9JzExMicgd2lkdGg9JzE2JyBoZWlnaHQ9JzQ4JyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc0ODAnIHk9Jzc4JyB3aWR0aD0nMTUwJyBoZWlnaHQ9JzE0JyBmaWxsPScjZWVlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cmVjdCB4PSc1MDAnIHk9JzUwJyB3aWR0aD0nNjInIGhlaWdodD0nMjgnIHJ4PScxMicgZmlsbD0nI2NjYycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTYyMiAzNiBWNzAgTTYxMyA2MCBMNjIyIDcyIEw2MzEgNjAnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjx0ZXh0IHg9JzUwMCcgeT0nMzgnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJz5kcsO8Y2tlbjwvdGV4dD48dGV4dCB4PSc1ODAnIHk9JzE5MicgZm9udC1zaXplPSczMCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPndlbmlnIHN0ZWh0IMO8YmVyPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.2632,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Mache beide Versuche. Was ändert sich? Kreuze an.",
+     "text": "Versuch 1: Gleich viel steht über. Zupfe sanft, dann fest.\n+ laut und leise\n- hoch und tief\nVersuch 2: Zupfe gleich fest. Erst viel überstehen, dann wenig.\n- laut und leise\n+ hoch und tief",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "niveau": 1,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Wie wird der Ton? Schreibe: lauter, leiser, höher oder tiefer.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das passiert",
+       "Der Ton wird"
+      ],
+      [
+       "Du zupfst ein Gummiband fester.",
+       "[lauter]"
+      ],
+      [
+       "Du spannst das Gummiband straffer.",
+       "[höher]"
+      ],
+      [
+       "Eine Saite klingt langsam aus.",
+       "[leiser]"
+      ],
+      [
+       "Du lässt mehr vom Lineal überstehen.",
+       "[tiefer]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "120,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mache einen tiefen, leisen Ton. Dann einen hohen, lauten. Wie geht das?",
+     "loesung": "Tief, leise: viel überstehen, sanft zupfen. Hoch, laut: wenig überstehen, fest zupfen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

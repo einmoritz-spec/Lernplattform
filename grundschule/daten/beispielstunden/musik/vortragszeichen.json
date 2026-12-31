@@ -1,0 +1,615 @@
+{
+ "thema": "musik/vortragszeichen",
+ "titel": "Ein Gewitter auf dem Tisch: Zeichen für leise und laut",
+ "kurz": "Die Kinder lesen fünf Zeichen für die Lautstärke, setzen ein Gewitter in Zeichen und trommeln es nach ihrem Plan.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Zeichen und Fachwörter für die Lautstärke beim Trommeln und Singen anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-22",
+    "t": "Lautstärke, Dynamik: laut, mittlere Lautstärke, leise, leiser werdend, lauter werdend und parallele Verwendung der italienischen Bezeichnungen: piano (p), mezzoforte (mf), forte (f), crescendo (cresc.), decrescendo (decresc.)"
+   }
+  },
+  "kinderziel": "Heute lerne ich Zeichen, mit denen ich ein Gewitter so aufschreibe, dass es andere trommeln können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe der Zeichenkarten",
+     "mass": "richtig",
+     "inhalt": "fünf Zeichen für die Lautstärke",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "auf Deutsch, zum Beispiel „leise“",
+     "erw": "auf Deutsch und mit dem italienischen Fachwort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach einem Plan aus Zeichen",
+     "mass": "mit gleichmäßigen Schlägen",
+     "inhalt": "verschiedene Lautstärken auf dem Tisch",
+     "op": "trommeln"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Partnerkind, das auf das Feld zeigt",
+     "erw": "allein und mit allmählichen Übergängen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "passend zur Geschichte",
+     "inhalt": "ein Gewitter in Zeichen",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Zeichenkarten vor dem Zeichnen",
+     "erw": "mit einem eigenen zweiten Plan auf der Rückseite"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel von Tom",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass leise nicht dasselbe ist wie langsam"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Zeichen p heißt …“",
+     "erw": "mit einer eigenen Vorführung von leise und schnell"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was zieht da vorbei?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bittet: „Schließt die Augen und hört nur zu.“ Wartet, bis es still ist.\nTrommelt ohne Worte mit den Fingern auf einen Tisch: leise, lauter werdend, laut, leiser werdend, leise. Bleibt dabei im gleichen Tempo.\nTrommelt noch einmal: „Zeigt mit der Hand, wie laut es ist. Unten ist leise, oben ist laut.“\nFragt: „Ein Kind in einer anderen Stadt soll genau dieses Gewitter trommeln. Was müsste auf dem Papier stehen?“",
+    "kinder": "Hören mit geschlossenen Augen zu.\nNennen, was sie gehört haben, zum Beispiel „Regen“, „ein Gewitter“, „Es kam näher“.\nFühren die Hand beim zweiten Mal nach oben und nach unten.\nSchlagen Wörter, Pfeile, große und kleine Punkte vor.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Tisch, den alle gut hören"
+     }
+    ],
+    "kommentar": "Die Hand macht den Verlauf der Lautstärke sichtbar, bevor es Zeichen gibt. Die Frage nach dem Papier begründet, wozu Zeichen gebraucht werden."
+   },
+   {
+    "phase": "Fünf Zeichen für die Lautstärke",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Heftet die fünf Zeichenkarten nacheinander an und spricht vor: „p, piano, leise.“ Ebenso mf, f, crescendo und decrescendo.\nFährt bei den Gabeln mit dem Finger von links nach rechts: „Hier geht die Gabel auf. Also werden wir lauter.“\nZählt vor und zeigt auf eine Karte: „Vier gleichmäßige Schläge mit der flachen Hand.“ Wechselt die Karte.\nSingt mit der Klasse „Froh zu sein bedarf es wenig“, einmal bei f und einmal bei p: „Das Tempo bleibt gleich.“\nNennt das Ziel: „Jetzt schreibt ihr selbst ein Gewitter in Zeichen auf.“",
+    "kinder": "Sprechen die Wörter nach und zeigen die Lautstärke mit der Hand.\nBeschreiben: „Vorne ist sie eng, hinten ist sie weit.“\nTrommeln zu jeder Karte vier Schläge.\nSingen das Lied laut, ohne zu schreien, und dann leise.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten für die Tafel"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Froh zu sein bedarf es wenig“"
+     }
+    ],
+    "kommentar": "Jedes Zeichen wird sofort in Klang umgesetzt. So verbindet sich das fremde Wort mit einer Erfahrung und nicht nur mit einer Übersetzung."
+   },
+   {
+    "phase": "Gewitter-Werkstatt",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Arbeitsblatt und liest Aufgabe 1 und 2 vor.\nVereinbart ein Stoppzeichen: „Hebe ich die Hand, liegen alle Hände still.“\nGeht herum, zeigt auf ein Feld und bittet: „Trommelt mir dieses Feld vor.“\nFragt bei den Gabeln: „Wo beginnt deine Gabel, wo ist sie weit offen?“",
+    "kinder": "Schreiben die Bedeutung unter die Zeichen und trommeln den Plan aus Aufgabe 1.\nLesen die Geschichte in Aufgabe 2 und zeichnen in jedes Feld ein Zeichen.\nTrommeln das Gewitter. Ein Kind zeigt auf die Felder, das andere spielt. Dann tauschen sie.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten zum Legen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Lesen, Schreiben und Spielen wechseln in kurzen Schritten. Das zeigende Kind hält die Felder zusammen, sodass das spielende Kind auf den Klang achten kann.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibe die Bedeutung auf, zeichne das Gewitter in Zeichen und trommle es.",
+     "Zu zweit, jedes Kind auf seinem Blatt",
+     "Zeichenleiste oben auf dem Blatt, Karten zum Legen",
+     "Fertig, wenn alle fünf Felder in Aufgabe 2 gefüllt sind und beide getrommelt haben.",
+     "Mit dem Partnerkind Feld für Feld vergleichen",
+     "Arbeitsblatt „Leise, laut und alles dazwischen“, Aufgabe 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit den Karten legt ihr das Gewitter zuerst auf den Tisch. Danach zeichnet ihr die Zeichen in die Felder von Aufgabe 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeite nach Aufgabe 2 auch Aufgabe 3. Zeichne dann auf die Rückseite fünf Felder mit einem eigenen Plan."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Gewitter zieht durch die Klasse",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Präsentation",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bittet zwei Paare nacheinander, ihr Gewitter zu trommeln: „Die anderen zeigen mit dem Finger auf dem eigenen Blatt mit.“\nFragt: „Welche Zeichen habt ihr gehört? Woran?“\nSammelt den gemeinsamen Plan mit den großen Karten an der Tafel: p, crescendo, f, decrescendo, p.\nDirigiert das Gewitter mit der ganzen Klasse, vier Schläge je Feld.",
+    "kinder": "Zwei Paare trommeln. Die übrigen Kinder zeigen Feld für Feld mit.\nAntworten zum Beispiel: „Im zweiten Feld wurde es lauter, das ist crescendo.“\nPrüfen und berichtigen ihr Blatt.\nTrommeln gemeinsam nach dem Tafelplan.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Wer zuhört, liest den Plan mit. Damit sichert das Vorspielen zugleich die Lösung auf jedem Blatt."
+   },
+   {
+    "phase": "Reflexion: Tom und das leise p",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Erzählt: „Im Plan steht erst f, dann p. Tom trommelt leiser und langsamer.“ Trommelt es vor.\nFragt: „Was macht Tom richtig, was falsch?“\nBittet: „Trommelt einmal leise und schnell. Trommelt dann laut und langsam.“\nZeigt auf das Kinderziel und auf die Tafel: „Könnte das Kind in der anderen Stadt unser Gewitter jetzt trommeln?“\nHält die Karten einzeln hoch und bittet um das Daumenzeichen.",
+    "kinder": "Erklären: „Leiser ist richtig. Langsamer steht nicht da.“\nProbieren beide Verbindungen aus.\nBeantworten die Frage vom Anfang mit den neuen Zeichen.\nZeigen mit dem Daumen, wie sicher sie jedes Zeichen lesen können.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Ausprobieren von leise und schnell trennt die beiden Begriffe hörbar. Die Frage vom Anfang zeigt den Kindern, was sie dazugelernt haben."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Kind dirigiert",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Gibt einem Kind die großen Karten: „Du bestimmst, wie laut wir singen. Zeige bei jeder Zeile eine Karte.“\nStimmt „Froh zu sein bedarf es wenig“ an. Zeile 1 endet nach „wenig“, Zeile 2 nach „König“.\nFragt danach: „Welche Karte war schwer zu singen?“",
+   "kinder": "Ein Kind wählt für jede der zwei Zeilen eine Karte und zeigt sie vor dem Einsatz.\nDie Klasse singt, was die Karte verlangt, im gleichen Tempo.\nNennen eine Stelle und üben sie noch einmal.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Zeichenkarten für die Tafel"
+    },
+    {
+     "typ": "kl",
+     "ref": "begruessung/liederbuch",
+     "name": "Liederbuch der App: „Froh zu sein bedarf es wenig“"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen die Zeichen vom Trommeln auf das Singen. Das lohnt sich, wenn beide Gewitter schnell gelungen sind. Das Stundenziel ist auch ohne diese Runde erreicht."
+  },
+  "material": "Je Kind: Arbeitsblatt, Bleistift, ein Tisch zum Trommeln\nLehrkraft: Magnete für 6 Zeichenkarten\nFür das Lied: Tafelgerät oder die eigene Stimme (abspielen mit Temporegler und Anfangston: Fach Musik, Lieder)",
+  "notizen": "Plan B\n– Ohne Tafelgerät: Die Lehrkraft singt das Lied vor. Es wird keine Aufnahme gebraucht.\n– Ist das Lied unbekannt, singt die Lehrkraft jede der zwei Zeilen vor und die Klasse singt sie nach.\n– Zeit knapp: nur ein Paar trommelt vor, Aufgabe 3 wird nur in der Reflexion besprochen.\nErwartete Ergebnisse\n– Aufgabe 1: laut, leiser werden, leise, lauter werden, mittellaut.\n– Aufgabe 2: p, crescendo, f, decrescendo, p.\n– Aufgabe 3: Leiser ist richtig. Langsamer ist falsch, denn p sagt nichts über das Tempo.\nOrganisation\n– Getrommelt wird mit der flachen Hand oder den Fingern, nie mit der Faust oder mit Stiften.\n– Laut heißt kräftig, aber so, dass es niemandem in den Ohren wehtut. Das Stoppzeichen vorher einmal üben.\n– Kinder, denen das Trommeln der anderen zu laut ist, dürfen am Rand sitzen oder dirigieren.",
+  "sachanalyse": "Lautstärke in Zeichen\n– Die Dynamik betrifft die Lautstärke. Zeichen und meist italienische Wörter sagen, wie das Notierte vorzutragen ist [[mudomt]]\n– Die Grundwörter sind piano für leise und forte für laut [[mudomt]]\n– Mezzo bedeutet „mäßig“, die Endung -issimo bedeutet „sehr“ [[mudomt]]\n– Die Abkürzung mf steht für mezzoforte und heißt mittellaut [[mudaml 1]]\n– Crescendo heißt lauter werden, decrescendo und diminuendo heißen leiser werden [[mudomt]]\n– Beim crescendo laufen die Striche der Gabel nach rechts auseinander, beim decrescendo laufen sie nach rechts zusammen [[mudaml 1]]\n– Eine feste Lautstärke gehört nicht zu diesen Zeichen. In Aufnahmen wird dieselbe Angabe innerhalb eines Stücks teils sehr unterschiedlich laut ausgeführt [[mudkosta 91]]\nLeise ist nicht langsam\n– Leise heißt nur schwach hörbar und ist das Gegenteil von laut [[mudleise]]\n– Langsam heißt viel Zeit brauchend und ist das Gegenteil von schnell [[mudlangs]]\nWoher die Wörter kommen\n– Piano bedeutet im Italienischen auch glatt oder eben [[mudpiano]]\n– Forte bedeutet im Italienischen auch stark oder kräftig [[mudforte]]\n– Crescendo bedeutet wörtlich wachsend [[muadcresc]]",
+  "lernvoraussetzungen": "Gebraucht werden gleichmäßige Schläge auf dem Tisch und die Wörter laut und leise. Notenkenntnisse sind nicht nötig. Die italienischen Wörter werden als neu eingeplant.",
+  "lv": {
+   "vw": [
+    {
+     "t": "laut und leise hörend unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "vier gleichmäßige Schläge trommeln",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "auf ein Stoppzeichen reagieren",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Geplante Schwierigkeit: Beim Zeichen p könnte die Gruppe auch das Tempo verringern."
+    },
+    {
+     "t": "Geplante Schwierigkeit: Die beiden Gabeln könnten verwechselt werden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeichenkarten zum Legen für Kinder, die vor dem Zeichnen ausprobieren wollen",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgabe 3 und ein eigener Plan auf der Rückseite für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Jedes Zeichen dreifach sprechen: Zeichen, italienisches Wort, deutsche Bedeutung",
+     "art": "sprache"
+    },
+    {
+     "t": "Stoppzeichen vor dem ersten Trommeln üben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Sechs große Zeichenkarten (p zweimal, für Feld 1 und 5) und sechs kleine Kartensätze drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Das Gewitter einmal mit den Fingern auf dem Tisch ausprobieren und dabei auf gleiches Tempo achten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "p",
+      "r": "piano: leise",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "mf",
+      "r": "mezzoforte: mittellaut",
+      "bild": ""
+     },
+     {
+      "v": "f",
+      "r": "forte: laut",
+      "bild": ""
+     },
+     {
+      "v": "",
+      "r": "crescendo: lauter werden",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M59 18L5 32L59 46'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "decrescendo: leiser werden",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 18L59 32L5 46'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarten zum Legen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "p",
+      "r": "piano: leise",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "mf",
+      "r": "mezzoforte: mittellaut",
+      "bild": ""
+     },
+     {
+      "v": "f",
+      "r": "forte: laut",
+      "bild": ""
+     },
+     {
+      "v": "",
+      "r": "crescendo: lauter werden",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M59 18L5 32L59 46'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "decrescendo: leiser werden",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 18L59 32L5 46'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So laut klingt unser Gewitter\n\n(In jedes Feld eine Zeichenkarte heften, je Feld 4 Schläge)\n\nFeld 1          p          leise\nFeld 2          crescendo          lauter werden\nFeld 3          f          laut\nFeld 4          decrescendo          leiser werden\nFeld 5          p          leise\n\nLeise heißt nicht langsam."
+   }
+  ],
+  "dida": {
+   "gegenwart": "Laut und leise begegnen den Kindern in jeder Musik, die sie hören, und beim eigenen Singen in der Klasse. Ein Gewitter können sie sich ohne lange Erklärung vorstellen. Neu ist, dass sich so ein Verlauf mit wenigen Zeichen auf Papier festhalten lässt.",
+   "zukunft": "Die fünf Zeichen werden bei jedem weiteren Lied und beim Spielen auf Instrumenten gebraucht. In dieser Themenreihe kommen danach das Tempo und die Artikulation hinzu. Wer p und f sicher liest, kann später eigene Fassungen eines Liedes aufschreiben.",
+   "struktur": "Zwei Arten von Zeichen gehören zusammen: p, mf und f nennen einen Zustand, die Gabeln nennen eine Veränderung zwischen zwei Zuständen. Darum ergibt ein crescendo erst mit dem Zeichen davor und danach einen Sinn. Die Lautstärke ist außerdem unabhängig vom Tempo.",
+   "exemplar": "Das vorbeiziehende Gewitter steht für viele Verläufe in der Musik, die leise beginnen, wachsen und wieder abnehmen. In fünf Feldern kommen p, f und beide Gabeln vor. Das mf bleibt für Aufgabe 1 und zeigt die Stufe dazwischen.",
+   "zugang": "Der Zugang führt über das Ohr und die Hand. Die Kinder hören das Gewitter zuerst mit geschlossenen Augen und zeigen den Verlauf in der Luft. Fragwürdig wird die Sache durch das Kind in der anderen Stadt, das nur ein Blatt Papier bekommt.",
+   "reduktion": "Ausgewählt sind fünf Zeichen. Die Stufen pp, mp und ff sowie das Wort diminuendo bleiben weg, weil drei Grundstufen und zwei Übergänge für den ganzen Verlauf reichen. Auf dem Blatt heißt p einfach „leise“. Das ist richtig vereinfacht, denn eine feste Lautstärke ist mit dem Zeichen ohnehin nicht verbunden.",
+   "methodik": "Das Gewitter erklingt vor den Zeichen, damit die Zeichen eine Frage beantworten. Getrommelt wird auf dem Tisch, weil dort jedes Kind gleichzeitig spielt und kein Instrument ausgeteilt werden muss. Zu zweit kann ein Kind zeigen und das andere spielen. Allein müsste jedes Kind beides leisten.",
+   "diff": "Alle lesen den Plan in Aufgabe 1 und schreiben das Gewitter in Aufgabe 2. Basis hat zusätzlich einen kleinen Kartensatz und legt vor dem Zeichnen. Erweitert bearbeitet Aufgabe 3 und schreibt auf der Rückseite einen eigenen Plan. Entschieden wird bei Aufgabe 2: Wer nach zwei Minuten noch kein Zeichen gesetzt hat, bekommt die Karten.",
+   "schwierig": "Beim p wird die Klasse langsamer: Die Lehrkraft zählt leise weiter und zeigt den Schlag mit der Hand. Die Gabeln werden verwechselt: mit dem Finger von links nach rechts fahren und fragen, ob es enger oder weiter wird. Beim crescendo ist schon der erste Schlag laut: mit zwei Fingern beginnen und mit der ganzen Hand enden."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Hilfe der Zeichenkarten richtig fünf Zeichen für die Lautstärke benennen.",
+   "Die Schülerinnen und Schüler können nach einem Plan aus Zeichen mit gleichmäßigen Schlägen verschiedene Lautstärken auf dem Tisch trommeln.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt passend zur Geschichte ein Gewitter in Zeichen darstellen.",
+   "Die Schülerinnen und Schüler können am Beispiel von Tom mit eigenen Worten erklären, dass leise nicht dasselbe ist wie langsam."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Leise, laut und alles dazwischen",
+   "s": {
+    "titel": "Leise, laut und alles dazwischen",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** einen Tisch zum Trommeln.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMjguOCcgd2lkdGg9JzkxMCcgaGVpZ2h0PScxNDQnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz48cmVjdCB4PScwLjMnIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMjgnIHJ4PScxJyBmaWxsPSdyZ2IoMjQwLDI0NSwyNTMpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zJy8+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTUuOTUgMTApIHNjYWxlKDkpJyBkPSdNMC40NyAtMC4zMDhRMC40NyAtMC4yMjEgMC40MzggLTAuMTQ4UTAuNDA2IC0wLjA3NSAwLjM0OSAtMC4wMzNRMC4yOTEgMC4wMSAwLjIxOSAwLjAxUTAuMTc3IDAuMDEgMC4xNDQgLTAuMDA2TDAuMTQzIDAuMDA4TDAuMTM3IDAuMDU0TDAuMTE4IDAuMTY5TDAuMTk2IDAuMTgxTDAuMTkgMC4yMTNILTAuMDcxTC0wLjA2NSAwLjE4MUwtMC4wMTUgMC4xNjlMMC4wOSAtMC40MTdMMC4wNDIgLTAuNDNMMC4wNDcgLTAuNDU5SDAuMjE2TDAuMjEzIC0wLjM5MlEwLjI3NCAtMC40NzEgMC4zNDMgLTAuNDcxUTAuNCAtMC40NzEgMC40MzUgLTAuNDI3UTAuNDcgLTAuMzgzIDAuNDcgLTAuMzA4Wk0wLjM0MSAtMC4yODdRMC4zNDEgLTAuMzM4IDAuMzI2IC0wLjM2N1EwLjMxMiAtMC4zOTcgMC4yODcgLTAuMzk3UTAuMjU0IC0wLjM5NyAwLjIwNSAtMC4zMzJMMC4xNTcgLTAuMDYyUTAuMTY5IC0wLjA1IDAuMTg1IC0wLjA0NFEwLjIwMiAtMC4wMzkgMC4yMTQgLTAuMDM5UTAuMjQ5IC0wLjAzOSAwLjI3OSAtMC4wNzNRMC4zMDggLTAuMTA3IDAuMzI1IC0wLjE2NlEwLjM0MSAtMC4yMjQgMC4zNDEgLTAuMjg3WicgZmlsbD0ncmdiKDIyLDMyLDQzKScvPjx0ZXh0IHg9JzE4LjInIHk9JzE4LjQnIGZvbnQtc2l6ZT0nNC43JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+cGlhbm88L3RleHQ+PHRleHQgeD0nMTguMicgeT0nMjQuOCcgZm9udC1zaXplPSc0LjcnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5sZWlzZTwvdGV4dD48cmVjdCB4PSczNi42OTk5OTk5OTk5OTk5OTYnIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMjgnIHJ4PScxJyBmaWxsPSdyZ2IoMjQwLDI0NSwyNTMpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zJy8+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoNDkuNjAgMTApIHNjYWxlKDkpJyBkPSdNMC41OTYgLTAuMzU0UTAuNTk2IC0wLjQwMSAwLjU2MSAtMC40MDFRMC41NDMgLTAuNDAxIDAuNTIgLTAuMzgyUTAuNDk3IC0wLjM2MiAwLjQ3OSAtMC4zMzJRMC40NiAtMC4zMDIgMC40NTYgLTAuMjc1TDAuNDA3IDAuMEgwLjI3N0wwLjMyNyAtMC4yNzhRMC4zMzcgLTAuMzM0IDAuMzM3IC0wLjM1NFEwLjMzNyAtMC40MDEgMC4zMDEgLTAuNDAxUTAuMjc4IC0wLjQwMSAwLjI0OCAtMC4zNjlRMC4yMTggLTAuMzM2IDAuMjAxIC0wLjI5TDAuMTQ5IDAuMEgwLjAxOUwwLjA5MSAtMC40MTVMMC4wNDggLTAuNDI3TDAuMDU0IC0wLjQ1OUgwLjIxNEwwLjIxMyAtMC4zNzdRMC4yNDggLTAuNDI1IDAuMjg4IC0wLjQ0OFEwLjMyNyAtMC40NzEgMC4zNzYgLTAuNDcxUTAuNDE5IC0wLjQ3MSAwLjQ0NCAtMC40NDZRMC40NjkgLTAuNDIgMC40NjkgLTAuMzc1UTAuNTM4IC0wLjQ3MSAwLjYzNCAtMC40NzFRMC42NzcgLTAuNDcxIDAuNzAzIC0wLjQ0NFEwLjcyOCAtMC40MTcgMC43MjggLTAuMzY4UTAuNzI4IC0wLjM1IDAuNzIgLTAuMzA0TDAuNjczIC0wLjA0NEwwLjczIC0wLjAzMkwwLjcyNCAwLjBIMC41MzVMMC41ODUgLTAuMjc4UTAuNTk2IC0wLjMzNCAwLjU5NiAtMC4zNTRaTTAuODg2IC0wLjQwOEgwLjgwN0wwLjgxMyAtMC40NDJMMC44OTYgLTAuNDYxTDAuOTA3IC0wLjUyMVEwLjkyNSAtMC42MTcgMC45NzcgLTAuNjYxUTEuMDI5IC0wLjcwNCAxLjExNiAtMC43MDRRMS4xNjEgLTAuNzA0IDEuMTk0IC0wLjY5NEwxLjE3NSAtMC41ODVIMS4xNDRMMS4xMzggLTAuNjRRMS4xMjcgLTAuNjUgMS4xMSAtMC42NVExLjA4NCAtMC42NSAxLjA2OCAtMC42MjRRMS4wNTIgLTAuNTk4IDEuMDQxIC0wLjUzNkwxLjAyNiAtMC40NTlIMS4xMjdMMS4xMTggLTAuNDA4SDEuMDE4TDAuOTA5IDAuMjEzSDAuNzc4WicgZmlsbD0ncmdiKDIyLDMyLDQzKScvPjx0ZXh0IHg9JzU0LjU5OTk5OTk5OTk5OTk5NCcgeT0nMTguNCcgZm9udC1zaXplPSc0LjcnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5tZXp6b2ZvcnRlPC90ZXh0Pjx0ZXh0IHg9JzU0LjU5OTk5OTk5OTk5OTk5NCcgeT0nMjQuOCcgZm9udC1zaXplPSc0LjcnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5taXR0ZWxsYXV0PC90ZXh0PjxyZWN0IHg9JzczLjEnIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMjgnIHJ4PScxJyBmaWxsPSdyZ2IoMjQwLDI0NSwyNTMpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zJy8+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoODkuNTAgMTApIHNjYWxlKDkpJyBkPSdNMC4xMDggLTAuNDA4SDAuMDI5TDAuMDM1IC0wLjQ0MkwwLjExOCAtMC40NjFMMC4xMjkgLTAuNTIxUTAuMTQ3IC0wLjYxNyAwLjE5OSAtMC42NjFRMC4yNTEgLTAuNzA0IDAuMzM4IC0wLjcwNFEwLjM4MyAtMC43MDQgMC40MTYgLTAuNjk0TDAuMzk3IC0wLjU4NUgwLjM2NkwwLjM2IC0wLjY0UTAuMzUgLTAuNjUgMC4zMzMgLTAuNjVRMC4zMDcgLTAuNjUgMC4yOTEgLTAuNjI0UTAuMjc0IC0wLjU5OCAwLjI2MyAtMC41MzZMMC4yNDkgLTAuNDU5SDAuMzQ5TDAuMzQgLTAuNDA4SDAuMjRMMC4xMzEgMC4yMTNIMC4wWicgZmlsbD0ncmdiKDIyLDMyLDQzKScvPjx0ZXh0IHg9JzkxJyB5PScxOC40JyBmb250LXNpemU9JzQuNycgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmZvcnRlPC90ZXh0Pjx0ZXh0IHg9JzkxJyB5PScyNC44JyBmb250LXNpemU9JzQuNycgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmxhdXQ8L3RleHQ+PHJlY3QgeD0nMTA5LjQ5OTk5OTk5OTk5OTk5JyB5PScwLjQnIHdpZHRoPSczNS44JyBoZWlnaHQ9JzI4JyByeD0nMScgZmlsbD0ncmdiKDI0MCwyNDUsMjUzKScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMycvPjxsaW5lIHgxPScxMzguMzk5OTk5OTk5OTk5OTgnIHkxPSc0LjInIHgyPScxMTYuMzk5OTk5OTk5OTk5OTknIHkyPSc3LjQnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPScxMTYuMzk5OTk5OTk5OTk5OTknIHkxPSc3LjQnIHgyPScxMzguMzk5OTk5OTk5OTk5OTgnIHkyPScxMC42MDAwMDAwMDAwMDAwMDEnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9JzEyNy4zOTk5OTk5OTk5OTk5OScgeT0nMTguNCcgZm9udC1zaXplPSc0LjcnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5jcmVzY2VuZG88L3RleHQ+PHRleHQgeD0nMTI3LjM5OTk5OTk5OTk5OTk5JyB5PScyNC44JyBmb250LXNpemU9JzQuNycgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmxhdXRlciB3ZXJkZW48L3RleHQ+PHJlY3QgeD0nMTQ1LjknIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMjgnIHJ4PScxJyBmaWxsPSdyZ2IoMjQwLDI0NSwyNTMpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zJy8+PGxpbmUgeDE9JzE1Mi43OTk5OTk5OTk5OTk5OCcgeTE9JzQuMicgeDI9JzE3NC43OTk5OTk5OTk5OTk5OCcgeTI9JzcuNCcgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzE3NC43OTk5OTk5OTk5OTk5OCcgeTE9JzcuNCcgeDI9JzE1Mi43OTk5OTk5OTk5OTk5OCcgeTI9JzEwLjYwMDAwMDAwMDAwMDAwMScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nMTYzLjc5OTk5OTk5OTk5OTk4JyB5PScxOC40JyBmb250LXNpemU9JzQuNycgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmRlY3Jlc2NlbmRvPC90ZXh0Pjx0ZXh0IHg9JzE2My43OTk5OTk5OTk5OTk5OCcgeT0nMjQuOCcgZm9udC1zaXplPSc0LjcnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5sZWlzZXIgd2VyZGVuPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.1582,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Schreibe unter jedes Zeichen, was es bedeutet. Trommle dann den Plan auf dem Tisch: in jedem Feld vier gleichmäßige Schläge.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMTUnIHdpZHRoPSc5MTAnIGhlaWdodD0nNzUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz48cmVjdCB4PScwLjMnIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMTQuMicgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzMuNCcgeT0nNScgZm9udC1zaXplPSczLjYnIGZpbGw9J3JnYig3NCw4NSw5OSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID4xPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE2LjcwIDEwLjIpIHNjYWxlKDkpJyBkPSdNMC4xMDggLTAuNDA4SDAuMDI5TDAuMDM1IC0wLjQ0MkwwLjExOCAtMC40NjFMMC4xMjkgLTAuNTIxUTAuMTQ3IC0wLjYxNyAwLjE5OSAtMC42NjFRMC4yNTEgLTAuNzA0IDAuMzM4IC0wLjcwNFEwLjM4MyAtMC43MDQgMC40MTYgLTAuNjk0TDAuMzk3IC0wLjU4NUgwLjM2NkwwLjM2IC0wLjY0UTAuMzUgLTAuNjUgMC4zMzMgLTAuNjVRMC4zMDcgLTAuNjUgMC4yOTEgLTAuNjI0UTAuMjc0IC0wLjU5OCAwLjI2MyAtMC41MzZMMC4yNDkgLTAuNDU5SDAuMzQ5TDAuMzQgLTAuNDA4SDAuMjRMMC4xMzEgMC4yMTNIMC4wWicgZmlsbD0ncmdiKDIyLDMyLDQzKScvPjxyZWN0IHg9JzM2LjY5OTk5OTk5OTk5OTk5NicgeT0nMC40JyB3aWR0aD0nMzUuOCcgaGVpZ2h0PScxNC4yJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMzkuOCcgeT0nNScgZm9udC1zaXplPSczLjYnIGZpbGw9J3JnYig3NCw4NSw5OSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID4yPC90ZXh0PjxsaW5lIHgxPSc0My41OTk5OTk5OTk5OTk5OTQnIHkxPSc0LjM5OTk5OTk5OTk5OTk5OTUnIHgyPSc2NS42JyB5Mj0nNy42JyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nNjUuNicgeTE9JzcuNicgeDI9JzQzLjU5OTk5OTk5OTk5OTk5NCcgeTI9JzEwLjgnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxyZWN0IHg9JzczLjEnIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMTQuMicgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9Jzc2LjInIHk9JzUnIGZvbnQtc2l6ZT0nMy42JyBmaWxsPSdyZ2IoNzQsODUsOTkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+MzwvdGV4dD48cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg4OC43NSAxMC4yKSBzY2FsZSg5KScgZD0nTTAuNDcgLTAuMzA4UTAuNDcgLTAuMjIxIDAuNDM4IC0wLjE0OFEwLjQwNiAtMC4wNzUgMC4zNDkgLTAuMDMzUTAuMjkxIDAuMDEgMC4yMTkgMC4wMVEwLjE3NyAwLjAxIDAuMTQ0IC0wLjAwNkwwLjE0MyAwLjAwOEwwLjEzNyAwLjA1NEwwLjExOCAwLjE2OUwwLjE5NiAwLjE4MUwwLjE5IDAuMjEzSC0wLjA3MUwtMC4wNjUgMC4xODFMLTAuMDE1IDAuMTY5TDAuMDkgLTAuNDE3TDAuMDQyIC0wLjQzTDAuMDQ3IC0wLjQ1OUgwLjIxNkwwLjIxMyAtMC4zOTJRMC4yNzQgLTAuNDcxIDAuMzQzIC0wLjQ3MVEwLjQgLTAuNDcxIDAuNDM1IC0wLjQyN1EwLjQ3IC0wLjM4MyAwLjQ3IC0wLjMwOFpNMC4zNDEgLTAuMjg3UTAuMzQxIC0wLjMzOCAwLjMyNiAtMC4zNjdRMC4zMTIgLTAuMzk3IDAuMjg3IC0wLjM5N1EwLjI1NCAtMC4zOTcgMC4yMDUgLTAuMzMyTDAuMTU3IC0wLjA2MlEwLjE2OSAtMC4wNSAwLjE4NSAtMC4wNDRRMC4yMDIgLTAuMDM5IDAuMjE0IC0wLjAzOVEwLjI0OSAtMC4wMzkgMC4yNzkgLTAuMDczUTAuMzA4IC0wLjEwNyAwLjMyNSAtMC4xNjZRMC4zNDEgLTAuMjI0IDAuMzQxIC0wLjI4N1onIGZpbGw9J3JnYigyMiwzMiw0MyknLz48cmVjdCB4PScxMDkuNDk5OTk5OTk5OTk5OTknIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMTQuMicgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzExMi42JyB5PSc1JyBmb250LXNpemU9JzMuNicgZmlsbD0ncmdiKDc0LDg1LDk5KScgdGV4dC1hbmNob3I9J21pZGRsZScgPjQ8L3RleHQ+PGxpbmUgeDE9JzEzOC4zOTk5OTk5OTk5OTk5OCcgeTE9JzQuMzk5OTk5OTk5OTk5OTk5NScgeDI9JzExNi4zOTk5OTk5OTk5OTk5OScgeTI9JzcuNicgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGxpbmUgeDE9JzExNi4zOTk5OTk5OTk5OTk5OScgeTE9JzcuNicgeDI9JzEzOC4zOTk5OTk5OTk5OTk5OCcgeTI9JzEwLjgnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxyZWN0IHg9JzE0NS45JyB5PScwLjQnIHdpZHRoPSczNS44JyBoZWlnaHQ9JzE0LjInIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxNDknIHk9JzUnIGZvbnQtc2l6ZT0nMy42JyBmaWxsPSdyZ2IoNzQsODUsOTkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+NTwvdGV4dD48cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgxNTguODAgMTAuMikgc2NhbGUoOSknIGQ9J00wLjU5NiAtMC4zNTRRMC41OTYgLTAuNDAxIDAuNTYxIC0wLjQwMVEwLjU0MyAtMC40MDEgMC41MiAtMC4zODJRMC40OTcgLTAuMzYyIDAuNDc5IC0wLjMzMlEwLjQ2IC0wLjMwMiAwLjQ1NiAtMC4yNzVMMC40MDcgMC4wSDAuMjc3TDAuMzI3IC0wLjI3OFEwLjMzNyAtMC4zMzQgMC4zMzcgLTAuMzU0UTAuMzM3IC0wLjQwMSAwLjMwMSAtMC40MDFRMC4yNzggLTAuNDAxIDAuMjQ4IC0wLjM2OVEwLjIxOCAtMC4zMzYgMC4yMDEgLTAuMjlMMC4xNDkgMC4wSDAuMDE5TDAuMDkxIC0wLjQxNUwwLjA0OCAtMC40MjdMMC4wNTQgLTAuNDU5SDAuMjE0TDAuMjEzIC0wLjM3N1EwLjI0OCAtMC40MjUgMC4yODggLTAuNDQ4UTAuMzI3IC0wLjQ3MSAwLjM3NiAtMC40NzFRMC40MTkgLTAuNDcxIDAuNDQ0IC0wLjQ0NlEwLjQ2OSAtMC40MiAwLjQ2OSAtMC4zNzVRMC41MzggLTAuNDcxIDAuNjM0IC0wLjQ3MVEwLjY3NyAtMC40NzEgMC43MDMgLTAuNDQ0UTAuNzI4IC0wLjQxNyAwLjcyOCAtMC4zNjhRMC43MjggLTAuMzUgMC43MiAtMC4zMDRMMC42NzMgLTAuMDQ0TDAuNzMgLTAuMDMyTDAuNzI0IDAuMEgwLjUzNUwwLjU4NSAtMC4yNzhRMC41OTYgLTAuMzM0IDAuNTk2IC0wLjM1NFpNMC44ODYgLTAuNDA4SDAuODA3TDAuODEzIC0wLjQ0MkwwLjg5NiAtMC40NjFMMC45MDcgLTAuNTIxUTAuOTI1IC0wLjYxNyAwLjk3NyAtMC42NjFRMS4wMjkgLTAuNzA0IDEuMTE2IC0wLjcwNFExLjE2MSAtMC43MDQgMS4xOTQgLTAuNjk0TDEuMTc1IC0wLjU4NUgxLjE0NEwxLjEzOCAtMC42NFExLjEyNyAtMC42NSAxLjExIC0wLjY1UTEuMDg0IC0wLjY1IDEuMDY4IC0wLjYyNFExLjA1MiAtMC41OTggMS4wNDEgLTAuNTM2TDEuMDI2IC0wLjQ1OUgxLjEyN0wxLjExOCAtMC40MDhIMS4wMThMMC45MDkgMC4yMTNIMC43NzhaJyBmaWxsPSdyZ2IoMjIsMzIsNDMpJy8+PC9zdmc+",
+     "ratio": 0.0824,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "zellen": [
+      [
+       "laut",
+       "[leiser werden]",
+       "[leise]",
+       "[lauter werden]",
+       "[mittellaut]"
+      ]
+     ],
+     "zl": 1,
+     "sp": 5,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ein Gewitter zieht vorbei. Zeichne in jedes Feld das passende Zeichen. Trommle das Gewitter.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Es ist weit weg und leise.",
+       "Es kommt näher.",
+       "Es donnert laut über dir.",
+       "Es zieht weiter.",
+       "Es ist wieder leise."
+      ]
+     ],
+     "zl": 1,
+     "sp": 5,
+     "kopf": false,
+     "zh": 0,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMTUnIHdpZHRoPSc5MTAnIGhlaWdodD0nNzUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz48cmVjdCB4PScwLjMnIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMTQuMicgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzMuNCcgeT0nNScgZm9udC1zaXplPSczLjYnIGZpbGw9J3JnYig3NCw4NSw5OSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID4xPC90ZXh0PjxyZWN0IHg9JzM2LjY5OTk5OTk5OTk5OTk5NicgeT0nMC40JyB3aWR0aD0nMzUuOCcgaGVpZ2h0PScxNC4yJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMzkuOCcgeT0nNScgZm9udC1zaXplPSczLjYnIGZpbGw9J3JnYig3NCw4NSw5OSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID4yPC90ZXh0PjxyZWN0IHg9JzczLjEnIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMTQuMicgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9Jzc2LjInIHk9JzUnIGZvbnQtc2l6ZT0nMy42JyBmaWxsPSdyZ2IoNzQsODUsOTkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+MzwvdGV4dD48cmVjdCB4PScxMDkuNDk5OTk5OTk5OTk5OTknIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMTQuMicgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzExMi42JyB5PSc1JyBmb250LXNpemU9JzMuNicgZmlsbD0ncmdiKDc0LDg1LDk5KScgdGV4dC1hbmNob3I9J21pZGRsZScgPjQ8L3RleHQ+PHJlY3QgeD0nMTQ1LjknIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMTQuMicgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzE0OScgeT0nNScgZm9udC1zaXplPSczLjYnIGZpbGw9J3JnYig3NCw4NSw5OSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID41PC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.0824,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMTUnIHdpZHRoPSc5MTAnIGhlaWdodD0nNzUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz48cmVjdCB4PScwLjMnIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMTQuMicgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzMuNCcgeT0nNScgZm9udC1zaXplPSczLjYnIGZpbGw9J3JnYig3NCw4NSw5OSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID4xPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1Ljk1IDEwLjIpIHNjYWxlKDkpJyBkPSdNMC40NyAtMC4zMDhRMC40NyAtMC4yMjEgMC40MzggLTAuMTQ4UTAuNDA2IC0wLjA3NSAwLjM0OSAtMC4wMzNRMC4yOTEgMC4wMSAwLjIxOSAwLjAxUTAuMTc3IDAuMDEgMC4xNDQgLTAuMDA2TDAuMTQzIDAuMDA4TDAuMTM3IDAuMDU0TDAuMTE4IDAuMTY5TDAuMTk2IDAuMTgxTDAuMTkgMC4yMTNILTAuMDcxTC0wLjA2NSAwLjE4MUwtMC4wMTUgMC4xNjlMMC4wOSAtMC40MTdMMC4wNDIgLTAuNDNMMC4wNDcgLTAuNDU5SDAuMjE2TDAuMjEzIC0wLjM5MlEwLjI3NCAtMC40NzEgMC4zNDMgLTAuNDcxUTAuNCAtMC40NzEgMC40MzUgLTAuNDI3UTAuNDcgLTAuMzgzIDAuNDcgLTAuMzA4Wk0wLjM0MSAtMC4yODdRMC4zNDEgLTAuMzM4IDAuMzI2IC0wLjM2N1EwLjMxMiAtMC4zOTcgMC4yODcgLTAuMzk3UTAuMjU0IC0wLjM5NyAwLjIwNSAtMC4zMzJMMC4xNTcgLTAuMDYyUTAuMTY5IC0wLjA1IDAuMTg1IC0wLjA0NFEwLjIwMiAtMC4wMzkgMC4yMTQgLTAuMDM5UTAuMjQ5IC0wLjAzOSAwLjI3OSAtMC4wNzNRMC4zMDggLTAuMTA3IDAuMzI1IC0wLjE2NlEwLjM0MSAtMC4yMjQgMC4zNDEgLTAuMjg3WicgZmlsbD0ncmdiKDIxMCw0NywzOSknLz48cmVjdCB4PSczNi42OTk5OTk5OTk5OTk5OTYnIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMTQuMicgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzM5LjgnIHk9JzUnIGZvbnQtc2l6ZT0nMy42JyBmaWxsPSdyZ2IoNzQsODUsOTkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+MjwvdGV4dD48bGluZSB4MT0nNjUuNicgeTE9JzQuMzk5OTk5OTk5OTk5OTk5NScgeDI9JzQzLjU5OTk5OTk5OTk5OTk5NCcgeTI9JzcuNicgc3Ryb2tlPSdyZ2IoMjEwLDQ3LDM5KScgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc0My41OTk5OTk5OTk5OTk5OTQnIHkxPSc3LjYnIHgyPSc2NS42JyB5Mj0nMTAuOCcgc3Ryb2tlPSdyZ2IoMjEwLDQ3LDM5KScgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxyZWN0IHg9JzczLjEnIHk9JzAuNCcgd2lkdGg9JzM1LjgnIGhlaWdodD0nMTQuMicgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9Jzc2LjInIHk9JzUnIGZvbnQtc2l6ZT0nMy42JyBmaWxsPSdyZ2IoNzQsODUsOTkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+MzwvdGV4dD48cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg4OS41MCAxMC4yKSBzY2FsZSg5KScgZD0nTTAuMTA4IC0wLjQwOEgwLjAyOUwwLjAzNSAtMC40NDJMMC4xMTggLTAuNDYxTDAuMTI5IC0wLjUyMVEwLjE0NyAtMC42MTcgMC4xOTkgLTAuNjYxUTAuMjUxIC0wLjcwNCAwLjMzOCAtMC43MDRRMC4zODMgLTAuNzA0IDAuNDE2IC0wLjY5NEwwLjM5NyAtMC41ODVIMC4zNjZMMC4zNiAtMC42NFEwLjM1IC0wLjY1IDAuMzMzIC0wLjY1UTAuMzA3IC0wLjY1IDAuMjkxIC0wLjYyNFEwLjI3NCAtMC41OTggMC4yNjMgLTAuNTM2TDAuMjQ5IC0wLjQ1OUgwLjM0OUwwLjM0IC0wLjQwOEgwLjI0TDAuMTMxIDAuMjEzSDAuMFonIGZpbGw9J3JnYigyMTAsNDcsMzkpJy8+PHJlY3QgeD0nMTA5LjQ5OTk5OTk5OTk5OTk5JyB5PScwLjQnIHdpZHRoPSczNS44JyBoZWlnaHQ9JzE0LjInIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxMTIuNicgeT0nNScgZm9udC1zaXplPSczLjYnIGZpbGw9J3JnYig3NCw4NSw5OSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID40PC90ZXh0PjxsaW5lIHgxPScxMTYuMzk5OTk5OTk5OTk5OTknIHkxPSc0LjM5OTk5OTk5OTk5OTk5OTUnIHgyPScxMzguMzk5OTk5OTk5OTk5OTgnIHkyPSc3LjYnIHN0cm9rZT0ncmdiKDIxMCw0NywzOSknIHN0cm9rZS13aWR0aD0nMC42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48bGluZSB4MT0nMTM4LjM5OTk5OTk5OTk5OTk4JyB5MT0nNy42JyB4Mj0nMTE2LjM5OTk5OTk5OTk5OTk5JyB5Mj0nMTAuOCcgc3Ryb2tlPSdyZ2IoMjEwLDQ3LDM5KScgc3Ryb2tlLXdpZHRoPScwLjYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxyZWN0IHg9JzE0NS45JyB5PScwLjQnIHdpZHRoPSczNS44JyBoZWlnaHQ9JzE0LjInIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxNDknIHk9JzUnIGZvbnQtc2l6ZT0nMy42JyBmaWxsPSdyZ2IoNzQsODUsOTkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+NTwvdGV4dD48cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgxNjEuNTUgMTAuMikgc2NhbGUoOSknIGQ9J00wLjQ3IC0wLjMwOFEwLjQ3IC0wLjIyMSAwLjQzOCAtMC4xNDhRMC40MDYgLTAuMDc1IDAuMzQ5IC0wLjAzM1EwLjI5MSAwLjAxIDAuMjE5IDAuMDFRMC4xNzcgMC4wMSAwLjE0NCAtMC4wMDZMMC4xNDMgMC4wMDhMMC4xMzcgMC4wNTRMMC4xMTggMC4xNjlMMC4xOTYgMC4xODFMMC4xOSAwLjIxM0gtMC4wNzFMLTAuMDY1IDAuMTgxTC0wLjAxNSAwLjE2OUwwLjA5IC0wLjQxN0wwLjA0MiAtMC40M0wwLjA0NyAtMC40NTlIMC4yMTZMMC4yMTMgLTAuMzkyUTAuMjc0IC0wLjQ3MSAwLjM0MyAtMC40NzFRMC40IC0wLjQ3MSAwLjQzNSAtMC40MjdRMC40NyAtMC4zODMgMC40NyAtMC4zMDhaTTAuMzQxIC0wLjI4N1EwLjM0MSAtMC4zMzggMC4zMjYgLTAuMzY3UTAuMzEyIC0wLjM5NyAwLjI4NyAtMC4zOTdRMC4yNTQgLTAuMzk3IDAuMjA1IC0wLjMzMkwwLjE1NyAtMC4wNjJRMC4xNjkgLTAuMDUgMC4xODUgLTAuMDQ0UTAuMjAyIC0wLjAzOSAwLjIxNCAtMC4wMzlRMC4yNDkgLTAuMDM5IDAuMjc5IC0wLjA3M1EwLjMwOCAtMC4xMDcgMC4zMjUgLTAuMTY2UTAuMzQxIC0wLjIyNCAwLjM0MSAtMC4yODdaJyBmaWxsPSdyZ2IoMjEwLDQ3LDM5KScvPjwvc3ZnPg=="
+      }
+     ]
+    },
+    {
+     "anw": "Im Plan steht erst f, dann p. Tom trommelt nun leiser und langsamer. Was macht er richtig, was falsch? Erkläre.",
+     "loesung": "Leiser ist richtig, denn p heißt leise. Langsamer ist falsch. Das Zeichen p sagt nichts über das Tempo.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/vortragszeichen#k3"
+  }
+ ]
+}

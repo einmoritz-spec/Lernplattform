@@ -1,0 +1,655 @@
+{
+ "thema": "musik/musik-malen",
+ "titel": "Ein Blatt, zwei Stücke: Singt eine Gruppe falsch?",
+ "kurz": "Gruppen singen dieselbe Partitur aus Kästchen, vergleichen ihre Fassungen und prüfen, ob ein neues Zeichen sie ähnlicher klingen lässt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eine offene grafische Partitur begründet deuten und sich auf ein zusätzliches Zeichen einigen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-18",
+    "t": "sich auf grafische Zeichen zur Notation von Musik und Bewegung einigen (DB)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was eine Partitur festlegt und was wir selbst entscheiden dürfen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Zeichenerklärung",
+     "mass": "vollständig",
+     "inhalt": "Höhe und Klang der sechs Kästchen",
+     "op": "eintragen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger auf Zeile und Kästchen",
+     "erw": "ohne Hilfe und mit einer Vorhersage, wie das Stück klingt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "nach einem gemeinsamen Klangplan",
+     "inhalt": "die Partitur mit der Stimme",
+     "op": "vortragen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgegebener Auswahl auf dem Klangplan",
+     "erw": "mit eigenen Entscheidungen zu jedem Kästchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Hören zweier Fassungen",
+     "mass": "mit Belegen aus der Partitur",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "ob eine Gruppe falsch gesungen hat"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Beide Gruppen dürfen …“",
+     "erw": "mit einem Beispiel dafür, was wirklich ein Fehler wäre"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zusammen mit einer zweiten Gruppe",
+     "mass": "durch Singen und Vergleichen",
+     "inhalt": "die Wirkung eines neuen Zeichens",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Zeichen für laut oder leise",
+     "erw": "mit einem Zeichen, das eine selbst gewählte Freiheit festlegt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie klingt dieses Bild?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt das Klangrätsel auf und sagt nur: „Das ist Musik. Wie klingt sie?“\nGibt eine Minute Stille, dann zwei Minuten zu zweit, leise mit der Stimme.\nLässt zwei Paare nacheinander singen und fragt: „Habt ihr dasselbe Bild gesehen? Warum klingt es verschieden?“\nSchreibt die Frage der Stunde an: „Kann man ein Bild falsch singen?“",
+    "kinder": "Schauen still und stellen sich Klänge vor.\nProbieren zu zweit: „Der große Punkt ist ein lautes Bam.“, „Die Linie geht nach oben.“\nVergleichen die beiden Fassungen und vermuten: „Es steht ja nicht da, was der Punkt bedeutet.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangrätsel für die Tafel"
+     }
+    ],
+    "kommentar": "Ohne Erklärung kommt jedes Paar zu einer eigenen Lösung. Der Streit über richtig und falsch entsteht aus dem Hören."
+   },
+   {
+    "phase": "Kästchen lesen und singen",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt den Kasten „Musik ohne Noten“ lesen und fragt: „Was steht fest? Was wählt der Spieler?“\nGibt Aufgabe 1 frei und vergleicht die Tabelle.\nZählt viermal vier Schläge vor und singt Kästchen 1 tief auf „mmm“. Die Klasse antwortet mit Kästchen 2.\nLässt das ganze Stück zu zweit singen: „Vier Schläge je Kästchen, dann ohne Halt weiter.“",
+    "kinder": "Lesen und antworten: „Hoch, mittel oder tief steht fest. Den genauen Ton wählt man.“\nFüllen die Tabelle aus und vergleichen.\nSingen das Stück zu zweit und tippen die vier Schläge auf den Tisch.\nKreuzen in Aufgabe 2 an, was die Partitur nicht festlegt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Tabelle sichert, was in der Partitur steht. Erst danach lässt sich sagen, was sie offen lässt.",
+    "auftrag": [
+     "12 Minuten",
+     "Lies die Partitur, fülle die Tabelle aus und singt das Stück.",
+     "Aufgabe 1 allein, Aufgabe 2 zu zweit",
+     "Zeichenerklärung unter der Partitur",
+     "Fertig, wenn ihr alle sechs Kästchen ohne Halt gesungen habt.",
+     "Tabelle mit dem Nachbarkind vergleichen",
+     "Arbeitsblatt „Kästchen statt Noten“, Aufgabe 1 und 2"
+    ]
+   },
+   {
+    "phase": "Unsere Fassung einstudieren",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Placemat"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet Vierergruppen aus zwei Paaren und verteilt den Klangplan.\nSagt: „Die Kästchen bleiben, wie sie sind. Alles andere entscheidet ihr.“\nSchickt Gruppen in Ecken und Flur und hört zu: „Woran hört man eure Entscheidung?“",
+    "kinder": "Schreiben zuerst jedes Kind eine Idee auf, wie laut und mit welchen Tönen es klingen soll.\nEinigen sich und füllen den Klangplan aus.\nÜben, bis das Stück zweimal gleich klingt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Klangplan Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Klangplan Erweitert"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Blatt A4 für die Ideen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Gruppe trifft bewusst Entscheidungen und hält sie fest. Nur so lässt sich später sagen, woher ein Unterschied kommt.",
+    "auftrag": [
+     "15 Minuten",
+     "Entscheidet, was die Partitur offen lässt, und übt eure Fassung.",
+     "Zu viert, jede Idee wird gehört",
+     "Klangplan, ein Kind tippt die vier Schläge",
+     "Fertig, wenn eure Fassung zweimal hintereinander gleich klingt.",
+     "Ein Kind hört zu und vergleicht mit dem Klangplan",
+     "Eigene Fassung mit Klangplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klangplan mit Auswahl: leise, mittel oder laut, ein Ton oder zwei, alle zusammen oder im Wechsel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Klangplan mit offenen Fragen. Jede Entscheidung bekommt einen kurzen Grund."
+     }
+    ]
+   },
+   {
+    "phase": "Zwei Fassungen hören",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt zwei Gruppen mit deutlich verschiedenen Fassungen nacheinander singen.\nVerteilt Höraufträge: Linke Hälfte: „Was war gleich?“ Rechte Hälfte: „Was war verschieden?“\nSammelt in zwei Spalten: „steht in der Partitur“ und „selbst gewählt“.\nFragt: „Welcher Unterschied wäre wirklich ein Fehler?“",
+    "kinder": "Zwei Gruppen singen vor und zeigen erst danach ihren Klangplan.\nNennen zum Beispiel gleich: „Kästchen 4 war bei beiden tief und auf aaa.“ Verschieden: „Die zweite Gruppe war viel leiser.“\nÜberlegen: „Falsch wäre es, wenn jemand in Kästchen 3 tief singt.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Zwei Spalten trennen Vorgabe und Freiheit. Damit haben alle das Material für das schriftliche Urteil vor Augen."
+   },
+   {
+    "phase": "Bewegungspause: Partitur für den Körper",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zählt vier Schläge je Kästchen und zeigt auf die Partitur. Hoch heißt strecken, mittel heißt stehen, tief heißt hocken.\nLässt beim zweiten Mal die Art der Bewegung frei: „Die Höhe steht fest. Wie ihr dort seid, entscheidet ihr.“",
+    "kinder": "Gehen Kästchen für Kästchen in die passende Höhe.\nErfinden beim zweiten Mal eigene Haltungen in derselben Höhe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Auch hier ist ein Teil vorgegeben und ein Teil frei. Der Körper wiederholt damit den Gedanken der Stunde."
+   },
+   {
+    "phase": "Urteilen und ein neues Zeichen testen",
+    "min": 23,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Versuch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest Lenas Satz aus Aufgabe 3 vor: „Muss das stimmen? Schreibt zuerst allein.“\nSetzt nach 9 Minuten immer zwei Gruppen zusammen: „Einigt euch auf ein neues Zeichen, das eine Freiheit wegnimmt. Beide Gruppen tragen es ein.“\nGibt den Test vor: „Beide singen noch einmal. Klingt es jetzt ähnlicher? Woran hört ihr es?“\nFragt einzelne Gruppen: „Was habt ihr gewonnen? Was habt ihr verloren?“",
+    "kinder": "Schreiben ihre Begründung und entwerfen ein eigenes Zeichen.\nStellen sich die Zeichen vor, wählen eines und erklären seine Bedeutung.\nSingen nacheinander mit dem neuen Zeichen, vergleichen und melden das Ergebnis mit einem Satz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Testkarte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Zeichen wird nicht nur erfunden, sondern geprüft. So erleben die Kinder, dass mehr Vorgaben die Fassungen angleichen können und zugleich Freiheit kosten.",
+    "auftrag": [
+     "9 Minuten schreiben, 14 Minuten einigen, singen, vergleichen",
+     "Begründe dein Urteil. Testet dann ein neues Zeichen.",
+     "Erst allein, dann zwei Vierergruppen zusammen",
+     "Tafelbild mit zwei Spalten, Testkarte",
+     "Fertig, wenn beide Gruppen mit dem neuen Zeichen gesungen haben.",
+     "Testkarte: Klingt es ähnlicher?",
+     "Arbeitsblatt, Aufgabe 3, und ausgefüllte Testkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit „Beide Gruppen dürfen …“ beginnen. Als Zeichen reicht eines für laut oder leise."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich aufschreiben, was ein echter Fehler wäre, und ein Zeichen für eine andere Freiheit erfinden, etwa für den genauen Ton."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wie frei soll Musik sein?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vier Ecken",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal das Klangrätsel und die Frage vom Anfang: „Kann man ein Bild falsch singen?“\nNennt für jede Ecke eine Aussage: „Alles soll feststehen“, „Das meiste soll feststehen“, „Das meiste soll frei sein“, „Alles soll frei sein“.\nLässt aus jeder Ecke ein Kind begründen und schließt mit einer Fassung, die noch nicht zu hören war.",
+    "kinder": "Wählen eine Ecke und begründen mit dem eigenen Test.\nAntworten auf die Anfangsfrage: „Wenn etwas erklärt ist, kann man es falsch singen. Wenn nicht, muss man es begründen können.“\nHören die letzte Fassung an.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangrätsel für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Alle beziehen Stellung, ohne dass eine Ecke gewinnt. Die Anfangsfrage lässt sich jetzt genauer beantworten als am Anfang."
+   }
+  ],
+  "material": "Je Gruppe (4 Kinder): 1 Blatt A4 für die Ideen, in vier Felder geteilt, Stifte\nLehrkraft: Magnete, vier Zettel mit den Aussagen für die Ecken\nWenn vorhanden: Aufnahmegerät oder Tablet, um zwei Fassungen noch einmal anzuhören\nFür die Reserve: nichts zusätzlich",
+  "notizen": "Plan B\n– Keine Aufnahme möglich: Die Gruppen singen ihre Fassung einfach noch einmal. Die Stunde braucht keine Aufnahme und keine CD.\n– Kinder mögen nicht singen: Sprechen, Summen oder Brummen in drei Höhen ist auch möglich.\n– Zeit knapp: Der Test mit dem neuen Zeichen läuft nur mit zwei Gruppen vor der Klasse.\n– Ungerade Zahl von Gruppen: Drei Gruppen testen zusammen.\nErwartete Ergebnisse\n– Aufgabe 1: tief mmm, mittel uuu, hoch uuu, tief aaa, hoch mmm, mittel aaa.\n– Aufgabe 2: Lautstärke und genauer hoher Ton sind frei.\n– Aufgabe 3: Nein, beide dürfen verschieden wählen. Höhe, Klang und Reihenfolge stehen fest.\nOrganisation\n– Hoch, mittel und tief gelten für die eigene Stimme, niemand presst.\n– Aufnahmen nur in der Klasse anhören und danach löschen.",
+  "sachanalyse": "Was eine offene Partitur dem Spieler überlässt\n– Fehlen Erklärungen, entscheiden die Ausführenden selbst, wie sie Farben, Formen und Größen deuten [[mudomtgr 1]]\n– Eine solche Deutung ist nicht richtig oder falsch, sollte sich aber begründen lassen [[mudomtgr 1]]\n– Die Zeichnung gilt als Anregung, in die die Ausführenden ihre eigene Kreativität einbringen [[mudoenot 1]]\n– Aufführungen derselben Partitur von Cage können sich erheblich unterscheiden, bei herkömmlicher Notenschrift weichen sie nur wenig ab, etwa im Tempo [[mudomtgr 1]]\nEin Stück aus Kästchen\n– Feldmans Cellostück „Projection 1“ (1950) liest man von links nach rechts, jedes Kästchen dauert ungefähr vier Schläge [[mudomtgr 1]]\n– Vorgegeben sind drei Klangfarben und eine hohe, mittlere oder tiefe Lage, die Töne darin wählt der Spieler [[mudomtgr 1]]\nFestlegen und freilassen\n– Komponisten des Darmstädter Kreises legten zunächst Tonhöhe, Dauer, Lautstärke, Artikulation und Klangfarbe fest [[mudrede 163–164]]\n– Alle musikalischen Vorgänge kann keine Schrift erfassen [[mudoenot 1]]\nWenn Kinder grafisch notieren\n– In einer Untersuchung mit zwölf Kindern der 4. Klassenstufe gaben Kinder teils nach dem ersten Entwurf rasch auf und prüften ihn nicht weiter [[mudhoell 213–216]]\n– Manche zählten dort Zeichen, ohne sie als Verweise auf Klänge zu verstehen [[mudhoell 213–216]]",
+  "lernvoraussetzungen": "Kurze Sachtexte werden selbstständig gelesen, Tabellen ausgefüllt und Begründungen in zwei bis drei Sätzen geschrieben. Gruppen einigen sich nach Regeln. Noten sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "hoch, mittel und tief mit der eigenen Stimme unterscheiden",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung mit einem Grund aufschreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Vorschläge anhören und sich einigen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder zählen Zeichen, ohne sie als Hinweis auf einen Klang zu lesen.",
+     "b": [
+      "mudhoell",
+      "213–216"
+     ]
+    },
+    {
+     "t": "Es könnte die Erwartung geben, dass zu einem Blatt genau eine richtige Fassung gehört. Der Einstieg stellt sie infrage."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Klangplan in zwei Stufen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang oder Zusatzfrage nach dem echten Fehler",
+     "art": "diff"
+    },
+    {
+     "t": "Tafelbild mit den Spalten „steht in der Partitur“ und „selbst gewählt“",
+     "art": "sprache"
+    },
+    {
+     "t": "Neues Zeichen durch Singen testen, damit der erste Entwurf überprüft wird",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Karten drucken und schneiden, vier Zettel mit den Aussagen für die Ecken schreiben",
+    "tage": 1
+   },
+   {
+    "t": "Klären, ob eine Gruppe im Flur oder im Nebenraum singen darf",
+    "tage": 1
+   },
+   {
+    "t": "Kästchenpartitur einmal selbst singen, vier Schläge je Kästchen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Klangrätsel für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 90' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='18' cy='24' r='11' fill='black'/><path d='M40 78C62 78 70 14 104 14' stroke-width='2'/><g fill='black'><circle cx='112' cy='62' r='2'/><circle cx='120' cy='54' r='2'/><circle cx='127' cy='66' r='2'/><circle cx='134' cy='57' r='2'/></g><rect x='146' y='34' width='44' height='16' fill='black' fill-opacity='0.35' stroke='none'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Klangplan Basis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Unser Klangplan: Kreist ein.\nWie laut?\nleise  |  mittel  |  laut\nWelche Töne?\nalle gleich  |  zwei verschiedene\nWer singt?\nalle  |  zwei und zwei",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Klangplan Erweitert",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Unser Klangplan: Schreibt auf die Rückseite.\n1. Welche Kästchen sind laut, welche leise?\n2. Welche Töne wählt ihr?\n3. Wer singt wann?\nBegründet jede Entscheidung kurz.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Kann man ein Bild falsch singen?\n\nsteht in der Partitur          selbst gewählt\nReihenfolge                       wie laut\nhoch, mittel, tief               der genaue Ton\nmmm, uuu, aaa                  wer singt\nungefähr vier Schläge       \n\nBeide Gruppen dürfen …"
+   },
+   {
+    "id": "k5",
+    "name": "Testkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Klingt es jetzt ähnlicher?\n☐ ja  ☐ etwas  ☐ nein\nAuf die Rückseite:\nUnser Zeichen bedeutet …\nWir hören es an …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rückwärts gelesen",
+   "min": 6,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Singen und Musizieren",
+    "Blitzlicht"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Lest die Partitur jetzt von rechts nach links. Alles andere bleibt.“\nFragt: „Ist das noch dasselbe Stück? Was sagt die Partitur dazu?“",
+   "kinder": "Singen die Kästchen 6 bis 1 nach ihrem Klangplan.\nSagen reihum einen Satz: „Es ist ein anderes Stück, weil die Reihenfolge feststeht.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Eine feste Vorgabe wird bewusst gebrochen, dadurch wird sie erst auffällig. Lohnt sich, wenn der Test schnell ein klares Ergebnis hatte. Das Urteil der Stunde steht auch ohne sie."
+  },
+  "dida": {
+   "exemplar": "Die Partitur aus sechs Kästchen steht für offene Kunstwerke, die erst durch die Ausführenden fertig werden. Sie ist klein genug, um in einer Stunde zweimal ganz erarbeitet zu werden, und legt doch genug fest, um über Fehler zu streiten.",
+   "gegenwart": "Was gilt, was ist erlaubt, was steht nirgends? Solche Fragen kennen Viertklässler von Spielregeln und Aufgaben. In der Musik stellen sie sich seltener, weil die Lieder im Unterricht meist eine feste Melodie haben.",
+   "zukunft": "Später begegnen den Kindern Interpretationen desselben Werks, Improvisation und Neue Musik. Sie brauchen dann den Gedanken, dass eine Schrift manches festlegt und manches offen lässt. Auch das Begründen eines Urteils am Text wird weitergeführt.",
+   "struktur": "Vorgabe und Freiheit stehen in einem Verhältnis: Jedes zusätzliche Zeichen verkleinert den Spielraum. Was die Zeichenerklärung festlegt, kann man falsch machen. Was sie offen lässt, muss man entscheiden und begründen können.",
+   "zugang": "Ein Bild ohne Erklärung wird als Musik ausgegeben, und zwei Paare singen es verschieden. Lenas Satz auf dem Blatt spitzt das zu einem Vorwurf zu. Am eigenen Stück lässt sich prüfen, ob er stimmt.",
+   "reduktion": "Von Feldmans Idee bleiben Leserichtung, Dauer, drei Lagen und drei Klänge. Statt der Klangfarben des Cellos stehen „mmm“, „uuu“ und „aaa“. Andere Komponisten und die Geschichte der Notation bleiben weg. Das Blatt sagt offen, dass es nur die Idee benutzt und nicht das Stück selbst ist.",
+   "methodik": "Gehört wird vor dem Schreiben, denn das Urteil braucht einen erlebten Unterschied. Die Gruppen zeigen ihren Klangplan erst nach dem Singen, damit alle auf Ohren und Partitur angewiesen sind. Der Test mit zwei Gruppen ersetzt eine Vorführung aller neuen Zeichen und hält jedes Kind beim Singen.",
+   "diff": "Alle lesen, singen, urteilen und testen ein Zeichen. Basis hat den Klangplan zum Einkreisen und einen Satzanfang. Erweitert entscheidet frei für jedes Kästchen, begründet und benennt einen echten Fehler. Maßstab ist Aufgabe 2: Wer dort beide Freiheiten findet, nimmt den offenen Klangplan.",
+   "schwierig": "Alle Gruppen singen fast gleich: zwei Gruppen bekommen vor dem Vortrag den Rat, eine Entscheidung zu übertreiben. „Dann ist ja alles erlaubt“: auf Kästchen 3 zeigen und fragen, ob dort auch tief gesungen werden darf. Das neue Zeichen ändert nichts am Klang: die Bedeutung genauer aufschreiben und noch einmal singen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit der Zeichenerklärung vollständig Höhe und Klang der sechs Kästchen eintragen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe nach einem gemeinsamen Klangplan die Partitur mit der Stimme vortragen.",
+   "Die Schülerinnen und Schüler können nach dem Hören zweier Fassungen mit Belegen aus der Partitur begründen, ob eine Gruppe falsch gesungen hat.",
+   "Die Schülerinnen und Schüler können zusammen mit einer zweiten Gruppe durch Singen und Vergleichen die Wirkung eines neuen Zeichens prüfen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Kästchen statt Noten: ein Stück für Stimmen",
+   "s": {
+    "titel": "Kästchen statt Noten",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Musik ohne Noten",
+     "text": "Der Komponist Morton Feldman schrieb 1950 ein Stück für Cello mit Kästchen. Man liest es von links nach rechts. Jedes Kästchen dauert ungefähr vier Schläge. Es zeigt, ob der Ton hoch, mittel oder tief ist. Den genauen Ton wählt man selbst. Unser Stück für Stimmen benutzt diese Idee.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4NTAgMjI4JyB3aWR0aD0nODUwJyBoZWlnaHQ9JzIyOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9Jzk2JyB5PSc2NCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snID5ob2NoPC90ZXh0PjxwYXRoIGQ9J00xMTAgMzJIODQyJyBzdHJva2U9J3JnYigxNzAsMTcwLDE3MCknIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9Jzk2JyB5PScxMTAnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdlbmQnIGZpbGw9J2JsYWNrJyA+bWl0dGVsPC90ZXh0PjxwYXRoIGQ9J00xMTAgNzhIODQyJyBzdHJva2U9J3JnYigxNzAsMTcwLDE3MCknIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9Jzk2JyB5PScxNTYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdlbmQnIGZpbGw9J2JsYWNrJyA+dGllZjwvdGV4dD48cGF0aCBkPSdNMTEwIDEyNEg4NDInIHN0cm9rZT0ncmdiKDE3MCwxNzAsMTcwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTExMCAxNzBIODQyTTExMCAzMlYxNzBNMjMyIDMyVjE3ME0zNTQgMzJWMTcwTTQ3NiAzMlYxNzBNNTk4IDMyVjE3ME03MjAgMzJWMTcwTTg0MiAzMlYxNzAnIHN0cm9rZT0ncmdiKDE3MCwxNzAsMTcwKScgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMTcxLjAnIHk9JzIyJyBmb250LXNpemU9JzI0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdyZ2IoOTAsOTAsOTApJyA+MTwvdGV4dD48cmVjdCB4PScxMTQnIHk9JzEzMScgd2lkdGg9JzExNCcgaGVpZ2h0PSczMicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHRleHQgeD0nMjkzLjAnIHk9JzIyJyBmb250LXNpemU9JzI0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdyZ2IoOTAsOTAsOTApJyA+MjwvdGV4dD48cmVjdCB4PScyMzYnIHk9Jzg1JyB3aWR0aD0nMTE0JyBoZWlnaHQ9JzMyJyByeD0nMCcgZmlsbD0ncmdiKDE1MCwxNTAsMTUwKScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjx0ZXh0IHg9JzQxNS4wJyB5PScyMicgZm9udC1zaXplPScyNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0ncmdiKDkwLDkwLDkwKScgPjM8L3RleHQ+PHJlY3QgeD0nMzU4JyB5PSczOScgd2lkdGg9JzExNCcgaGVpZ2h0PSczMicgcng9JzAnIGZpbGw9J3JnYigxNTAsMTUwLDE1MCknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48dGV4dCB4PSc1MzcuMCcgeT0nMjInIGZvbnQtc2l6ZT0nMjQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYig5MCw5MCw5MCknID40PC90ZXh0PjxyZWN0IHg9JzQ4MCcgeT0nMTMxJyB3aWR0aD0nMTE0JyBoZWlnaHQ9JzMyJyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycgLz48cGF0aCBkPSdNNDkyIDEzMVYxNjMnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J001MDQgMTMxVjE2Mycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTUxNiAxMzFWMTYzJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNNTI4IDEzMVYxNjMnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J001NDAgMTMxVjE2Mycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTU1MiAxMzFWMTYzJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNNTY0IDEzMVYxNjMnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J001NzYgMTMxVjE2Mycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTU4OCAxMzFWMTYzJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSc2NTkuMCcgeT0nMjInIGZvbnQtc2l6ZT0nMjQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYig5MCw5MCw5MCknID41PC90ZXh0PjxyZWN0IHg9JzYwMicgeT0nMzknIHdpZHRoPScxMTQnIGhlaWdodD0nMzInIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjx0ZXh0IHg9Jzc4MS4wJyB5PScyMicgZm9udC1zaXplPScyNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0ncmdiKDkwLDkwLDkwKScgPjY8L3RleHQ+PHJlY3QgeD0nNzI0JyB5PSc4NScgd2lkdGg9JzExNCcgaGVpZ2h0PSczMicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHBhdGggZD0nTTczNiA4NVYxMTcnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J003NDggODVWMTE3JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNNzYwIDg1VjExNycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTc3MiA4NVYxMTcnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J003ODQgODVWMTE3JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNNzk2IDg1VjExNycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTgwOCA4NVYxMTcnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J004MjAgODVWMTE3JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNODMyIDg1VjExNycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHJlY3QgeD0nMTEwJyB5PScxOTAnIHdpZHRoPSc2MCcgaGVpZ2h0PSczNCcgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHRleHQgeD0nMTg0JyB5PScyMTYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snID5hdWYg4oCebW1t4oCcPC90ZXh0PjxyZWN0IHg9JzM0MCcgeT0nMTkwJyB3aWR0aD0nNjAnIGhlaWdodD0nMzQnIHJ4PScwJyBmaWxsPSdyZ2IoMTUwLDE1MCwxNTApJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIC8+PHRleHQgeD0nNDE0JyB5PScyMTYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snID5hdWYg4oCedXV14oCcPC90ZXh0PjxyZWN0IHg9JzU3MCcgeT0nMTkwJyB3aWR0aD0nNjAnIGhlaWdodD0nMzQnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJyAvPjxwYXRoIGQ9J001ODIgMTkwVjIyNCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTU5NCAxOTBWMjI0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48cGF0aCBkPSdNNjA2IDE5MFYyMjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J002MTggMTkwVjIyNCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PHRleHQgeD0nNjQ0JyB5PScyMTYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snID5hdWYg4oCeYWFh4oCcPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.2682,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Lies die Partitur. Fülle die Tabelle aus.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Kästchen",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "Wie hoch?",
+       "tief",
+       "[mittel]",
+       "[hoch]",
+       "[tief]",
+       "[hoch]",
+       "[mittel]"
+      ],
+      [
+       "Welcher Klang?",
+       "mmm",
+       "[uuu]",
+       "[uuu]",
+       "[aaa]",
+       "[mmm]",
+       "[aaa]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 7,
+     "kopf": true,
+     "zh": 8,
+     "kh": 6.5,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "38,0,0,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Singt das Stück zu zweit. Was legt die Partitur **nicht** fest? Kreuze an.",
+     "text": "Das wählen wir selbst:\n- die Reihenfolge der Klänge\n+ wie laut wir singen\n+ den genauen hohen Ton in Kästchen 3\n- „mmm“, „uuu“ oder „aaa“",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl",
+     "niveau": 2
+    },
+    {
+     "anw": "Bei zwei Gruppen klingt das Stück verschieden. Lena sagt: „Eine Gruppe singt falsch.“ Muss das stimmen? Begründe. Erfinde ein neues Zeichen, damit es ähnlicher klingt.",
+     "loesung": "Nein. Die Partitur legt nicht alles fest. Beide können andere Töne wählen oder anders laut singen. Zum Beispiel: Ein dicker Rand heißt laut.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/musik-malen#k4"
+  }
+ ]
+}

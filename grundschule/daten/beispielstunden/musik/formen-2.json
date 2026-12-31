@@ -1,0 +1,569 @@
+{
+ "thema": "musik/formen",
+ "titel": "Fiderallala kommt immer wieder: Strophe und Refrain",
+ "kurz": "Die Klasse findet in der Vogelhochzeit den Refrain, begleitet nur ihn mit Klanghölzern und erfindet eigene Strophen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Strophe und Refrain eines Liedes hörend unterscheiden und beim Singen und Spielen gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "gleiche, ähnliche und verschiedene Teile in Musikstücken und Liedern erkennen und mit entsprechenden Begriffen benennen (DS),"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welcher Teil im Lied immer wiederkommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören von zwei Strophen",
+     "mass": "durch Aufstehen an der richtigen Stelle",
+     "inhalt": "den wiederkehrenden Refrain",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Wort „Fiderallala“ als Hörhilfe",
+     "erw": "und zusätzlich sagen, wo die neue Strophe beginnt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Klanghölzern",
+     "mass": "genau nur beim Refrain",
+     "inhalt": "das Lied",
+     "op": "begleiten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "neben einem Kind, das den Einsatz anzeigt",
+     "erw": "indem sie den Einsatz selbst für die Gruppe geben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Liedtext und an den Feldern auf dem Blatt",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "Strophe und Refrain mit S und R",
+     "op": "notieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgegebenen ersten S und Aufstehen beim Refrain",
+     "erw": "und für ein Lied mit Vorspiel ein V davor setzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am gemeinsam gesungenen Lied",
+     "mass": "mit einem Satz über Text und Melodie",
+     "inhalt": "den Unterschied zwischen Strophe und Refrain",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „In der Strophe ist der Text …“ und „Im Refrain …“",
+     "erw": "indem sie eine gereimte Strophe erfinden und erklären, warum der Refrain nicht neu erfunden werden muss"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das habe ich schon gehört",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein Bild oder eine gebastelte Vogelfigur hin und sagt nur: „Hört zu. Steht leise auf, wenn etwas wiederkommt.“\nSingt Strophe 1 und 2 der „Vogelhochzeit“ oder spielt sie aus der App.\nFragt: „Was kam wieder? Was war neu?“",
+    "kinder": "Hören zu und stehen beim zweiten „Fiderallala“ auf, manche summen schon mit.\nSagen: „Fiderallala kam wieder.“ „Die Vögel waren neu.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Die Vogelhochzeit“"
+     },
+     {
+      "typ": "frei",
+      "name": "Vogelfigur oder Vogelbild"
+     }
+    ],
+    "kommentar": "Die Kinder suchen den Refrain selbst, bevor er einen Namen hat. Aufstehen zeigt, wer die Wiederkehr schon hört."
+   },
+   {
+    "phase": "Den Refrain singen alle",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Sagt: „Der Teil, der am Ende jeder Strophe wiederkommt, heißt Refrain. Die neuen Teile heißen Strophen.“\nÜbt den Refrain im Echo, erst gesprochen, dann gesungen.\nSingt vier Strophen selbst, die Klasse setzt nur beim Refrain ein.\nFragt: „Warum könnt ihr den Refrain so schnell?“",
+    "kinder": "Sprechen und singen den Refrain nach.\nWarten bei den Strophen und setzen dann ein.\nAntworten: „Weil der immer gleich ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Die Vogelhochzeit“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Strophe und Refrain"
+     }
+    ],
+    "kommentar": "Bei einem Lied mit Refrain können alle sofort mitmachen, ohne den ganzen Text zu lernen. Die Strophen trägt zunächst die Lehrkraft."
+   },
+   {
+    "phase": "Klanghölzer warten auf den Refrain",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Verteilt Klanghölzer und zeigt die Ruhehaltung: Hölzer auf die Schultern.\nSagt: „Sie klingen nur beim Refrain. Ein Schlag zu jedem Grundschlag, so wie ihr zum Lied gehen würdet.“\nTeilt drei Gruppen ein, die nach einem Durchgang tauschen.\nBietet an: „Wer mag, singt eine Strophe allein oder zu zweit. Sprechen geht auch.“\nBei unsicherem Einsatz zeigt eine Wortkarte „Refrain“ kurz vorher.",
+    "kinder": "Singen und spielen in ihrer Rolle.\nHalten bei den Strophen die Hölzer an den Schultern.\nWechseln die Rolle und geben Tipps: „Erst wenn die Strophe zu Ende ist!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 bis 10 Paar Klanghölzer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Strophe und Refrain"
+     }
+    ],
+    "kommentar": "Wer nur beim Refrain spielen darf, muss beim Singen mithören, wo die Strophe endet. Die Rollen geben jedem Kind eine Aufgabe ohne Zwang zum Solo.",
+    "auftrag": [
+     "11 Minuten",
+     "Spiele nur beim Refrain und singe in deiner Rolle.",
+     "Drei Gruppen, die tauschen",
+     "Rollenkarten, Wortkarte „Refrain“",
+     "Fertig, wenn jede Gruppe jede Rolle hatte.",
+     "Die Gruppe ohne Hölzer prüft die Einsätze",
+     "Lied mit Begleitung"
+    ],
+    "teile": [
+     {
+      "n": "Hölzer",
+      "t": "Spielen beim Refrain im Schritt des Liedes und halten die Hölzer sonst auf den Schultern."
+     },
+     {
+      "n": "Refrainchor",
+      "t": "Singt den Refrain kräftig und zeigt mit einer Armbewegung, wann er beginnt."
+     },
+     {
+      "n": "Strophen",
+      "t": "Sprechen oder singen mit der Lehrkraft die Strophen. Wer mag, übernimmt eine Zeile allein oder zu zweit."
+     }
+    ]
+   },
+   {
+    "phase": "Das Lied auf dem Blatt ordnen",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest die Aufträge einmal vor und klärt „Refrain“ und „Strophe“ an der Wortkarte.\nHilft beim S und R mit dem Körper: Hinsetzen heißt Strophe, Aufstehen heißt Refrain.\nFragt Paare: „Welche Zeilen kommen zweimal genau gleich?“\nSagt zur neuen Strophe: „Sprecht sie, klatscht dazu, dann singt sie.“",
+    "kinder": "Malen den Refrain gelb an und füllen die Felder abwechselnd mit S und R.\nErgänzen den Lückentext.\nDichten zu zweit eine Strophe, zum Beispiel: „Die kleine Maus, die kleine Maus, die tanzte durch das ganze Haus.“ und singen sie leise.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Strophe und Refrain"
+     }
+    ],
+    "kommentar": "Am Text wird sichtbar, was vorher zu hören war: zwei Zeilen kommen wörtlich wieder. Die Reihe aus S und R hält den Aufbau fest.",
+    "auftrag": [
+     "11 Minuten",
+     "Male den Refrain an, schreibe S und R und dichte eine Strophe.",
+     "Zu zweit",
+     "Wortkarten, Aufstehen und Hinsetzen",
+     "Fertig, wenn alle Felder gefüllt sind.",
+     "Mit dem Nachbarpaar vergleichen",
+     "Blatt „Strophe und Refrain“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere Vogelhochzeit",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Führt das Lied auf: Strophe 1, zwei eigene Strophen der Kinder, die Lehrkraft stützt leise.\nFragt: „Wer wusste bei der neuen Strophe, was danach kommt? Warum?“\nFragt: „War die Melodie der neuen Strophe auch neu?“\nBlitzlicht: „Am Refrain mag ich …“ oder „Schwer war …“",
+    "kinder": "Freiwillige Paare tragen ihre Strophe vor, alle singen den Refrain und spielen die Hölzer.\nAntworten: „Danach kommt immer Fiderallala.“\nStellen fest: „Die Wörter waren neu, die Melodie war wie vorher.“\nSagen einen Satz oder geben das Wort weiter.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Klanghölzer"
+     }
+    ],
+    "kommentar": "Die eigenen Strophen zeigen, dass Strophen wechseln dürfen und der Refrain trotzdem passt. Damit wird der Unterschied am eigenen Beispiel gesichert."
+   }
+  ],
+  "material": "8 bis 10 Paar Klanghölzer\nJe Kind: 1 Blatt und 1 gelber Stift\nVogelfigur oder Vogelbild, Lautsprecher für die App",
+  "notizen": "Plan B\n– Keine Klanghölzer: beim Refrain auf die Schenkel patschen.\n– Kinder finden keine Reime: ein Reimpaar anbieten (Maus und Haus, Katze und Tatze).\nErwartete Ergebnisse\n– Reihe auf dem Blatt: S R S R S R S R.\n– Text der Strophen ist neu, Text des Refrains bleibt gleich.\nOrganisation\n– Niemand muss allein singen oder vortragen. Sprechen, zu zweit oder im Chor zählt genauso.\nSicherheit\n– Klanghölzer nicht in Gesichtshöhe schwingen.",
+  "sachanalyse": "Strophe und Kehrreim\n– Eine Strophe ist eine in sich geschlossene Einheit aus mehreren Verszeilen, die oft regelmäßig wiederkehrt [[muadstro 1]]\n– In einem Strophenlied werden alle Strophen nach der gleichen Melodie gesungen [[muadstrol 1]]\n– Der Refrain oder Kehrreim wiederholt Worte am Schluss der Strophen [[muadkehr 1]]\n– Das altfranzösische Ursprungswort bezeichnete eine wiederkehrende Melodie oder wiederkehrende Worte [[muadref 1]]\nVerwandte Namen und Teile\n– In der Popmusik heißt die Strophe Verse und der Refrain Chorus, der Chorus behält seinen Text [[muaverse 1]]\n– Ein Vorspiel ist ein einleitendes Musikstück [[muadvor 1]]\n– Ein Zwischenspiel ist verbindende Instrumentalmusik, zum Beispiel zwischen den Strophen [[muadzwi 1]]\nWege für Klasse 1 und 2\n– Bei einem neuen Lied mit Refrain lernen die Kinder zuerst nur den Refrain, die Strophen singt die Lehrkraft [[muawege 27]]\n– Die Klangstäbe setzen nur beim Refrain ein [[muawege 27]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Melodieteile im Echo nachsingen, lesen kurze Sätze und halten Vereinbarungen zum Umgang mit Instrumenten ein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine kurze Liedzeile nachsingen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Liedzeilen lesen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "ein Instrument ruhig halten, bis es an der Reihe ist",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Refrain ist der Teil, der am lautesten ist."
+    },
+    {
+     "t": "Eine neue Strophe braucht auch eine neue Melodie."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Einsatzkind und Wortkarte für Kinder, die den Einsatz noch nicht hören",
+     "art": "diff"
+    },
+    {
+     "t": "Einsatz geben und eigene Strophe für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Strophe und Refrain mit Wortkarten einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Klanghölzer bereitlegen und Ruhehaltung üben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Die Vogelhochzeit“ in der App anhören und die ersten vier Strophen üben",
+    "tage": 1
+   },
+   {
+    "t": "Klanghölzer zählen und Wort- und Rollenkarten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Lautsprecher prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Strophe und Refrain",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Strophe",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Refrain",
+      "r": "",
+      "bild": "zeichen:kreis"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Hölzer",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Refrainchor",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Strophen",
+      "r": "",
+      "bild": "zeichen:lesen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Zwischenspiel für die Vögel",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Zwischen zwei Strophen soll nur Instrumentenmusik klingen. Das heißt Zwischenspiel. Die Hölzergruppe spielt acht Schläge.“\nSingt zwei Strophen mit Zwischenspiel und fragt: „War das Strophe, Refrain oder etwas anderes?“",
+   "kinder": "Zählen acht Schläge leise mit, setzen das Zwischenspiel zwischen Refrain und nächste Strophe und sagen: „Da singt keiner.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Klanghölzer"
+    }
+   ],
+   "kommentar": "Ein dritter Teil ohne Gesang schärft den Blick auf die beiden anderen. Lohnt sich, wenn die Einsätze sicher sind. Für das Stundenziel ist er nicht nötig."
+  },
+  "dida": {
+   "exemplar": "„Die Vogelhochzeit“ mit vielen Strophen und kurzem Kehrreim steht für Lieder, in denen Erzählen und Wiederkehren abwechseln. An ihr lässt sich ablesen, warum man bei einem solchen Lied schon nach kurzer Zeit mitsingen kann.",
+   "gegenwart": "Beim Geburtstag, im Morgenkreis und bei Liedern im Radio erleben Kinder, dass sie einen Teil laut mitsingen und bei anderen nur summen. Diese Erfahrung bekommt heute zwei Namen und lässt sich am eigenen Singen prüfen.",
+   "zukunft": "Strophe und Refrain tragen später das Beschreiben mit Buchstaben, das Rondo mit seinem wiederkehrenden Hauptteil und Begriffe wie Verse und Chorus. Auch das Erfinden eigener Strophen lässt sich auf andere Lieder übertragen.",
+   "struktur": "Die Melodie einer Strophe ist jedes Mal dieselbe, ihr Text wechselt. Der Refrain folgt auf jede Strophe und behält Text und Melodie. Erst diese Beziehung erklärt, warum der Chor beim Refrain sofort einsetzen kann.",
+   "zugang": "Die Kinder stehen auf, sobald etwas wiederkommt, und finden den Refrain so ohne Fachwort. Danach begrenzt eine Spielregel das Instrument auf den Refrain. Wer falsch einsetzt, hört es selbst und kann beim nächsten Mal genauer warten.",
+   "reduktion": "Ausgewählt sind Strophe und Refrain. Vorspiel und Nachspiel bleiben am Rand, Buchstabenformen ganz weg. „Der Refrain ist immer gleich“ gilt für dieses Lied und die meisten Kinderlieder und wird so auch nur an ihm gezeigt.",
+   "methodik": "Zuerst singt die Lehrkraft die Strophen, damit die Klasse sofort beim Refrain mitwirken kann. Die Hölzer kommen erst, wenn der Refrain sitzt, sonst ginge das Hören im Spielen unter. Das Blatt folgt, weil S und R eine gehörte Folge festhalten.",
+   "diff": "Alle singen den Refrain, spielen oder zeigen den Einsatz und ordnen das Blatt. Basis: Kind mit Einsatzzeichen, Wortkarte, Aufstehen und Hinsetzen für S und R. Erweitert: Einsatz selbst geben, eigene Strophe reimen und singen. Entschieden wird im ersten Durchgang mit Hölzern an den Einsätzen.",
+   "schwierig": "Hölzer klingen auch in der Strophe: kurz stoppen, Hölzer an die Schultern, letzte Strophenzeile allein hören. Kinder verwechseln Strophe und Refrain: Wortkarte hochhalten, während der Teil klingt. Die eigene Zeile passt nicht zur Melodie: erst sprechen und klatschen, dann Wörter kürzen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören von zwei Strophen durch Aufstehen an der richtigen Stelle den wiederkehrenden Refrain zeigen.",
+   "Die Schülerinnen und Schüler können mit Klanghölzern genau nur beim Refrain das Lied begleiten.",
+   "Die Schülerinnen und Schüler können am Liedtext und an den Feldern auf dem Blatt in der richtigen Reihenfolge Strophe und Refrain mit S und R notieren.",
+   "Die Schülerinnen und Schüler können am gemeinsam gesungenen Lied mit einem Satz über Text und Melodie den Unterschied zwischen Strophe und Refrain beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Vogelhochzeit: Strophe und Refrain",
+   "s": {
+    "titel": "Strophe und Refrain",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: einen gelben Stift. Singt zuerst „Die Vogelhochzeit“.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Der **Refrain** kommt immer wieder. Male ihn gelb an.",
+     "loesung": "Gelb: die zwei Zeilen mit „Fiderallala“.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Ein Vogel wollte Hochzeit machen in dem grünen Walde."
+      ],
+      [
+       "Fiderallala, fiderallala, fiderallalalala!"
+      ],
+      [
+       "Die Amsel war die Braute, trug einen Kranz von Raute."
+      ],
+      [
+       "Fiderallala, fiderallala, fiderallalalala!"
+      ]
+     ],
+     "zl": 4,
+     "sp": 1,
+     "kopf": false,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Nach jeder **Strophe** kommt der Refrain. Ihr singt vier Strophen. Schreibe S für Strophe und R für Refrain.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "S",
+       "[R]",
+       "[S]",
+       "[R]",
+       "[S]",
+       "[R]",
+       "[S]",
+       "[R]"
+      ]
+     ],
+     "zl": 1,
+     "sp": 8,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "",
+     "text": "In jeder Strophe ist der Text [neu]. Im Refrain ist der Text [gleich].",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Dichte eine neue Strophe. Sie soll sich reimen. Singt sie mit dem Refrain.",
+     "loesung": "Zum Beispiel: Die kleine Maus, die kleine Maus,\ndie tanzte durch das ganze Haus.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ],
+   "von": "ab:musik/formen#k2"
+  }
+ ]
+}

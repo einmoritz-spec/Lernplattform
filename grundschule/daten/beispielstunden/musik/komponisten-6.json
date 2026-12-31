@@ -1,0 +1,596 @@
+{
+ "thema": "musik/komponisten",
+ "titel": "Zwei Töne, ein Gruß: Wir erfinden Melodien für „Guten Morgen“",
+ "kurz": "Paare erfinden aus einem hohen und einem tiefen Ton eine Melodie für „Guten Morgen“. Die Klasse singt jede nach ihren Punkten.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "musik/bausteine",
+  "musik/lieder-lernen"
+ ],
+ "plan": {
+  "grobziel": "Eigene kleine Melodien aus zwei Tönen erfinden, mit Punkten sichtbar machen und singen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-18",
+    "t": "eigene musikalische Ideen visualisieren"
+   }
+  },
+  "kinderziel": "Heute erfinde ich zu zweit eine Melodie, die alle singen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen des Kuckucksrufs",
+     "mass": "mit der Hand",
+     "inhalt": "hohe und tiefe Töne",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "gemeinsam mit der zeigenden Lehrkraft",
+     "erw": "auch an der zweiten Stelle im Lied, die mit denselben Tönen beginnt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus einem hohen und einem tiefen Ton",
+     "mass": "zu zweit",
+     "inhalt": "eine Melodie für „Guten Morgen“",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit festgelegtem ersten und letzten Ton",
+     "erw": "mit einem zweiten Teil aus vier weiteren Tönen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Punkten in zwei Reihen",
+     "mass": "für andere lesbar",
+     "inhalt": "die eigene Melodie",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Umfahren der gelegten Steine",
+     "erw": "für beide Teile und mit einer Begründung für den Schluss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den Punkten auf dem Blatt",
+     "mass": "gemeinsam in der Klasse",
+     "inhalt": "die Melodien anderer Kinder",
+     "op": "singen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Handzeichen zu jedem Ton",
+     "erw": "mit einem gepatschten Grundschlag dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Beispielen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was bei jeder Melodie neu ist und was gleich bleibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „gleich“ und „neu“",
+     "erw": "auch, wer die Melodie erfunden hat und wer sie singt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Töne im Kuckuckslied",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt mit der Klasse die erste Strophe von „Kuckuck, Kuckuck, ruft’s aus dem Wald“.\nSingt nur „Kuckuck“ und zeigt mit der Hand hoch und tief: „Was macht meine Hand?“\nSagt: „Zeigt im Lied mit. Wo kommen diese beiden Töne später noch einmal, mit anderen Worten?“\nZeigt die Zeile unter dem Titel: „Beim Text steht ein Name. Bei der Melodie steht nur Volksweise, kein Name. Heute erfindet ihr Melodien, und eure Namen stehen dabei.“",
+    "kinder": "Singen mit, zuerst mit der App, dann ohne.\nAntworten: „Der erste Ton ist hoch, der zweite tief.“ Zeigen und singen „Kuckuck“.\nSingen noch einmal, zeigen mit und finden: „Bei Frühling, Frühling.“\nSagen das Ziel mit eigenen Worten: „Wir denken uns eine Melodie aus.“",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Kuckuck, Kuckuck, ruft’s aus dem Wald“"
+     }
+    ],
+    "kommentar": "Der Ruf liefert das ganze Tonmaterial der Stunde. Wer ihn im Ohr hat, braucht zum Erfinden kein Instrument."
+   },
+   {
+    "phase": "Gleiche Worte, neue Melodie",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeichnet zwei Reihen an die Tafel, oben „hoch“, unten „tief“, darunter Gu, ten, Mor, gen. Heftet Beispiel A mit vier Magneten.\nSingt den Anfangston auf „Kuckuck“ an, zeigt auf die Magnete und singt A mit allen. Danach Beispiel B.\nFragt: „Was ist gleich geblieben? Was ist neu?“\nBittet ein Kind, einen einzigen Magnet zu verschieben. Zeigt, alle singen. Wiederholt das mit zwei weiteren Kindern.",
+    "kinder": "Lesen die Silben und sprechen „Guten Morgen“ auf vier Schläge.\nZeigen mit der Hand und singen A und B.\nAntworten: „Die Worte sind gleich, die Melodie ist neu.“\nVerschieben einen Magnet. Alle singen die neue Melodie.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild und Beispiele"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Magnete, wenn vorhanden Klangbausteine c und a"
+     }
+    ],
+    "kommentar": "Ein verschobener Magnet verändert die ganze Melodie. Damit ist die Arbeitsweise gezeigt, die jedes Paar gleich selbst nutzt: legen, singen, ändern."
+   },
+   {
+    "phase": "Zu zweit: legen, singen, ändern",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt jedem Paar ein Blatt und acht Steine aus und liest Aufgabe 1 und 2 vor. Ein Paar macht den ersten Schritt vor.\nSingt den Kuckucksruf leise an, damit alle dieselben Töne im Ohr haben. Wiederholt das alle drei Minuten.\nHört an jedem Tisch zu und singt mit: „Zeig mir mit der Hand, wohin es geht.“\nFragt: „Welchen Schluss wollt ihr, hoch oder tief? Warum?“",
+    "kinder": "Legen in jede Spalte einen Stein.\nNehmen die Töne leise summend auf.\nSingen mit halber Stimme und zeigen, tauschen einen Stein, singen wieder.\nVergleichen mindestens zwei Melodien, entscheiden sich, malen Punkte und schreiben ihre Namen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Melodie aus zwei Tönen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Starthilfe"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 8 Muggelsteine, Knöpfe oder Papierkreise"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Steine lassen sich ohne Radieren verschieben. Erst der Vergleich von zwei Fassungen macht aus dem Legen ein Auswählen.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt eine Melodie, singt sie, tauscht einen Stein. Malt die Melodie, die euch am besten gefällt.",
+     "Zu zweit",
+     "Beispiele an der Tafel, Starthilfe, Lehrkraft",
+     "Fertig, wenn vier Punkte und zwei Namen auf dem Blatt stehen.",
+     "Ein Kind zeigt auf die Punkte, beide singen. Passt es?",
+     "Blatt „Unsere Melodie“, Aufgabe 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit der Starthilfe: Der erste Stein liegt hoch, der letzte tief. Das Paar entscheidet nur über die beiden Steine in der Mitte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 3 auf dem Blatt: einen zweiten Teil zu „alle Kinder“ erfinden und beide Teile ohne Pause hintereinander singen."
+     }
+    ]
+   },
+   {
+    "phase": "Die Klasse singt eure Melodie",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Ruft die Paare nacheinander auf. Eines hält das Blatt, eines zeigt auf die Punkte.\nGibt den Anfangston und zählt ein. Alle zeigen erst stumm mit der Hand, dann singen alle zweimal.\nFragt das Paar: „Klang es so, wie ihr es euch gedacht habt?“\nHängt das Blatt auf. Fragt nach jedem vierten Paar: „Welche zwei Melodien sind gleich oder fast gleich?“",
+    "kinder": "Sagen ihre Namen: „Ausgedacht von Emil und Sara.“\nZeigen die Tonfolge mit der Hand und singen sie zusammen.\nAntworten mit Daumen oder zeigen noch einmal, was gemeint war.\nVergleichen die Punkte: „Bei denen ist nur der letzte Ton anders.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Melodie aus zwei Tönen"
+     },
+     {
+      "typ": "frei",
+      "name": "Magnete, wenn vorhanden Dokumentenkamera"
+     }
+    ],
+    "kommentar": "Hier singt nicht das Paar vor, sondern die Klasse singt für das Paar. Das nimmt die Scheu und prüft zugleich, ob die Punkte ohne Erklärung lesbar sind."
+   },
+   {
+    "phase": "Reflexion: Was war neu, was blieb gleich?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Zeigt auf zwei verschiedene Blätter und lässt beide singen: „Was ist gleich, was ist neu? Wer hat es sich ausgedacht?“\nFragt reihum einige Kinder: „Was habt ihr geändert, bis es euch gefiel?“\nSchreibt den Merksatz an und lässt ihn sprechen.\nZieht ein Blatt aus der Reihe: „Mit dieser Melodie begrüßen wir uns morgen. Jeden Tag kommt eine andere dran.“ Alle singen sie zum Schluss.",
+    "kinder": "Singen und antworten: „Die Worte sind gleich, die Töne gehen anders. Das waren Emil und Sara.“\nErzählen zum Beispiel: „Zuerst war alles hoch, das war langweilig.“ Wer nichts sagen mag, gibt weiter.\nSprechen: „Wir haben uns Melodien ausgedacht. Andere können sie singen.“\nSingen die gezogene Melodie.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild und Beispiele"
+     },
+     {
+      "typ": "frei",
+      "name": "Blätter aller Paare an der Tafel"
+     }
+    ],
+    "kommentar": "Das Ziehen entscheidet über den ersten Tag, nicht eine Abstimmung über die schönste Melodie. So kommt jedes Paar an die Reihe."
+   }
+  ],
+  "material": "Je Paar: 8 Muggelsteine, Knöpfe oder Papierkreise, 1 Bleistift, 1 Buntstift\nLehrkraft: Tafel, 4 Magnete, weitere Magnete zum Aufhängen der Blätter\nWenn vorhanden: Klangbausteine oder Glockenspiel mit den Tönen c und a, ersatzweise die Stimme",
+  "notizen": "Plan B\n– Ohne digitale Tafel: Lied frei anstimmen und den Anfang als Kuckucksruf singen.\n– Zeit knapp: Im Klassenkonzert jede Melodie nur einmal singen.\n– Ungerade Kinderzahl: eine Dreiergruppe, ein Kind zeigt, zwei singen.\nErwartete Ergebnisse\n– Vier Silben und zwei Töne ergeben 16 mögliche Melodien. Doppelte sind also gut möglich und ein Anlass zum Vergleichen.\n– Beispiele: hoch, tief, hoch, tief oder tief, tief, hoch, hoch.\nTöne\n– Wie am Liedanfang im Liederbuch: hoch ist c, tief ist das a darunter. Jede Silbe dauert einen Schlag.\nOrganisation\n– Niemand muss allein vorsingen. Die Paare zeigen, die ganze Klasse singt.\n– Bei zwölf Paaren bleiben je Paar etwa 45 Sekunden. Das nächste Paar steht schon bereit.\n– Damit sich die Paare beim Erfinden hören: singen mit halber Stimme.",
+  "sachanalyse": "Wer sich eine Melodie ausdenkt\n– Komponistin oder Komponist ist, wer ein Musikwerk schafft [[mudkompn 1]]\n– Den Text zu einem Lied dichtet die Textdichterin oder der Textdichter [[mudtextd 1]]\n– Joseph Haydn komponierte 1796/97 zu Ehren von Kaiser Franz II. eine Melodie auf ein Gedicht von Leopold Haschka [[mublwhym 32]]\n– Dieselbe Melodie verwendete Haydn 1797 auch in einem Streichquartett, dem „Kaiserquartett“ [[mublwhym 32–33]]\n– Wird die ursprüngliche Fassung eines Stücks bearbeitet, entsteht ein Arrangement [[mudarrm 1]]\n– Clara Schumann erhielt neben dem Klavierunterricht auch Unterricht in Musiktheorie und Komposition [[mudndschu 1]]\nHohe und tiefe Töne\n– Eine Melodie ist eine Folge von Tönen unterschiedlicher Höhe und Dauer, die eine geschlossene Einheit bildet [[mubllmel 1]]\n– Die Rufterz ist die Bewegung zwischen einem höheren Rufton und der tieferen Ruhelage. Von ihr geht die Melodik in Liedern aus, die Kinder selbst weitergeben und erfinden [[musknlied 1]]\n– In Tonsilben heißt die Rufterz so–mi, sie ist eine kleine Terz [[muswess 36]]\n– Kinder können Tonhöhenunterschiede hören, mit Handzeichen zeigen und singen [[mudflpm 14]]\n– Der Anfangston wird durch ein Vorspiel oder durch Ansingen gegeben und summend aufgenommen [[muawege 9]]",
+  "lernvoraussetzungen": "Die Kinder singen gemeinsam in der Klasse und klatschen Silben. „Hoch“ und „tief“ als Wörter für Töne werden im Einstieg noch einmal mit der Hand geklärt. Partnerarbeit nach zwei bis drei Schritten ist geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen vorgesungenen Ton summend aufnehmen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "kurze Wörter in Silben gliedern",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "sich zu zweit auf eine Lösung einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Mögliche Verwechslung: Hoch wird laut gesungen und tief leise."
+    },
+    {
+     "t": "Mögliche Schwierigkeit: Nach einem Wechsel wird der zweite von zwei gleichen Tönen noch höher oder tiefer gesungen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Starthilfe mit festem ersten und letzten Ton",
+     "art": "diff"
+    },
+    {
+     "t": "Zweiter Teil zu „alle Kinder“ für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter hoch, tief, gleich und neu mit Handzeichen verbinden",
+     "art": "sprache"
+    },
+    {
+     "t": "Steine in Achterportionen abzählen, Paare vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Blatt „Unsere Melodie“ einmal je Paar kopieren, Starthilfe drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Beispiele A und B auf den Tönen des Kuckucksrufs probesingen",
+    "tage": 1
+   },
+   {
+    "t": "Acht Steine je Paar abzählen, Tafelraster anzeichnen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild und Beispiele",
+    "art": "text",
+    "text": "Unsere Melodien aus zwei Tönen\n\nBeispiel A\nGu   hoch\nten   tief\nMor   hoch\ngen   tief\n\nBeispiel B\nGu   hoch\nten   hoch\nMor   tief\ngen   tief\n\nMerksatz\nWir haben uns Melodien ausgedacht. Andere können sie singen."
+   },
+   {
+    "id": "k2",
+    "name": "Starthilfe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "1. Gu: hoch\n2. gen: tief\n3. Was kommt in die Mitte? Probiert und singt."
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Melodien hintereinander",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    4,
+    5
+   ],
+   "lehrer": "Hängt zwei Blätter nebeneinander und lässt sie ohne Pause hintereinander singen.\nTauscht die Blätter: „Welche Reihenfolge gefällt euch besser? Woran liegt das?“ Danach probieren je zwei Paare ihre eigenen Blätter aus.",
+   "kinder": "Singen acht Töne am Stück und zeigen mit.\nSingen beide Reihenfolgen, einigen sich und nennen einen Grund, zum Beispiel: „So hört es tief auf.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Blätter der Paare"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Klasse sicher nach Punkten singt. Aus zwei kurzen Melodien wird eine längere, und wieder entscheiden die Kinder über die Reihenfolge."
+  },
+  "dida": {
+   "exemplar": "Vier Silben und zwei Töne sind die kleinste Fassung einer Aufgabe, vor der auch erwachsene Erfinder von Liedern stehen: Zu Worten soll eine Melodie entstehen. Am kleinen Beispiel ist jede Entscheidung hörbar, auch die über einen einzigen Ton.",
+   "gegenwart": "„Guten Morgen“ sagt oder singt die Klasse jeden Tag. Wenn der Gruß morgen mit einer Melodie von Emil und Sara klingt, hat das Erfinden sofort einen Platz im Schulalltag. Das Kuckuckslied liefert dafür zwei Töne, die leicht im Ohr bleiben.",
+   "zukunft": "In den nächsten Jahren kommen mehr Töne, Notenlinien und die Namen berühmter Musikerfinder dazu. Die Kinder wissen dann schon: Punkte oben und unten sagen anderen, was sie singen sollen, und hinter jeder Melodie steckt jemand, der sich entschieden hat.",
+   "struktur": "Text und Melodie sind zweierlei: Die Worte bleiben gleich, während die Tonfolge wechselt. Eine Melodie ist durch ihre Reihenfolge von hoch und tief bestimmt. Der Punkt auf dem Blatt verbindet die Idee des einen mit dem Singen der anderen.",
+   "zugang": "Den Kuckucksruf können alle sofort singen und mit der Hand zeigen. Der verschobene Magnet überrascht: Eine kleine Bewegung an der Tafel, und derselbe Gruß klingt anders. Daraus entsteht die Lust, selbst zu schieben.",
+   "reduktion": "Nur zwei Tonhöhen, alle Silben gleich lang, keine Notenlinien und keine Notennamen für die Kinder. Statt der Fachwörter für die Rollen heißt es „ausgedacht von“. Die Vereinfachung trägt, weil auch zwei Töne schon verschiedene Melodien ergeben.",
+   "methodik": "Erfunden wird zu zweit, damit immer eines zeigen und eines singen kann. Gelegt wird vor dem Malen, sonst würde der erste Einfall gleich festgeschrieben. Auf Instrumente wird beim Erfinden verzichtet, weil zwölf Paare gleichzeitig ihre eigene Stimme dann nicht mehr hören würden.",
+   "diff": "Alle erfinden eine Melodie aus vier Tönen und schreiben sie mit Punkten auf. Basis bekommt Anfang und Schluss vorgegeben und entscheidet über die Mitte. Erweitert erfindet einen zweiten Teil. Entschieden wird nach drei Minuten: Wer noch nicht gesungen hat, bekommt die Starthilfe.",
+   "schwierig": "Hoch wird laut: Den hohen Ton einmal bewusst leise singen lassen. Ein Paar legt nur und singt nicht: Dazusetzen, den Kuckucksruf ansingen und die Steine gemeinsam absingen. Ein Paar legt zwei Steine in eine Spalte: Fragen, welchen Ton die Silbe bekommen soll."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Singen des Kuckucksrufs mit der Hand hohe und tiefe Töne unterscheiden.",
+   "Die Schülerinnen und Schüler können aus einem hohen und einem tiefen Ton zu zweit eine Melodie für „Guten Morgen“ erfinden.",
+   "Die Schülerinnen und Schüler können mit Punkten in zwei Reihen für andere lesbar die eigene Melodie aufschreiben.",
+   "Die Schülerinnen und Schüler können nach den Punkten auf dem Blatt gemeinsam in der Klasse die Melodien anderer Kinder singen.",
+   "Die Schülerinnen und Schüler können an zwei Beispielen mit eigenen Worten erklären, was bei jeder Melodie neu ist und was gleich bleibt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Melodie aus zwei Tönen",
+   "s": {
+    "titel": "Unsere Melodie",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Legt in jede Spalte einen Stein: hoch oder tief. Singt. Tauscht einen Stein und singt noch einmal.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "hoch",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "tief",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "Gu",
+       "ten",
+       "Mor",
+       "gen"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": false,
+     "zh": 14,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "24,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Welche Melodie gefällt euch am besten? Malt für jeden Stein einen Punkt.",
+     "loesung": "Zum Beispiel:",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "hoch",
+       "[●]",
+       "",
+       "",
+       "[●]"
+      ],
+      [
+       "tief",
+       "",
+       "[●]",
+       "[●]",
+       ""
+      ],
+      [
+       "",
+       "Gu",
+       "ten",
+       "Mor",
+       "gen"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": false,
+     "zh": 14,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "24,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "Ausgedacht von:  ________________  und  ________________",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Wie geht eure Melodie weiter? Malt Punkte und singt beide Teile.",
+     "loesung": "Zum Beispiel:",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "hoch",
+       "[●]",
+       "[●]",
+       "",
+       ""
+      ],
+      [
+       "tief",
+       "",
+       "",
+       "[●]",
+       "[●]"
+      ],
+      [
+       "",
+       "al",
+       "le",
+       "Kin",
+       "der"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": false,
+     "zh": 14,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "24,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    }
+   ]
+  }
+ ]
+}

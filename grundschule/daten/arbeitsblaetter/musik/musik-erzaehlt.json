@@ -1,0 +1,515 @@
+{
+ "thema": "musik/musik-erzaehlt",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Welches Tier hörst du?",
+   "kurz": "Karneval der Tiere vorspielen (Nr. 8, 9, 4, 7): Tiere an der Musik erkennen und ein Tier in Bewegung zeigen.",
+   "s": {
+    "titel": "Welches Tier hörst du?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: Musik zum Hören.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Höre. Welches Tier ist es? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Musik 1\n- [Bild 1]\n+ [Bild 2]\n- [Bild 3]\nMusik 2\n- [Bild 1]\n- [Bild 2]\n+ [Bild 3]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/landwirtschaft/haushuhn.webp",
+       "ratio": 1.173
+      },
+      {
+       "src": "bilder/sachunterricht/landwirtschaft/esel.webp",
+       "ratio": 0.927
+      },
+      {
+       "src": "bilder/sachunterricht/voegel/steck-kuckuck.webp",
+       "ratio": 0.75
+      }
+     ],
+     "bh": 17,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Höre. Wer bewegt sich so? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Musik 3\n+ [Bild 1]\n- [Bild 2]\nMusik 4\n- [Bild 1]\n+ [Bild 2]",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/haustiere/landschildkroete.webp",
+       "ratio": 0.651
+      },
+      {
+       "src": "bilder/sachunterricht/haustiere/goldfisch.webp",
+       "ratio": 0.595
+      }
+     ],
+     "bh": 17,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Male ein neues Tier. Spiele, wie es geht. Die anderen raten: langsam oder schnell?",
+     "loesung": "Zum Beispiel: Schnecke, langsam.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 20,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Schnell und langsam, laut und leise bei den Tieren",
+   "kurz": "Karneval der Tiere vorspielen (Nr. 4, 3, 1): Tempo und Lautstärke hören und Musik für ein eigenes Tier planen.",
+   "s": {
+    "titel": "Tiere in der Musik",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: Musik aus dem „Karneval der Tiere“ zum Hören.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Höre. Ist die Musik schnell oder langsam? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Musik",
+       "schnell",
+       "langsam"
+      ],
+      [
+       "1. Schildkröten",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "2. Halbesel (schnelle Tiere)",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "80, 0, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Höre den Löwen. Sein Gebrüll geht hoch und runter. Setze ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Die Töne gehen hinauf: Das Gebrüll wird [lauter].\nDie Töne gehen hinunter: Das Gebrüll wird [leiser].",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Erfinde Musik für ein Tier. Kreuze an. Schreibe, warum sie so klingt.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Mein Tier:  ______________________",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "☐ schnell",
+       "☐ langsam"
+      ],
+      [
+       "☐ laut",
+       "☐ leise"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "",
+     "loesung": "Zum Beispiel: Maus, schnell und leise. Sie ist klein und huscht.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "In der Halle des Bergkönigs: Die Musik steigert sich",
+   "kurz": "Griegs „In der Halle des Bergkönigs“ vorspielen: Lautstärke und Tempo als Kurve zeichnen und die Steigerung umkehren.",
+   "s": {
+    "titel": "In der Halle des Bergkönigs",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: „In der Halle des Bergkönigs“ von Edvard Grieg zum Hören.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Höre: Wie **laut** ist die Musik? Setze in jeder Spalte ein Kreuz. Verbinde die Kreuze zu einer Kurve.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Anfang",
+       "Mitte",
+       "Ende"
+      ],
+      [
+       "sehr laut",
+       "",
+       "",
+       "[X]"
+      ],
+      [
+       "laut",
+       "",
+       "[X]",
+       ""
+      ],
+      [
+       "leise",
+       "X",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7.5,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42, 0, 0, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Höre noch einmal: Wie **schnell** ist die Musik? Zeichne die Kurve genauso.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Anfang",
+       "Mitte",
+       "Ende"
+      ],
+      [
+       "sehr schnell",
+       "",
+       "",
+       "[X]"
+      ],
+      [
+       "schnell",
+       "",
+       "[X]",
+       ""
+      ],
+      [
+       "langsam",
+       "[X]",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7.5,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42, 0, 0, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Die Trolle unter der Erde schlafen ein. Zeichne eine Kurve für die Lautstärke. Erkläre: Was machen Tempo und Instrumente?",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Anfang",
+       "Mitte",
+       "Ende"
+      ],
+      [
+       "sehr laut",
+       "[X]",
+       "",
+       ""
+      ],
+      [
+       "laut",
+       "",
+       "[X]",
+       ""
+      ],
+      [
+       "leise",
+       "",
+       "",
+       "[X]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7.5,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42, 0, 0, 0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "",
+     "loesung": "Zum Beispiel: Sie wird langsamer. Weniger Instrumente spielen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Die Moldau: eine Reise in Musik",
+   "kurz": "Smetanas „Die Moldau“ vorspielen: Stationen ordnen, musikalische Mittel zuordnen und eine neue Station erfinden.",
+   "s": {
+    "titel": "Die Moldau erzählt eine Reise",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: „Die Moldau“ von Bedřich Smetana zum Hören.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Die Moldau entspringt aus zwei Quellen. Sie fließt an einer Jagd und an einer Bauernhochzeit vorbei. Nachts scheint der Mond. Dann kommen die St.-Johann-Stromschnellen. Schließlich erreicht sie die Stadt Prag.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Nummeriere die Stationen in der Reihenfolge der Reise.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Station",
+       "Nummer"
+      ],
+      [
+       "Mondschein",
+       "[4]"
+      ],
+      [
+       "Jagd",
+       "[2]"
+      ],
+      [
+       "Prag",
+       "[6]"
+      ],
+      [
+       "Zwei Quellen",
+       "1"
+      ],
+      [
+       "Stromschnellen",
+       "[5]"
+      ],
+      [
+       "Bauernhochzeit",
+       "[3]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 2,
+     "kopf": true,
+     "zh": 6,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "70, 30",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Höre. Womit erzählt die Musik? Verbinde jedes Mittel mit seiner Station.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Hörner schallen = Jagd\nerst Flöten, dann Klarinette = Zwei Quellen\nschrille Bläser, wirbelnde Streicher = Stromschnellen\nhüpfende Polka = Bauernhochzeit\nbreit und mächtig = Prag\nViolinen mit Dämpfer = Mondschein",
+     "reihe": [
+      5,
+      2,
+      4,
+      1,
+      3,
+      0
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Der Fluss kommt in ein Gewitter. Wie soll diese neue Station klingen? Nenne Instrumente, Tempo und Lautstärke und begründe.",
+     "loesung": "Zum Beispiel: Pauken spielen laut, Geigen ganz schnell. Das klingt nach Sturm.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

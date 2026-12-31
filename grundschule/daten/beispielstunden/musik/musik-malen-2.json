@@ -1,0 +1,544 @@
+{
+ "thema": "musik/musik-malen",
+ "titel": "Der Stift tanzt mit: Zwei Lieder, zwei Bilder",
+ "kurz": "Eine Hälfte singt, die andere malt dazu ohne Pause Linien. Am Ende hören und sehen die Kinder, welches Bild zu welchem Lied gehört.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ruhige und flotte Musik in Bewegung und in gemalten Linien darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "musikalische Unterscheidungsmerkmale (Dynamik, Tempo, Klangfarbe) erkennen, körperlich und grafisch darstellen und mit eigenen Worten beschreiben (DS)"
+   }
+  },
+  "kinderziel": "Heute male ich, wie ein Lied klingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen der beiden Lieder",
+     "mass": "passend zum Tempo",
+     "inhalt": "das ruhige und das flotte Lied mit dem ganzen Körper",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitmachen neben einem sicheren Kind",
+     "erw": "mit einer eigenen Bewegung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Wachsmalstift auf großem Papier",
+     "mass": "bis zum Ende des Liedes ohne Pause",
+     "inhalt": "zu jedem Lied Linien",
+     "op": "malen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Strichkarte als Starthilfe",
+     "erw": "mit selbst gewählten Farben und einem Grund dafür"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor den ausgelegten Bildern",
+     "mass": "mit einem Merkmal des Strichs",
+     "inhalt": "ein Bild dem passenden Lied",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und ein Wort wie „rund“ oder „zackig“",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Malen und Singen in zwei Gruppen",
+     "mass": "aufmerksam",
+     "inhalt": "den Wechsel der Aufgaben auf ein Zeichen",
+     "op": "einhalten"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die hochgehaltene Auftragskarte",
+     "erw": "als Kind, das den Wechsel mit der Karte anzeigt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Stift hat Ohren",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hält einen dicken Wachsmalstift ans Ohr: „Pst. Dieser Stift kann hören.“\nSingt langsam und leise „Wer hat die schönsten Schäfchen“ und lässt den Stift auf einem großen Papier mitgleiten, bis das Lied endet.\nFragt: „Was hat der Stift gehört? Woran seht ihr das?“\nNennt das Ziel: „Heute malt euer Stift zwei Lieder.“",
+    "kinder": "Schauen zu und lauschen.\nSagen zum Beispiel: „Er war ganz langsam.“, „Der Strich ist rund.“, „Als du aufgehört hast, hat er auch aufgehört.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 großes Papier an der Tafel, 1 dicker Wachsmalstift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedtexte für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Der Stift malt keinen Mond und kein Schaf, sondern den Klang. Das sehen die Kinder, bevor sie es selbst versuchen."
+   },
+   {
+    "phase": "Mit dem ganzen Körper malen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stimmt das Schäfchenlied an: „Wiegt euch so, wie das Lied klingt.“ Danach malen alle mit einem unsichtbaren Riesenpinsel in die Luft.\nStimmt „Es tanzt ein Bi-Ba-Butzemann“ flott an: „Und jetzt? Wie bewegt sich dieses Lied?“\nFragt: „Was war anders? Zeigt es erst, dann sagt es.“",
+    "kinder": "Singen die erste Strophe, wiegen sich und malen große, langsame Bögen in die Luft.\nSingen und hüpfen am Platz, malen kleine, schnelle Striche in die Luft.\nZeigen und sagen: „Beim Butzemann will mein Arm schnell sein.“",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Wer hat die schönsten Schäfchen“ und „Es tanzt ein Bi-Ba-Butzemann“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedtexte für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Der große Muskel übt vor der kleinen Hand. Was der Arm in der Luft gemacht hat, muss er auf dem Papier nur wiederholen."
+   },
+   {
+    "phase": "Bild 1: Das Schäfchenlied",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Singen und Musizieren",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Teilt die Klasse in Malkinder und Singkinder und zeigt die Auftragskarten.\nErklärt: „Solange das Lied klingt, läuft der Stift. Ist es still, ruht der Stift.“\nSingt mit den Singkindern die erste Strophe zweimal langsam. Hält die Karten zum Tauschen hoch und wiederholt.",
+    "kinder": "Malkinder lauschen zwei Zeilen lang und ziehen dann ohne Pause Linien über die ganze Blatthälfte.\nSingkinder singen leise und schauen den Stiften zu.\nTauschen die Aufgaben auf das Zeichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Strichkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Papier und Wachsmalstifte"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Wer hat die schönsten Schäfchen“ und „Es tanzt ein Bi-Ba-Butzemann“"
+     }
+    ],
+    "kommentar": "Die Musik kommt von den Kindern selbst. Wer singt, sieht am Stift der anderen, was das eigene Lied bewirkt.",
+    "auftrag": [
+     "Je Gruppe etwa 1 Minute malen, dann Wechsel",
+     "Höre zu und lass den Stift mitlaufen, bis das Lied aus ist.",
+     "Halbe Klasse malt, halbe Klasse singt",
+     "Strichkarten, Vorbild an der Tafel",
+     "Fertig, wenn das Lied zu Ende ist und der Stift ruht.",
+     "Fahr deine Linie mit dem Finger nach und summe dazu",
+     "Bild 1 auf der ersten Blatthälfte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Strichkarte (Bögen, Zacken oder Punkte) aussuchen, in der Luft nachfahren und damit beginnen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Karte beginnen, eine passende Farbe aussuchen und später sagen, warum."
+     }
+    ]
+   },
+   {
+    "phase": "Bild 2: Der Butzemann",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Singen und Musizieren",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt das Blatt umklappen, sodass die leere Hälfte oben liegt, und eine neue Farbe nehmen.\nFragt vor dem Start: „Was macht dein Stift jetzt anders?“\nSingt mit den Singkindern die erste Strophe zweimal flott, zeigt den Wechsel an und singt für die zweite Gruppe noch einmal.",
+    "kinder": "Zeigen mit dem Finger in der Luft, wie der Stift laufen soll.\nMalen zum Butzemann, während die andere Hälfte singt, und tauschen dann.\nLegen den Stift hin, sobald es still ist.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Strichkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Papier und Wachsmalstifte"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Wer hat die schönsten Schäfchen“ und „Es tanzt ein Bi-Ba-Butzemann“"
+     }
+    ],
+    "kommentar": "Dieselbe Aufgabe mit anderer Musik macht den Unterschied sichtbar. Beide Bilder liegen am Ende auf einem Blatt nebeneinander.",
+    "auftrag": [
+     "Je Gruppe etwa 1 Minute malen, dann Wechsel",
+     "Lass den Stift so laufen, wie das neue Lied klingt.",
+     "Halbe Klasse malt, halbe Klasse singt",
+     "Strichkarten, Luftmalen",
+     "Fertig, wenn das Lied zu Ende ist und der Stift ruht.",
+     "Vergleiche beide Hälften: Sehen sie verschieden aus?",
+     "Bild 2 auf der zweiten Blatthälfte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Noch einmal eine Strichkarte wählen, diesmal eine andere als bei Bild 1."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach dem Lied eine Stelle zeigen, an der der Stift etwas Besonderes gehört hat."
+     }
+    ]
+   },
+   {
+    "phase": "Bilderrätsel: Welches Lied ist das?",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Galeriegang",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt immer zwei Kinder ihre Blätter tauschen: „Zeig auf das Schäfchenlied. Woran siehst du es?“\nLegt sechs Blätter in die Mitte, zeigt auf eine Hälfte und lässt die Klasse das vermutete Lied ansingen.\nFragt das Malkind: „Stimmt es? Was hat dein Stift gemacht?“",
+    "kinder": "Zeigen auf ein Bild und sagen: „Das ist der Butzemann, weil der Strich zackig ist.“\nSingen den Anfang des vermuteten Liedes.\nDas Malkind löst auf. Auch ein überraschendes Bild gilt, wenn das Kind es erklärt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bilder der Kinder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten zum Strich"
+     }
+    ],
+    "kommentar": "Wer rät, muss auf den Strich achten und nicht auf schöne Farben. Das Ansingen verbindet das Bild wieder mit dem Klang.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Auf die Bildhälfte zeigen und eine Wortkarte mit Bild dazulegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Einen Satz mit „weil“ sagen und das Malkind etwas fragen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wir singen ein Bild",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Fährt mit dem Finger langsam über ein Bild vom Schäfchenlied, alle singen dazu.\nWiederholt es mit einem Bild vom Butzemann.\nSagt: „Ein Bild, das man zu Musik malt, heißt Hörbild. Sprecht es nach.“\nFragt: „Hat dein Stift heute gut gehört?“ Alle zeigen den Daumen.",
+    "kinder": "Singen beide Lieder zu den Bildern.\nSprechen: „Hörbild“.\nSagen zum Beispiel: „Bei dem langsamen Lied war mein Strich lang und rund.“\nSchätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Bilder der Kinder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedtexte für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Zum Schluss führt das Bild und die Stimmen folgen. So hören und sehen alle noch einmal den Unterschied vom Anfang."
+   }
+  ],
+  "material": "Je Kind: 1 Blatt A3, in der Mitte zu zwei Hälften gefaltet, Unterlage aus Zeitung\nJe Tisch: 1 Becher mit Wachsmalstiften in mindestens 6 Farben, jedes Kind sucht sich zwei aus\nLehrkraft: 1 großes Papier für die Tafel, 1 dicker Wachsmalstift, Kreppband zum Festkleben der Blätter\nFür die Reserve: Buntstifte oder Wachsmalstifte",
+  "notizen": "Plan B\n– Die Kinder singen noch unsicher: Das Liederbuch der App spielt die Melodie. Den Tempo-Regler beim Schäfchenlied auf 75 Prozent stellen, beim Butzemann auf 120 Prozent.\n– Kein Gerät: Die Lehrkraft singt allein, die Singkinder summen mit.\n– Kein A3-Papier: Zwei Blätter A4 je Kind.\nErwartete Ergebnisse\n– Erwartet werden Unterschiede in Größe oder Form des Strichs. Bilder, die sich ähnlich sehen, sind ein guter Anlass zum Nachfragen.\nOrganisation\n– Blätter mit Kreppband festkleben, damit sie nicht rutschen.\n– Name auf die Rückseite, bevor gemalt wird.\n– Beide Lieder in den Tagen davor singen, nötig ist nur die erste Strophe.",
+  "sachanalyse": "Zur Musik malen\n– Bilder, die beim Malen nach Musik entstehen, heißen Hörbilder [[mudhoer 1–2, 6]]\n– Malbewegung, Tempo, Linienführung und Farbwahl sollen sich dabei zunehmend der Musik anpassen [[mudhoer 1–2, 6]]\n– Die Kinder hören erst aufmerksam und ziehen dann zur Musik ohne Pause Linien über das ganze Blatt [[mudhoer 4]]\n– Flächen, die dabei entstehen, werden farbig ausgemalt [[mudhoer 4]]\n– Auf dem Schulhof geht das mit Pflasterkreide und beiden Händen [[mudhoer 4]]\nHören, fühlen, zeigen\n– Bei Stimmungsbildern stellen die Kinder das Gehörte pantomimisch dar, hören noch einmal und wählen passende Farben [[mudhoer 8]]\n– Ob sie dabei gegenständlich oder abstrakt malen, entscheiden sie selbst [[mudhoer 8]]\nHörbild und Klangbild\n– Ein Klangbild entsteht, wenn Kinder zu einzelnen Klängen ein Zeichen malen [[mudhoer 2–4]]\n– Wie Lautstärke oder Klangfarbe gezeichnet werden, ist nicht allgemein vereinbart [[mudoenot 1]]",
+  "lernvoraussetzungen": "Beide Lieder sind in der ersten Strophe bekannt. Lesen und Schreiben sind nicht nötig. Aufträge kommen mündlich und mit Bildkarten. Große Bewegungen mit dem Stift gelingen allen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die erste Strophe beider Lieder mitsingen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "auf ein Zeichen beginnen und aufhören",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "einen dicken Stift locker führen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Einige Kinder könnten einen Butzemann oder Schafe malen wollen. Das Vormachen zeigt deshalb, dass der Stift dem Klang folgt."
+    },
+    {
+     "t": "Manche Kinder könnten weitermalen, wenn das Lied zu Ende ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Strichkarten als Starthilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Freie Farbwahl mit Begründung",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten mit Bild für rund, zackig, lang und kurz",
+     "art": "sprache"
+    },
+    {
+     "t": "Zwei Gruppen mit Auftragskarten, die beide beschäftigt sind",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die erste Strophe von „Wer hat die schönsten Schäfchen“ und „Es tanzt ein Bi-Ba-Butzemann“ täglich kurz singen",
+    "tage": 7
+   },
+   {
+    "t": "A3-Blätter in der Mitte falten, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zeitung und Kreppband auf die Tische legen, je Tisch einen Becher Wachsmalstifte dazustellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Liedtexte für die Lehrkraft",
+    "art": "text",
+    "text": "Lied 1, langsam und leise\nWer hat die schönsten Schäfchen?\nDie hat der gold’ne Mond,\nder hinter unser’n Bäumen\nam Himmel droben wohnt.\n\nLied 2, flott und hüpfend\nEs tanzt ein Bi-ba-butzemann\nin unser’m Haus herum, dideldum,\nes tanzt ein Bi-ba-butzemann\nin unser’m Haus herum.\nEr rüttelt sich, er schüttelt sich,\ner wirft sein Säckchen hinter sich.\nEs tanzt ein Bi-ba-butzemann\nin unser’m Haus herum."
+   },
+   {
+    "id": "k2",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Malen",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Singen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Strichkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 30C12 6 24 6 32 30S50 54 58 30S78 6 94 30'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 46L20 14L34 46L48 14L62 46L76 14L94 46'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='10' cy='30' r='2.5' fill='black'/><circle cx='26' cy='20' r='2.5' fill='black'/><circle cx='42' cy='38' r='2.5' fill='black'/><circle cx='58' cy='22' r='2.5' fill='black'/><circle cx='74' cy='40' r='2.5' fill='black'/><circle cx='90' cy='26' r='2.5' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wortkarten zum Strich",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "rund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 30C12 6 24 6 32 30S50 54 58 30S78 6 94 30'/></svg>"
+     },
+     {
+      "v": "zackig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 46L20 14L34 46L48 14L62 46L76 14L94 46'/></svg>"
+     },
+     {
+      "v": "lang",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 30H94'/></svg>"
+     },
+     {
+      "v": "kurz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M42 30H58'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Farbe für die Flächen",
+   "min": 6,
+   "soz": [
+    "ea"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Blitzlicht"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Zeigt auf ein Bild: „Die Linien haben Felder gebaut. Such dir drei Felder und mal sie so aus, wie das Lied klingt.“\nSingt dabei leise das passende Lied und fragt einzelne Kinder: „Warum diese Farbe?“",
+   "kinder": "Malen drei Flächen in einem Bild aus.\nSagen reihum: „Ich nehme Blau, weil das Lied leise ist.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Bilder der Kinder, Buntstifte oder Wachsmalstifte"
+    }
+   ],
+   "kommentar": "Nach dem Strich kommt die Farbe als zweites Mittel dazu. Lohnt sich, wenn das Bilderrätsel schnell gelöst war. Ohne die Farben ist das Ziel ebenfalls erreicht."
+  },
+  "dida": {
+   "exemplar": "Zwei Lieder mit deutlich verschiedenem Tempo stehen für alle Musik, die Bewegung auslöst. An ihnen erleben die Kinder, dass ein Strich etwas vom Klang festhalten kann, ob ruhig oder flott.",
+   "gegenwart": "Malen und Singen gehören in Klasse 1 zum Schulalltag, meist aber getrennt voneinander. Die beiden Lieder singt die Klasse schon, darum können alle auf den Klang achten und müssen keinen Text lernen.",
+   "zukunft": "Vom Hörbild führt der Weg zum einzelnen Zeichen für einen einzelnen Klang, dann zur Linie für die Tonhöhe und zur Partitur. Auch das Beschreiben von Musik mit passenden Wörtern beginnt hier.",
+   "struktur": "Der Klang steuert die Bewegung, die Bewegung hinterlässt den Strich. Wird das Lied schneller, verändert sich der Arm und mit ihm die Linie. Wer den Weg rückwärts geht, kann vom Strich auf das Lied schließen.",
+   "zugang": "Ein Stift, der hören kann, ist eine Spielidee, in die alle ohne Vorwissen hineinfinden. Die Frage dahinter ist echt: Kann jemand, der nicht zugehört hat, meinem Bild ansehen, welches Lied es war?",
+   "reduktion": "Im Mittelpunkt steht nur der Gegensatz ruhig und flott. Tonhöhe, Rhythmus und einzelne Zeichen bleiben weg, ebenso das Wort Notation. Das Hörbild gilt hier als Spur einer Bewegung. Das ist verkürzt, aber richtig, weil sich Malbewegung und Tempo an die Musik anpassen sollen.",
+   "methodik": "Gesungen wird live und nicht von einer Aufnahme. Dadurch bestimmt die Klasse das Tempo, und keine Gruppe wartet untätig. Der ganze Körper kommt vor dem Papier, damit der Strich groß wird. Beide Bilder entstehen auf einem Blatt, weil der Vergleich dann ohne Suchen gelingt.",
+   "diff": "Alle singen, bewegen sich und malen zwei Bilder. Basis hat eine Strichkarte zum Nachfahren und Wortkarten mit Bild. Erweitert beginnt ohne Karte, wählt Farben mit Grund und spricht einen Satz mit „weil“. Wer nach zwei gesungenen Zeilen noch keinen Strich gemacht hat, bekommt eine Strichkarte angeboten.",
+   "schwierig": "Ein Kind malt ein Schaf: loben und bitten, daneben den Weg des Liedes zu malen. Beide Bilder sehen gleich aus: das Kind noch einmal in der Luft malen lassen und fragen, was der Arm anders macht. Die Singkinder werden leise, weil sie zuschauen: die Lehrkraft singt sichtbar mit und zeigt den Einsatz."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Singen der beiden Lieder passend zum Tempo das ruhige und das flotte Lied mit dem ganzen Körper darstellen.",
+   "Die Schülerinnen und Schüler können mit Wachsmalstift auf großem Papier bis zum Ende des Liedes ohne Pause zu jedem Lied Linien malen.",
+   "Die Schülerinnen und Schüler können vor den ausgelegten Bildern mit einem Merkmal des Strichs ein Bild dem passenden Lied zuordnen.",
+   "Die Schülerinnen und Schüler können beim Malen und Singen in zwei Gruppen aufmerksam den Wechsel der Aufgaben auf ein Zeichen einhalten."
+  ]
+ },
+ "blaetter": []
+}

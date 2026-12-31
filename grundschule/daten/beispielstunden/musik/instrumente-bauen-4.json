@@ -1,0 +1,705 @@
+{
+ "thema": "musik/instrumente-bauen",
+ "titel": "Gleiche Flasche, umgekehrter Ton: unsere Flaschenorgel",
+ "kurz": "Die Kinder vergleichen Anschlagen und Anblasen, erklären, was schwingt, stimmen eine Flaschenorgel und spielen darauf ein eigenes Stück.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Klänge einer Flaschenorgel spielend ordnen und mit Fachwörtern erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-19",
+    "t": "musikalische Sachverhalte unter Verwendung der Fachsprache beschreiben (DS),"
+   }
+  },
+  "kinderziel": "Heute stimme ich mit meiner Gruppe eine Flaschenorgel, spiele darauf ein eigenes Stück und erkläre, was dabei schwingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an drei gleichen Flaschen mit verschieden viel Wasser",
+     "mass": "beim Anschlagen und Anblasen",
+     "inhalt": "die Reihenfolge der Tonhöhen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Vermutungsfeld und dem Anblasen durch die Lehrkraft, wenn kein Ton kommt",
+     "erw": "und die umgekehrte Reihenfolge vor dem Blasen begründet vermuten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Fachwörtern Selbstklinger und Luftklinger",
+     "mass": "in eigenen Sätzen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum sich dieselbe Flasche auf zwei Arten verschieden verhält"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzbausteinen „Beim Anschlagen schwingt …“ und „Beim Anblasen schwingt …“",
+     "erw": "und zusätzlich begründen, wie sich mehr Wasser auf beide Arten auswirkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit vier Flaschen und Wasser",
+     "mass": "nach Gehör von tief bis hoch",
+     "inhalt": "eine Flaschenorgel",
+     "op": "stimmen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Flaschen, die deutlich verschieden klingen",
+     "erw": "mit vier Flaschen, bei denen sich jede Nachbarflasche hörbar unterscheidet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe nach einem eigenen Spielplan",
+     "mass": "in gleichmäßigem Tempo",
+     "inhalt": "ein Stück aus acht Schlägen",
+     "op": "spielen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Flasche je Kind und vier Schlägen, die wiederholt werden",
+     "erw": "mit Pausen, laut und leise und einem Anblasschluss"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Dieselbe Flasche, zwei Antworten",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt zwei gleiche Flaschen hin, eine mit wenig, eine mit viel Wasser.\nSchlägt beide vorsichtig an: „Zeigt mit der Hand, welche höher klingt.“\nBläst dann ohne Erklärung über beide: „Zeigt noch einmal.“\nWartet und fragt: „Was ist passiert?“\nSagt das Ziel: „Ihr baut eine Orgel, spielt darauf und erklärt das Rätsel.“",
+    "kinder": "Hören und zeigen mit der Hand, welche Flasche höher ist.\nStaunen: „Jetzt ist es andersherum!“\nStellen erste Vermutungen auf, etwa „Beim Pusten klingt die Luft.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 gleiche Glasflaschen mit wenig und viel Wasser, 1 Holzschlägel"
+     }
+    ],
+    "kommentar": "Der Widerspruch zwischen den zwei Durchgängen erzeugt die Frage der Stunde. Die Handzeichen halten fest, was jedes Kind gehört hat."
+   },
+   {
+    "phase": "Forschen an drei Flaschen",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt Gruppen auf Plätze mit Handtuch, drei Flaschen, Trichter, Kanne und Schlägel.\nVergibt Rollen: Gießkind, Schlagkind, Blaskind, Schreibkind.\nVereinbart das Stopp-Zeichen und zeigt das vorsichtige Anschlagen am Flaschenbauch.\nLegt fest, wer in jeder Gruppe anbläst, und bläst bei Bedarf selbst.\nFragt: „Was habt ihr vermutet? Was habt ihr gehört?“",
+    "kinder": "Füllen A wenig, B halb, C fast voll.\nSchlagen an und nummerieren.\nTragen die Vermutung zum Anblasen ein.\nBlasen über den Rand, hören und nummerieren.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k4",
+      "name": "Die Flaschenorgel"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 gleiche Glasflaschen, Trichter, Kanne, Holzschlägel, Handtuch"
+     }
+    ],
+    "kommentar": "Erst anschlagen, dann vermuten, dann anblasen: So steht die Erwartung fest, bevor das Ohr sie prüft. Drei Flaschen reichen für den Gegensatz. Nur das Blaskind bläst, so kommt kein Rand an zwei Münder.",
+    "auftrag": [
+     "15 Minuten",
+     "Füllt, schlagt an, vermutet und blast an.",
+     "In der Vierergruppe mit Rollen",
+     "Blatt und Rollen",
+     "Fertig, wenn beide Tabellen ausgefüllt sind.",
+     "Zwei Gruppen vergleichen ihre Zahlen",
+     "Aufgaben 1 und 2 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllt und schlägt an, nimmt beim Anblasen die Hilfe der Lehrkraft und trägt nur das Gehörte ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vermutet vor dem Blasen mit Begründung und prüft ein zweites Mal mit geschlossenen Augen."
+     }
+    ]
+   },
+   {
+    "phase": "Was schwingt?",
+    "min": 13,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt 3 Minuten zum Nachdenken: „Was schwingt, wenn ihr anschlagt? Was, wenn ihr pustet?“\nSammelt Antworten und ergänzt das Tafelbild: Glas, Luft über dem Wasser.\nFührt die Wörter Selbstklinger und Luftklinger ein, schlägt eine Flasche an und bläst dann dieselbe an: „Wann ist sie ein Selbstklinger, wann ein Luftklinger?“\nLässt Aufgabe 3 ausfüllen.",
+    "kinder": "Denken allein, dann mit dem Partnerkind.\nSagen: „Beim Anschlagen schwingt das Glas, das Wasser bremst.“ und „Beim Pusten schwingt die Luft, bei viel Wasser ist wenig Luft da.“\nOrdnen die zwei Arten den neuen Wörtern zu.\nFüllen die Erklärungstabelle aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k4",
+      "name": "Die Flaschenorgel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder haben beide Klänge selbst erzeugt und können nun an Erlebtes anknüpfen. Die Fachwörter ordnen den Unterschied, statt ihn zu ersetzen.",
+    "auftrag": [
+     "10 Minuten",
+     "Erklärt, was jeweils schwingt.",
+     "Erst allein, dann zu zweit",
+     "Tafelbild mit Satzbausteinen",
+     "Fertig, wenn die dritte Tabelle ausgefüllt ist.",
+     "Ein Paar erklärt es der Klasse",
+     "Aufgabe 3 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt mit den Satzbausteinen „Beim Anschlagen schwingt …“ und „Beim Anblasen schwingt …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet auch die Frage zu Mias Flasche und ordnet Selbstklinger und Luftklinger zu."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Luftsäule mit dem Körper",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft: „Viel Wasser, ich puste!“ Alle machen sich klein, weil wenig Luft bleibt, und summen hoch.\n„Wenig Wasser, ich puste!“ Alle strecken sich lang und summen tief.\nSchlägt zum Schluss: „Viel Wasser, ich schlage an!“ Alle summen tief.",
+    "kinder": "Bewegen sich und summen passend, überlegen bei jedem Ruf neu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Platz zum Strecken"
+     }
+    ],
+    "kommentar": "Die Regel wird mit dem Körper angewandt, das lockert und zeigt, wer die zwei Fälle noch verwechselt."
+   },
+   {
+    "phase": "Unsere Orgel: vier Flaschen stimmen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Erkunden"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt die Ränder der drei Forschungsflaschen mit Spülmittel und Papiertuch reinigen. Gibt jeder Gruppe eine vierte Flasche und Klebezettel: „Jedes Kind bekommt eine Flasche. Ordnet die vier beim Anschlagen von tief nach hoch.“\nZeigt, wie man mit kleinen Mengen nachfüllt oder abgießt.\nLässt blind prüfen: Ein Kind schlägt zwei Nachbarflaschen an, die anderen sagen, welche höher ist.",
+    "kinder": "Füllen um, hören, stellen um und gießen nach, bis vier Töne hörbar verschieden sind.\nKleben Nummern 1 (tiefster Ton) bis 4 auf die Flaschen.\nPrüfen einander mit geschlossenen Augen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 weitere gleiche Flasche, Trichter, Kanne, Klebezettel, Spülmittel, Papiertuch"
+     }
+    ],
+    "kommentar": "Beim Stimmen nutzen die Kinder die Regel absichtlich: Wer einen tieferen Ton will, gießt beim Anschlagen Wasser dazu. Das Ohr entscheidet.",
+    "auftrag": [
+     "13 Minuten",
+     "Stimmt vier Flaschen von tief nach hoch.",
+     "In der Vierergruppe",
+     "Tafelbild, Nachbargruppe",
+     "Fertig, wenn die vier Nummern stimmen.",
+     "Blindprobe mit zwei Nachbarflaschen",
+     "Flaschenorgel mit Nummern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stimmt drei Flaschen mit großem Unterschied und hilft beim Kleben der Nummern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Stimmt die vierte Flasche passend ein und erklärt der Gruppe, was bei einer zu hohen Flasche zu tun ist."
+     }
+    ]
+   },
+   {
+    "phase": "Komponieren und üben",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Papierstreifen und zeigt den Spielplan an der Tafel: acht Kästchen, in jedem eine Flaschennummer oder ein Strich für Pause.\nZählt ein Beispiel vor: „1, 2, 4, Pause, 4, 2, 1, Pause“.\nGeht herum: „Welche Nummer spielst du? Wer zählt ein?“",
+    "kinder": "Jedes Kind spielt seine eigene Flasche und bläst nur diese an.\nSchreiben acht Schläge auf.\nÜben langsam, dann in gleichem Tempo.\nPlanen zum Schluss einen Anblaston als Überraschung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Papierstreifen mit 8 leeren Kästchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Flaschenorgeln, Schlägel, Stifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Nummern sind eine eigene Notation, mit der die Gruppe ihr Stück wiederholen kann. Wer seine Flasche hat, muss auf die anderen hören, um richtig einzusetzen.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibt acht Schläge auf und übt sie.",
+     "In der Vierergruppe",
+     "Streifen mit acht Kästchen und Beispiel an der Tafel",
+     "Fertig, wenn das Stück zweimal ohne Stocken klingt.",
+     "Nachbargruppe hört leise zu",
+     "Spielplan und Stück"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt vier Schläge mit drei Flaschen auf und spielt sie zweimal."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant Pausen, laute und leise Schläge und den Anblasschluss."
+     }
+    ]
+   },
+   {
+    "phase": "Konzert der Flaschenorgeln",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt die Gruppen nacheinander spielen, ein Kind erklärt vorher in zwei Sätzen, was bei ihrer Orgel schwingt. Niemand muss allein sprechen.\nGibt den Zuhörenden den Auftrag: „War das Tempo gleich? Stimmt die Erklärung?“",
+    "kinder": "Erklären und spielen ihr Stück.\nHören den anderen Gruppen zu und achten auf Tempo und Erklärung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Flaschenorgeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Spielen und Erklären gehören hier zusammen: Die Gruppe zeigt, dass sie nicht nur klingen lassen, sondern auch begründen kann."
+   },
+   {
+    "phase": "Reflexion: Das Rätsel ist gelöst",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schlägt und bläst die zwei Flaschen vom Einstieg noch einmal: „Wer kann das Rätsel jetzt lösen?“\nFragt: „Ihr wollt, dass eine Flasche beim Pusten tiefer klingt. Was tut ihr, und was passiert dann beim Anschlagen?“\nSammelt je Gruppe eine Rückmeldung zu Tempo und Erklärung.\nDaumenprobe: „Ich kann erklären, was bei meiner Flasche schwingt.“",
+    "kinder": "Erklären: „Beim Anschlagen schwingt das Glas, beim Pusten die Luft.“\nAntworten: „Wasser abgießen. Dann klingt sie angeschlagen höher.“\nGeben Rückmeldung und vergleichen mit der Vermutung vom Anfang.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Flaschen vom Einstieg, Holzschlägel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf die Flaschen vom Anfang zeigt, was dazugelernt wurde. Die Abschlussfrage überträgt die Regel in beide Richtungen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Blind raten",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Ein Kind schlägt seine Flasche an, die anderen raten die Nummer mit geschlossenen Augen. Danach vermutet ihr: Wie klingt sie angeblasen im Vergleich zu Flasche 1?“",
+   "kinder": "Raten die Nummer, sagen ihre Vermutung und hören, wie das Kind seine eigene Flasche anbläst.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Flaschenorgeln mit Nummern"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Konzerte fertig sind, bevor die Zeit um ist. Die Kinder müssen die Umkehrung aktiv anwenden."
+  },
+  "material": "Je Gruppe (6 Gruppen): 4 gleiche Glasflaschen, 1 Trichter, 1 Wasserkanne, 1 Holzschlägel, 1 Handtuch, 4 Klebezettel, Spülmittel, Papiertücher, 1 Papierstreifen mit 8 Kästchen, Stifte\nLehrkraft: 2 Flaschen für den Einstieg, 1 Schlägel, Eimer, Wischtuch, Kehrblech",
+  "notizen": "Plan B\n– Zu wenige Flaschen: Jede Gruppe bleibt bei ihren drei Flaschen, das vierte Kind zählt ein und gibt den Schluss.\n– Zwei Flaschen klingen angeschlagen fast gleich: eine deutlich über die Hälfte füllen.\n– Anblasen gelingt nicht: Rand an die Unterlippe legen und flach darüber blasen, sonst bläst die Lehrkraft.\nOrganisation und Lautstärke\n– Stopp-Zeichen: beide Arme hoch, Schlägel liegen. Gruppen üben leise, nur eine spielt vor.\nSicherheit\n– Flaschen stehen auf dem Handtuch in der Tischmitte, nur mit zwei Händen tragen, sanft anschlagen.\n– Scherben räumt nur die Lehrkraft weg. Nasse Stellen sofort wischen.\n– Aus den Flaschen wird nicht getrunken. Beim Forschen bläst nur das Blaskind, danach jedes Kind nur seine Flasche. Vor jedem Wechsel und nach dem Vormachen durch die Lehrkraft wird der Rand abgewaschen.\nErwartetes Ergebnis\n– Anschlagen: viel Wasser tief. Anblasen: viel Wasser hoch.",
+  "sachanalyse": "Zwei Wege zum Ton\n– Weil jeweils etwas anderes schwingt, verhalten sich gleiche Flaschen beim Anschlagen und Anblasen genau umgekehrt [[kintsch 12]] [[tmwk 76]]\n– Beim Anschlagen schwingt das Glas, viel Wasser bremst es und der Ton wird tiefer [[tmwk 76]]\n– Beim Anblasen schwingt die Luft über dem Wasser, bei viel Wasser ist sie kurz und der Ton höher [[kintsch 12]] [[tmwk 76]]\n– Angeschlagen ist die Flasche ein Selbstklinger, angeblasen ein Luftklinger [[muahs 1]]\nSchwingung und Tonhöhe\n– Ein Klang entsteht, wenn etwas schnell hin und her schwingt [[kintsch 11–12]]\n– Die Frequenz zählt die Schwingungen je Sekunde und wird in Hertz angegeben [[kintsch 12]] [[boeschl18 126]]\n– Holzblasinstrumente ändern die Tonhöhe nicht durch Verlängern des Rohres, sondern verkürzen die schwingende Länge mit Tonlöchern [[muawid 107]]\nDurchführung und Vorstellungen\n– Die Flaschen werden nacheinander vorsichtig angeschlagen und nach der Tonhöhe geordnet [[tmwk 76]]\n– Mit verschieden hoch gefüllten Flaschen lässt sich ein kleines Konzert veranstalten [[kintsch 12]]\n– Viele Grundschulkinder sehen die Handlung als Ursache des Tons, auch wenn sie das Schwingen bemerken [[boeschl18 131–132]]",
+  "lernvoraussetzungen": "Gruppen arbeiten mit Rollen weitgehend selbstständig. Vermutungen werden aufgeschrieben und geprüft. Die Wörter hoch, tief und schwingen sind geläufig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Tonhöhen beim Hören vergleichen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung aufschreiben und prüfen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen übernehmen und behutsam mit Glas umgehen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Mehr Wasser macht den Ton immer höher oder immer tiefer, egal wie man ihn erzeugt."
+    },
+    {
+     "t": "Der Ton entsteht durch das Schlagen oder Pusten selbst.",
+     "b": [
+      "boeschl18",
+      "131–132"
+     ]
+    },
+    {
+     "t": "Beim Anblasen klingt das Wasser."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzbausteine, drei Flaschen und Hilfe beim Anblasen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Begründete Vermutung, vier Flaschen und Anblasschluss für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Selbstklinger, Luftklinger, Luftsäule an der Tafel mit Beispielflasche",
+     "art": "sprache"
+    },
+    {
+     "t": "Flaschen, Trichter und Handtücher vor der Stunde je Gruppe bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "26 gleiche leere Glasflaschen sammeln und spülen (6 Gruppen mit je 4 und 2 für vorn), Flaschen mit Sprung oder ausgebrochenem Rand aussortieren",
+    "tage": 14
+   },
+   {
+    "t": "Drei Flaschen füllen und prüfen, ob sie beim Anschlagen und Anblasen hörbar verschieden klingen. Sind wenig und halb voll angeschlagen fast gleich, die mittlere etwas voller füllen",
+    "tage": 3
+   },
+   {
+    "t": "Je Gruppe ein Tablett mit Flaschen, Trichter, Handtuch und Schlägel packen und auf einen Papierstreifen 8 Kästchen zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Wasserkannen füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Die Flaschenorgel\n\n                    Was schwingt?        viel Wasser klingt\nanschlagen      das Glas                  tief\nanblasen         die Luft                    hoch\n\nSelbstklinger: Das Material selbst schwingt.\nLuftklinger: Die Luft schwingt.\n\nSatzbausteine: Beim Anschlagen schwingt … / Beim Anblasen schwingt …"
+   }
+  ],
+  "dida": {
+   "gegenwart": "Flaschen stehen in jedem Haushalt, und viele Kinder haben schon über einen Flaschenhals gepustet oder mit dem Löffel an Gläser getippt. Dass dieselbe Flasche je nach Art des Spielens gegensätzlich reagiert, überrascht sie.",
+   "zukunft": "Die Frage „Was schwingt hier eigentlich?“ ist der Schlüssel für die Instrumentengruppen, die später bei Orchester und Band wieder auftauchen. Die Flaschennummern bereiten darauf vor, Töne in Noten festzuhalten und nach Plan zu spielen.",
+   "struktur": "Zwei Schallquellen stecken in einem Gegenstand: das Glas und die Luft darüber. Mehr Wasser belastet das Glas und verkürzt zugleich die Luft, darum laufen die beiden Tonreihen gegeneinander. Erst die Art der Anregung entscheidet, welche Reihe man hört.",
+   "exemplar": "An der Flasche zeigt sich, dass die Tonhöhe davon abhängt, was schwingt und wie viel davon. Das lässt sich auf Stabspiel, Flöte und Trommel übertragen, ohne die Physik dahinter zu vertiefen.",
+   "zugang": "Zwei Durchgänge mit denselben Flaschen erzeugen einen Widerspruch, den die Kinder sofort prüfen wollen. Beim Stimmen und Komponieren wird die gefundene Regel zum Werkzeug.",
+   "reduktion": "Die Luft in der Flasche wird vereinfacht als Luftsäule beschrieben, die genaue Physik des Flaschenhalses bleibt weg. Für die Richtung der Tonhöhe stimmt die Vereinfachung. Tonnamen und eine exakte Stimmung werden nicht verlangt.",
+   "methodik": "Geforscht wird mit drei Flaschen, weil zwei Zustände den Gegensatz zeigen und der dritte die Reihenfolge bestätigt. Erst nach der Erklärung kommt eine vierte dazu, damit das Stimmen eine Anwendung ist und jedes Kind eine Flasche hat. Vier Töne lassen sich nach Gehör sicherer trennen als fünf. Stationen mit festem Platz halten Wasser und Glas an einem Ort.",
+   "diff": "Alle forschen, stimmen und spielen. Basis nutzt drei Flaschen, Satzbausteine und vier Schläge, Erweitert begründet die Vermutung, stimmt alle vier Flaschen und plant den Anblasschluss. Die Lehrkraft achtet beim Forschen darauf, wer die Vermutung nur abschreibt, und lässt dort mündlich begründen.",
+   "schwierig": "Kein Ton beim Anblasen: flacher blasen, sonst bläst die Lehrkraft, das Hören bleibt Aufgabe der Gruppe. Zwei Flaschen klingen fast gleich: deutlich mehr Wasser dazu oder weg. Kinder übertragen die Anschlagregel aufs Pusten: die Luftmenge in der Flasche zeigen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an drei gleichen Flaschen mit verschieden viel Wasser beim Anschlagen und Anblasen die Reihenfolge der Tonhöhen vergleichen.",
+   "Die Schülerinnen und Schüler können mit den Fachwörtern Selbstklinger und Luftklinger in eigenen Sätzen erklären, warum sich dieselbe Flasche auf zwei Arten verschieden verhält.",
+   "Die Schülerinnen und Schüler können mit vier Flaschen und Wasser nach Gehör von tief bis hoch eine Flaschenorgel stimmen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe nach einem eigenen Spielplan in gleichmäßigem Tempo ein Stück aus acht Schlägen spielen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "k4",
+   "name": "Flaschenorgel: anschlagen oder anblasen?",
+   "s": {
+    "titel": "Die Flaschenorgel",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** drei gleiche Glasflaschen, Wasser, Trichter, Holzschlägel oder Metalllöffel.\nFülle die Flaschen: A wenig Wasser, B halb voll, C fast voll.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Schlage jede Flasche vorsichtig an. Nummeriere: 1 klingt am tiefsten, 3 am höchsten.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Anschlagen",
+       "A: wenig",
+       "B: halb",
+       "C: fast voll"
+      ],
+      [
+       "Nummer",
+       "[3]",
+       "[2]",
+       "[1]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Bleibt die Reihenfolge beim Anblasen gleich? Trage zuerst deine Vermutung ein. Blase dann über den Rand. Nummeriere wie oben.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Anblasen",
+       "A: wenig",
+       "B: halb",
+       "C: fast voll"
+      ],
+      [
+       "Vermutung",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Ich höre",
+       "[1]",
+       "[2]",
+       "[3]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ergänze die Tabelle. Begründe dann darunter beide Ergebnisse.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Was schwingt?",
+       "Viel Wasser klingt …"
+      ],
+      [
+       "Anschlagen",
+       "[das Glas]",
+       "[tiefer]"
+      ],
+      [
+       "Anblasen",
+       "[die Luft]",
+       "[höher]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "42,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "",
+     "loesung": "Anschlagen: Das Wasser bremst das Glas. Anblasen: Über viel Wasser ist die Luftsäule kurz.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Mias Flasche soll beim Anblasen höher klingen. Was tut sie? Was passiert dann beim Anschlagen?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "",
+     "loesung": "Sie gießt Wasser dazu. Beim Anschlagen klingt die Flasche dann tiefer.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/instrumente-bauen#k4"
+  }
+ ]
+}

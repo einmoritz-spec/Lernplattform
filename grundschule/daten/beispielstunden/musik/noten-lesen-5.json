@@ -1,0 +1,557 @@
+{
+ "thema": "musik/noten-lesen",
+ "quellenThemen": [
+  "musik/genau-hoeren",
+  "musik/bausteine"
+ ],
+ "titel": "Kuckuck! Welcher Ton sitzt über dem Ast?",
+ "kurz": "Die Kinder zeigen zwei Töne mit dem Körper, legen sie über und unter eine Linie und bringen eigene Vogelrufe zum Klingen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Hohe und tiefe Töne mit dem Körper und mit Punkten an einer Linie darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-1",
+    "t": "die musikalischen Gestaltungselemente Lautstärke, Tempo und Tonhöhe durch entsprechende Bewegungen darstellen."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welcher Ton oben ist und welcher unten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören von zwei verschieden hohen Tönen",
+     "mass": "passend zu jedem Ton",
+     "inhalt": "hoch und tief mit dem Körper",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit offenen Augen und gemeinsam mit der Klasse",
+     "erw": "mit geschlossenen Augen, auch wenn der tiefe Ton laut ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Hören eines Rufs",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Töne als Plättchen über und unter der Linie",
+     "op": "anordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "für Rufe aus zwei Tönen",
+     "erw": "für Rufe aus drei Tönen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit zwei bis vier Punkten",
+     "mass": "gemeinsam mit dem Partnerkind",
+     "inhalt": "einen eigenen Vogelruf",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Rufkarte als Vorbild",
+     "erw": "mit vier Punkten und ohne Vorbild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem aufgemalten Ruf",
+     "mass": "mit den Wörtern „hoch“ und „tief“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum er zum gesungenen Ruf passt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und mit einem Wort je Punkt",
+     "erw": "mit einem ganzen Satz zu zwei ähnlichen Rufen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Stimmt der Ruf?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Dreht sich um, hält die Hände an den Mund und singt zweimal „Kuckuck“, erst hoch, dann tief.\nFragt: „Wer hat da gerufen?“\nSingt den Ruf verkehrt herum, erst tief, dann hoch: „Und jetzt? Was ist anders?“\nSagt: „Der Vogel hat zwei Töne. Heute finden wir heraus, welcher Ton oben ist und welcher unten.“",
+    "kinder": "Lauschen und rufen: „Ein Kuckuck!“\nLachen über den falschen Ruf und machen ihn nach.\nSagen zum Beispiel: „Das war falsch herum“ oder „Der zweite Ton geht hoch.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedtext und Rufe für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Glockenspiel mit c’’ und a’, wenn vorhanden"
+     }
+    ],
+    "kommentar": "Der verdrehte Ruf macht aus zwei Tönen ein Rätsel. Alle hören, dass etwas nicht stimmt, auch wenn ihnen die Wörter hoch und tief noch fehlen."
+   },
+   {
+    "phase": "Hoch und tief mit dem ganzen Körper",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt alle aufstehen. Singt langsam „Kuck“ und streckt beide Hände in die Luft, singt „uck“ und legt die Hände auf die Knie.\nSingt mit allen zweimal die erste Strophe von „Kuckuck, Kuckuck, ruft’s aus dem Wald“. Beim Ruf machen alle die Bewegung, sonst wiegen sie sich.\nGibt einzelne Töne auf „u“: „Augen zu. Hände hoch oder Hände auf die Knie?“\nSingt dann den hohen Ton leise und den tiefen kräftig: „Aufgepasst, ich will euch austricksen.“",
+    "kinder": "Singen den Ruf und zeigen beide Töne mit den Händen.\nSingen das Lied zweimal. Bei „Kuckuck“ gehen die Hände hoch und hinunter.\nZeigen mit geschlossenen Augen und schauen dann, was die anderen zeigen.\nMerken: „Leise kann auch hoch sein.“",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Kuckuck, Kuckuck, ruft’s aus dem Wald“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedtext und Rufe für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Der Körper gibt hoch und tief einen Ort, bevor es ein Bild dafür gibt. Die Falle mit laut und leise trennt zwei Eigenschaften, die sich leicht vermischen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Augen offen lassen und die Bewegung mit den anderen mitmachen. Dazu „hoch“ oder „tief“ sprechen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Augen zu. Herausfinden, wo im Lied dieselben zwei Töne noch vorkommen: bei „Frühling, Frühling“ und bei „springen“."
+     }
+    ]
+   },
+   {
+    "phase": "Der Ast an der Tafel",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zieht einen dicken Strich über die Tafel: „Das ist der Ast. Links geht es los, da scheint die Sonne.“ Malt links oben eine kleine Sonne.\nSingt „Kuck“ und hält einen runden Magneten hin: „Über den Ast oder darunter?“\nLässt den zweiten Magneten rechts daneben setzen: „Und jetzt ‚uck‘?“\nZeigt mit dem Finger von links nach rechts, alle singen. Vertauscht die Magnete: „Wie klingt es jetzt?“",
+    "kinder": "Zeigen den Ton zuerst mit den Händen und dann den Platz an der Tafel.\nSetzen den hohen Ton über den Ast und den tiefen darunter.\nSingen, was der Finger zeigt, und hören den verkehrten Ruf vom Anfang wieder.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, 4 runde Magnete, Kreide"
+     }
+    ],
+    "kommentar": "Die senkrechte Tafel zeigt wirklich oben und unten. Auf dem Tisch wäre das für viele noch unklar, deshalb kommt er erst danach."
+   },
+   {
+    "phase": "Rufe hören und legen",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt je Paar eine leere Rufkarte und vier Plättchen aus: „Die Sonne ist oben links.“\nZeigt die Auftragskarten: hören, singen, legen.\nSingt Ruf 1 bis 5 auf „u“, jeden zweimal. Beim zweiten Mal singen alle mit und zeigen die Töne.\nSetzt nach jedem Ruf die Lösung mit Magneten an die Tafel: „Vergleicht und singt vom Bild.“",
+    "kinder": "Suchen die Sonne und drehen die Karte richtig.\nHören, singen den Ruf mit und legen die Plättchen von links nach rechts.\nVergleichen mit der Tafel, schieben um und singen den Ruf noch einmal vom Bild.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Leere Rufkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedtext und Rufe für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 4 runde Plättchen"
+     }
+    ],
+    "kommentar": "Jeder Ruf wird erst gesungen und dann gelegt. So bleibt der Klang der Maßstab, und ein falsch gelegtes Plättchen lässt sich hören.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zuerst die Rufe 1 und 2 aus zwei Tönen sicher legen. Bei Ruf 3 bis 5 den ersten und den letzten Ton legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle fünf Rufe legen. Vor dem Vergleichen flüstern, was sich vom vorigen Ruf unterscheidet."
+     }
+    ],
+    "auftrag": [
+     "8 Minuten",
+     "Höre, singe und lege den Ruf.",
+     "Zu zweit, das Legen wechselt nach jedem Ruf",
+     "Hände zeigen hoch und tief",
+     "Fertig, wenn alle Töne liegen.",
+     "Bild an der Tafel, dann singen",
+     "Rufkarte mit Plättchen"
+    ]
+   },
+   {
+    "phase": "Unser eigener Vogelruf",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Wie ruft ein Vogel, den es noch gar nicht gibt?“\nMacht eine Runde vor: Plättchen legen, singen, ein Plättchen verschieben, wieder singen.\nSagt: „Wenn euch der Ruf gefällt, malt für jedes Plättchen einen dicken Punkt auf die Karte.“\nGeht herum und fährt mit dem Finger über die Karten: „Ich zeige, ihr singt.“",
+    "kinder": "Legen Plättchen über und unter die Linie und singen gemeinsam auf „u“ oder „kuck“.\nVerschieben, singen wieder und einigen sich auf einen Ruf.\nNehmen ein Plättchen nach dem anderen weg und malen an die Stelle einen Punkt.\nÜben den Ruf zweimal mit Fingerzeigen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Leere Rufkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rufkarten als Vorbild"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 dicker Stift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Verschieben hören die Kinder sofort, was ein anderer Platz bewirkt. Gemalt wird erst am Ende, damit das Singen die Zeit bekommt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Rufkarte als Vorbild nehmen, nachlegen und einen Ton verändern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Vorbild einen Ruf aus vier Tönen erfinden, in dem ein Ton zweimal nacheinander kommt."
+     }
+    ],
+    "auftrag": [
+     "9 Minuten",
+     "Erfindet einen Vogelruf und malt ihn auf.",
+     "Zu zweit, ihr singt immer gemeinsam",
+     "Rufkarten als Vorbild",
+     "Fertig, wenn ihr den Ruf zweimal gleich gesungen habt.",
+     "Ein Kind zeigt, beide singen",
+     "Karte mit eurem Vogelruf"
+    ]
+   },
+   {
+    "phase": "Reflexion: Vogelkonzert",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hängt vier Karten nebeneinander: „Ich summe einen Ruf. Welche Karte ist es? Woran erkennt ihr das?“\nLässt alle übrigen Paare ihre Karte hochhalten. Zeigt nacheinander auf sechs Karten, die ganze Klasse singt sie.\nSingt noch einmal den richtigen und den verkehrten Kuckucksruf: „Wo sitzt der erste Ton?“\nDaumenprobe: „Ich weiß, welcher Ton oben ist und welcher unten.“",
+    "kinder": "Zeigen auf eine Karte und erklären: „Der erste Ton ist tief, der ist unter dem Ast.“\nSingen die Rufe der anderen vom Bild ab.\nAntworten: „Beim richtigen Kuckuck oben, beim verkehrten unten.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Karten der Kinder, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Liedtext und Rufe für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die Klasse singt Rufe, die sie nicht selbst erfunden hat. Daran wird sichtbar, dass die Punkte wirklich etwas mitteilen."
+   }
+  ],
+  "material": "Tafel, Kreide, 8 runde Magnete\nJe Paar: 4 runde Plättchen (Rechenplättchen, Knöpfe oder Papierkreise, etwa 2 cm), 1 dicker Stift\nWenn vorhanden: Glockenspiel mit c’’ und a’, sonst die eigene Stimme",
+  "notizen": "Plan B\n– Kein Gerät für das Liederbuch: Die Lehrkraft singt das Lied, die Klasse singt den Ruf mit.\n– Die Töne c’’ und a’ sind unbequem: etwas tiefer anfangen. Wichtig ist nur, dass der Abstand gleich bleibt.\n– Zeit knapp: Beim Legen die Rufe 4 und 5 weglassen.\nErwartete Ergebnisse\n– Ruf 1 hoch, tief. Ruf 2 tief, hoch. Ruf 3 hoch, hoch, tief. Ruf 4 tief, tief, hoch. Ruf 5 hoch, tief, hoch.\nOrganisation\n– Niemand muss allein vorsingen. Rufe singen immer das Paar oder die ganze Klasse. Wer nicht singen mag, zeigt mit den Händen oder mit dem Finger auf der Karte.\n– Einige Karten bleiben für die nächste Musikstunde hängen und werden zum Einsingen benutzt.",
+  "sachanalyse": "Oben und unten in der Notenschrift\n– Die Notenschrift ordnet zwei Eigenschaften der Töne zwei Richtungen zu: Tonhöhe von unten nach oben, zeitlicher Ablauf von links nach rechts [[mudomtno 1]]\n– Je höher eine Note im Liniensystem steht, desto höher ist der Ton [[mudomtno 1]]\n– Ohne Schlüssel zeigen Linien und Zwischenräume nur höher und tiefer, noch keine bestimmten Töne [[mudomtno 1]]\n– Auch die ältesten Neumen zeigen nur den ungefähren Verlauf einer Melodie, weder Tonhöhen noch Intervalle [[mudlexneu 1]]\n– Gegen Ende des 10. Jahrhunderts wurden Notenlinien eingeführt [[mudoenot 1]]\n– „Sound before Sign“ ist ein Grundsatz von Edwin Gordon: Erst kommt der Klang, dann das Zeichen [[muabrun 72]]\nHoch und tief hören\n– Wie hoch etwas klingt, hängt davon ab, wie oft die Schallquelle in einer Sekunde hin- und herschwingt [[kintsch 12]]\n– Wie laut etwas klingt, hängt dagegen davon ab, wie weit die Schallquelle ausschlägt [[kintsch 12]]\n– Kinder nennen höhere Klänge oft „heller“ und tiefere „dunkler“ oder „dumpfer“ [[kintsch 11]]\nDer Ruf aus zwei Tönen\n– Die Rufterz ist die Bewegung zwischen einem höheren Rufton und der tieferen Ruhelage [[musknlied 1]]\n– In Tonsilben heißt sie so–mi und ist eine kleine Terz [[muswess 36]] [[musstad 155]]",
+  "lernvoraussetzungen": "Die Kinder singen gern gemeinsam und machen Bewegungen nach. Lesen und Schreiben sind nicht nötig. Das Lied vom Kuckuck haben sie in den Tagen davor schon gesungen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die erste Strophe von „Kuckuck, Kuckuck, ruft’s aus dem Wald“ mitsingen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "oben und unten, links und rechts auf einem Bild zeigen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "sich mit einem Partnerkind beim Legen abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Wörter „hoch“ und „tief“ passen für Töne nicht bei allen Kindern. In einer Befragung zum Versuch mit dem Lineal hielten manche den langen Überstand für „hoch“.",
+     "b": [
+      "muaprim",
+      "35"
+     ]
+    },
+    {
+     "t": "Eigene Planung: Ein lauter Ton könnte für einen hohen gehalten werden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rufkarten als Vorbild und Rufe aus zwei Tönen",
+     "art": "diff"
+    },
+    {
+     "t": "Rufe aus vier Tönen mit einem wiederholten Ton erfinden",
+     "art": "diff"
+    },
+    {
+     "t": "„Hoch“ und „tief“ immer mit der Bewegung zusammen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zuerst an der senkrechten Tafel legen, dann auf dem Tisch mit der Sonne als Zeichen für oben links",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Kuckuck, Kuckuck, ruft’s aus dem Wald“ im Morgenkreis singen, erste Strophe genügt",
+    "tage": 5
+   },
+   {
+    "t": "Je Paar eine leere Rufkarte drucken und schneiden, dazu Auftragskarten und Rufkarten als Vorbild",
+    "tage": 1
+   },
+   {
+    "t": "Je Paar vier Plättchen abzählen und in einen Becher legen",
+    "tage": 1
+   },
+   {
+    "t": "Die fünf Rufe mit den Tönen c’’ und a’ einmal durchsingen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Liedtext und Rufe für die Lehrkraft",
+    "art": "text",
+    "text": "Kuckuck, Kuckuck, ruft’s aus dem Wald.\nLasset uns singen, tanzen und springen.\nFrühling, Frühling wird es nun bald.\n\nZwei Töne: hoch ist c’’, tief ist a’\nIm Liederbuch steht das Lied in F-Dur. Dort beginnt der Ruf mit genau diesen Tönen.\n\nRufe zum Hören und Legen\n1.  hoch  tief\n2.  tief  hoch\n3.  hoch  hoch  tief\n4.  tief  tief  hoch\n5.  hoch  tief  hoch"
+   },
+   {
+    "id": "k2",
+    "name": "Leere Rufkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 15,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 76' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40h158'/><circle cx='13' cy='13' r='4' stroke-width='2'/><path stroke-width='2' d='M13 3v3M13 20v3M3 13h3M20 13h3M6 6l2 2M18 18l2 2M20 6l-2 2M6 20l2-2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "hören",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "singen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "legen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "malen",
+      "r": "",
+      "bild": "zeichen:malen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rufkarten als Vorbild",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 76' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40h158'/><circle cx='13' cy='13' r='4' stroke-width='2'/><path stroke-width='2' d='M13 3v3M13 20v3M3 13h3M20 13h3M6 6l2 2M18 18l2 2M20 6l-2 2M6 20l2-2'/><circle cx='48' cy='24' r='8' fill='black'/><circle cx='78' cy='56' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 76' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40h158'/><circle cx='13' cy='13' r='4' stroke-width='2'/><path stroke-width='2' d='M13 3v3M13 20v3M3 13h3M20 13h3M6 6l2 2M18 18l2 2M20 6l-2 2M6 20l2-2'/><circle cx='48' cy='56' r='8' fill='black'/><circle cx='78' cy='24' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 76' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40h158'/><circle cx='13' cy='13' r='4' stroke-width='2'/><path stroke-width='2' d='M13 3v3M13 20v3M3 13h3M20 13h3M6 6l2 2M18 18l2 2M20 6l-2 2M6 20l2-2'/><circle cx='48' cy='24' r='8' fill='black'/><circle cx='78' cy='24' r='8' fill='black'/><circle cx='108' cy='56' r='8' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 76' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40h158'/><circle cx='13' cy='13' r='4' stroke-width='2'/><path stroke-width='2' d='M13 3v3M13 20v3M3 13h3M20 13h3M6 6l2 2M18 18l2 2M20 6l-2 2M6 20l2-2'/><circle cx='48' cy='56' r='8' fill='black'/><circle cx='78' cy='56' r='8' fill='black'/><circle cx='108' cy='24' r='8' fill='black'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rufe wandern durch den Wald",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schickt die Hälfte der Paare mit ihren Karten in die vier Ecken des Raums.\nSagt: „Der Wald ist dunkel, die anderen schließen die Augen. Eine Ecke ruft ihren Ruf zweimal.“\nFragt: „Woher kam der Ruf? Zeigt ihn mit den Händen.“ Danach wird getauscht.",
+   "kinder": "Singen in ihrer Ecke gemeinsam einen der Rufe.\nZeigen mit geschlossenen Augen in die Richtung und dann mit den Händen hoch und tief.\nPrüfen den Ruf an der Karte.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Karten der Kinder"
+    }
+   ],
+   "kommentar": "Jetzt fehlt das Bild beim Hören, es kommt erst zur Kontrolle. Das lohnt sich, wenn die Rufe schon sicher gesungen werden und die Klasse noch Bewegung braucht."
+  },
+  "dida": {
+   "exemplar": "Der Kuckucksruf steht für jede Melodie, weil schon zwei Töne reichen, um ein Höher und ein Tiefer zu hören. Er ist kurz, hat eine eindeutige Reihenfolge und klingt verkehrt herum sofort falsch. An ihm lässt sich zeigen, was jedes Bild von Musik leisten muss: die Töne in der richtigen Lage und in der richtigen Reihenfolge.",
+   "gegenwart": "Hoch und tief kennen die Kinder vom Klettergerüst und vom Schwimmbecken. Dass auch Töne hoch und tief heißen, ist für manche neu. Rufe aus zwei Tönen begegnen ihnen auf dem Pausenhof, wenn jemand einen Namen über den Platz ruft.",
+   "zukunft": "Aus der einen Linie werden später mehrere, und aus über und unter werden genaue Plätze mit Namen. Wer in Klasse 1 erlebt, dass ein höherer Punkt höher klingt und dass links der Anfang ist, bringt dafür die beiden wichtigsten Regeln schon mit.",
+   "struktur": "Zwei Beziehungen tragen die Stunde: höherer Ton und höherer Platz, früherer Ton und Platz weiter links. Beide gelten zugleich. Vertauscht man nur eine davon, entsteht ein anderer Ruf, und genau das probieren die Kinder beim Verschieben aus.",
+   "zugang": "Ein Ruf ohne Vogel, dann derselbe Ruf falsch herum: Darüber wollen Kinder reden. Der Zugang führt über Ohr, Stimme und Hände zum Bild. Die Linie heißt Ast, damit sie in der Vorstellung vom Wald bleibt.",
+   "reduktion": "Ausgewählt sind genau zwei Töne und eine Linie. Fünf Linien, Notennamen und der Schlüssel bleiben weg, auch als Wörter. Die Punkte zeigen keine Tonlänge. Fachlich bleibt das richtig: Im Notensystem liegen a’ und c’’ in den beiden Zwischenräumen direkt unter und über der mittleren Linie, das Bild der Kinder ist also ein kleiner Ausschnitt davon.",
+   "methodik": "Die Stunde geht von der Bewegung über die Tafel zum Tisch. Naheliegend wäre, sofort legen zu lassen, doch auf dem Tisch bedeutet oben eigentlich weiter weg. Darum kommt zuerst der Körper, dann die senkrechte Tafel. Einzelne Punkte statt einer durchgezogenen Spur passen hier besser, weil der Ruf aus zwei getrennten Tönen besteht und nicht gleitet.",
+   "diff": "Alle singen, zeigen und legen. Basis arbeitet mit Rufen aus zwei Tönen und hat Rufkarten als Vorbild. Erweitert erfindet einen Ruf aus vier Tönen ohne Vorbild. Entschieden wird beim Legen von Ruf 1 und 2: Wer dort die Plätze sicher findet, braucht für den eigenen Ruf keine Vorbildkarte.",
+   "schwierig": "Ein Kind legt den hohen Ton nach unten: Karte an die Tafel halten, Hände zeigen lassen und dann wieder hinlegen. Die Plättchen liegen übereinander statt nebeneinander: mit dem Finger von der Sonne aus nach rechts gehen und fragen, was zuerst kommt. Beim eigenen Ruf treffen Stimme und Bild nicht zusammen: auf dem Glockenspiel oder mit der Stimme der Lehrkraft vorgeben und gemeinsam nachsingen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören von zwei verschieden hohen Tönen passend zu jedem Ton hoch und tief mit dem Körper zeigen.",
+   "Die Schülerinnen und Schüler können nach dem Hören eines Rufs in der richtigen Reihenfolge die Töne als Plättchen über und unter der Linie anordnen.",
+   "Die Schülerinnen und Schüler können mit zwei bis vier Punkten gemeinsam mit dem Partnerkind einen eigenen Vogelruf gestalten.",
+   "Die Schülerinnen und Schüler können an einem aufgemalten Ruf mit den Wörtern „hoch“ und „tief“ erklären, warum er zum gesungenen Ruf passt."
+  ]
+ },
+ "blaetter": []
+}

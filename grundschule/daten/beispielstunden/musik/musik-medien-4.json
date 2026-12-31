@@ -1,0 +1,630 @@
+{
+ "thema": "musik/musik-medien",
+ "titel": "Zehn Sekunden Klasse vier: Unsere Erkennungsmusik",
+ "kurz": "Gruppen erfinden eine Erkennungsmusik aus Spruch und Rhythmus, nehmen sie auf und überarbeiten sie nach drei Kriterien.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine eigene kurze Musik erfinden, aufnehmen und nach vereinbarten Kriterien überarbeiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-10",
+    "t": "eigene und fremde Medienprodukte nach wenigen und transparenten Kriterien vergleichen, bewerten und ihre Wirkung beschreiben"
+   }
+  },
+  "kinderziel": "Heute erfinde ich mit meiner Gruppe eine Musik, an der man unsere Klasse sofort erkennt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus einem Spruch und Rhythmusbausteinen",
+     "mass": "in zwei Takten zu je vier Schlägen",
+     "inhalt": "eine Erkennungsmusik",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Beispielspruch und einem veränderten zweiten Takt",
+     "erw": "mit einer zweiten Klangschicht oder einer kleinen Melodie"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im gleichmäßigen Tempo",
+     "mass": "gemeinsam mit klarem Anfang und Schluss",
+     "inhalt": "die eigene Erkennungsmusik zweimal hintereinander",
+     "op": "vortragen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Rhythmusbaukasten als Hilfe im Hintergrund",
+     "erw": "ohne Hilfe, nur nach dem Einzählen eines Kindes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Hören der Aufnahme einer anderen Gruppe",
+     "mass": "anhand von drei Kriterien",
+     "inhalt": "eine hilfreiche Rückmeldung",
+     "op": "geben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen auf der Kriterienkarte",
+     "erw": "mit einem Vorschlag, der genau eine Stelle nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Rückmeldung",
+     "mass": "an einer hörbaren Stelle",
+     "inhalt": "die erste Fassung ihrer Musik",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Auswahl aus drei Änderungen",
+     "erw": "mit einer eigenen Änderung und Begründung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Woran erkennst du das?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klatscht ohne Ansage den Anfang von „Alle meine Entchen“: ti-ti ti-ti ta ta, ti-ti ti-ti ta Pause.\nFragt: „Was war das? Woran habt ihr es gemerkt?“ Lässt es singen und dazu klatschen.\nSagt: „Stellt euch eine Radiosendung unserer Klasse vor. In zehn Sekunden sollen alle wissen: Jetzt kommen die! Wie müsste das klingen?“\nNennt das Ziel und schreibt es an.",
+    "kinder": "Raten das Lied am Rhythmus und klatschen mit.\nSingen den Anfang und merken: „Der Rhythmus reicht schon.“\nSammeln Ideen: „kurz“, „unser Name“, „alle zusammen“, „ein Knall am Schluss“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Ein paar Klatscher genügen, und alle erkennen das Lied. Daraus entsteht die Frage, was eine eigene Musik so wiedererkennbar macht."
+   },
+   {
+    "phase": "Ein Bauplan und drei Kriterien",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Spricht das Beispiel im Takt: „Klasse vier, Klasse vier, alle spielen hier!“ und legt es im Rhythmusbaukasten: Takt 1 ti-ti ta ti-ti ta, Takt 2 ti-ti ti-ti ta Pause.\nLässt sprechen, klatschen und zuletzt nur mit Körperklängen spielen: ti-ti patschen, ta stampfen.\nFragt: „Was müssen wir hören, damit es gut ist?“ und hält drei Kriterien fest: erkennbar, zusammen, klarer Schluss.\nZeigt, dass zwei Takte zweimal gespielt bei Tempo 96 zehn Sekunden dauern.",
+    "kinder": "Sprechen und spielen den Beispielspruch zweimal hintereinander.\nZählen in jedem Takt vier Schläge mit und halten die Pause am Ende aus.\nSchlagen Kriterien vor und einigen sich auf die drei an der Tafel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rhythmusbaukasten der App (Musik, Rhythmusbaukasten)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Kriterienkarten"
+     }
+    ],
+    "kommentar": "Das Beispiel ist so einfach, dass es sich überbieten lässt. Die Kriterien stehen vor dem Erfinden fest, damit später alle wissen, worauf gehört wird."
+   },
+   {
+    "phase": "Erfinden und proben",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Bildet sechs Gruppen und gibt jeder Rhythmuskarten für zwei Takte.\nSagt: „Erst der Spruch, dann der Rhythmus, dann die Klänge. Jeder Takt hat genau vier Schläge.“\nHilft beim Zählen: „Klatscht den Grundschlag, ich spreche euren Spruch.“\nKlärt mit den Gruppen, wer beim Aufnehmen Regie oder Technik macht. Kinder ohne Einwilligung haben hier Vorrang.",
+    "kinder": "Suchen einen Spruch zur eigenen Klasse und legen ihn mit Karten.\nPrüfen jeden Takt: „Eins, zwei, drei, vier, passt.“\nVerteilen Klänge auf Körper, Tisch, Instrumente und Stimme.\nProben zweimal zwei Takte mit Einzählen und Schlusszeichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rhythmuskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 bis 3 kleine Schlaginstrumente, Ersatz: Tisch, Stifte, Körper"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Vom Sprechen über den Rhythmus zum Klang wächst die Musik in kleinen Schritten. Karten lassen sich tauschen, bis der Takt stimmt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Takt 1 vom Beispiel übernehmen, nur Takt 2 mit eigenen Wörtern und Karten neu legen. Alle spielen denselben Rhythmus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beide Takte neu erfinden und eine zweite Schicht dazunehmen, etwa Stampfen auf jedem Grundschlag oder eine Melodie aus wenigen Tönen."
+     }
+    ],
+    "auftrag": [
+     "20 Minuten",
+     "Erfindet zwei Takte Musik und probt sie, bis alle zusammen sind.",
+     "In der Gruppe zu viert",
+     "Beispielspruch, Rhythmuskarten, Rhythmusbaukasten",
+     "Fertig, wenn ihr eure Musik zweimal hintereinander ohne Stopp schafft.",
+     "Ein Kind klatscht den Grundschlag und zählt vier je Takt.",
+     "Eigene Erkennungsmusik"
+    ]
+   },
+   {
+    "phase": "Erste Fassung aufnehmen",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Singen und Musizieren",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schickt die Gruppen mit je einem Gerät an ruhige Plätze.\nErinnert: „Erst eine kurze Probe aufnehmen und anhören, dann die richtige Aufnahme. Das Gerät liegt still und immer gleich weit weg.“\nAchtet darauf, dass Regie und Technik stumm arbeiten.\nGibt Gruppen ohne Aufnahme den Auftrag, ihre Fassung für die Partnergruppe live zu spielen.",
+    "kinder": "Machen eine Probeaufnahme und hören sie an.\nRegie zählt mit den Fingern stumm ein und zeigt den Schluss, Technik startet und stoppt.\nNehmen die erste Fassung auf und merken sich, was ihnen gefällt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Aufnahmegerät der Schule"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Regie und Technik sind wichtige Aufgaben, für die niemand zu hören sein muss. Wer nicht aufgenommen wird, gehört so trotzdem ganz dazu.",
+    "teile": [
+     {
+      "n": "Musik",
+      "t": "Zwei bis drei Kinder sprechen und spielen auf das Zeichen der Regie."
+     },
+     {
+      "n": "Regie",
+      "t": "Ein Kind zählt stumm mit den Fingern ein, gibt den Schluss und achtet auf Ruhe. Es ist auf der Aufnahme nicht zu hören."
+     },
+     {
+      "n": "Technik",
+      "t": "Ein Kind legt das Gerät hin, startet, stoppt und spielt ab. Es ist auf der Aufnahme nicht zu hören."
+     }
+    ],
+    "auftrag": [
+     "14 Minuten",
+     "Nehmt eine kurze Probe auf, hört sie an und nehmt dann eure Musik auf.",
+     "In der Gruppe, jedes Kind mit seiner Rolle",
+     "Rollenkarten, Zeichen der Regie",
+     "Fertig, wenn eure Musik einmal ganz und ohne Störung aufgenommen ist.",
+     "Hört die Aufnahme an: Ist der Schluss mit drauf?",
+     "Aufnahme der ersten Fassung"
+    ]
+   },
+   {
+    "phase": "Partnergruppen hören zu",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerinterview",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Setzt je zwei Gruppen zusammen: „Hört die Musik zweimal. Beim ersten Mal nur hören, beim zweiten Mal mit der Kriterienkarte.“\nMacht eine Rückmeldung vor: „Erkennbar: Ich habe euren Namen gehört. Zusammen: In Takt 2 wart ihr auseinander.“\nAchtet darauf, dass jede Gruppe genau einen Vorschlag mitnimmt.",
+    "kinder": "Spielen ihre Aufnahme vor oder führen live vor.\nSagen zu jedem Kriterium etwas und benutzen die Satzanfänge.\nEinigen sich: „Wir ändern den Schluss.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Kriterienkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Aufnahmen der Gruppen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Beim Hören der Aufnahme hat die Gruppe zum ersten Mal Abstand zur eigenen Musik. Ein einziger Vorschlag lässt sich in der nächsten Phase wirklich umsetzen.",
+    "auftrag": [
+     "10 Minuten",
+     "Hört die andere Gruppe und gebt zu drei Kriterien Rückmeldung.",
+     "Zwei Gruppen zusammen",
+     "Kriterienkarte mit Satzanfängen",
+     "Fertig, wenn jede Gruppe eine Änderung ausgesucht hat.",
+     "Die andere Gruppe wiederholt den Vorschlag in eigenen Worten.",
+     "Rückmeldung zur ersten Fassung"
+    ]
+   },
+   {
+    "phase": "Zweite Fassung",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Sagt: „Ändert nur die eine Stelle, die ihr ausgesucht habt. Probt sie dreimal, dann nehmt auf.“\nHilft unschlüssigen Gruppen mit drei Möglichkeiten: Schluss verlängern, eine Pause einbauen, einen Klang austauschen.",
+    "kinder": "Proben die geänderte Stelle und nehmen die zweite Fassung auf.\nVergleichen beide Fassungen und entscheiden, welche sie vorstellen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Aufnahmegerät der Schule"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Änderungskarten"
+     }
+    ],
+    "kommentar": "Überarbeiten heißt hier eine Stelle ändern und den Rest behalten. So bleibt die Arbeit überschaubar und der Fortschritt hörbar.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine der drei Änderungskarten auswählen und umsetzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine eigene Änderung erfinden und begründen, welches Kriterium dadurch besser wird."
+     }
+    ],
+    "auftrag": [
+     "10 Minuten",
+     "Ändert eine Stelle, probt sie dreimal und nehmt noch einmal auf.",
+     "In der Gruppe, Rollen wie bei der ersten Aufnahme",
+     "Änderungskarten, Vorschlag der Partnergruppe",
+     "Fertig, wenn die zweite Fassung aufgenommen ist.",
+     "Hört beide Fassungen: Ist die Änderung zu hören?",
+     "Aufnahme der zweiten Fassung"
+    ]
+   },
+   {
+    "phase": "Reflexion: Hörrunde im Klassenradio",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spielt je Gruppe die gewählte Fassung in angenehmer Lautstärke vor. Live-Gruppen spielen im Kreis.\nFragt nach jeder zweiten Gruppe: „Welches Kriterium war am besten zu hören?“\nLässt je Gruppe einen Satz sagen: „Wir haben … geändert, weil …“\nFragt zum Ziel: „Würde man uns in zehn Sekunden erkennen?“ Jede Gruppe klebt einen Punkt auf die Zielscheibe.",
+    "kinder": "Hören alle sechs Musiken, je etwa zehn Sekunden.\nNennen Kriterium und Stelle: „Der Schluss war ganz klar, wegen der Pause.“\nErklären ihre Änderung und schätzen sich auf der Zielscheibe ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Aufnahmen der Gruppen, 1 Lautsprecher, 6 Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Runde würdigt alle Ergebnisse und fragt nach der Änderung statt nach einem Sieger. So steht das Überarbeiten im Mittelpunkt."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Aufnahmegerät der Schule, 2 bis 3 kleine Schlaginstrumente. Ersatz: Tisch, Stifte, Körper\nLehrkraft: Rhythmusbaukasten der App am großen Bildschirm, 1 Lautsprecher, 6 Klebepunkte, Tafel mit Zielscheibe\nFür die Reserve: nichts weiter",
+  "notizen": "Aufnahmen und Einwilligung\n– Ohne Einwilligung keine Aufnahme. Nach einer Handreichung für Schulen in Sachsen-Anhalt ist sie ausdrücklich, gilt nur für diesen Zweck und die Dauer des Projekts und kann jederzeit für die Zukunft widerrufen werden. Regeln im eigenen Land bei der Schulleitung erfragen.\n– Nur Ton, nur in der Klasse, danach löschen. Das „Klassenradio“ ist gespielt, nichts geht ins Netz. In eine Veröffentlichung müssen nach derselben Handreichung bei Kindern bis 14 Jahre die Erziehungsberechtigten einwilligen.\n– Kinder ohne Einwilligung erfinden und proben mit. Beim Aufnehmen machen sie Regie oder Technik und sind nicht zu hören. Sind es mehrere in einer Gruppe, spielt die Gruppe live.\nPlan B ohne Aufnahme\n– Alle spielen live für die Partnergruppe, diese hört mit geschlossenen Augen. Die Kriterien bleiben.\n– Ein Gerät für alle: Gruppen kommen nacheinander, die anderen proben.\nErwartetes Ergebnis\n– Sechs Musiken von etwa zehn Sekunden, meist mit Klassennamen.\nSicherheit\n– Mit Kopfhörern nie volle Lautstärke.",
+  "sachanalyse": "Musik mit Wiedererkennung\n– Filmmusik kann Leitmotive schaffen und Zeiten, Milieus oder Orte andeuten [[mudfilm 1]]\n– Bei der Mischung werden im Film alle Teile zusammengefügt [[mudtonf 1]]\nAufnehmen und weiterverarbeiten\n– Vor dem eigentlichen Vorhaben eine Testaufnahme machen und das Smartphone in gleichem Abstand ruhig halten [[mudtenac 5]]\n– Szenen lassen sich durch Ein- und Ausblenden verbinden [[mudtenac 7, 11]]\n– MP3 ist ein Verfahren, das Audiodaten, besonders Musik, verlustbehaftet verkleinert, und zugleich das Format, in dem sie gespeichert werden [[muddwmp3 1]]\n– Mit Kopfhörern sollte Musik nicht in voller Lautstärke gehört werden [[ubaohr 1]]\nEigene Musik, eigene Stimmen\n– Wer ein Lied komponiert, darf als Urheber entscheiden, was mit dem Werk geschieht, und kann Nutzungsrechte vergeben [[mudbpbvg 1]]\n– Ein Medienprojekt mit Tonaufnahmen braucht nach einer Handreichung für Schulen in Sachsen-Anhalt eine ausdrückliche, zweckgebundene Einwilligung für die Dauer des Projekts [[mudlsads 2]]\n– Bei Kindern bis 14 Jahre müssen nach dieser Handreichung die Erziehungsberechtigten in die Veröffentlichung von Tonaufnahmen einwilligen [[mudlsads 2]]",
+  "lernvoraussetzungen": "Die Kinder kennen Viertel, Achtelpaar und Viertelpause mit den Silben ta und ti-ti und halten einen Grundschlag in der Gruppe. Das Starten und Stoppen einer Aufnahme ist bekannt oder wird kurz gezeigt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Rhythmus aus Viertel, zwei Achteln und Pause spielen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen gemeinsamen Grundschlag halten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Rückmeldung zur Sache geben und annehmen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: Der Spruch hat zu viele Silben für zwei Takte, und das Tempo wird schneller."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: Rückmeldungen bleiben bei „gut“ oder „cool“ stehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Beispielspruch mit nur einem offenen Takt und fertige Änderungskarten geben Sicherheit",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Klangschicht, Melodie und eigene Änderung für Gruppen, die schnell zusammen sind",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge auf der Kriterienkarte: „Ich habe gehört, dass …“, „An der Stelle … könntet ihr …“",
+     "art": "sprache"
+    },
+    {
+     "t": "Regie und Technik als vollwertige Rollen einführen, bevor die Gruppen aufnehmen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern um die ausdrückliche Einwilligung für genau dieses Vorhaben bitten: Tonaufnahmen einer selbst erfundenen Musik mit Sprechen und Spielen, nur in der Klasse angehört. Im Brief steht, dass die Einwilligung nur für die Dauer des Vorhabens gilt und jederzeit für die Zukunft widerrufen werden kann.",
+    "tage": 14
+   },
+   {
+    "t": "Rückläufe prüfen und Gruppen so bilden, dass jedes Kind ohne Einwilligung Regie oder Technik übernehmen kann",
+    "tage": 2
+   },
+   {
+    "t": "Beispielspruch im Rhythmusbaukasten mit zwei Takten und Tempo 96 eingeben und zweimal hintereinander abspielen",
+    "tage": 1
+   },
+   {
+    "t": "Rhythmus-, Rollen-, Kriterien- und Änderungskarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Geräte laden und sechs ruhige Plätze im Schulhaus absprechen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Kriterienkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Erkennbar?\nIch habe gehört, dass …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zusammen?\nIhr wart gleichzeitig, als …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klarer Schluss?\nAm Ende könntet ihr …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rhythmuskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "ta\n(1 Schlag)",
+      "r": "",
+      "bild": "",
+      "n": 4
+     },
+     {
+      "v": "ti-ti\n(1 Schlag)",
+      "r": "",
+      "bild": "",
+      "n": 6
+     },
+     {
+      "v": "Pause\n(1 Schlag)",
+      "r": "",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Musik: Sprich und spiele auf das Zeichen der Regie.",
+      "r": "",
+      "bild": "zeichen:klatschen",
+      "n": 2
+     },
+     {
+      "v": "Regie: Zähle stumm mit den Fingern ein. Zeige den Schluss.",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Technik: Lege das Gerät hin. Starte, stoppe, spiele ab.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Änderungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Macht den Schluss deutlicher: ein gemeinsamer letzter Schlag.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Baut eine Pause ein, in der alle still sind.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tauscht einen Klang aus, damit man die Stelle besser hört.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Erkennungsmusik: zehn Sekunden Klasse vier\n\nTakt 1\nKlas-se (ti-ti) | vier (ta) | Klas-se (ti-ti) | vier (ta)\n\nTakt 2\nal-le (ti-ti) | spie-len (ti-ti) | hier (ta) | Pause\n\nZweimal hintereinander spielen.\n\nDarauf hören wir\n1. erkennbar\n2. zusammen\n3. klarer Schluss"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Sechs Musiken werden eine Sendung",
+   "min": 8,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Unsere Sendung braucht eine Reihenfolge. Welche Musik passt an den Anfang, welche an den Schluss?“\nLässt die Gruppen im Kreis live und ohne Unterbrechung nacheinander spielen, dazwischen patschen alle vier Grundschläge.\nFragt: „Was hat euch an dieser Reihenfolge gefallen?“",
+   "kinder": "Schlagen eine Reihenfolge vor und begründen sie mit der Wirkung.\nPatschen den Übergang und setzen pünktlich ein.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Tafelbild"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die zweiten Fassungen früh fertig sind. Die Kinder vergleichen die Wirkung aller Musiken und halten ein gemeinsames Tempo über mehrere Gruppen hinweg."
+  },
+  "dida": {
+   "exemplar": "Die zehn Sekunden stehen für alle kurzen Musiken, die etwas ankündigen, etwa am Anfang einer Serie oder Radiosendung. An so wenig Musik lässt sich jede Entscheidung hören. Ein geänderter Schluss fällt sofort auf.",
+   "gegenwart": "Serien und Radiosendungen beginnen oft mit einer kurzen Musik, die immer gleich bleibt. Welche sie schon am Klang erkennen, können die Kinder selbst erzählen. Auch die Klasse ist eine Gruppe mit eigenem Namen und eigenen Witzen. Beides verbindet sich in der Aufgabe.",
+   "zukunft": "Entwurf, Rückmeldung und zweite Fassung kehren bei Texten, Vorträgen und späteren Medienprojekten wieder. Wer seine Musik aufgenommen und verändert hat, kann auch fremde Medien nach Kriterien beurteilen statt nur nach Geschmack.",
+   "struktur": "Wiedererkennung entsteht aus wenigen Merkmalen, die gleich bleiben: ein Rhythmus, ein Wort, ein Klang, ein Schluss. Der Takt gibt das Maß vor, der Spruch bestimmt den Rhythmus. Die Aufnahme trennt das Spielen vom Hören und macht so erst ein Urteil über die eigene Musik möglich.",
+   "zugang": "Ein geklatschter Liedanfang wird ohne ein einziges Wort erkannt. Das verblüfft und führt zur Frage, woran man die eigene Klasse erkennen könnte. Der gesprochene Spruch öffnet die Aufgabe für alle, auch ohne Instrument.",
+   "reduktion": "Verwendet werden nur Viertel, Achtelpaar und Viertelpause in zwei Takten. Tonarten, Akkorde und das Mischen mehrerer Tonspuren bleiben weg. Drei Kriterien genügen, obwohl sich Musik nach viel mehr beurteilen ließe. Sie sind so gewählt, dass man sie in zehn Sekunden hören kann.",
+   "methodik": "Fertige Klangschleifen aus einem Musikprogramm wären schneller, aber die Entscheidungen über Rhythmus und Klang kämen dann vom Programm. Darum entsteht die Musik erst mit Körper und Stimme. Die Aufnahme folgt als Spiegel, und Partnergruppen geben Rückmeldung in kleinem Rahmen, bevor alle zuhören.",
+   "diff": "Alle erfinden, proben und überarbeiten. Basis übernimmt den ersten Takt des Beispiels und wählt eine Änderungskarte. Erweitert erfindet beide Takte, legt eine zweite Schicht dazu und begründet die eigene Änderung. Entschieden wird nach etwa sieben Minuten: Liegt noch kein Takt mit vier Schlägen, kommt der Beispieltakt auf den Tisch.",
+   "schwierig": "Der Spruch passt nicht in den Takt: Karten zählen lassen und ein Wort streichen. Die Gruppe wird immer schneller: ein Kind stampft den Grundschlag, oder der Rhythmusbaukasten läuft bei Tempo 96 leise mit. Eine Rückmeldung verletzt: an die Kriterienkarte verweisen und nur gelten lassen, was man hören konnte."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können aus einem Spruch und Rhythmusbausteinen in zwei Takten zu je vier Schlägen eine Erkennungsmusik erfinden.",
+   "Die Schülerinnen und Schüler können im gleichmäßigen Tempo gemeinsam mit klarem Anfang und Schluss die eigene Erkennungsmusik zweimal hintereinander vortragen.",
+   "Die Schülerinnen und Schüler können nach dem Hören der Aufnahme einer anderen Gruppe anhand von drei Kriterien eine hilfreiche Rückmeldung geben.",
+   "Die Schülerinnen und Schüler können nach der Rückmeldung an einer hörbaren Stelle die erste Fassung ihrer Musik überarbeiten."
+  ]
+ },
+ "blaetter": []
+}

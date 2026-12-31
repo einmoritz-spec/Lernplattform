@@ -1,0 +1,557 @@
+{
+ "thema": "musik/noten-lesen",
+ "titel": "„Alle meine Entchen“ steigen die Notentreppe hinauf",
+ "kurz": "Die Kinder singen, stellen sich als Noten auf ein großes Notensystem am Boden und finden die Namen der Töne von c bis c.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Noten auf Linien und in Zwischenräumen des Fünfliniensystems mit Notennamen benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-23",
+    "t": "Bezeichnung der Notenteile, Fünfliniensystem, Notennamen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wo die Noten wohnen und wie sie heißen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen von „Alle meine Entchen“",
+     "mass": "passend zu jedem Ton",
+     "inhalt": "die Richtung der Melodie mit der Hand",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "beim gemeinsamen Singen mit Blick auf die Hand der Lehrkraft",
+     "erw": "beim Singen auf Notennamen ohne Vorbild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Notensystem auf dem Boden",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Töne von c bis a",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Namenskarten auf den Plätzen",
+     "erw": "von einem beliebigen Platz aus und ohne Karten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "durch Weiterzählen vom bekannten c",
+     "inhalt": "die Namen der Noten",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "für die Notentreppe und zwei Wörter",
+     "erw": "auch für die Noten auf den Linien, mit einer Regel dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Bild auf dem Boden",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass die Noten abwechselnd auf einer Linie und in einem Zwischenraum sitzen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „Linie“ und „Zwischenraum“ an der Tafel",
+     "erw": "mit dem Zusatz, was beim Springen von Linie zu Linie mit den Namen geschieht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Melodie steigt hinauf",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt den Anfang von „Alle meine Entchen“ auf „la“, noch ohne Text. Die flache Hand steigt mit jedem neuen Ton ein Stück höher.\nFragt: „Welches Lied ist das? Was macht die Melodie am Anfang?“\nSingt das Lied mit allen. Alle zeigen dabei die Tonhöhe mit der Hand.\nSagt: „Heute bauen wir diese Treppe auf den Boden. Dann bekommt jede Stufe einen Namen.“",
+    "kinder": "Erkennen das Lied am Klang.\nSagen zum Beispiel: „Sie geht hoch wie eine Treppe“ und „Dann bleibt sie oben“.\nSingen und lassen die Hand mitsteigen und wieder sinken.",
+    "medien": [
+     {
+      "typ": "thema",
+      "ref": "musik/noten-lesen",
+      "name": "Liederbuch: Alle meine Entchen, in C-Dur"
+     }
+    ],
+    "kommentar": "Das Lied ist bekannt. So können die Kinder zuerst auf die Tonhöhe achten und brauchen dafür noch kein Zeichen."
+   },
+   {
+    "phase": "Erarbeitung: Kinder stehen als Noten im Notensystem",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Zeigt auf die fünf Klebebandlinien. Lässt sie von unten nach oben zählen.\nStellt ein Kind mit der Karte c auf die kurze Linie unter dem System: „Hier fängt unser Lied an. Wo steht der nächste Ton?“\nLässt d, e, f, g und a nacheinander aufstellen, jedes Kind ein Stück weiter rechts. Fragt jedes Mal: „Linie oder Zwischenraum?“\nSingt das Lied auf Notennamen. Wessen Ton klingt, der hebt die Arme. Danach wechseln die sechs Notenkinder.",
+    "kinder": "Zählen: „Eins ist unten, fünf ist oben.“\nSuchen den Platz: d direkt unter der untersten Linie, e auf der ersten Linie, f im ersten Zwischenraum, g auf der zweiten Linie, a im zweiten Zwischenraum.\nSingen „c d e f g g, a a a a g“ und so weiter bis zum Schluss.\nMerken: „Es geht immer abwechselnd: Linie, Zwischenraum, Linie.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Notensystem aus Klebeband auf dem Boden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Namenskarten für die Notenkinder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tonfolge und Tafelbild"
+     }
+    ],
+    "kommentar": "Jeder Platz wird mit dem Körper gefunden und sofort gesungen. Die sechs Töne des Liedes reichen für das ganze Muster.",
+    "teile": [
+     {
+      "n": "Notenkinder",
+      "t": "Sechs Kinder stehen mit ihrer Namenskarte im System und heben die Arme, wenn ihr Ton klingt. Nach jedem Durchgang kommen sechs andere."
+     },
+     {
+      "n": "Sängerkinder",
+      "t": "Alle anderen singen auf Notennamen und zeigen die Tonhöhe mit der Hand. Sie rufen „Stopp“, wenn sich ein falsches Kind meldet."
+     }
+    ]
+   },
+   {
+    "phase": "Übung: Die Hand wird zum Notensystem",
+    "min": 7,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hält die linke Hand quer vor sich, Handfläche zum Gesicht, Daumen oben, Finger gespreizt: „Fünf Finger, fünf Linien.“\nZeigt mit dem rechten Zeigefinger: kleiner Finger e, Lücke f, Ringfinger g, Lücke a, Mittelfinger h.\nZeigt d unter dem kleinen Finger. Für c liegt der rechte Zeigefinger quer darunter wie die kurze Linie.\nLässt die Paare spielen: „Einer zeigt, einer singt den Namen. Nach fünf Tönen tauscht ihr.“",
+    "kinder": "Machen die Hand mit und prüfen, dass der Daumen oben ist.\nZeigen sich gegenseitig Töne, zuerst Nachbartöne, dann Sprünge.\nSingen den Namen und zählen bei Unsicherheit von e auf dem kleinen Finger weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die eigene Hand"
+     }
+    ],
+    "kommentar": "Nach dem großen Bild am Boden hat jetzt jedes Kind ein eigenes Notensystem und übt ohne Wartezeit.",
+    "auftrag": [
+     "5 Minuten",
+     "Zeige Töne auf deiner Hand. Dein Partnerkind singt den Namen.",
+     "Zu zweit, nach fünf Tönen wird getauscht",
+     "Namenskarten am Boden",
+     "Fertig, wenn beide zweimal gezeigt haben.",
+     "Das Kind, das zeigt, sagt „stimmt“ oder „zähl noch einmal“",
+     "Spiel „Handnoten“"
+    ]
+   },
+   {
+    "phase": "Übung: Die Notentreppe auf dem Blatt",
+    "min": 13,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt das Blatt „Die Notentreppe“ und liest Aufgabe 1 vor. Das erste c steht schon da.\nGeht herum: „Wo ist das c? Zähle von dort aus weiter.“\nLässt nach etwa 9 Minuten vergleichen. Dabei singt jedes Paar ein Wort aus Aufgabe 2 auf seinen Tönen.",
+    "kinder": "Schreiben die Namen unter die Treppe und lesen die Wörter aus Noten.\nSuchen in Aufgabe 3 die Regel: „Von Linie zu Linie fehlt immer ein Name.“\nVergleichen mit dem Partnerkind und singen zum Beispiel D A C H.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die drei Aufgaben führen vom Weiterzählen über einzelne Noten zur Regel. Die Wörter zeigen den Kindern selbst, ob sie richtig gelesen haben.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und die ersten beiden Wörter aus Aufgabe 2. Die Namensreihe oben auf dem Blatt und die Handnoten helfen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Aufgaben. Die Regel in Aufgabe 3 wird in einem ganzen Satz aufgeschrieben."
+     }
+    ],
+    "auftrag": [
+     "13 Minuten",
+     "Schreibe die Namen unter die Noten. Beginne beim c.",
+     "Erst allein, dann zu zweit vergleichen",
+     "Namensreihe auf dem Blatt, Handnoten",
+     "Fertig, wenn Aufgabe 1 und zwei Wörter stimmen.",
+     "Partnerkind, dann Lösungsblatt an der Tafel",
+     "Blatt „Die Notentreppe“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer wohnt wo?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Nimmt die Namenskarten vom Boden weg. Stellt ein Kind auf einen Platz: „Wie heißt diese Note? Woher weißt du das?“\nFragt: „Was habt ihr über Linien und Zwischenräume herausgefunden?“ Ergänzt den Merksatz an der Tafel.\nSingt das Lied zum Schluss noch einmal auf Notennamen, alle mit Handnoten.\nDaumenprobe: „Ich weiß, wo die Noten wohnen und wie sie heißen.“",
+    "kinder": "Zählen laut vom c aus und nennen den Namen.\nSagen: „Die Noten sitzen abwechselnd auf einer Linie und in einem Zwischenraum.“\nSingen und zeigen, dann der Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Notensystem auf dem Boden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tonfolge und Tafelbild"
+     }
+    ],
+    "kommentar": "Ohne Karten zeigt sich, wer den Platz selbst erschließt. Das Lied vom Anfang schließt den Kreis, nun mit Namen."
+   }
+  ],
+  "material": "Klebeband für den Boden, etwa 16 m (5 Linien zu je 3 m, 1 kurze Linie von 50 cm)\nMagnete oder Klebestreifen für den Merksatz\nJe Kind: Stift\nWenn vorhanden: Glockenspiel für den Anfangston c",
+  "notizen": "Plan B\n– Kein Platz im Raum: Notensystem mit Kreide auf den Schulhof oder mit Seilen in den Flur legen. Geht auch das nicht, Magnete an die Tafel setzen und die Handnoten verlängern.\n– Kein Gerät für das Liederbuch: Das c am Glockenspiel anschlagen oder das Lied in einer bequemen Lage anstimmen. Wichtig ist der Verlauf.\n– Zeit knapp: Aufgabe 3 des Blatts weglassen.\nErwartete Ergebnisse\n– Wörter auf dem Blatt: DACH, AFFE, CAFE, FEE. Linien von unten: e, g, h, d, f.\nOrganisation\n– Im Liederbuch steht das Lied in D-Dur. Bei „Tonart“ zweimal auf Minus tippen, dann steht dort C-Dur. „Notennamen“ einschalten.\n– Die Klasse sitzt an der unteren Seite des Systems. So ist hinten für alle oben.",
+  "sachanalyse": "Das Notensystem\n– Das Liniensystem besteht aus fünf waagerechten Linien in gleichem Abstand [[mudomtno 1]]\n– Jede Note sitzt auf einer Linie oder in einem Zwischenraum. Je höher sie steht, desto höher ist der Ton [[mudomtno 1]]\n– Gezählt werden die Linien von unten nach oben [[mudvschl 1]]\n– Die Tonhöhe ist von unten nach oben dargestellt, der zeitliche Ablauf von links nach rechts [[mudomtno 1]]\nDie Töne und ihre Namen\n– Im Violinschlüssel folgen die Töne von unten nach oben abwechselnd auf Linie und Zwischenraum, in der Reihenfolge der Stammtöne [[mudomtcl 1]]\n– Auf den fünf Linien liegen e’, g’, h’, d’’ und f’’, in den vier Zwischenräumen f’, a’, c’’ und e’’ [[mudomtcl 1]]\n– Das d’ liegt direkt unter der untersten Linie, das c’ auf der ersten Hilfslinie unter dem System [[mudomtcl 1]]\n– Es gibt sieben Namen. Sie wiederholen sich in jeder Oktave, weil Töne im Oktavabstand gleich benannt werden [[mudomtcl 1]]\n– Im Deutschen heißen die Stammtöne c, d, e, f, g, a, h [[mudomtac 1]] [[mudsolm 1]]\nVom Klang zum Zeichen\n– Von Edwin Gordon stammt der Grundsatz „Sound before Sign“: Der Klang soll dem Zeichen vorausgehen [[muabrun 72]]",
+  "lernvoraussetzungen": "Die Kinder kennen „Alle meine Entchen“ und können hohe und tiefe Töne unterscheiden. Notennamen und Notensystem müssen noch nicht bekannt sein.",
+  "lv": {
+   "vw": [
+    {
+     "t": "„Alle meine Entchen“ auswendig singen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "höhere und tiefere Töne unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd eine Aufgabe stellen und lösen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eigene Planung: Kinder könnten nur die Linien zählen und die Zwischenräume überspringen."
+    },
+    {
+     "t": "Eigene Planung: Nach dem h könnten Kinder im Alphabet weitergehen wollen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Namenskarten am Boden, Namensreihe auf dem Blatt und Handnoten als Hilfe",
+     "art": "diff"
+    },
+    {
+     "t": "Regel für die Noten auf den Linien suchen und aufschreiben",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Linie und Zwischenraum bei jedem Aufstellen mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Klebebandlinien vor der Stunde fertig haben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Namenskarten drucken und schneiden, Blatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Notensystem auf den Boden kleben: 5 Linien zu je 3 m, Abstand 40 cm. Darunter mit demselben Abstand links eine kurze Linie von 50 cm für das c.",
+    "tage": 0
+   },
+   {
+    "t": "Liederbuch mit „Alle meine Entchen“ öffnen, auf C-Dur stellen und einmal mitsingen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Namenskarten für die Notenkinder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "c",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "d",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "e",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "f",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "g",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "a",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tonfolge und Tafelbild",
+    "art": "text",
+    "text": "„Alle meine Entchen“ auf Notennamen\n\nc  d  e  f  g  g\na  a  a  a  g\na  a  a  a  g\nf  f  f  f  e  e\ng  g  g  g  c\n\nPlätze im System, von unten\n\nc     kurze Linie unter dem System\nd     direkt unter der untersten Linie\ne     1. Linie\nf     1. Zwischenraum\ng     2. Linie\na     2. Zwischenraum\n\nMerksatz\n\nDie Noten sitzen abwechselnd auf einer Linie und in einem Zwischenraum.\nJe höher die Note steht, desto höher ist der Ton."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wörter auf der Hand",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt vier Wörter an die Tafel: HEFE, FACH, EGGE, ACH.\nSagt: „Such dir heimlich ein Wort aus und zeige es Ton für Ton auf deiner Hand. Dein Partnerkind liest mit und singt die Töne.“",
+   "kinder": "Zeigen das Wort langsam mit dem rechten Zeigefinger.\nSprechen oder singen die Namen mit und nennen das Wort. Danach wird getauscht.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafelanschrift: HEFE, FACH, EGGE, ACH"
+    }
+   ],
+   "kommentar": "Die Namen kommen jetzt durcheinander und nicht mehr als Treppe. Das lohnt sich, wenn die Handnoten sicher laufen und das Blatt früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "„Alle meine Entchen“ steht für jede Melodie, die sich im Notensystem ablesen lässt. Das Lied eignet sich, weil sein Anfang sechs Töne in fester Reihenfolge braucht und die ersten fünf davon nacheinander hinaufsteigen. An dieser Treppe wird das Muster aus Linie und Zwischenraum sichtbar.",
+   "gegenwart": "Noten sehen die Kinder im Liederbuch der Klasse, auf Liedblättern und vielleicht im eigenen Instrumentenheft. Bisher singen viele nur nach dem Text darunter. In dieser Stunde erfahren sie, dass auch die Punkte darüber etwas Genaues sagen.",
+   "zukunft": "Wer die Reihenfolge der Namen und den Wechsel von Linie und Zwischenraum kennt, kann sich später jede Note selbst erschließen. Darauf bauen der Violinschlüssel, das eigene Aufschreiben von Tönen und das Spielen auf dem Glockenspiel nach Noten auf.",
+   "struktur": "Drei Dinge hängen zusammen: die Tonhöhe, der Platz im System und der Name. Steigt der Ton um eine Stufe, rückt die Note um einen Platz nach oben und bekommt den nächsten Namen. Weil Linie und Zwischenraum beide zählen, wird von Linie zu Linie ein Name übersprungen.",
+   "zugang": "Die Kinder hören die Treppe zuerst, dann stehen sie selbst darauf. Fragwürdig wird die Sache durch die einfache Aufgabe „Wo steht der nächste Ton?“. Sie lässt sich mit den Füßen beantworten und mit dem Ohr überprüfen.",
+   "reduktion": "Ausgewählt sind die Töne c bis a, auf dem Blatt kommen die übrigen dazu. Der Violinschlüssel steht auf dem Blatt, wird aber noch nicht erklärt. Notenwerte, Hälse und die Striche an c’ und c’’ bleiben weg. Der Satz „abwechselnd Linie und Zwischenraum“ gilt trotzdem ohne Einschränkung.",
+   "methodik": "Am Anfang steht das bekannte Lied und keine Tabelle mit Notennamen, weil die Namen sonst leere Wörter wären. Das große Bodenbild macht die Reihenfolge für alle sichtbar. Darauf folgt die eigene Hand, damit jedes Kind übt und nicht nur die sechs auf den Linien. Erst danach kommt das Blatt, wenn Hören, Stehen und Zeigen schon zusammenpassen.",
+   "diff": "Alle singen, zeigen und schreiben die Notentreppe auf. Basis hat die Namenskarten am Boden und die Namensreihe auf dem Blatt und liest zwei Wörter. Erweitert singt ohne Vorbild auf Notennamen und formuliert die Regel aus Aufgabe 3. Entschieden wird bei den Handnoten: Wer jedes Mal von vorn zählt, beginnt mit Basis.",
+   "schwierig": "Ein Kind stellt sich für f auf die nächste Linie: mit dem Fuß Linie und Zwischenraum antippen lassen und dazu die Namen singen. Die Hand wird falsch herum gehalten: „Daumen nach oben“ als festes Zeichen vereinbaren. Beim Singen auf Notennamen wird es zu schnell: zuerst nur die erste Zeile, langsam und zweimal."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Singen von „Alle meine Entchen“ passend zu jedem Ton die Richtung der Melodie mit der Hand zeigen.",
+   "Die Schülerinnen und Schüler können am Notensystem auf dem Boden in der richtigen Reihenfolge die Töne von c bis a benennen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt durch Weiterzählen vom bekannten c die Namen der Noten aufschreiben.",
+   "Die Schülerinnen und Schüler können am Bild auf dem Boden mit eigenen Worten beschreiben, dass die Noten abwechselnd auf einer Linie und in einem Zwischenraum sitzen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Notentreppe",
+   "von": "ab:musik/noten-lesen#k3",
+   "s": {
+    "titel": "Die Notentreppe",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Die Noten sitzen abwechselnd auf einer Linie und in einem Zwischenraum.\nIhre Namen: **c d e f g a h**. Danach geht es wieder mit **c** los.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Steige die Treppe hinauf. Schreibe die Namen unter die Noten.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "benennen",
+     "bis": "10",
+     "n": 8,
+     "wn": 4,
+     "oktave": false,
+     "erste": true,
+     "items": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "typ": "notennamen"
+    },
+    {
+     "anw": "Welche Wörter stehen hier? Schreibe die Namen der Noten auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "worte",
+     "bis": "7",
+     "n": 16,
+     "wn": 4,
+     "oktave": false,
+     "erste": false,
+     "items": [
+      "DACH",
+      "AFFE",
+      "CAFE",
+      "FEE"
+     ],
+     "typ": "notennamen"
+    },
+    {
+     "anw": "Finde die Namen der Noten auf den Linien. Welche Regel entdeckst du?",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "benennen",
+     "bis": "10",
+     "n": 5,
+     "wn": 4,
+     "oktave": false,
+     "erste": true,
+     "items": [
+      2,
+      4,
+      6,
+      8,
+      10
+     ],
+     "typ": "notennamen"
+    },
+    {
+     "anw": "",
+     "loesung": "Von Linie zu Linie wird ein Name übersprungen. Diese Note sitzt im Zwischenraum.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

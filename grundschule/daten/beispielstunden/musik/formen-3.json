@@ -1,0 +1,598 @@
+{
+ "thema": "musik/formen",
+ "titel": "Schritt für Schritt: Lieder bekommen Buchstaben",
+ "kurz": "Die Kinder schreiten Liedteile ab, legen Baupläne aus A, A’ und B und prüfen ihr Hören an einem weiteren Lied.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Aufbau von Liedern durch Abschreiten ihrer Teile erkennen und mit Buchstaben benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "einfache musikalische Formen erkennen und benennen (DS),"
+   }
+  },
+  "kinderziel": "Heute gehe ich die Teile eines Liedes ab und gebe jedem einen Buchstaben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen und Gehen",
+     "mass": "mit einem Richtungswechsel an jedem neuen Teil",
+     "inhalt": "die Teile eines Liedes",
+     "op": "abschreiten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "hinter einem Kind, das die Wechsel anführt",
+     "erw": "indem sie die Gruppe selbst führen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für ein bekanntes Lied",
+     "mass": "in gemeinsamer Absprache",
+     "inhalt": "Buchstabenkarten in der gehörten Reihenfolge",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "für „Hänsel und Gretel“ mit den Karten A und B",
+     "erw": "für „Kuckuck, Kuckuck“ mit der Karte A’"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören von „Still, still, still“",
+     "mass": "ohne Hilfe der Gruppe",
+     "inhalt": "den Aufbau mit Buchstaben",
+     "op": "notieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei vorgegebenen Feldern und zweimaligem Hören",
+     "erw": "und das Ergebnis mit dem Ausdruck „dreiteilig“ erläutern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Vergleich zweier Teile",
+     "mass": "mit einer Hörbeobachtung",
+     "inhalt": "die Wahl zwischen A, A’ und B",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das klingt gleich, weil …“",
+     "erw": "mit Angabe der Stelle, an der sich ein Ton ändert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Geheimschrift der Musik",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt die Karten A, A’, B, A’ nebeneinander und wartet.\nFragt nach Ideen: „Diese Reihe beschreibt ein Lied, das ihr kennt. Was könnten die Buchstaben bedeuten?“\nNimmt alle Vermutungen an und klärt noch nicht auf.",
+    "kinder": "Vermuten, zum Beispiel: „Das sind Noten.“ „Gleiche Buchstaben sind gleiche Stellen.“\nÜberlegen, was der kleine Strich heißen könnte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Buchstabenkarten"
+     }
+    ],
+    "kommentar": "Die offene Frage gibt dem Abschreiten ein Ziel. Die Auflösung entsteht erst, wenn die Kinder das Lied selbst gegangen sind."
+   },
+   {
+    "phase": "Hänschen klein wird abgeschritten",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Singt „Hänschen klein“ mit allen einmal durch.\nSagt: „Geht beim Singen. An jedem neuen Teil wechselt ihr die Richtung.“ Ein Teil ist hier vier Takte lang, das sind acht Schritte, ein Schritt auf zwei Schläge.\nFragt: „Welche Teile klingen gleich, welche fast gleich, welcher ganz anders?“\nSingt Teil 1 und 2 direkt nacheinander und lässt auf das Ende achten.\nLöst auf: A, A’, B, A’.",
+    "kinder": "Singen oder summen und gehen acht Schritte je Teil.\nAntworten: „Der dritte ist neu.“ „Der erste und zweite fangen gleich an und hören anders auf.“\nLegen die Karten neben ihre Wege.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Hänschen klein“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Buchstabenkarten"
+     }
+    ],
+    "kommentar": "Die Schrittzahl macht die Länge der Teile spürbar. Am direkten Vergleich der Schlüsse bekommt der Strich eine hörbare Bedeutung."
+   },
+   {
+    "phase": "Liedlandkarten in Gruppen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Erkunden",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Bildet Gruppen zu vier und gibt jeder einen Platz im Raum, einen Kartensatz und ihr Lied: „Hänsel und Gretel“ oder „Kuckuck, Kuckuck“.\nSagt: „Singt leise, geht die Teile, legt die Karten. Euer Weg zeigt, was gleich ist.“\nGeht herum und fragt: „Vergleicht Anfang von Teil eins und Teil drei. Was hört ihr?“\nLässt je eine Gruppe pro Lied vorführen. Wer nicht singen mag, legt die Karten.",
+    "kinder": "Singen, gehen und streiten über gleich und fast gleich.\nLegen zum Beispiel A A B A für „Hänsel und Gretel“ und A B A’ für „Kuckuck“.\nBegründen: „Beim dritten Teil ist der erste Ton länger.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Buchstabenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Liedzeilen"
+     }
+    ],
+    "kommentar": "Zwei verschiedene Lieder führen zu zwei verschiedenen Bauplänen, die beim Vorführen verglichen werden. Die Liedzeilen entlasten das Textgedächtnis.",
+    "auftrag": [
+     "12 Minuten",
+     "Singt, geht jeden Teil und legt die Buchstaben.",
+     "Gruppe zu 4",
+     "Liedzeilen, Buchstabenkarten",
+     "Fertig, wenn alle Teile eine Karte haben.",
+     "Vorführen, die anderen prüfen mit dem Daumen",
+     "Liedlandkarte am Boden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe nimmt „Hänsel und Gretel“ und die Karten A und B."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe nimmt „Kuckuck, Kuckuck“, bekommt auch die Karte A’ und muss die Stelle mit dem veränderten Ton zeigen."
+     }
+    ]
+   },
+   {
+    "phase": "Allein hören: Still, still, still",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus und sagt: „Die erste Tabelle kennt ihr aus den Gruppen und vom Vorführen. Danach kommt ein neues Lied.“\nSpielt „Still, still, still“ zweimal, die Kinder zählen die Teile mit den Fingern.\nSpielt zum Vergleichen noch einmal „Kuckuck, Kuckuck“ für die Sternaufgabe.\nLöst danach auf.",
+    "kinder": "Füllen die Tabelle zu „Hänsel und Gretel“.\nHören und tragen A, B, A ein.\nSchnelle Kinder begründen, ob Ben oder Mia recht hat.\nPrüfen mit der Lösung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Still, still, still“"
+     },
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Kuckuck, Kuckuck, ruft’s aus dem Wald“"
+     }
+    ],
+    "kommentar": "Beim unbekannten Lied zeigt sich, wer das Gliedern auch ohne Gehen und Gruppe kann.",
+    "auftrag": [
+     "8 Minuten",
+     "Höre zu und trage die Buchstaben ein.",
+     "Jedes Kind für sich",
+     "Info-Kasten auf dem Blatt, zweites Hören",
+     "Fertig, wenn beide Tabellen voll sind.",
+     "Mit der Lösung vergleichen",
+     "Blatt „Teile bekommen Buchstaben“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Das Rätsel vom Anfang",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt wieder A A’ B A’: „Welches Lied ist das und woran merkt ihr es?“\nLässt „Hänschen klein“ noch einmal singen und bei jedem Teil auf die Karte zeigen.\nFragt: „Was sagt euch der Strich? Welchen Buchstaben würdet ihr für einen ganz neuen Teil nehmen?“",
+    "kinder": "Erklären mit eigenen Worten: gleicher Buchstabe gleiche Melodie, Strich ein wenig anders, neuer Buchstabe neue Melodie.\nSingen und zeigen.\nSchlagen für einen ganz neuen Teil den Buchstaben C vor.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Buchstabenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Hänschen klein“"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Anfangsrätsel zeigt den Kindern, was sie jetzt lesen können, und macht aus den Buchstaben eine Regel."
+   }
+  ],
+  "material": "Freie Fläche zum Gehen, Platz für jede Gruppe\nLautsprecher für die App\nJe Kind: 1 Blatt",
+  "notizen": "Plan B\n– Kein Platz zum Gehen: im Stehen je Teil eine Armbewegung, bei neuem Teil die Seite wechseln.\n– Gruppen singen zu unsicher: nacheinander mit der ganzen Klasse gliedern.\nErwartete Ergebnisse\n– „Hänschen klein“: A A’ B A’. „Hänsel und Gretel“: A A B A.\n– „Kuckuck, Kuckuck“: A B A’. „Still, still, still“: A B A.\n– Auftakte zählen nicht mit.\nOrganisation\n– Singen darf leise oder gesummt sein, niemand singt allein vor.\nSicherheit\n– Gehen ohne Rennen, Stühle und Ranzen aus dem Weg.",
+  "sachanalyse": "Aufbau aufschreiben\n– Die Teile eines Stückes werden mit Großbuchstaben bezeichnet, eine leicht veränderte Wiederkehr mit Strich wie A’ [[muabin 1]]\n– Der Strich steht für eine kleine Veränderung, etwa neuen Text oder eine andere Besetzung [[muapop 1]]\n– Variation wandelt ein Thema in Melodie, Harmonie, Rhythmus oder Ähnlichem ab und bleibt dabei nah an der Vorlage [[muadvaria 1]]\nDrei Teile und ihre Namen\n– Bei der Da-capo-Arie, vor allem im 18. Jahrhundert, wiederholt der dritte Teil den ersten [[muadcarie 1]]\n– Da capo ist italienisch und bedeutet „von Anfang an“ [[muaddacap 1]]\n– In Märschen und Tänzen heißt ein ruhiger, kontrastierender Mittelteil Trio [[muadtrio 1]]\n– Liedform meint eine vom Volkslied abgeleitete, sehr einfache musikalische Form [[muadlied 1]]\nZugang über den Körper\n– Eine Unterrichtsidee: Die Kinder finden zu Phrasen passende Gehlängen, zum Beispiel 16 Schritte für eine Phrase von 8 Takten im 2/4-Takt [[muabrun 90–91]]\n– Eine weitere Idee: Musikbeispiele paarweise hören und festhalten, wie sich ihre Formverläufe zueinander verhalten [[muabrun 90]]",
+  "lernvoraussetzungen": "Die Kinder kennen gleiche und verschiedene Liedteile oder Strophe und Refrain aus eigenem Singen, können in einer Gruppe etwas absprechen und im Takt gehen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zu einem Lied im Gehen den Puls halten",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "gleich und verschieden beim Hören unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Vierergruppe leise absprechen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Gleiche Liedteile müssen auch den gleichen Text haben."
+    },
+    {
+     "t": "Ein kleiner Unterschied macht sofort einen ganz neuen Teil."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Lied mit nur A und B und ein führendes Kind für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Lied mit A’ und Begründung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge „gleich, weil“ und „anders, weil“ anbieten",
+     "art": "sprache"
+    },
+    {
+     "t": "Raum zum Gehen vorbereiten und Lieder vorher üben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Hänschen klein“, „Hänsel und Gretel“, „Kuckuck, Kuckuck“ und „Still, still, still“ in der App anhören und die Teilgrenzen mitzählen",
+    "tage": 1
+   },
+   {
+    "t": "Je Gruppe einen Satz Buchstabenkarten und Liedzeilen schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Fläche zum Gehen freiräumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Buchstabenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "A’",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Liedzeilen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Hänsel und Gretel verirrten sich im Wald.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es war so finster und auch so bitter kalt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sie kamen an ein Häuschen aus Pfefferkuchen fein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wer mag der Herr wohl von diesem Häuschen sein?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kuckuck, Kuckuck, ruft’s aus dem Wald.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lasset uns singen, tanzen und springen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frühling, Frühling wird es nun bald.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Bauplan ohne Lied",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind legt A B A oder A A’. Das andere summt oder klatscht dazu ein eigenes kurzes Stück. Dann prüft ihr: War das gleich, was gleich sein sollte?“",
+   "kinder": "Legen Karten, erfinden je Buchstabe ein kurzes Muster und wiederholen es bei gleichem Buchstaben genau.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Buchstabenkarten"
+    }
+   ],
+   "kommentar": "Der Bauplan wird jetzt zur Vorschrift für eigene Musik. Das lohnt sich, wenn die Blätter früh fertig sind. Das Stundenziel hängt nicht davon ab."
+  },
+  "dida": {
+   "exemplar": "Vier kurze Lieder mit Teilen von je vier Takten zeigen die Grundfrage jeder Formbeschreibung: Kommt ein Teil wieder, kommt er verändert wieder oder folgt etwas Neues. Mit denselben Buchstaben lassen sich später auch Instrumentalstücke beschreiben.",
+   "gegenwart": "Die Kinder singen bekannte Lieder und können beim Gehen merken, dass eine Melodie zurückkommt. Wer im Chor, beim Tanzen oder an einem Instrument übt, hört außerdem, dass man Stellen „noch einmal“ spielt.",
+   "zukunft": "Die Buchstaben sind die Schreibweise für AB, ABA und Rondo in Klasse 4. Der Strich für kleine Veränderungen bereitet das Thema mit Variationen vor. Das Zählen von Teilen hilft auch beim Erfinden von Tänzen.",
+   "struktur": "Ein Buchstabe steht nicht für einen bestimmten Klang, sondern für das Verhältnis zu den anderen Teilen. Gleich bleibt A, fast gleich wird A’, neu wird B. Deshalb muss immer verglichen werden, und zwar Melodie mit Melodie, nicht Text mit Text.",
+   "zugang": "Die Buchstabenreihe am Anfang ist ein Rätsel. Das Gehen übersetzt die Zeit in Wege im Raum: Ein neuer Teil bekommt eine neue Richtung. So können Kinder zwei Teile vergleichen, obwohl der erste schon verklungen ist.",
+   "reduktion": "Gegliedert wird nur in Teile von vier Takten. Motive, kleinere Phrasen, Tonarten und die Fachwörter Liedform oder Coda bleiben weg. Auftakte werden mitgesungen und beim Zählen nicht beachtet, weil sie die Teilgrenzen nicht ändern.",
+   "methodik": "Erst geht die ganze Klasse ein Lied, weil der Strich eine gemeinsame Hörerfahrung braucht. Dann prüfen Gruppen bekannte Lieder selbst. Das unbekannte Lied steht am Ende und allein, damit es das eigene Hören zeigt und nicht das Erinnern an die Gruppe.",
+   "diff": "Alle singen oder summen, gehen und legen Karten. Basis: „Hänsel und Gretel“ mit zwei Buchstaben und führendem Kind. Erweitert: „Kuckuck“ mit A’, veränderten Ton benennen, Sternaufgabe. Die Gruppen teilt die Lehrkraft danach ein, wer beim ersten Gehen die Wechsel selbst gefunden hat.",
+   "schwierig": "Neuer Text wird für eine neue Melodie gehalten: die Teile auf „la“ singen. Der Wechsel kommt zu spät: die Lehrkraft zählt die acht Schritte laut mit. A und A’ sind umstritten: beide Enden direkt nacheinander singen und fragen, wo sie sich trennen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Singen und Gehen mit einem Richtungswechsel an jedem neuen Teil die Teile eines Liedes abschreiten.",
+   "Die Schülerinnen und Schüler können für ein bekanntes Lied in gemeinsamer Absprache Buchstabenkarten in der gehörten Reihenfolge legen.",
+   "Die Schülerinnen und Schüler können beim Hören von „Still, still, still“ ohne Hilfe der Gruppe den Aufbau mit Buchstaben notieren.",
+   "Die Schülerinnen und Schüler können am Vergleich zweier Teile mit einer Hörbeobachtung die Wahl zwischen A, A’ und B begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Lieder mit Buchstaben beschreiben",
+   "s": {
+    "titel": "Teile bekommen Buchstaben",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "So geht es",
+     "text": "Gleiche Melodie: gleicher Buchstabe.\nNeue Melodie: neuer Buchstabe.\nEin wenig verändert: Buchstabe mit Strich, zum Beispiel A’ (sprich „A Strich“).",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Singt „Hänsel und Gretel“. Schreibe zu jedem Teil den Buchstaben.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Teil",
+       "So beginnt der Teil",
+       "Buchstabe"
+      ],
+      [
+       "1",
+       "Hänsel und Gretel …",
+       "A"
+      ],
+      [
+       "2",
+       "Es war so finster …",
+       "[A]"
+      ],
+      [
+       "3",
+       "Sie kamen an ein Häuschen …",
+       "[B]"
+      ],
+      [
+       "4",
+       "Wer mag der Herr wohl …",
+       "[A]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "18,0,35",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Höre „Still, still, still“. Es hat drei Teile. Trage die Buchstaben ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Teil 1",
+       "Teil 2",
+       "Teil 3"
+      ],
+      [
+       "[A]",
+       "[B]",
+       "[A]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Höre „Kuckuck, Kuckuck, ruft’s aus dem Wald“. Ben schreibt A B A. Mia schreibt A B A’. Wer hat recht? Vergleiche den Anfang von Teil 1 und Teil 3. Begründe.",
+     "loesung": "Mia hat recht. In Teil 3 ist der erste Ton länger. Sonst sind die Töne gleich hoch.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    }
+   ],
+   "von": "ab:musik/formen#k3"
+  }
+ ]
+}

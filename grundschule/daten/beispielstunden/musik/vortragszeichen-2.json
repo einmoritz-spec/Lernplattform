@@ -1,0 +1,488 @@
+{
+ "thema": "musik/vortragszeichen",
+ "titel": "Die Klangmaschine und ihr Tempo-Fahrplan",
+ "kurz": "Gruppen bauen aus Körper und Stimme eine Klangmaschine, steuern sie mit einem Fahrplan aus Tempowörtern und lassen andere mitlesen.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Langsames, schnelles und sich änderndes Tempo durch passende Bewegungen und Klänge darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-1",
+    "t": "musikalische Gestaltungselemente durch entsprechende Bewegungen differenziert darstellen und ihre Entscheidungen begründen (DS)."
+   }
+  },
+  "kinderziel": "Heute steuere ich mit meiner Gruppe eine Klangmaschine und schreibe auf, wie schnell sie läuft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu einem hörbaren Schlag",
+     "mass": "genau im Tempo",
+     "inhalt": "Schritte durch den Raum",
+     "op": "ausführen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "neben einem Kind, das den Schlag sicher trifft",
+     "erw": "auch dann, wenn der Schlag allmählich schneller wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Mühlenlied",
+     "mass": "passend zum Klang",
+     "inhalt": "fünf Tempowörter",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Karte",
+     "erw": "mit den Fachwörtern accelerando und ritardando"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "nach dem eigenen Fahrplan",
+     "inhalt": "eine Klangmaschine",
+     "op": "vorführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Feldern im Fahrplan",
+     "erw": "mit vier Feldern und gleichbleibender Lautstärke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuhören",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "den Tempo-Fahrplan einer anderen Gruppe",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Tempokarten auf dem Tisch",
+     "erw": "mit einer Begründung aus dem Gehörten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Gehen, wie der Schlag es will",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schiebt mit den Kindern die Mitte des Raumes frei.\nStartet im Rhythmusbaukasten gleichmäßige Viertel mit 60 Schlägen in der Minute: „Geht so, dass jeder Schritt auf einen Schlag fällt.“\nStellt auf 120 Schläge um und lässt weitergehen. Schiebt danach den Regler langsam zurück.\nStoppt und fragt: „Ich habe nichts gesagt. Woher wusstet ihr, wie schnell ihr gehen sollt?“",
+    "kinder": "Gehen durcheinander durch den Raum, ohne sich zu berühren.\nPassen ihre Schritte dem neuen Schlag an.\nAntworten zum Beispiel: „Wir haben auf den Schlag gehört“ und „Am Ende wurde es immer langsamer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Rhythmusbaukasten der App mit Temporegler (Fach Musik)"
+     },
+     {
+      "typ": "frei",
+      "name": "Handtrommel oder Tisch als Ersatz"
+     }
+    ],
+    "kommentar": "Das Tempo wird zuerst im eigenen Körper gespürt. Der langsam bewegte Regler macht den Unterschied zwischen einem festen und einem sich ändernden Tempo erlebbar."
+   },
+   {
+    "phase": "Die Mühle klappert langsam und schnell",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Singt die erste Strophe von „Es klappert die Mühle am rauschenden Bach“ in mittlerem Tempo. Zeigt den Kindern ihren Einsatz bei „klipp klapp“.\nSingt die Strophe noch einmal langsam und dann schnell: „Welche Karte passt?“ Heftet langsam, mittel und schnell an.\nLässt die Mühle anlaufen und wird beim Singen allmählich schneller. Danach läuft sie aus. Dreht die beiden letzten Karten um: „Accelerando heißt schneller werden. Ritardando heißt langsamer werden.“\nNennt das Ziel: „Gleich steuert ihr eine eigene Maschine.“",
+    "kinder": "Singen und klatschen jedes „klipp klapp“ mit. Wer das Lied kennt, singt alles.\nZeigen auf die passende Tempokarte.\nSprechen die beiden Fachwörter nach und zeigen mit kreisenden Händen, was sie bedeuten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tempokarten für die Tafel"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Es klappert die Mühle am rauschenden Bach“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Dieselbe Strophe in mehreren Fassungen lässt nur das Tempo wechseln. So hören die Kinder genau das, was die Karte benennt."
+   },
+   {
+    "phase": "Wir bauen eine Klangmaschine",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bildet sechs Gruppen und zeigt an drei Kindern eine Maschine: Eines klopft Faust auf Faust, eines hebt den Arm und sagt „tack“, eines dreht den Oberkörper und sagt „tsch“.\nLiest die Regeln für die Maschine vor und verteilt je Gruppe einen Kartensatz und einen Papierstreifen.\nFragt beim Herumgehen: „In diesem Feld werdet ihr schneller. Was muss danach kommen?“\nErinnert: „Eure Maschine bleibt gleich laut, auch wenn sie schnell läuft.“",
+    "kinder": "Erfinden für jedes Maschinenteil eine Bewegung und einen Klang. Jede Bewegung dauert genau einen Schlag.\nLegen Tempokarten zu einem Fahrplan und probieren ihn aus.\nEin Kind zählt je Feld acht Schläge und zeigt auf die Karte. Danach wechselt diese Aufgabe.\nSchreiben den fertigen Fahrplan auf den Streifen und geben der Maschine einen Namen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tempokarten für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regeln für die Klangmaschine"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Papierstreifen und 1 dicker Stift"
+     }
+    ],
+    "kommentar": "Die Maschine gelingt nur, wenn alle auf denselben Schlag hören. Der Fahrplan zwingt dazu, sich vorher auf eine Reihenfolge zu einigen.",
+    "auftrag": [
+     "12 Minuten",
+     "Baut eine Klangmaschine, legt einen Tempo-Fahrplan und übt ihn. Schreibt ihn dann auf.",
+     "In der Gruppe zu viert, ein Kind zeigt den Fahrplan",
+     "Regeln an der Tafel, Tempokarten, Vorführmaschine",
+     "Fertig, wenn der Fahrplan auf dem Streifen steht und ihr ihn zweimal ohne Stopp geschafft habt.",
+     "Das zeigende Kind prüft, ob alle im selben Tempo sind.",
+     "Klangmaschine mit Tempo-Fahrplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Euer Fahrplan hat drei Felder: ein Tempo, eine Veränderung, ein neues Tempo. Beginnt mit der Karte langsam."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Euer Fahrplan hat vier Felder. Schreibt accel. und rit. als Abkürzung auf den Streifen und bleibt dabei immer gleich laut."
+     }
+    ]
+   },
+   {
+    "phase": "Welcher Fahrplan war das?",
+    "min": 9,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Lernspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bittet die Gruppen nacheinander nach vorn. Der Streifen bleibt verdeckt.\nSagt: „Hört und schaut zu. Legt mit euren Karten den Fahrplan, den ihr erkennt.“\nLässt den Streifen aufdecken und fragt eine Gruppe: „Woran habt ihr das gehört?“\nHeftet die Streifen untereinander an die Tafel.",
+    "kinder": "Führen ihre Maschine vor. Das zeigende Kind gibt das Startzeichen und nickt bei jedem neuen Feld.\nLegen an ihren Tischen die gehörte Reihenfolge und halten zwei Finger hoch, wenn sie fertig sind.\nVergleichen mit dem Streifen und begründen: „Erst kamen die Schläge weit auseinander, dann immer dichter.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tempokarten für die Gruppen"
+     },
+     {
+      "typ": "frei",
+      "name": "Fahrplan-Streifen der Gruppen, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Mögliche Fahrpläne für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Das verdeckte Blatt gibt allen Zuhörenden eine Aufgabe. Stimmen Streifen und gelegte Karten überein, hat die Gruppe ihr Tempo hörbar gemacht."
+   },
+   {
+    "phase": "Reflexion: Schnell und trotzdem leise?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt zwei Streifen: „Was haben diese Fahrpläne gemeinsam, was ist anders?“\nBittet alle, leise und schnell zu klatschen, danach laut und langsam. Fragt: „Welches Wort sagt etwas über das Tempo?“\nErgänzt den Merksatz an der Tafel.\nSchließt mit einem Blitzlicht: „Unsere Maschine lief gut, als …“",
+    "kinder": "Vergleichen die Reihenfolge der Tempowörter.\nProbieren beide Verbindungen und antworten: „Schnell und langsam. Leise ist die Lautstärke.“\nLesen den Merksatz gemeinsam.\nBeenden den Satz, zum Beispiel: „… als alle auf Mia gehört haben.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Fahrplan-Streifen an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Tempo wird am Ende gegen die Lautstärke abgegrenzt, weil beide in der Vorführung gleichzeitig zu hören waren. Das Blitzlicht lenkt den Blick auf das Zusammenspiel."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Alle sechs Maschinen in einer Fabrik",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Singen und Musizieren",
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Heute arbeitet die ganze Fabrik nach einem Fahrplan.“ Wählt einen Streifen von der Tafel.\nGibt mit der Hand den Schlag vor und schaltet die Gruppen nacheinander ein: „Maschine 1 beginnt, nach acht Schlägen kommt Maschine 2 dazu.“\nFührt danach alle durch den gewählten Fahrplan.",
+   "kinder": "Setzen gruppenweise ein und bleiben auf dem gemeinsamen Schlag.\nFolgen beim Schneller- und Langsamerwerden der Hand.\nSagen, woran sie sich gehalten haben.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Fahrplan-Streifen an der Tafel"
+    }
+   ],
+   "kommentar": "Ein gemeinsames Tempo in der ganzen Klasse verlangt mehr Hören als in der kleinen Gruppe. Das lohnt sich, wenn die Vorführungen zügig liefen. Die Ziele der Stunde sind vorher schon erreicht."
+  },
+  "material": "Je Gruppe (6 Gruppen): 1 Papierstreifen, etwa ein längs halbiertes A3-Blatt, und 1 dicker Stift\nLehrkraft: Tafelgerät für den Rhythmusbaukasten, Handtrommel oder Tisch als Ersatz, Magnete\nPlatz zum Gehen in der Mitte des Raumes",
+  "notizen": "Plan B\n– Ohne Tafelgerät: Die Lehrkraft schlägt auf Trommel oder Tisch. 60 Schläge in der Minute sind einer je Sekunde, 120 sind zwei je Sekunde. Die Uhr hilft beim Einstellen.\n– Zu wenig Platz: auf der Stelle gehen.\n– Zeit knapp: nur vier Gruppen führen vor, die anderen beiden zu Beginn der nächsten Stunde.\nErwartete Ergebnisse\n– Nach „schneller werden“ folgt ein schnelleres Tempo, nach „langsamer werden“ ein langsameres. Mögliche Reihenfolgen stehen auf dem Lösungstext.\n– Welche Zahl als langsam, mittel oder schnell gilt, legt diese Stunde selbst fest: 60, 90 und 120.\nSicherheit\n– Beim Gehen nicht rennen, Abstand halten, bei Stopp sofort stehen.\nOrganisation\n– Bei fünf Kindern hat die Maschine vier Teile, bei drei Kindern zwei.\n– Das Lied steht im Liederbuch der App unter „Unterwegs“.",
+  "sachanalyse": "Das Tempo angeben\n– Das Tempo betrifft die Geschwindigkeit der Musik [[mudomt]]\n– Angegeben wird es genau mit einer Metronomzahl oder weniger genau mit einem Wort [[mudomt]]\n– Die Metronomzahl nennt die Schläge je Minute. Bei 60 Vierteln in der Minute kommt eines je Sekunde [[mudomt]]\n– Accelerando bedeutet allmählich schneller werden, ritardando allmählich langsamer werden [[mudomt]]\n– Für ein langsames Tempo stehen zum Beispiel adagio und largo, für ein mittleres andante und moderato, für ein schnelles allegro und presto [[mudomt]]\nEin gleichmäßiger Schlag\n– Ein Metronom gibt durch Impulse, zum Beispiel hörbare, ein gleichbleibendes Tempo vor [[mudmetro]]\n– Beim mechanischen Metronom ändert ein verschiebbares Gewicht, wie schnell der Stab schwingt [[mudbeet]]\n– Heute gibt es auch elektronische Geräte [[muametro]]\nWörter genau nehmen\n– Langsam bedeutet, dass etwas viel Zeit braucht. Das Gegenteil ist schnell [[mudlangs]]\n– Leise bedeutet, dass etwas nur schwach zu hören ist. Das Gegenteil ist laut [[mudleise]]\n– Das Wort Tempo kommt vom italienischen tempo für Zeit oder Zeitmaß [[mudtempo]]",
+  "lernvoraussetzungen": "Gebraucht werden ein gemeinsamer Schlag, zu dem die Kinder gehen oder klatschen, und die Bereitschaft, in einer Gruppe aufeinander zu hören. Noten müssen sie nicht lesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zu einem hörbaren Schlag klatschen oder gehen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "die Wörter schnell und langsam sicher verwenden",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "sich in einer Gruppe auf eine Reihenfolge einigen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Geplante Schwierigkeit: Beim Schnellerwerden könnte die Gruppe zugleich lauter werden."
+    },
+    {
+     "t": "Geplante Schwierigkeit: Ein allmählicher Wechsel könnte zu einem plötzlichen Sprung werden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fahrplan mit drei Feldern und vorgegebenem Beginn",
+     "art": "diff"
+    },
+    {
+     "t": "Fahrplan mit vier Feldern, Abkürzungen und gleichbleibender Lautstärke",
+     "art": "diff"
+    },
+    {
+     "t": "Accelerando und ritardando mit einer Handbewegung verbinden",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen vorher festlegen und den Weg zum Gehen freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Tempokarten drucken und schneiden, sechs Papierstreifen vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Die erste Strophe des Mühlenliedes langsam, mittel und schnell singen üben",
+    "tage": 1
+   },
+   {
+    "t": "Im Rhythmusbaukasten 4 Takte im 4/4-Takt mit je 4 Viertelnoten legen und das Tempo auf 60 stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tempokarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "langsam",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mittel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schnell",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schneller werden",
+      "r": "accelerando (accel.)",
+      "bild": ""
+     },
+     {
+      "v": "langsamer werden",
+      "r": "ritardando (rit.)",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tempokarten für die Gruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "langsam",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mittel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schnell",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schneller werden (accel.)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "langsamer werden (rit.)",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Regeln für die Klangmaschine",
+    "art": "text",
+    "text": "Regeln für die Klangmaschine\n\n1. Jedes Teil hat eine Bewegung und einen Klang.\n2. Alle Teile laufen auf demselben Schlag.\n3. Jedes Feld im Fahrplan dauert 8 Schläge.\n4. Schneller und langsamer werdet ihr nach und nach.\n5. Die Maschine bleibt immer gleich laut.\n6. Ein Kind zeigt den Fahrplan."
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Das Tempo: Wie schnell ist die Musik?\n\nlangsam          mittel          schnell\n\naccelerando (accel.)  =  schneller werden\nritardando (rit.)  =  langsamer werden\n\n(Darunter die Fahrplan-Streifen der Gruppen)\n\nMerksatz: Schnell und langsam sagen etwas über das Tempo.\nLaut und leise sagen etwas über die Lautstärke."
+   },
+   {
+    "id": "k5",
+    "name": "Mögliche Fahrpläne für die Lehrkraft",
+    "art": "text",
+    "text": "Vier Felder (Erweitert)\nlangsam, schneller werden, schnell, langsamer werden\nlangsam, schneller werden, mittel, langsamer werden\nmittel, schneller werden, schnell, langsamer werden\nmittel, langsamer werden, langsam, schneller werden\nschnell, langsamer werden, langsam, schneller werden\nschnell, langsamer werden, mittel, schneller werden\n\nDrei Felder (Basis, Beginn mit langsam)\nlangsam, schneller werden, mittel\nlangsam, schneller werden, schnell"
+   }
+  ],
+  "dida": {
+   "gegenwart": "Schritte, Klatschspiele und Lieder haben ein Tempo, an das sich Kinder beim Mitmachen anpassen. Beim gemeinsamen Singen in der Klasse merken sie, ob alle im selben Tempo sind. Diese Stunde macht daraus eine bewusste Entscheidung mit eigenen Wörtern.",
+   "zukunft": "Ein gemeinsames Tempo zu halten und zu verändern braucht jede Gruppe, die zusammen musiziert oder tanzt. Accelerando und ritardando stehen später in Noten und kommen in der letzten Stunde dieser Reihe beim Gestalten eines Liedes wieder vor.",
+   "struktur": "Ein Tempo entsteht aus dem Abstand der Schläge. Bleibt der Abstand gleich, ist das Tempo fest. Werden die Abstände nach und nach kleiner, wird die Musik schneller. Daraus folgt die Logik des Fahrplans: Kommt nach einer Veränderung noch ein Feld, muss dort ein anderes Tempo stehen als davor.",
+   "exemplar": "Die Klangmaschine steht für jedes Zusammenspiel, bei dem viele Teile einen gemeinsamen Schlag brauchen. Weil jedes Teil nur eine einfache Bewegung macht, bleibt das Tempo das Einzige, was sich verändert und worauf alle achten müssen.",
+   "zugang": "Die Kinder gehen zuerst und reden danach. Beim Gehen merkt jedes Kind sofort, ob seine Schritte zum Schlag passen. Die Klappermühle liefert dazu ein lustiges Bild und mit „klipp klapp“ einen Einsatz, den auch Kinder schaffen, die das Lied nicht kennen.",
+   "reduktion": "Ausgewählt sind drei Tempostufen auf Deutsch und zwei Fachwörter für Veränderungen. Wörter wie allegro oder adagio und das Gerät Metronom kommen im Unterricht nicht vor. Die Zahlen 60, 90 und 120 nutzt nur die Lehrkraft. Die drei Stufen sind eine Vereinfachung, die trägt, weil auch Tempowörter das Tempo weniger genau angeben als Zahlen.",
+   "methodik": "Eine Gruppe von vier Kindern ist klein genug, dass jedes hörbar mitwirkt. Der Fahrplan wird aus Karten gelegt und erst nach dem Üben aufgeschrieben, damit Umstellen leicht bleibt. Statt einer schriftlichen Übung prüft die Klasse mit den Ohren, ob der Fahrplan aufgegangen ist.",
+   "diff": "Alle bauen eine Maschine und führen sie vor. Basis arbeitet mit drei Feldern und beginnt mit langsam. Erweitert hat vier Felder, schreibt die Abkürzungen und achtet auf gleiche Lautstärke. Nach dem ersten Probelauf entscheidet die Lehrkraft: Bleibt eine Gruppe nicht zusammen, wird das vierte Feld weggelassen.",
+   "schwierig": "Die Maschine springt plötzlich von langsam zu schnell: Ein Kind zählt laut von 1 bis 8 und wird dabei nach und nach schneller. Beim Schnellerwerden wird die Gruppe auch lauter: Die Bewegung kleiner machen. Eine Gruppe streitet über die Reihenfolge: Jedes Kind legt reihum eine Karte."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zu einem hörbaren Schlag genau im Tempo Schritte durch den Raum ausführen.",
+   "Die Schülerinnen und Schüler können beim Mühlenlied passend zum Klang fünf Tempowörter zuordnen.",
+   "Die Schülerinnen und Schüler können in der Gruppe nach dem eigenen Fahrplan eine Klangmaschine vorführen.",
+   "Die Schülerinnen und Schüler können beim Zuhören in der richtigen Reihenfolge den Tempo-Fahrplan einer anderen Gruppe bestimmen."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,801 @@
+{
+ "thema": "musik/konzert-theater",
+ "titel": "Pst, ich summe! Warum ist es im Konzert so leise?",
+ "kurz": "Die Kinder testen Summen bei Stille und Papierrascheln, finden daraus Konzertregeln und geben sich gegenseitig ein leises Mini-Konzert.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Sich als Publikum bei einem kleinen Konzert angemessen verhalten",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-21",
+    "t": "sich während musikalischer Darbietungen und Veranstaltungen angemessen verhalten"
+   }
+  },
+  "kinderziel": "Heute probiere ich aus, warum es im Konzert leise ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Hörversuch",
+     "mass": "genau",
+     "inhalt": "das leise Summen bei Stille und beim Rascheln",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen in der Tabelle",
+     "erw": "mit einem Satz zum Unterschied"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Bewegungen und auf dem Arbeitsblatt",
+     "mass": "passend",
+     "inhalt": "Verhaltensweisen der Zeit vor, bei oder nach der Musik",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten an der Tafel",
+     "erw": "mit einer eigenen Regel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Mini-Konzert",
+     "mass": "gemeinsam und leise",
+     "inhalt": "„Bruder Jakob“",
+     "op": "vortragen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in der Klopfgruppe mit der Lehrkraft als Vorbild",
+     "erw": "als Kind, das den Einsatz und den Schluss zeigt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Mini-Konzert",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum das Publikum im Konzert leise ist"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich bin leise, damit …“",
+     "erw": "auch für ein Rockkonzert, bei dem viele mitsingen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Einlass ins Konzert",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Rollenspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hat fünf Stuhlreihen gestellt. Steht als Einlass an der Tür, verteilt Eintrittskarten und sagt: „Willkommen im Konzert! Bitte sucht euren Platz.“\nSummt vorn sehr leise den Anfang von „Bruder Jakob“ und beginnt sofort, auch wenn es noch unruhig ist.\nFragt: „Welches Lied war das? Wer hat es gehört, wer nicht?“\nSingt das Lied mit allen und nennt das Ziel: „Wir finden heraus, warum es im Konzert leise ist.“",
+    "kinder": "Suchen Reihe und Platz.\nMelden sich: „Ich habe gar nichts gehört.“ „Das war Bruder Jakob!“\nSingen das Lied zweimal gemeinsam.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eintrittskarten"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Bruder Jakob"
+     }
+    ],
+    "kommentar": "Die Unruhe beim Hinsetzen ist echt. Aus ihr entsteht die Frage, ohne dass jemand ermahnt wird."
+   },
+   {
+    "phase": "Versuch: Rascheln oder Stille?",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Kind das Arbeitsblatt mit Unterlage und ein Blatt Papier.\nBittet ein Kind nach vorn, das gern summen möchte, sonst summt die Lehrkraft selbst: „Summe ganz leise. Immer gleich leise.“\nErste Runde: Alle sind still. Zweite Runde: Alle rascheln mit Papier.\nLässt nach jeder Runde bei Aufgabe 1 ankreuzen und wiederholt den Versuch mit einem zweiten Kind.\nFragt: „Hat das Kind anders gesummt? Was war anders?“",
+    "kinder": "Lauschen, rascheln und kreuzen nach jeder Runde an.\nVergleichen: „Beim Rascheln war es weg.“\nErklären: „Es hat gleich leise gesummt. Wir waren lauter.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind ein Blatt Papier zum Rascheln und eine Unterlage"
+     }
+    ],
+    "kommentar": "Nur das Publikum ändert sich, das Summen bleibt gleich. So liegt die Ursache offen und die Regel folgt aus dem Versuch.",
+    "auftrag": [
+     "6 Minuten",
+     "Höre zweimal zu. Kreuze an, wie gut du das Summen hörst.",
+     "Alle zusammen, jedes Kind kreuzt selbst an",
+     "Die Lehrkraft liest die Zeilen vor.",
+     "Fertig, wenn in beiden Zeilen ein Kreuz steht.",
+     "Vergleiche mit dem Kind neben dir.",
+     "Arbeitsblatt „Leise im Konzert“, Aufgabe 1"
+    ]
+   },
+   {
+    "phase": "Vor, bei oder nach der Musik?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt drei Wortkarten an die Tafel und zeigt drei Bewegungen: gehen am Platz für „vor der Musik“, Hand ans Ohr für „bei der Musik“, lautloses Klatschen für „nach der Musik“.\nLiest die Verhaltenskarten vor: „Wann passt das? Zeigt es!“\nLässt danach Aufgabe 2 auf dem Blatt ankreuzen.",
+    "kinder": "Zeigen zu jeder Karte die Bewegung.\nHeften die Karten unter die passende Zeit.\nKreuzen auf dem Blatt an und vergleichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeitkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Verhaltenskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Bewegung lässt alle gleichzeitig antworten. Wer noch langsam liest, kennt den Inhalt schon, bevor das Blatt dran ist.",
+    "auftrag": [
+     "4 Minuten",
+     "Kreuze an, wann das passt.",
+     "Allein",
+     "Karten an der Tafel, Vorlesen",
+     "Fertig, wenn in jeder Zeile ein Kreuz steht.",
+     "Partnerkontrolle",
+     "Arbeitsblatt „Leise im Konzert“, Aufgabe 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 2 neben der Tafel mit den gehefteten Karten bearbeiten. Ein Kind liest vor, das andere kreuzt an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 3: aufschreiben, warum Mitsingen im Rockkonzert weniger stört."
+     }
+    ]
+   },
+   {
+    "phase": "Unser leises Mini-Konzert",
+    "min": 13,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Singen und Musizieren",
+     "Präsentation"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt drei Gruppen ein und lässt jede drei Minuten in ihrer Ecke proben.\nLeitet drei Auftritte. Zeigt vorher das Schlusszeichen: „Solange die Hände oben sind, klingt die Musik noch. Erst wenn sie unten sind, klatschen wir.“\nFragt nach jedem Auftritt das Publikum: „Was war das Leiseste, das du gehört hast?“",
+    "kinder": "Proben und treten auf: singen, summen oder klopfen.\nSitzen als Publikum still, hören bis zum letzten Ton und klatschen nach dem Zeichen.\nNennen leise Stellen: „Ich habe die Fingerspitzen gehört.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Gruppenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "drei Tische oder Stühle für die Klopfgruppe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Kind ist einmal auf der Bühne und zweimal im Publikum. Wer selbst leise gespielt hat, weiß, wofür er die Stille braucht.",
+    "auftrag": [
+     "3 Minuten Probe, dann drei Auftritte",
+     "Übt „Bruder Jakob“ so, wie es auf eurer Karte steht.",
+     "In der Gruppe mit etwa acht Kindern",
+     "Gruppenkarte, Lehrkraft",
+     "Fertig, wenn ihr zusammen anfangt und zusammen aufhört.",
+     "Das Publikum sagt, was es gehört hat.",
+     "Mini-Konzert „Bruder Jakob, ganz leise“"
+    ],
+    "teile": [
+     {
+      "n": "Klopfgruppe",
+      "t": "Spricht den Text flüsternd und tippt mit zwei Fingern den Grundschlag auf den Tisch, vier Schläge in jedem Takt."
+     },
+     {
+      "n": "Summgruppe",
+      "t": "Summt die ganze Melodie mit geschlossenem Mund."
+     },
+     {
+      "n": "Singgruppe",
+      "t": "Singt den Text leise und deutlich. Ein Kind zeigt Einsatz und Schluss."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Konzertversprechen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt das Plakat in die Mitte und fragt: „Warum sind wir im Konzert leise? Beginnt mit: Ich bin leise, damit …“\nSchreibt je einen Satz zu vor, bei und nach der Musik auf.\nErzählt: „In Rockkonzerten geht es lebhaft zu.“ Fragt: „Warum stört das Mitsingen dort weniger?“\nLässt alle unterschreiben.",
+    "kinder": "Antworten: „Ich bin leise, damit alle die Musik hören.“\nSchlagen Sätze für das Plakat vor.\nDenken an den Versuch: „Da ist die Musik lauter.“\nUnterschreiben das Versprechen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Plakattext"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat und dicker Stift"
+     }
+    ],
+    "kommentar": "Das Plakat hält die Regeln als eigene Zusage fest. Der Blick auf das Rockkonzert zeigt, dass Regeln zur Musik passen müssen."
+   }
+  ],
+  "material": "5 Reihen mit je 6 Stühlen, nach Klassengröße weniger\nJe Kind: 1 Blatt Schmierpapier, feste Unterlage oder Buch, Stift\n1 Plakat und 1 dicker Stift\nMagnete für die Karten\n3 Tische oder Stühle zum leisen Klopfen, Instrumente sind nicht nötig",
+  "notizen": "Plan B\n– Kein Kind möchte allein summen: Die Lehrkraft oder zwei Kinder summen zusammen.\n– Zu wenig Platz für Reihen: Der Sitzkreis bekommt eine Öffnung als Bühne, die Eintrittskarten entfallen.\n– Zeit knapp: Aufgabe 3 und das Rockkonzert werden nur besprochen.\nErwartete Ergebnisse\n– Versuch: bei Stille gut, beim Rascheln schlecht zu hören. Sitzt ein Kind ganz vorn, kann es auch beim Rascheln etwas hören. Dann wird der Platz verglichen.\n– Vor der Musik: Platz suchen, Handy ausschalten. Bei der Musik: still sitzen und zuhören. Nach der Musik: klatschen.\nOrganisation\n– Eintrittskarten nur für vorhandene Plätze ausgeben. Kinder, die schlecht hören, sitzen vorn.\n– „Bruder Jakob“ hat acht Takte mit je vier Schlägen, ein Auftritt dauert etwa 20 Sekunden. Bei Bedarf zweimal spielen.",
+  "sachanalyse": "Zuhören im klassischen Konzert\n– Im klassischen Konzert sollen sich die Besucher so leise und unbeweglich wie möglich verhalten [[mudschick 210]]\n– Sie sitzen in parallelen Stuhlreihen in einem abgedunkelten Saal [[mudschick 211]]\n– Dieses Hörverhalten prägt den Klassikbetrieb bis heute, bei Jazz-, Pop- und Rockkonzerten wird lebhafter zugehört [[mudschick 212]]\n– Das Wort Konzert bezeichnet eine öffentliche Aufführung von Musikwerken [[mudkonz 1]]\n– Zum schweigenden Zuhören wurde das Publikum erst im 19. Jahrhundert erzogen [[mudschick 206]]\nEinen Besuch vorbereiten\n– Die Kinder lernen die Verhaltensregeln vor der Aufführung kennen [[mudflpm 17]]\n– Ein Besuch wird handelnd vorbereitet, die Kinder sagen, was sie erwarten, und prüfen es nachher [[mudflpm 17]]\n– Lieder, Tänze oder kurze Instrumentalstücke lassen sich szenisch umsetzen und vor Publikum zeigen [[mudflpm 19]]",
+  "lernvoraussetzungen": "Die Kinder singen „Bruder Jakob“ oder lernen es schnell mit. Sie können kurze Sätze lesen und in einer Tabelle ankreuzen. Ein Konzertbesuch wird nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein bekanntes Lied leise singen oder summen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in einer Tabelle ankreuzen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "für kurze Zeit still sitzen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eingeplante Schwierigkeit: Ein Kind meint, das Summen sei beim Rascheln leiser geworden, statt vom Geräusch verdeckt."
+    },
+    {
+     "t": "Eingeplante Schwierigkeit: Leise sein gilt als Strafe oder Schulregel und nicht als Hilfe beim Hören."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Gruppen mit verschiedenen Aufgaben: klopfen, summen, singen",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgabe 3 für schnelle Kinder, Karten an der Tafel für langsame Leser",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Konzert, Publikum, Applaus im Rollenspiel benutzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stuhlreihen vor der Stunde stellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eintrittskarten, Zeitkarten, Verhaltenskarten und Gruppenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Stuhlreihen stellen und mit A bis E beschriften",
+    "tage": 0
+   },
+   {
+    "t": "Ausprobieren, wie leise das Summen sein muss, damit es in der letzten Reihe nur bei Stille ankommt",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Eintrittskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Reihe A\nPlatz 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe A\nPlatz 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe A\nPlatz 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe A\nPlatz 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe A\nPlatz 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe A\nPlatz 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe B\nPlatz 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe B\nPlatz 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe B\nPlatz 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe B\nPlatz 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe B\nPlatz 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe B\nPlatz 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe C\nPlatz 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe C\nPlatz 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe C\nPlatz 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe C\nPlatz 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe C\nPlatz 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe C\nPlatz 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe D\nPlatz 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe D\nPlatz 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe D\nPlatz 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe D\nPlatz 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe D\nPlatz 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe D\nPlatz 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe E\nPlatz 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe E\nPlatz 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe E\nPlatz 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe E\nPlatz 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe E\nPlatz 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Reihe E\nPlatz 6",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeitkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "vor der Musik",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "bei der Musik",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "nach der Musik",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Verhaltenskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich suche meinen Platz.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich schalte das Handy aus.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich gehe noch zur Toilette.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich sitze still und höre zu.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich warte auf den letzten Ton.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich klatsche für die Musiker.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Gruppenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Singgruppe\nSingt „Bruder Jakob“ leise und deutlich.\nEin Kind zeigt Anfang und Schluss.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Summgruppe\nSummt „Bruder Jakob“ mit geschlossenem Mund.\nEin Kind zeigt Anfang und Schluss.",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Klopfgruppe\nFlüstert den Text.\nTippt mit zwei Fingern den Grundschlag.",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Plakattext",
+    "art": "text",
+    "text": "Unser Konzertversprechen\n\nVor der Musik: Wir suchen leise unseren Platz.\nBei der Musik: Wir sitzen still, damit alle gut hören.\nNach der Musik: Wir klatschen, wenn der letzte Ton vorbei ist.\n\n(Unterschriften der Klasse)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der letzte Ton",
+   "min": 4,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Kinositz",
+   "methoden": [
+    "Lernspiel",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Lässt ein Kind einen Ton summen, der immer leiser wird, bis er weg ist.\nSagt: „Schließt die Augen. Hebt die Hand, solange ihr den Ton hört.“\nFragt: „Warum gingen die Hände nicht alle zur gleichen Zeit herunter?“",
+   "kinder": "Lauschen mit geschlossenen Augen und senken die Hand, wenn sie nichts mehr hören.\nVermuten: „Ich sitze weiter hinten.“ „Neben mir hat ein Stuhl geknarrt.“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn im Mini-Konzert zu früh geklatscht wurde. Die Kinder üben, bis zum Ende zu hören, und merken, wie wenig Geräusch schon stört. Das Stundenziel ist auch ohne diesen Zusatz erreicht."
+  },
+  "dida": {
+   "exemplar": "Das leise gesummte „Bruder Jakob“ steht für jede zarte Stelle in einem Konzert. Es ist so leise, dass schon Papier es verdeckt. Damit zeigt ein bekanntes Kinderlied, worum es beim stillen Zuhören geht.",
+   "gegenwart": "Zweitklässler sitzen bei Schulfeiern, Aufführungen anderer Klassen oder beim Schulkonzert im Publikum. Vielleicht heißt es dort „Seid leise!“, ohne dass jemand den Grund nennt. Hier erleben sie den Grund und können ihn weitersagen.",
+   "zukunft": "Die Regeln helfen beim nächsten Besuch im Konzert oder Theater. Später vergleichen die Kinder, dass Publikum sich nicht überall und nicht zu allen Zeiten gleich verhält. Dafür ist wichtig, dass eine Regel einen Grund hat.",
+   "struktur": "Ob ein leiser Klang ankommt, hängt auch davon ab, was das Publikum tut. Aus dieser Beziehung folgen die Regeln und ihre Reihenfolge: Vorher wird erledigt, was Geräusche macht, dabei wird gelauscht, nachher zeigt der Applaus die Freude.",
+   "zugang": "Eintrittskarte, Stuhlreihe und Einlass machen das Klassenzimmer zum Konzertsaal. Die erste Musik geht in der Unruhe unter, und schon ist die Frage da. Der Versuch braucht nur eine Stimme und ein Blatt Papier.",
+   "reduktion": "Betrachtet wird das klassische Konzert mit drei Zeiten: vor, bei und nach der Musik. Der abgedunkelte Saal, Pausen und Kleidung bleiben weg. Dass in anderen Konzerten lebhafter zugehört wird, kommt am Schluss kurz vor, damit die Regel nicht als einzige richtige erscheint.",
+   "methodik": "Der Versuch steht vor den Regeln, weil die Kinder die Begründung selbst finden und nicht nur eine Ermahnung hören sollen. Naheliegend wäre, die Regeln vorzulesen und ausmalen zu lassen, dann bliebe der Grund aber unsichtbar. Eine Aufnahme wird nicht verwendet, denn sie ließe sich einfach lauter stellen. Im Mini-Konzert wechseln die Rollen, damit jedes Kind Bühne und Publikum kennt.",
+   "diff": "Alle machen den Versuch, zeigen die Bewegungen und treten auf. Basis arbeitet mit Karten an der Tafel, im Paar und in der Klopfgruppe. Erweitert zeigt Einsatz und Schluss und begründet schriftlich, warum Mitsingen im Rockkonzert weniger stört. Entschieden wird beim Bewegungsspiel: Wer dreimal erst nach den anderen zeigt, kreuzt mit einem Partnerkind an.",
+   "schwierig": "Das Summen ist zu laut und bleibt beim Rascheln hörbar: Das Kind dreht sich um oder summt weiter hinten. Einige Kinder rascheln weiter, wenn es still sein soll: Das Papier liegt in der stillen Runde unter dem Stuhl. Beifall kommt mitten im Lied: Die Lehrkraft zeigt die erhobenen Hände und lässt die Gruppe zu Ende spielen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Hörversuch genau das leise Summen bei Stille und beim Rascheln vergleichen.",
+   "Die Schülerinnen und Schüler können mit Bewegungen und auf dem Arbeitsblatt passend Verhaltensweisen der Zeit vor, bei oder nach der Musik zuordnen.",
+   "Die Schülerinnen und Schüler können im Mini-Konzert gemeinsam und leise „Bruder Jakob“ vortragen.",
+   "Die Schülerinnen und Schüler können nach dem Mini-Konzert mit eigenen Worten begründen, warum das Publikum im Konzert leise ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Leise im Konzert: Warum eigentlich?",
+   "s": {
+    "titel": "Leise im Konzert",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** ein Blatt Papier.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Ein Kind summt ganz leise ein Lied. Wie gut hörst du es? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "gut",
+       "schlecht"
+      ],
+      [
+       "Alle sind still.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Alle rascheln mit Papier.",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,32,32",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ihr geht ins Konzert. Wann passt das? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "vor der Musik",
+       "bei der Musik",
+       "nach der Musik"
+      ],
+      [
+       "Ich suche meinen Platz.",
+       "☒",
+       "☐",
+       "☐"
+      ],
+      [
+       "Ich klatsche für die Musiker.",
+       "☐",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Ich schalte das Handy aus.",
+       "☐[x]",
+       "☐",
+       "☐"
+      ],
+      [
+       "Ich sitze still und höre zu.",
+       "☐",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,32,32,34",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Im Rockkonzert singen viele Leute mit. Warum stört das dort weniger? Denke an den Versuch.",
+     "loesung": "Zum Beispiel: Die Musik ist sehr laut. Man hört sie trotzdem gut.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/konzert-theater#k2"
+  }
+ ]
+}

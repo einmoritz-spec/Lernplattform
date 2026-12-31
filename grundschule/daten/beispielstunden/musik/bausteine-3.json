@@ -1,0 +1,481 @@
+{
+ "thema": "musik/bausteine",
+ "titel": "Rhythmus-Werkstatt: Aus einem Takt wird ein Rondo",
+ "kurz": "Die Kinder verändern einen Takt aus ta und ti-ti durch Tauschen, Ersetzen und Pausen, gehen ihn als Bodenpartitur und führen alle Variationen als Rondo auf.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Rhythmusbausteine im Viervierteltakt gezielt verändern und als Bodenpartitur aufführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "Rhythmuspatterns mit zunehmendem Schwierigkeitsgrad imitieren, variieren und erfinden."
+   }
+  },
+  "kinderziel": "Heute baue ich aus einem Rhythmus einen neuen und zeige, was ich verändert habe.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich von zwei geklatschten Takten",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Veränderung",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die geänderte Karte",
+     "erw": "mit den Wörtern tauschen, ersetzen oder Pause"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Bausteinkarten auf dem Boden",
+     "mass": "mit genau vier Schlägen",
+     "inhalt": "das Muster „ta ta ti-ti ta“",
+     "op": "verändern"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Tauschen zweier Karten",
+     "erw": "durch zwei Veränderungen nacheinander, auch mit ta-o"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gehen oder Klatschen",
+     "mass": "im gleichen Tempo",
+     "inhalt": "den veränderten Takt der Gruppe",
+     "op": "aufführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Klatschen beim Mitsprechen der Silben",
+     "erw": "durch Gehen auf den Karten ohne Mitsprechen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Aufführung",
+     "mass": "an einem Beispiel",
+     "inhalt": "den Unterschied zwischen Original und Variation",
+     "op": "erklären"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir haben …“",
+     "erw": "mit dem, was gleich geblieben ist, und dem Grund dafür"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was ist anders?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klatscht und spricht „ta, ta, ti-ti, ta“ zweimal, die Klasse macht es nach. Sagt: „Das ist unser Original.“\nKlatscht: „ti-ti, ta, ta, ta“. Fragt: „Gleich oder anders? Zeigt: Daumen hoch für gleich, quer für anders.“\nKlatscht: „ta, ta, ti-ti, Pause“. Bei der Pause die Hände öffnen.\nFragt jedes Mal: „Was ist anders?“",
+    "kinder": "Echo auf das Original, zweimal.\nHören die neuen Takte, zeigen ihren Daumen.\nSagen: „Die zwei schnellen kamen zuerst.“ oder „Am Ende kam nichts.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stimme und Hände"
+     }
+    ],
+    "kommentar": "Verändern lässt sich nur hören, wenn das Original sicher im Ohr ist. Der Daumen zeigt, ob alle hinhören, ehe einer antwortet."
+   },
+   {
+    "phase": "So geht die Bodenpartitur",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt vier Plätze in eine Reihe (mit Kreppband markiert) und darauf die Karten ta, ta, ti-ti, ta.\nGeht darüber: ein Schritt je Karte, ein Schlag je Platz. Die Klasse klatscht den Rhythmus.\nLegt die vier Werkzeug-Karten daneben und macht zwei vor: zwei Karten tauschen, dann ein ta durch ti-ti ersetzen.\nZeigt ta-o: „Die Halbe dauert zwei Schläge. Ihre Karte liegt auf einem Platz, die Halten-Karte auf dem nächsten.“\nFragt: „Wie viele Plätze sind immer belegt?“",
+    "kinder": "Klatschen mit, während gegangen wird.\nSagen nach jeder Veränderung, was anders ist.\nAntworten: „Es sind immer vier Plätze.“\nSprechen ta-o lang und halten die Hände beim zweiten Schlag geschlossen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bausteinkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Werkzeug-Karten"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreppband, 4 Plätze am Boden"
+     }
+    ],
+    "kommentar": "Die Plätze machen die vier Schläge sichtbar. Wer eine Karte bewegt, sieht sofort, ob der Takt noch aufgeht."
+   },
+   {
+    "phase": "Baustein-Werkstatt",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt Gruppen zu viert ein, jede Gruppe hat eine Reihe aus vier Plätzen, Bausteinkarten und Werkzeug-Karten.\nSagt: „Legt das Original. Zieht eine Werkzeug-Karte und verändert es. Ein Kind geht, drei klatschen. Dann übt ihr eure Lieblingsvariation.“\nRollen: Geherin oder Geher, Taktwart (zählt die vier Schläge), zwei Klatschende. Nach jeder Variation wechseln die Rollen.\nStopp-Zeichen: ein Klatschen mit hoher Hand, alle stehen.\nFragt am Tisch: „Was habt ihr verändert? Passt es noch in vier Schläge?“",
+    "kinder": "Legen das Original und klatschen es.\nVerändern es mit einer Werkzeug-Karte.\nGehen und klatschen, der Taktwart zählt „eins, zwei, drei, vier“.\nWechseln die Rollen und probieren eine zweite Veränderung.\nLegen am Ende die Lieblingsvariation hin und üben sie zweimal.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bausteinkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Werkzeug-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Werkzeug-Karten begrenzen die Freiheit, damit jede Gruppe sofort beginnen kann. Die Rollen geben allen eine Aufgabe und der Taktwart prüft die Länge.",
+    "auftrag": [
+     "13 Minuten",
+     "Verändert das Original und übt eure Variation.",
+     "Gruppe zu viert mit Rollen",
+     "Werkzeug-Karten, Silben auf den Bausteinkarten",
+     "Fertig, wenn eure Variation zweimal ohne Halt klingt.",
+     "Taktwart zählt, Nachbargruppe hört zu",
+     "Bodenpartitur mit eurer Variation"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karte „Tauschen“ oder „Pause“ ziehen. Die Silben beim Klatschen laut sprechen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Werkzeug-Karten nacheinander, eine davon „Zusammenfassen“ mit ta-o. Ohne Silben aufführen."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Rondo",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt alle Gruppen an ihre Partitur. Schlägt mit der Handtrommel den Grundschlag (ruhig, etwa 80 Schläge in der Minute) und zählt „eins, zwei, los“.\nA: Alle klatschen das Original. Danach spielt Gruppe 1 ihre Variation. A. Dann Gruppe 2, und so weiter, zuletzt noch einmal A.\nZeigt vor jedem Teil auf die Gruppe oder auf „alle“.\nBeendet mit erhobener Hand.",
+    "kinder": "Klatschen das Original gemeinsam.\nDie gezeigte Gruppe führt ihre Variation auf, ein Kind geht.\nAlle anderen hören zu.\nBleiben beim Schlusszeichen still.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Handtrommel"
+     },
+     {
+      "typ": "frei",
+      "name": "Bodenpartituren der Gruppen"
+     }
+    ],
+    "kommentar": "Das wiederkehrende Original ist der Halt, an dem die Variationen auffallen. Jede Gruppe hört die anderen im selben Tempo."
+   },
+   {
+    "phase": "Reflexion: Original und Variation",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Variation habt ihr noch im Ohr? Was wurde verändert?“\nFragt: „Was blieb in allen Variationen gleich?“\nSagt: „Man nennt das variieren.“ und schreibt das Wort an.\nZielscheibe an der Tafel: „Ich kann erklären, was ich verändert habe.“",
+    "kinder": "Beschreiben eine Variation und klatschen sie noch einmal.\nAntworten: „Immer vier Schläge und das gleiche Tempo.“\nSprechen „variieren“ nach.\nKleben oder malen ihren Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel, Klebepunkte"
+     }
+    ],
+    "kommentar": "Wer das Gleiche und das Andere nennt, hat die Variation verstanden und nicht nur nachgemacht. Das Fachwort kommt zum erlebten Tun."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 1 Satz Bausteinkarten, 4 Werkzeug-Karten, 4 Rollenkarten, Kreppband für 4 Plätze am Boden\nLehrkraft: 1 Handtrommel, 1 Satz Bausteinkarten und Werkzeug-Karten, Klebepunkte, Tafel für die Zielscheibe\nKeine weiteren Instrumente nötig",
+  "notizen": "Plan B\n– Kein Platz am Boden: die Karten auf den Tisch legen, mit dem Finger statt mit den Füßen „gehen“.\n– Keine Trommel: mit zwei Stiften auf den Tisch klopfen.\nErwartete Ergebnisse\n– Tauschen: zum Beispiel ti-ti ta ta ta.\n– Ersetzen: ta ti-ti ti-ti ta.\n– Pause: ta ta ti-ti Pause.\n– Zusammenfassen: ta-o ti-ti ta.\nOrganisation\n– Stopp-Zeichen: ein Klatschen mit hoher Hand.\n– Karten mit etwas Klebeband fixieren, damit beim Gehen niemand ausrutscht.\n– Handtrommel leise schlagen, niemand klatscht so laut es geht.\n– Wer nicht gehen mag, klatscht oder ist Taktwart.",
+  "sachanalyse": "Verändern und Erfinden\n– Variieren heißt, eine feststehende melodische oder harmonische Gestalt zu verändern; es liegt zwischen Nachmachen und freiem Erfinden [[muarausch]]\n– Ein Stufenaufbau für die Arbeit mit Tönen führt vom Hören über Nachahmen und Zeigen zum Variieren und Erfinden und schließlich zum Lesen und Schreiben [[musjanso 343]]\n– Früh genutzt, führen Variieren und kurze Improvisationen schrittweise zum selbstständigen Bearbeiten und Erfinden [[musjank10 140]]\nBaustein und Motiv\n– Musik lässt sich auf wiederkehrende Muster zurückführen, die Patterns oder Bausteine heißen [[muabrun 79]]\n– Das Motiv ist die kleinste melodische Einheit mit eigener Ausdrucksbedeutung als Teil einer Komposition [[muadmotiv]]\nSilben\n– Eine Silbe nach Kodály nennt einen Notenwert, eine Silbe nach Gordon eine Stelle im Metrum; die Systeme sind nicht austauschbar [[muabrun 81]]\n– Für die halbe Note steht bei Kodály die Silbe tao [[muswess 6]]\nHören und Handeln\n– Audiation ist ein Denken, mit dem man Musik auch ohne erklingenden Ton erfasst; sie entwickelt sich nur durch Handeln [[muabrun 76–77]]\n– Beim Erfinden in Gruppen sollen Kinder Zeit zum Ausprobieren haben und nach klaren Regeln arbeiten [[muawege 9]]",
+  "lernvoraussetzungen": "Die Kinder klatschen kurze Muster mit Vierteln und Achteln nach und arbeiten in Vierergruppen mit Rollen. Die Silben ta und ti-ti sind hilfreich, ta-o wird in der Stunde eingeführt oder wiederholt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein kurzes Muster mit ta und ti-ti nachklatschen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "bis vier zählen und dabei klatschen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Rolle in der Gruppe übernehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Variation sei etwas ganz Neues ohne Bezug zum Original."
+    },
+    {
+     "t": "Die Pause wird als Ende verstanden und nicht mitgezählt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nur Tauschen oder Pause und Silben mitsprechen für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei Veränderungen mit ta-o für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Original, Variation, tauschen, ersetzen beim Handeln benutzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten drucken, Plätze mit Kreppband vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Karten drucken und schneiden, je Gruppe in eine Tüte",
+    "tage": 2
+   },
+   {
+    "t": "Original und die vier Veränderungen einmal selbst klatschen",
+    "tage": 1
+   },
+   {
+    "t": "Freie Fläche klären und vor der Stunde je Gruppe vier Plätze abkleben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bausteinkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "ta",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 64'><g data-n='0'><path transform='translate(21.298 50) scale(1.774)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='38.097' y1='48.02' x2='38.097' y2='11.5' stroke='black' stroke-width='1.43'/></g></svg>",
+      "n": 4
+     },
+     {
+      "v": "ti-ti",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 64'><g data-n='0'><path transform='translate(13.298 50) scale(1.774)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='30.097' y1='48.02' x2='30.097' y2='11.5' stroke='black' stroke-width='1.43'/></g><g data-n='1'><path transform='translate(53.298 50) scale(1.774)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='70.097' y1='48.02' x2='70.097' y2='11.5' stroke='black' stroke-width='1.43'/></g><path d='M29.382 11.5L70.812 11.5V17L29.382 17z' fill='black'/></svg>",
+      "n": 3
+     },
+     {
+      "v": "Pause",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 64'><g data-n='0'><path transform='translate(23.4 37.9) scale(1.774)' d='M1.89 -11.82c0.12 -0.06 0.24 -0.06 0.36 -0.03c0.09 0.06 4.74 5.58 4.86 5.82c0.21 0.39 0.15 0.78 -0.15 1.26c-0.24 0.33 -0.72 0.81 -1.62 1.56c-0.45 0.36 -0.87 0.75 -0.96 0.84c-0.93 0.99 -1.14 2.49 -0.6 3.63c0.18 0.39 0.27 0.48 1.32 1.68c1.92 2.25 1.83 2.16 1.83 2.34c0 0.18 -0.18 0.36 -0.36 0.39c-0.15 0 -0.27 -0.06 -0.48 -0.27c-0.75 -0.75 -2.46 -1.29 -3.39 -1.08c-0.45 0.09 -0.69 0.27 -0.9 0.69c-0.12 0.3 -0.21 0.66 -0.24 1.14c-0.03 0.66 0.09 1.35 0.3 2.01c0.15 0.42 0.24 0.66 0.45 0.96c0.18 0.24 0.18 0.33 0.03 0.42c-0.12 0.06 -0.18 0.03 -0.45 -0.3c-1.08 -1.38 -2.07 -3.36 -2.4 -4.83c-0.27 -1.05 -0.15 -1.77 0.27 -2.07c0.21 -0.12 0.42 -0.15 0.87 -0.15c0.87 0.06 2.1 0.39 3.3 0.9l0.39 0.18l-1.65 -1.95c-2.52 -2.97 -2.61 -3.09 -2.7 -3.27c-0.09 -0.24 -0.12 -0.48 -0.03 -0.75c0.15 -0.48 0.57 -0.96 1.83 -2.01c0.45 -0.36 0.84 -0.72 0.93 -0.78c0.69 -0.75 1.02 -1.8 0.9 -2.79c-0.06 -0.33 -0.21 -0.84 -0.39 -1.11c-0.09 -0.15 -0.45 -0.6 -0.81 -1.05c-0.36 -0.42 -0.69 -0.81 -0.72 -0.87c-0.09 -0.18 0 -0.42 0.21 -0.51z' fill='black'/></g></svg>",
+      "n": 2
+     },
+     {
+      "v": "ta-o",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 64'><g data-n='0'><path transform='translate(6.298 50) scale(1.774)' d='M7.44 -4.05c0.06 -0.03 0.27 -0.03 0.48 -0.03c1.05 0 1.71 0.24 2.1 0.81c0.42 0.6 0.45 1.35 0.18 2.4c-0.42 1.59 -1.14 2.73 -2.16 3.39c-1.41 0.93 -3.18 1.44 -5.4 1.53c-1.17 0.03 -1.89 -0.21 -2.28 -0.81c-0.42 -0.6 -0.45 -1.35 -0.18 -2.4c0.42 -1.59 1.14 -2.73 2.16 -3.39c0.63 -0.42 1.23 -0.72 1.98 -0.96c0.9 -0.3 1.65 -0.42 3.12 -0.54zm1.29 0.87c-0.27 -0.09 -0.63 -0.12 -0.9 -0.03c-0.72 0.24 -1.53 0.69 -3.27 1.8c-2.34 1.5 -3.3 2.25 -3.57 2.79c-0.36 0.72 -0.06 1.5 0.66 1.77c0.24 0.12 0.69 0.09 0.99 0c0.84 -0.3 1.92 -0.93 4.14 -2.37c1.62 -1.08 2.37 -1.71 2.61 -2.19c0.36 -0.72 0.06 -1.5 -0.66 -1.77z' fill='black'/><line x1='24.091' y1='48.02' x2='24.091' y2='11.5' stroke='black' stroke-width='1.43'/></g></svg>"
+     },
+     {
+      "v": "halten",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Werkzeug-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tauschen: Zwei Karten wechseln.",
+      "r": ""
+     },
+     {
+      "v": "Ersetzen: ta wird zu ti-ti.",
+      "r": ""
+     },
+     {
+      "v": "Pause: ta wird zur Pause.",
+      "r": ""
+     },
+     {
+      "v": "Zusammenfassen: ta ta wird ta-o.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gehen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Taktwart",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Klatschen",
+      "r": "",
+      "bild": "zeichen:klatschen",
+      "n": 2
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Gruppen, zwei Takte",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Stellt zwei Gruppen nebeneinander: „Hängt eure Variationen aneinander. Das sind zwei Takte. Führt sie ohne Lücke auf.“",
+   "kinder": "Legen die beiden Reihen hintereinander, gehen und klatschen acht Schläge.\nSagen, was die zweite Gruppe anders gemacht hat.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Bodenpartituren von je zwei Gruppen"
+    }
+   ],
+   "kommentar": "Aus Takten wird eine längere Zeile, die Übergänge verlangen gleiches Tempo. Lohnt sich, wenn Gruppen früh fertig üben."
+  },
+  "dida": {
+   "exemplar": "An einem Takt aus vier Schlägen lernen die Kinder, was Variieren bedeutet: Etwas bleibt, etwas wird geändert. Dieses Verfahren begegnet ihnen bei Liedern, Tänzen und Instrumentalstücken wieder und eignet sich, um eigene Musik zu beginnen.",
+   "gegenwart": "Klatschspiele, Verse und Spielregeln lassen sich im Alltag der Klasse verändern, etwa mit einem neuen Ende. Die Werkstatt gibt diesem Verändern eine Regel und macht sichtbar, was genau geändert wurde.",
+   "zukunft": "Das Variieren ist die Brücke zum Erfinden eigener Rhythmen und Melodien in Klasse 4 und zum Lesen von Taktzeilen. Das Prüfen der vier Schläge bereitet das Rechnen mit Notenwerten und Taktarten vor.",
+   "struktur": "Ein Takt hat vier gleiche Plätze. Jeder Baustein belegt einen Platz, ta-o zwei. Vertauschen, ersetzen und zusammenfassen ändern die Folge, aber nie die Summe der Schläge. Darum passt jede Variation zum selben Grundschlag.",
+   "zugang": "Zuerst hören die Kinder zwei Takte und suchen den Unterschied. Dann legen sie den Takt auf den Boden und gehen ihn ab, sodass jeder Schlag einen Schritt bekommt. Die Werkzeug-Karten machen aus der Frage „Was ist anders?“ eine eigene Handlung.",
+   "reduktion": "Gearbeitet wird nur im Viervierteltakt mit ta, ti-ti, Pause und ta-o. Punktierte Noten, Auftakt und Taktarten bleiben weg. Dynamik und Tempo werden gleich gehalten, damit die Veränderung des Rhythmus allein hörbar wird.",
+   "methodik": "Die Plätze am Boden kommen vor jedem Notenblatt, weil das Verschieben einer Karte schneller geht und jedes Kind den Schlag im Gehen spürt. Die Gruppe mit Taktwart ersetzt die Korrektur durch die Lehrkraft. Das Rondo ordnet die vielen Ergebnisse zu einem Stück.",
+   "diff": "Alle verändern dasselbe Original. Basis zieht „Tauschen“ oder „Pause“ und spricht die Silben mit. Erweitert führt zwei Veränderungen aus, nutzt ta-o und klatscht ohne Silben. Gewechselt wird, sobald eine Variation zweimal ohne Halt klingt.",
+   "schwierig": "Die Gruppe legt fünf Schläge: Taktwart zählt laut, eine Karte muss weg oder zusammengefasst werden. Bei ta-o wird auf dem Halten-Platz noch einmal geklatscht: den Schritt weitergehen, die Hände bleiben zusammen. Das Tempo steigt beim Aufführen: Trommel und neues Zählen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Vergleich von zwei geklatschten Takten mit eigenen Worten die Veränderung benennen.",
+   "Die Schülerinnen und Schüler können mit Bausteinkarten auf dem Boden mit genau vier Schlägen das Muster „ta ta ti-ti ta“ verändern.",
+   "Die Schülerinnen und Schüler können im Gehen oder Klatschen im gleichen Tempo den veränderten Takt der Gruppe aufführen.",
+   "Die Schülerinnen und Schüler können nach der Aufführung an einem Beispiel den Unterschied zwischen Original und Variation erklären."
+  ]
+ },
+ "blaetter": []
+}

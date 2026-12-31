@@ -1,0 +1,560 @@
+{
+ "thema": "musik/genau-hoeren",
+ "titel": "Psst! Was klingt, wenn wir ganz still sind?",
+ "kurz": "Die Kinder lauschen ausklingenden Klängen, sammeln Geräusche am offenen Fenster und zeigen mit geschlossenen Augen, woher etwas klingt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Beim bewussten Stillsein Klängen und Geräuschen der Umgebung zunehmend länger zuhören und ihre Richtung zeigen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-mu-15",
+    "t": "zunehmend längere und komplexere musikalische Darbietungen aufmerksam verfolgen (BNE)."
+   }
+  },
+  "kinderziel": "Heute höre ich genau hin und merke, was klingt, wenn wir still sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Ausklingen eines angeschlagenen Instruments",
+     "mass": "bis zum Ende aufmerksam",
+     "inhalt": "den Klang",
+     "op": "verfolgen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Daumen, der sinkt, wenn nichts mehr zu hören ist",
+     "erw": "mit geschlossenen Augen und der Angabe, welches Instrument länger klingt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach einer Minute Stille bei offenem Fenster",
+     "mass": "in eigenen Worten",
+     "inhalt": "mindestens zwei Geräusche",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe der Geräuschkarten",
+     "erw": "mit der Unterscheidung, was immer da war und was erst später zu hören war"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit geschlossenen Augen",
+     "mass": "durch Zeigen mit dem Arm",
+     "inhalt": "die Richtung eines leisen Geräusches",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei einem deutlichen Klang von vorn, hinten, links oder rechts",
+     "erw": "bei einem sehr leisen Klang mit dem Wort für die Richtung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Spiel im Kreis",
+     "mass": "so leise wie möglich",
+     "inhalt": "ein Blatt Papier",
+     "op": "weitergeben"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit beiden Händen und in Ruhe",
+     "erw": "und dabei begründen, warum man das Papier trotzdem hören kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Bis der Ton verschwindet",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält die Triangel hoch, legt den Finger an die Lippen und schlägt einmal an. Wartet, bis nichts mehr zu hören ist.\nSagt: „Daumen oben, solange du den Ton hörst. Daumen runter, wenn er weg ist.“ Schlägt noch zweimal an.\nSchlägt wieder an und hält die Triangel sofort fest: „Was war jetzt anders?“\nSchlägt das Becken an und gibt es im Kreis weiter: „Weitergeben darfst du erst, wenn alles still ist. Dann schlägt das nächste Kind an.“ Stoppt nach etwa acht Kindern.\nFragt die Schnellen: „Was klang länger, die Triangel oder das Becken?“",
+    "kinder": "Lauschen und zeigen mit dem Daumen, wie lange sie den Ton hören.\nAntworten: „Er war sofort weg.“ „Du hast sie angefasst.“\nSchlagen an und geben das Becken erst weiter, wenn nichts mehr zu hören ist.\nVermuten, welches Instrument länger klang.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Triangel mit Schlägel, 1 kleines Becken"
+     }
+    ],
+    "kommentar": "Der ausklingende Ton gibt der Stille ein Ende, das man hören kann. So müssen die Kinder nicht auf Befehl still sein, sondern warten auf etwas."
+   },
+   {
+    "phase": "Fenster auf, Mund zu",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Erzählkreis"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt das Ziel: „Heute sind eure Ohren Detektive. Was klingt, wenn wir nichts machen?“\nÖffnet ein Fenster, zeigt die Auftragskarten „leise“ und „hören“ und startet den Timer für eine Minute.\nFragt danach: „Was hast du gehört?“ Legt zu jeder Antwort eine Geräuschkarte in die Mitte.\nStartet eine zweite Minute: „Findet ein Geräusch, das noch nicht in der Mitte liegt.“\nFragt: „Was war die ganze Zeit da? Was kam nur kurz?“",
+    "kinder": "Schließen die Augen oder schauen auf den Boden und hören.\nErzählen: „Ein Auto.“ „Stimmen im Flur.“ „Ein Vogel.“\nHören beim zweiten Mal genauer und nennen Leiseres: „Die Uhr.“ „Mein Atem.“\nSortieren mit: „Die Autos waren immer da. Die Tür nur einmal.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Geräuschkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die zweite Minute zeigt den Kindern, dass genaueres Hinhören mehr findet. Die Karten halten Gehörtes fest, ohne dass jemand lesen muss.",
+    "auftrag": [
+     "1 Minute, dann noch 1 Minute",
+     "Still sein und hören.",
+     "Alle im Sitzkreis",
+     "Augen zu oder auf den Boden schauen",
+     "Fertig, wenn der Timer klingelt.",
+     "Geräuschkarten in der Mitte",
+     "Fenster auf, Mund zu"
+    ]
+   },
+   {
+    "phase": "Woher kommt das?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt den Kreis in vier Gruppen, jede bildet einen eigenen kleinen Kreis mit genug Abstand.\nMacht mit einem Schlüsselbund vor: Ein Kind sitzt in der Mitte und schließt die Augen, ein anderes klingelt leise, das Kind zeigt mit dem Arm dorthin.\nSagt: „Erst wenn der Arm zeigt, gehen die Augen auf.“\nGeht herum und fragt: „Ist es vorn, hinten, links oder rechts?“\nRuft nach jeder zweiten Runde: „Macht es leiser. Geht es noch?“",
+    "kinder": "Sitzen reihum in der Mitte. Wer die Augen nicht schließen will, schaut auf den Boden.\nMachen leise ein Geräusch: Schlüssel, Klangstäbe oder raschelndes Papier.\nZeigen mit dem Arm und öffnen dann die Augen.\nSagen die Richtung: „hinten“, „links“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Schlüsselbund, 1 Paar Klangstäbe, 1 Blatt Papier"
+     }
+    ],
+    "kommentar": "Kleine Gruppen lassen jedes Kind mehrmals hören. Das Zeigen geht ohne Wörter und zeigt sofort, ob die Richtung stimmt.",
+    "auftrag": [
+     "8 Minuten",
+     "Hört, woher das Geräusch kommt, und zeigt hin.",
+     "In vier Kreisen",
+     "Vormachen der Lehrkraft, Richtungswörter",
+     "Fertig, wenn jedes Kind einmal in der Mitte war.",
+     "Augen auf und nachsehen",
+     "Spiel „Woher kommt das?“"
+    ]
+   },
+   {
+    "phase": "Mein Hörblatt",
+    "min": 11,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt und zeigt die drei Aufgaben mit den Bildern.\nStartet für Aufgabe 1 noch einmal eine stille Minute.\nLässt für Aufgabe 2 ein ruhiges Kind aus einer Richtung klopfen: „Male es dorthin.“\nSagt zu Aufgabe 3: „Male links, was du immer hörst. Male rechts, was du erst in der Stille hörst.“",
+    "kinder": "Sind still und kreuzen an, was sie hören.\nSchließen kurz die Augen, hören das Klopfen und malen es an die passende Stelle.\nMalen zwei Geräusche und erzählen leise einem Nachbarkind davon.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Blatt wird im Hören gefüllt und nicht nachträglich aus dem Kopf. Malen ersetzt das Schreiben.",
+    "auftrag": [
+     "11 Minuten",
+     "Höre noch einmal und halte fest, was du hörst.",
+     "Jedes Kind für sich",
+     "Bilder auf dem Blatt, Geräuschkarten an der Tafel",
+     "Fertig, wenn in beiden Malfeldern etwas ist.",
+     "Zeig es deinem Nachbarkind",
+     "Blatt „Psst! Was hörst du?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreuzt an und malt in jedes Malfeld ein Geräusch. Die Geräuschkarten hängen als Vorlage an der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt zwei Geräusche je Feld und schreibt ein Wort dazu."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wo ist das Papier?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Ein Kind sitzt mit geschlossenen Augen in der Mitte. Gibt ein Blatt Papier in den Kreis: „Gebt es so leise weiter, wie ihr könnt.“\nRuft nach einer Weile „Halt“: „Zeig, wo das Papier ist.“ Spielt drei Runden.\nFragt: „Was musste das Kind in der Mitte tun? Was mussten alle anderen tun?“ Fragt die Schnellen: „Warum konnte man das Papier trotzdem hören?“\nDaumenprobe: „Ich habe heute etwas Leises gehört, das ich sonst nicht merke.“",
+    "kinder": "Geben das Papier vorsichtig weiter.\nZeigen mit dem Arm, wo sie es vermuten.\nSagen: „Ganz genau hinhören.“ „Selbst still sein.“ „Das Papier raschelt ein bisschen.“\nZeigen mit dem Daumen und nennen auf Wunsch das Geräusch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Blatt Papier"
+     }
+    ],
+    "kommentar": "Im Spiel braucht einer die Stille der anderen. So erleben die Kinder, dass Zuhören eine gemeinsame Sache ist."
+   }
+  ],
+  "material": "Lehrkraft: 1 Triangel mit Schlägel, 1 kleines Becken, 1 Schlüsselbund\nVier Gruppen: je 1 Schlüsselbund oder Rassel, 1 Paar Klangstäbe, 1 Blatt Papier\nJe Kind: Arbeitsblatt, Buntstifte\nFür die Reserve: 6 Paare gleich aussehender, undurchsichtiger Dosen mit Deckel, gefüllt mit Reis, Linsen, Knöpfen, Sand, Büroklammern und Nudeln",
+  "notizen": "Plan B\n– Draußen ist es sehr laut oder das Wetter schlecht: Die Tür zum Flur statt des Fensters öffnen oder die Geräusche im Raum sammeln.\n– Keine Triangel oder kein Becken: ein Glas vorsichtig mit einem Löffel anschlagen.\n– Die Klasse ist unruhig: Die stille Minute auf 30 Sekunden kürzen und beim zweiten Mal verlängern.\nErwartete Ergebnisse\n– Autos, Stimmen, Schritte, Vögel, Uhr, Heizung, Atem, je nach Ort.\nOrganisation und Sicherheit\n– Niemand bekommt die Augen verbunden. Augen schließen ist freiwillig.\n– Nicht ins Ohr klingeln oder rufen.\n– Niemand muss allein ein Geräusch machen.\n– Ein Kind, das schlecht hört, sitzt nah bei der Lehrkraft und sieht ihr Gesicht.",
+  "sachanalyse": "Stille und Zuhören\n– Bewusst wahrgenommene Stille gehört zum Hören im Musikunterricht wie das Unterscheiden von Geräuschen und Klängen [[muaprim 106]]\n– Zuhören ist bewusstes, aufmerksames Hören, es braucht Konzentration und Ruhe [[muaprim 116]]\n– Vielen Kindern fällt Zuhören wegen der vielen Ablenkungen schwer [[muaprim 117]]\n– Wer bei offenem Fenster schweigt, hört zum Beispiel Stimmen, Schritte, Regen, Autos oder Vögel [[muaubah 27]]\nWas die Ohren leisten\n– Die Ohren kann man nicht schließen, sie nehmen rund um die Uhr Geräusche auf [[muaubah 4]]\n– Was wir hören, entsteht erst im Gehirn, das die Signale mit bekannten Mustern vergleicht [[muaprim 22, 108]]\n– Mit zwei Ohren lässt sich die Richtung erkennen, weil ein Geräusch das eine Ohr etwas früher erreicht als das andere [[muaubah 6]]\n– Ohren brauchen Ruhepausen, um sich vom Lärm des Alltags zu erholen [[muaubah 21]] [[kintsch 24]]\n– Wer schwerhörig ist, hört nicht einfach leiser, sondern anders [[muaubah 10]]\nSpiele zum Hinhören\n– Ein angeschlagenes Becken wandert erst weiter, wenn nichts mehr zu hören ist [[muaschil 50–51]]\n– Beim Spiel „Wo ist das Papier?“ versucht ein Kind mit geschlossenen Augen zu hören, wo ein leise weitergegebenes Blatt gerade ist [[muaschil 53]]",
+  "lernvoraussetzungen": "Die Kinder kennen Alltagsgeräusche und können sie benennen. Sitzkreis und ein Zeichen für Ruhe sind hilfreich. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Geräusche aus dem Alltag benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "auf ein Zeichen kurz still werden",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "mit dem Arm in eine Richtung zeigen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Still sein heißt, dass gar nichts zu hören ist."
+    },
+    {
+     "t": "Zuhören gelingt manchen Kindern wegen Ablenkungen nur kurz.",
+     "b": [
+      "muaprim",
+      "117"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Geräuschkarten als Sprachhilfe und Vorlage für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zweites Geräusch, Wort dazu und leisere Klänge für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Geräuschwörter und Richtungswörter beim Handeln mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Freien Platz für vier Kreise schaffen und das Fenster vorher prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Triangel, Becken, Schlüsselbunde und Klangstäbe zusammensuchen und im Raum bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Geräuschkarten und Auftragskarten drucken und schneiden, Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Für die Reserve 12 Dosen paarweise gleich füllen und die Paare am Boden markieren",
+    "tage": 1
+   },
+   {
+    "t": "Prüfen, ob sich ein Fenster gefahrlos öffnen lässt",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "hören",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Geräuschkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Vogel",
+      "r": "",
+      "bild": "bilder/sachunterricht/vogel.svg"
+     },
+     {
+      "v": "Auto",
+      "r": "",
+      "bild": "bilder/blaetter/symbole/om-auto.webp"
+     },
+     {
+      "v": "Stimmen",
+      "r": "",
+      "bild": "bilder/deutsch/sprechblasen.svg"
+     },
+     {
+      "v": "Hund",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/hund-freundlich.webp"
+     },
+     {
+      "v": "Regen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Wind",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Uhr",
+      "r": "",
+      "bild": "uhr:10:10"
+     },
+     {
+      "v": "noch etwas",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Hörmemory mit Dosen",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Stellt sechs Dosenpaare gemischt in die Kreismitte: „Zwei Dosen klingen gleich. Findet sie nur mit den Ohren.“\nFragt bei jedem Paar: „Woran hast du es gehört?“",
+   "kinder": "Schütteln reihum zwei Dosen dicht am Tisch und hören.\nSagen: „Die klingen beide hart“ und legen das Paar zur Seite.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "6 Dosenpaare mit Reis, Linsen, Knöpfen, Sand, Büroklammern, Nudeln"
+    }
+   ],
+   "kommentar": "Hier vergleichen die Kinder zwei Klänge aus dem Gedächtnis, das fordert mehr als das Erkennen eines einzelnen. Lohnt sich, wenn die Klasse noch ruhig ist. Ohne die Reserve fehlt für das Ziel nichts."
+  },
+  "dida": {
+   "gegenwart": "Stimmen, Stühle, Verkehr und Geräte begleiten Erstklässler durch den Tag, meist nebenbei. Ruhe kennen sie vor allem als Regel in der Schule. Hier lohnt sich die Ruhe, weil es in ihr etwas zu entdecken gibt.",
+   "zukunft": "Wer einen Klang bis zum Ende verfolgen kann, kann später leise von laut und hoch von tief unterscheiden, beim Singen auf andere hören und beim gemeinsamen Musizieren auf den Einsatz warten.",
+   "struktur": "Zwei Seiten hängen zusammen: Die eigene Stille ist die Bedingung dafür, fremde Klänge zu bemerken. Jedes Geräusch hat eine Quelle an einem Ort, und deshalb lässt sich auch seine Richtung zeigen.",
+   "exemplar": "Die stille Minute am offenen Fenster steht für jedes aufmerksame Zuhören, beim Vorlesen, im Morgenkreis oder beim Musikhören. Die Haltung ist dieselbe: erst selbst nichts tun, dann das Gehörte ordnen.",
+   "zugang": "An der ausklingenden Triangel zeigt der Daumen, wie lange ein Kind noch hört. Darauf folgt die Frage, was übrig bleibt, wenn niemand etwas tut. Spiele mit geschlossenen Augen machen aus dem Hören eine Aufgabe, die alle ohne Vorwissen angehen können.",
+   "reduktion": "Ausgewählt sind Ausklingen, Umgebungsgeräusche und Richtung. Lautstärke, Tonhöhe und Klangfarbe werden noch nicht als Begriffe eingeführt. Die Richtung bleibt bei vorn, hinten, links und rechts, warum das Ohr sie erkennt, wird nicht erklärt.",
+   "methodik": "Am Anfang steht ein einzelner Klang, weil er leichter zu verfolgen ist als viele Geräusche auf einmal. Erst danach kommt das offene Fenster. Das Richtungsspiel läuft in vier Kreisen, damit jedes Kind mehrmals an die Reihe kommt. Das Blatt folgt nach den Spielen und wird wieder hörend bearbeitet, eine Aufnahme ist nicht nötig.",
+   "diff": "Alle lauschen, zeigen und füllen das Blatt. Basis hat die Geräuschkarten als Vorlage und malt je ein Geräusch. Erweitert hört auf sehr leise Klänge, malt mehr und schreibt ein Wort dazu. Entschieden wird im Richtungsspiel: Wer sicher zeigt, spielt mit einem leiseren Geräusch.",
+   "schwierig": "Kinder kichern in der Stille: kürzer beginnen und den Timer sichtbar stellen. Ein Kind will die Augen nicht schließen: Es schaut auf den Boden. Im Richtungsspiel reden die Zuschauer: Das Spiel stoppen und fragen, was das Kind in der Mitte jetzt braucht."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Ausklingen eines angeschlagenen Instruments bis zum Ende aufmerksam den Klang verfolgen.",
+   "Die Schülerinnen und Schüler können nach einer Minute Stille bei offenem Fenster in eigenen Worten mindestens zwei Geräusche nennen.",
+   "Die Schülerinnen und Schüler können mit geschlossenen Augen durch Zeigen mit dem Arm die Richtung eines leisen Geräusches bestimmen.",
+   "Die Schülerinnen und Schüler können beim Spiel im Kreis so leise wie möglich ein Blatt Papier weitergeben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Psst! Was hörst du, wenn alle still sind?",
+   "kurz": "Ohne Aufnahme: Bei offenem Fenster still sein, Geräusche hören, ihre Richtung finden und auch ganz leise entdecken.",
+   "s": {
+    "titel": "Psst! Was hörst du?",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Stille und ein offenes Fenster.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Sei eine Minute still. Was hörst du? Kreuze an.",
+     "loesung": "Richtig ist, was zu hören war.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "\n+ [Bild 1] Vogel\n+ [Bild 2] Auto\n- [Bild 3] Stimmen\n- [Bild 4] Hund",
+     "nebeneinander": true,
+     "bilder": [
+      {
+       "src": "bilder/sachunterricht/vogel.svg",
+       "ratio": 0.6667
+      },
+      {
+       "src": "bilder/blaetter/symbole/om-auto.webp",
+       "ratio": 0.62
+      },
+      {
+       "src": "bilder/deutsch/sprechblasen.svg",
+       "ratio": 0.6667
+      },
+      {
+       "src": "bilder/sachunterricht/haustiere/hund-freundlich.webp",
+       "ratio": 0.6667
+      }
+     ],
+     "bh": 14,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Augen zu. Woher kommt ein Geräusch? Male es dorthin.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgMzAwJyB3aWR0aD0nNzIwJyBoZWlnaHQ9JzMwMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzMnIHk9JzMnIHdpZHRoPSc3MTQnIGhlaWdodD0nMjk0JyByeD0nMTYnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxjaXJjbGUgY3g9JzM2MCcgY3k9JzE0MCcgcj0nMzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48Y2lyY2xlIGN4PSczNTAnIGN5PScxMzQnIHI9JzMnLz48Y2lyY2xlIGN4PSczNzAnIGN5PScxMzQnIHI9JzMnLz48cGF0aCBkPSdNMzQ4IDE1MSBxMTIgOSAyNCAwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48dGV4dCB4PSczNjAnIHk9JzIwMCcgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPkljaDwvdGV4dD48dGV4dCB4PSczNjAnIHk9JzM0JyBmb250LXNpemU9JzMyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjayc+dm9yIG1pcjwvdGV4dD48dGV4dCB4PSczNjAnIHk9JzI4MycgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snPmhpbnRlciBtaXI8L3RleHQ+PHRleHQgeD0nMjAnIHk9JzE0OCcgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjayc+bGlua3M8L3RleHQ+PHRleHQgeD0nNzAwJyB5PScxNDgnIGZvbnQtc2l6ZT0nMzInIHRleHQtYW5jaG9yPSdlbmQnIGZpbGw9J2JsYWNrJz5yZWNodHM8L3RleHQ+PC9zdmc+",
+     "ratio": 0.4167,
+     "breite": 72,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel: Auto links.",
+     "typ": "bild"
+    },
+    {
+     "anw": "Was hörst du erst in der Stille? Male.",
+     "loesung": "Zum Beispiel: Immer: Autos. Erst jetzt: die Uhr.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 2,
+     "h": 36,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Das höre ich immer.\nDas höre ich erst jetzt.",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ],
+   "von": "ab:musik/genau-hoeren#k1"
+  }
+ ]
+}

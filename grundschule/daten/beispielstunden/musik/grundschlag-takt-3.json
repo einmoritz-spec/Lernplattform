@@ -1,0 +1,587 @@
+{
+ "thema": "musik/grundschlag-takt",
+ "titel": "Füße halten, Hände reden: zwei Dinge zugleich",
+ "kurz": "Die Kinder halten mit den Fersen den Grundschlag, spielen Handmuster nach, erfinden in Gruppen eigene Takte und führen sie vor.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Rhythmusmuster mit den Händen gegen den Grundschlag der Füße imitieren und erfinden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "Rhythmuspatterns mit zunehmendem Schwierigkeitsgrad imitieren, variieren und erfinden."
+   }
+  },
+  "kinderziel": "Heute halten meine Füße den Schlag, und meine Hände spielen etwas anderes.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Wechsel mit der Lehrkraft",
+     "mass": "ohne den Fußschlag anzuhalten",
+     "inhalt": "kurze Handmuster",
+     "op": "nachspielen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Mustern aus lauter „ta“",
+     "erw": "mit Mustern mit „ti ti“ und Pausen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit vier Schlägen je Takt",
+     "inhalt": "ein eigenes Handmuster",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "als Musterkarte, in der die Gruppe einen Schlag ändert",
+     "erw": "als zwei Takte, die aufeinander antworten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Tabelle",
+     "mass": "Schlag für Schlag",
+     "inhalt": "ihr Muster",
+     "op": "notieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit „ta“ und „–“",
+     "erw": "mit „ta“, „ti ti“ und „–“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorspielen",
+     "mass": "mit gleichbleibendem Tempo",
+     "inhalt": "ihr Stück aus Füßen und Händen",
+     "op": "vorführen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Füßen als Aufgabe und einem Muster der Gruppe",
+     "erw": "mit zwei Stimmen, die gleichzeitig spielen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kopf, Füße, Hände",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Beginnt wortlos: Füße tippen abwechselnd mit den Fersen, etwa 80 Schläge in der Minute. Alle steigen ein.\nKlatscht dann über den weiterlaufenden Füßen „ta ta ta ta“, lässt nachmachen, dann „ta ta ti ti ta“.\nSagt nach drei Versuchen: „Halt. Was war schwer?“\nStellt die Frage der Stunde: „Wie schaffen wir es, zwei Dinge gleichzeitig zu spielen?“",
+    "kinder": "Tippen die Fersen und machen die Klatschmuster nach.\nMerken: „Meine Füße wollen mitklatschen.“ oder „Ich bin mit den Füßen aus dem Takt gekommen.“\nVermuten: „Erst die Füße, dann die Hände.“ „Langsam anfangen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Körperklänge: Fersen und Hände"
+     }
+    ],
+    "kommentar": "Die erste Probe zeigt die Schwierigkeit, ohne sie zu erklären. Daraus entsteht das Ziel der Stunde."
+   },
+   {
+    "phase": "Muster vor- und nachmachen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verabredet: „Ein Muster hat vier Schläge. Erst spiele ich, dann antwortet ihr sofort, ohne Lücke dazwischen. Die Füße laufen die ganze Zeit.“\nSpielt in dieser Reihenfolge, jedes zwei Mal, mit Sprechsilben: 1) ta ta ta ta 2) ta ta ti ti ta 3) ti ti ta ti ti ta 4) ta Pause ta Pause.\nBeim vierten sagt sie leise „sch“ für die Pause.\nWechselt zwischen Klatschen und Patschen auf die Oberschenkel. Stopp-Zeichen: Hand oben, dann ruhen Hände und Füße.",
+    "kinder": "Tippen mit den Fersen.\nSprechen die Silben mit und antworten mit den Händen.\nSpielen die Pause mit offenen Händen und „sch“.\nHalten beim Zeichen an.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Muster für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Langes Musizieren ohne Noten lässt die Füße selbstständig werden. Die Silben geben der Hand einen Plan, bevor geschrieben wird."
+   },
+   {
+    "phase": "Unser Muster",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt Vierergruppen ein und gibt Blatt und Musterkarten aus.\nSagt: „Einer hält die Füße und zählt leise eins, zwei, drei, vier. Die anderen probieren Muster. Erst spielen, dann aufschreiben.“\nRegel für die Lautstärke: nur so laut, dass die Nachbargruppe weiter üben kann.\nStoppt mit der Hand oben, wenn es zu laut wird.\nFragt: „Passt dein Muster in vier Schläge? Zähl mit.“",
+    "kinder": "Spielen zuerst Zeile A, erfinden Zeile B und schreiben sie auf.\nPrüfen mit dem Zählen der Füße, ob genau vier Schläge entstehen.\nProbieren mit „ti ti“ und Pausen und verwerfen, was niemand nachspielen kann.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Füße halten, Hände reden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Musterkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Aufgeschrieben wird nur, was schon gespielt wurde. Das Zählen der Füße macht die Gruppe selbst zum Prüfer für die Taktlänge.",
+    "auftrag": [
+     "14 Minuten",
+     "Erfindet ein Handmuster mit vier Schlägen, spielt es zu euren Füßen und schreibt es auf.",
+     "In der Vierergruppe",
+     "Musterkarten, Silben ta, ti ti, Pause",
+     "Fertig, wenn die Gruppe das Muster zweimal ohne Stocken spielt.",
+     "Ein Kind zählt die Schläge mit",
+     "Blatt „Füße halten, Hände reden“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeile A spielen, für Zeile B eine Musterkarte legen, darin einen Schlag zu „ta“ oder zur Pause ändern, spielen und in die Tabelle schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Zeilen C und D als Frage und Antwort erfinden, dazu die zweite Stimme."
+     }
+    ]
+   },
+   {
+    "phase": "Vorspielen",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt Gruppen nacheinander vorspielen. Jede Gruppe zählt mit den Fersen „eins, zwei, drei, vier“ vor und spielt dann Zeile A und B je zweimal. Wer C und D mit einer zweiten Stimme hat, spielt sie danach einmal.\nSagt den Zuhörenden: „Zählt mit den Fersen mit. Bleibt der Schlag gleich?“\nBeendet mit Hand oben.",
+    "kinder": "Führen ihr Stück vor, eine Gruppe nach der anderen.\nZählen als Publikum leise mit den Fersen mit.\nSagen: „Der Schlag blieb gleich.“ oder „Zum Schluss wurde es schneller.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Die ausgefüllten Blätter"
+     }
+    ],
+    "kommentar": "Mitzählen gibt dem Zuhören eine Aufgabe. Das Tempo wird als Prüfstein für das eigene Spiel sichtbar."
+   },
+   {
+    "phase": "Reflexion: Was half den Füßen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Was hat euch geholfen, die Füße nicht anzuhalten?“\nSammelt drei Tipps an der Tafel.\nSpielt mit allen noch einmal Muster 2 und 3 über die Füße.\nBlitzlicht: „Ein Wort: Wie war das Gleichzeitige für mich?“\nSagt: „Der Grundschlag bleibt, der Rhythmus der Hände darf sich ändern.“",
+    "kinder": "Nennen Tipps: „Langsam anfangen.“, „Silben sprechen.“, „Auf die Füße hören.“\nSpielen Muster 2 und 3.\nSagen ein Wort wie „knifflig“ oder „geschafft“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Tipps der Kinder halten das Vorgehen fest und lassen sich in der nächsten Stunde wieder nutzen."
+   }
+  ],
+  "material": "Je Kind 1 Arbeitsblatt und 1 Stift\nJe Gruppe 1 Satz Musterkarten\nTimer",
+  "notizen": "Plan B\n– Die Gruppen finden die Füße nicht: zuerst nur die Fersen üben und dabei laut bis vier zählen, dann die Hände dazunehmen.\n– Zu laut: auf den Handrücken tippen statt klatschen.\n– Zeit knapp: nur die Zeilen A und B, nur drei Gruppen spielen vor.\n– Zum Kontrollieren kann die Lehrkraft Muster im Rhythmusbaukasten (#/musik/rhythmus) mit „Vor- und nachspielen“ abspielen.\nErwartete Ergebnisse\n– Takte mit genau vier Schlägen, „ti ti“ zählt als ein Schlag.\n– Jede Zeile B ist ein eigenes Muster.\nOrganisation\n– Stopp-Zeichen: Hand oben, alle legen die Hände auf die Knie und halten die Füße still.\n– Wer die zweite Stimme nicht schafft, hält die Füße für die Gruppe.",
+  "sachanalyse": "Schlag und Rhythmus\n– Rhythmus entsteht aus der Betonung von Zählzeiten, den Tonlängen und dem Tempo [[mucrhyth]]\n– Der Puls läuft gleichmäßig, die erklingenden Töne fallen nur zum Teil auf ihn, manche Schläge bleiben leer, andere Töne liegen dazwischen [[mucfitch]]\n– Schläge bilden Gruppen und lassen sich selbst weiter unterteilen [[mucfitch]]\nGruppen, Tempo und gemeinsames Spielen\n– Beim Walzer gruppieren sich die Schläge zu dritt, in der meisten Rockmusik zu viert [[mucfitch]]\n– Tempo ist das Zeitmaß eines Stücks, das für seinen Vortrag angemessen ist [[mudtempo]]\n– Stimmt jemand seine Bewegung so auf den Puls ab, dass beides zusammenfällt, heißt das Synchronisation [[mucfitch]]\n– Auf dieser Fähigkeit beruhen Tanzen und gemeinsames Musizieren [[muckirsch]]\n– Ein Metronom gibt das Tempo durch gleichbleibende Impulse vor [[mudmetro]]",
+  "lernvoraussetzungen": "Die Kinder können einen gleichmäßigen Schlag mit den Füßen oder Händen halten und Silben wie ta und ti ti nachsprechen. Sie planen in der Gruppe Schritte und hören einander zu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Silben ta und ti ti klatschen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Vorschläge in der Gruppe nacheinander ausprobieren",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Zeichen von links nach rechts in einer Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Füße sollen dasselbe machen wie die Hände."
+    },
+    {
+     "t": "Wenn die Hände schnell spielen, darf auch der Grundschlag schneller werden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Musterkarte legen und einen Schlag ändern statt frei erfinden",
+     "art": "diff"
+    },
+    {
+     "t": "Frage-Antwort-Takte und zweite Stimme",
+     "art": "diff"
+    },
+    {
+     "t": "„Füße bleiben gleich, Hände ändern sich“ als Satz an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen mit Abstand setzen und das Stopp-Zeichen vorher üben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die vier Muster selbst zu den Fersen üben, dabei die Silben sprechen",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren, Musterkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Muster für die Lehrkraft",
+    "art": "text",
+    "text": "Jedes Muster hat vier Schläge. Füße tippen ständig, etwa 80 pro Minute. Zweimal spielen, dann das nächste.\n\n1)  ta      ta      ta      ta\n2)  ta      ta      ti ti    ta\n3)  ti ti    ta      ti ti    ta\n4)  ta      sch     ta      sch\n\nta = ein Klatschen oder Patschen\nti ti = zwei schnelle\nsch = Pause, Hände offen"
+   },
+   {
+    "id": "k2",
+    "name": "Musterkarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "ta    ta    ta    ta",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ta    ta    ti ti    ta",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ti ti    ta    ti ti    ta",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ta    –    ta    –",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ti ti    ti ti    ta    –",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ta    ti ti    –    ta",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Muster-Kette",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Eine Gruppe spielt ihr Muster, die nächste hängt ihres sofort an. Die Füße halten nie an.“",
+   "kinder": "Spielen die Muster nacheinander ohne Lücke und hören, wann sie an der Reihe sind.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Die Blätter der Gruppen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Vorspielen zügig geht. So entsteht aus den Einzelstücken ein gemeinsames Stück und alle üben die Einsätze."
+  },
+  "dida": {
+   "exemplar": "Die Stunde zeigt an kurzen Handmustern, dass zu einem festen Grundschlag viele verschiedene Rhythmen passen. Dieses Verhältnis gilt beim Begleiten, beim Tanzen und in jeder Gruppe, die zusammen spielt.",
+   "gegenwart": "Bei Klatschspielen auf dem Pausenhof spielen die Hände ein Muster, während man spricht oder singt. Auch beim Seilspringen läuft ein gleichmäßiger Schlag unter wechselnden Versen.",
+   "zukunft": "Das Halten des Schlags gegen ein Muster ist die Voraussetzung für mehrstimmige Begleitungen, Ostinati und Partituren. Die Tabelle bereitet die Notation in Takten mit Zählzeiten vor.",
+   "struktur": "Vier Schläge bilden den Rahmen. In jeden Schlag passt ein „ta“, zwei „ti ti“ oder eine Pause. Die Füße markieren den Rahmen, die Hände füllen ihn, und beide dürfen sich nicht mitziehen.",
+   "zugang": "Die erste Probe lässt die Kinder scheitern und macht die Frage nach dem Gleichzeitigen selbst. Das Vor- und Nachmachen ohne Noten baut das Können auf, bevor die Tabelle die Muster sichtbar macht.",
+   "reduktion": "Nur vier Schläge, nur drei Zeichen und keine Notenschrift. Punktierte Werte, Synkopen und Halbe bleiben weg. Dass „ti ti“ zwei Achtel und „ta“ eine Viertel heißt, kann später ergänzt werden, ohne etwas umzulernen.",
+   "methodik": "Erst gemeinsam imitieren, dann in der Gruppe erfinden: So hat jede Gruppe schon Bausteine im Ohr. Körperklänge brauchen keine Instrumente und erlauben lange Spielzeit, ein Arbeitsblatt allein ließe die Füße stehen.",
+   "diff": "Alle spielen und führen vor. Basis: eine Musterkarte legen und einen Schlag ändern. Erweitert: zwei Takte als Frage und Antwort und eine zweite Stimme. Entschieden wird beim Muster-Nachmachen: Wer die Füße bei „ti ti“ verliert, beginnt mit den Karten.",
+   "schwierig": "Die Füße machen die Handmuster mit: Tempo senken und erst mit Muster 1 weiterspielen. Ein Takt hat fünf Schläge: beim Füße-Zählen mitzählen lassen und eine Silbe streichen. In der Gruppe wird es schneller: ein Kind zählt halblaut mit."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können im Wechsel mit der Lehrkraft ohne den Fußschlag anzuhalten kurze Handmuster nachspielen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit vier Schlägen je Takt ein eigenes Handmuster erfinden.",
+   "Die Schülerinnen und Schüler können in der Tabelle Schlag für Schlag ihr Muster notieren.",
+   "Die Schülerinnen und Schüler können beim Vorspielen mit gleichbleibendem Tempo ihr Stück aus Füßen und Händen vorführen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Stück für Füße und Hände",
+   "s": {
+    "titel": "Füße halten, Hände reden",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Die **Füße** tippen jeden Schlag. Die **Hände** spielen ein Muster dagegen.\n**ta**: einmal klatschen. **ti ti**: zweimal schnell. **–**: Pause.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Spielt Zeile A. Schreibt dann ein eigenes Muster in Zeile B.",
+     "loesung": "Zum Beispiel: ti ti, ta, –, ta.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "partner"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Schlag",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "Füße",
+       "●",
+       "●",
+       "●",
+       "●"
+      ],
+      [
+       "A",
+       "ta",
+       "ta",
+       "ti ti",
+       "ta"
+      ],
+      [
+       "B",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "zh": 12,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "30,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibt zwei Takte. Zeile D soll auf Zeile C antworten.",
+     "loesung": "Zum Beispiel: C = ta, ti ti, ta, –. D = ti ti, ti ti, ta, –.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Schlag",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "Füße",
+       "●",
+       "●",
+       "●",
+       "●"
+      ],
+      [
+       "C",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "D",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 5,
+     "kopf": true,
+     "zh": 12,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "30,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibt in Zeile C eine Pause. Erfindet eine zweite Stimme, die genau dort spielt.",
+     "loesung": "Zum Beispiel zu C = ta, ti ti, ta, –: die zweite Stimme spielt –, –, –, ta.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "partner"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Schlag",
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "Stimme 2",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 5,
+     "kopf": true,
+     "zh": 12,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "30,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

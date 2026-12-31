@@ -1,0 +1,485 @@
+{
+ "thema": "musik/bausteine",
+ "titel": "Fünf Töne, deine Melodie: fragen, antworten, aufschreiben",
+ "kurz": "Die Kinder hören, wann eine Antwort fertig klingt, erfinden aus den Tönen c bis g eine eigene Antwort, notieren sie und lassen sie von anderen spielen.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Aus fünf Tönen eine Antwortmelodie erfinden, in Noten notieren und spielen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-16",
+    "t": "Tonhöhen im Violinschlüssel innerhalb ihres Stimmumfangs lesen und notieren."
+   }
+  },
+  "kinderziel": "Heute erfinde ich aus fünf Tönen eine Melodie, die andere aus meinen Noten spielen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören zweier Antworten",
+     "mass": "mit einer Begründung",
+     "inhalt": "die fertig klingende Antwort",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Fingerzeichen nach beiden Beispielen",
+     "erw": "mit dem Schlusston als Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Violinschlüssel",
+     "mass": "sicher",
+     "inhalt": "die Töne von c bis g",
+     "op": "lesen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Tonvorrat als Lesehilfe",
+     "erw": "ohne die Namen unter dem Tonvorrat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Tonvorrat aus fünf Tönen",
+     "mass": "in genau vier Schlägen",
+     "inhalt": "eine Antwort auf eine Frage",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit Vierteln und Nachbartönen",
+     "erw": "mit Achteln oder Halben und Tonsprüngen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf Notenlinien",
+     "mass": "lesbar für ein anderes Paar",
+     "inhalt": "die eigene Melodie",
+     "op": "notieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Tonnamen zusätzlich unter den Noten",
+     "erw": "nur in Noten, mit zwei Takten mehr"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Fertig oder offen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt wortlos auf dem Stabspiel die Frage „e e f g“ (vier gleich lange Schläge) und danach Antwort 1: „f f e d“. Wiederholt die Frage und spielt Antwort 2: „f e d c“.\nFragt: „Welche Antwort klingt fertig? Zeigt einen Finger für 1 oder zwei Finger für 2.“\nLässt begründen und spielt beide noch einmal.\nSagt: „Heute erfindet ihr eure eigene Antwort und schreibt sie so auf, dass andere sie spielen können.“",
+    "kinder": "Hören beide Paare genau.\nZeigen zwei Finger: Die zweite klingt wie ein Ende.\nVermuten: „Am Ende kommt der Ton c.“ oder „Die erste hört einfach auf.“\nNennen das Ziel mit eigenen Worten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stabspiel mit c, d, e, f, g"
+     }
+    ],
+    "kommentar": "Der Vergleich zweier Schlüsse macht aus dem Komponieren ein Problem, das sich hören lässt. So entsteht eine Regel aus dem Ohr und nicht aus dem Blatt."
+   },
+   {
+    "phase": "Fünf Töne lesen und zeigen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Tafelbild: c d e f g im Violinschlüssel mit do re mi fa so.\nSingt aufwärts und abwärts und zeigt mit der Hand Stufe für Stufe höher.\nZeigt einzelne Noten an der Tafel, die Klasse singt oder nennt den Ton.\nSpielt dreimal vier Töne, die Kinder zeigen sie mit der Hand nach: „c d e c“, „e g g e“, „g f e d“.",
+    "kinder": "Singen oder sprechen die Tonnamen mit Handbewegung.\nNennen die gezeigten Noten.\nFinden c auf der Hilfslinie unter den fünf Linien.\nZeigen die gehörten Folgen mit der Hand.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild: fünf Töne"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Stabspiel"
+     }
+    ],
+    "kommentar": "Lesen beginnt beim Klang und bei der Hand. Wer die Höhe zeigen kann, findet den Ton leichter auf der Linie."
+   },
+   {
+    "phase": "Komponieren: Frage und Antwort",
+    "min": 15,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Teilt Blatt und Stabspiele aus, je Tisch ein Stabspiel für zwei Paare.\nSagt: „Erst leise ausprobieren, dann aufschreiben. Ein Paar spielt, das andere summt und tippt Töne auf den Tisch. Nach vier Minuten wechselt das Instrument.“\nStopp-Zeichen: Hand hoch, Schlägel auf den Tisch.\nHilft: „Zähle: eins, zwei, drei, vier. Auf welchem Ton endest du?“",
+    "kinder": "Lesen die Frage, schreiben die Namen und spielen sie.\nProbieren Antworten aus und wählen eine.\nSchreiben Frage und Antwort in Noten auf.\nWer fertig ist, erfindet eine zweite Frage mit Antwort.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Fünf Töne, meine Melodie"
+     },
+     {
+      "typ": "frei",
+      "name": "je Tisch 1 Stabspiel mit c bis g"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Die fünf Töne halten die Auswahl klein genug, dass jedes Paar sofort anfangen kann. Ausprobieren vor dem Aufschreiben sorgt dafür, dass die Noten zu einem Klang gehören.",
+    "auftrag": [
+     "13 Minuten",
+     "Erfindet eine Antwort, die auf c endet, und schreibt sie auf.",
+     "Zu zweit, zwei Paare teilen ein Stabspiel",
+     "Tonvorrat auf dem Blatt, Tafelbild",
+     "Fertig, wenn Frage und Antwort in Noten stehen und ihr sie spielt.",
+     "Ein anderes Paar spielt nach euren Noten",
+     "Melodie auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und 2 mit Vierteln und Nachbartönen. Tonnamen dürfen unter den Noten stehen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Tonnamen unter dem Tonvorrat abdecken. Alle drei Aufgaben, mit Achteln oder Halben. Beide Takte vor dem Aufschreiben mehrmals spielen."
+     }
+    ]
+   },
+   {
+    "phase": "Spielprobe: Lesbar?",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Tauscht die Blätter mit dem Nachbarpaar. Spielt die Melodie nur nach den Noten.“\nFragt: „Wo hakt es? Ist der Ton klar auf der Linie oder dazwischen?“\nLässt die Komponistinnen und Komponisten zuhören und erst danach helfen.",
+    "kinder": "Spielen die fremde Melodie vom Blatt.\nSagen: „Hier weiß ich nicht, ob es e oder f ist.“\nDas Paar hört zu und verbessert unklare Noten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Fünf Töne, meine Melodie"
+     },
+     {
+      "typ": "frei",
+      "name": "Stabspiele"
+     }
+    ],
+    "kommentar": "Ob eine Notiz taugt, zeigt sich, wenn jemand anderes sie spielt. Die Rückmeldung ist ein Klang und keine Note."
+   },
+   {
+    "phase": "Reflexion: Uraufführung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Lädt drei Paare ein: Die Klasse singt die Frage auf „mi mi fa so“, das Paar spielt seine Antwort.\nFragt: „Klingt es fertig? Woran liegt das?“\nBlitzlicht: „Beim Erfinden war für mich …“",
+    "kinder": "Singen die Frage gemeinsam, das Paar antwortet.\nNennen den Schlusston und eine Stelle, die ihnen gefällt.\nSagen einen Satz im Blitzlicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stabspiel vorne"
+     },
+     {
+      "typ": "frei",
+      "name": "Blätter"
+     }
+    ],
+    "kommentar": "Alle singen die Frage, so bleibt die Klasse Teil jeder Aufführung. Die Begründung greift die Vermutung vom Anfang auf."
+   }
+  ],
+  "material": "Je Tisch (6 Tische): 1 Stabspiel mit c, d, e, f, g (andere Stäbe abnehmen), 2 Schlägel\nLehrkraft: 1 Stabspiel, Tafel mit Notenlinien\nJe Kind: Blatt „Fünf Töne, meine Melodie“, Bleistift",
+  "notizen": "Plan B\n– Keine Stabspiele: die Melodie singen und mit der Hand in der Höhe zeigen. Oder fünf Plätze auf dem Tisch als Tasten c bis g antippen.\n– Zu viel Lärm: erst nur summen und tippen, gespielt wird reihum.\nErwartete Ergebnisse\n– Die Frage heißt e e f g.\n– Passende Antworten enden auf c, zum Beispiel f e d c oder e d d c.\nOrganisation\n– Stopp-Zeichen: Hand hoch, Schlägel auf den Tisch.\n– Stabspiele vor der Stunde auf c bis g abbauen.\n– Wer nicht vorspielen will, gibt die Noten einem anderen Paar.",
+  "sachanalyse": "Fünf Töne\n– Liegen fünf Töne nebeneinander wie c–d–e–f–g, spricht man von einer pentachordischen Reihe [[mudmlpent]]\n– Die Reihe c–d–e–f–g enthält zwischen e und f einen Halbtonschritt [[mudlexsol]]\n– Ganztonschritte liegen zwischen do und re, re und mi sowie fa und so [[muswess 28]]\n– Von do aufwärts bis so reicht eine Quinte [[muswess 27]]\nNamen und Noten\n– Bei der absoluten Solmisation steht do immer für den Ton c [[muswess 6]] [[musorste 215]]\n– Bei der relativen Solmisation bezeichnet do in Dur den Grundton, unabhängig von der Tonhöhe [[muabrun 83]]\n– Die relative Solmisation stößt beim Übertragen auf Stabspiele an Grenzen, weil do kein fester Ton ist [[musorste 225–227]]\nErfinden und Aufschreiben\n– Mit einem Grundvorrat an Patterns können Kinder selbst Eigenes erfinden [[muabrun 82]]\n– Beim Erfinden zu zweit oder in Gruppen helfen Zeit zum Ausprobieren, klare Regeln und die Erlaubnis, die Melodien aufzuschreiben [[muawege 9]]\n– Aufgeschrieben wird, was man schon musikalisch erfahren hat [[muabrun 83]]",
+  "lernvoraussetzungen": "Die Kinder haben Stabspiele schon benutzt, lesen Viertel und Achtel als Rhythmus und kennen die Notenlinien zumindest aus dem Unterricht. Sie arbeiten selbstständig zu zweit.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Viertel und Achtel in einem Takt zählen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "einen Stab gezielt mit dem Schlägel treffen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "mit einem anderen Kind Vorschläge ausprobieren und auswählen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede beliebige Folge endet gleich gut."
+    },
+    {
+     "t": "Notenkopf zwischen den Linien und auf der Linie werden nicht unterschieden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tonnamen unter den Noten und nur Nachbartöne für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Frage mit Achteln oder Halben für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Frage, Antwort, Schlusston beim Spielen benutzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stabspiele vorher vorbereiten und auf Tischen verteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Die Frage und beide Antworten auf dem Stabspiel üben",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Je Tisch ein Stabspiel mit c bis g bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild: fünf Töne",
+    "art": "text",
+    "text": "Unsere fünf Töne (im Violinschlüssel an die Tafel zeichnen)\n\nc          d          e          f          g\ndo          re          mi          fa          so\n\nc: Hilfslinie unter den Linien          d: direkt unter der ersten Linie\ne: auf der ersten Linie          f: zwischen Linie eins und zwei          g: auf der zweiten Linie\n\nFrage:  e  e  f  g          Antwort:  ?  ?  ?  c"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Leise und laut",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Zeigt an der Tafel p für leise und f für laut: „Wählt für Frage und Antwort je eine Lautstärke, schreibt das Zeichen darunter und spielt so.“",
+   "kinder": "Schreiben p oder f unter die Takte.\nSpielen beide Fassungen und entscheiden, welche besser passt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Stabspiele und Blätter"
+    }
+   ],
+   "kommentar": "Die Zeichen erweitern die Notation um die Gestaltung. Lohnt sich für Paare, deren Melodie bereits lesbar notiert ist."
+  },
+  "dida": {
+   "exemplar": "Frage und Antwort mit festem Schlusston ist ein kleines Modell dafür, wie Melodien gebaut sind: Ein Teil öffnet, ein Teil schließt. Wer das mit fünf Tönen erfährt, kann es in Liedern wiederfinden und beim eigenen Erfinden nutzen.",
+   "gegenwart": "Lieder und Ohrwürmer kennen viele Kinder, und eine eigene kleine Melodie lässt sich beim Summen schnell finden. Die Stunde gibt ihnen eine Möglichkeit, eine solche Idee so festzuhalten, dass ein anderes Kind sie spielen kann.",
+   "zukunft": "Das Lesen und Notieren im Violinschlüssel wird im weiteren Unterricht für längere Melodien und Begleitungen gebraucht. Auch die Erfahrung, dass Stufen wie do und so in der Tonart eine Rolle haben, trägt in die Sekundarstufe.",
+   "struktur": "Fünf benachbarte Töne ergeben Höhen, die sich in Schritte und Sprünge ordnen. Vier Schläge füllen den Takt. Die Frage endet so, dass etwas offen bleibt, die Antwort führt zum Grundton c zurück. Höhe auf der Linie und Ton auf dem Stab entsprechen einander.",
+   "zugang": "Zwei Antworten auf dieselbe Frage lassen die Kinder urteilen, ehe sie selbst schreiben. Die Stäbe liegen wie die Töne nebeneinander, die Noten steigen mit ihnen. So wird Lesen und Hören am selben Gegenstand erprobt.",
+   "reduktion": "Ausgewählt sind nur c bis g, ein Viervierteltakt je Frage und Antwort und Viertel, Achtel, Halbe. Vorzeichen, Intervallnamen und Akkorde bleiben weg. Dass eine Melodie auf c enden soll, ist eine Regel für diese Aufgabe und gilt nicht für jede Musik.",
+   "methodik": "Gehört und gezeigt wird vor dem Schreiben, damit die Noten etwas bezeichnen. Ein Stabspiel für zwei Paare zwingt zum Zuhören und leisen Probieren. Die Spielprobe durch ein anderes Paar ersetzt das Korrigieren der Lehrkraft durch eine Rückmeldung im Klang.",
+   "diff": "Alle erfinden eine Antwort auf dieselbe Frage. Basis schreibt Tonnamen dazu und bleibt bei Nachbartönen. Erweitert komponiert eine zweite Frage mit Antwort und andere Notenwerte. Wer beim Ausprobieren nach zwei Minuten keine Antwort hat, bekommt den Anfang „f e“ vorgegeben.",
+   "schwierig": "Die Antwort hat drei oder fünf Schläge: mit dem Finger auf jede Note zählen. Noten liegen ungenau: Kopf auf die Linie oder in den Zwischenraum setzen, das Spielen vom anderen Paar deckt es auf. Alle spielen gleichzeitig: Stopp-Zeichen und Instrument nur beim Paar, das an der Reihe ist."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören zweier Antworten mit einer Begründung die fertig klingende Antwort auswählen.",
+   "Die Schülerinnen und Schüler können im Violinschlüssel sicher die Töne von c bis g lesen.",
+   "Die Schülerinnen und Schüler können mit dem Tonvorrat aus fünf Tönen in genau vier Schlägen eine Antwort auf eine Frage erfinden.",
+   "Die Schülerinnen und Schüler können auf Notenlinien lesbar für ein anderes Paar die eigene Melodie notieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fünf Töne: meine Melodie",
+   "s": {
+    "titel": "Fünf Töne, meine Melodie",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**Dein Tonvorrat:** c d e f g. Ein Takt hat hier vier Schläge: eine Viertel ist ein Schlag, zwei Achtel zusammen auch, eine Halbe zwei.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgLTEyIDMzMCA4OCc+PGxpbmUgeDE9JzAnIHkxPScxNCcgeDI9JzMzMCcgeTI9JzE0JyBzdHJva2U9JyM0NDQnIHN0cm9rZS13aWR0aD0nMScvPjxsaW5lIHgxPScwJyB5MT0nMjInIHgyPSczMzAnIHkyPScyMicgc3Ryb2tlPScjNDQ0JyBzdHJva2Utd2lkdGg9JzEnLz48bGluZSB4MT0nMCcgeTE9JzMwJyB4Mj0nMzMwJyB5Mj0nMzAnIHN0cm9rZT0nIzQ0NCcgc3Ryb2tlLXdpZHRoPScxJy8+PGxpbmUgeDE9JzAnIHkxPSczOCcgeDI9JzMzMCcgeTI9JzM4JyBzdHJva2U9JyM0NDQnIHN0cm9rZS13aWR0aD0nMScvPjxsaW5lIHgxPScwJyB5MT0nNDYnIHgyPSczMzAnIHkyPSc0Nicgc3Ryb2tlPScjNDQ0JyBzdHJva2Utd2lkdGg9JzEnLz48cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg0IDM4KSBzY2FsZSgxLjI5KScgZD0nTTkuNjkgLTM3LjQxYzAuMDkgLTAuMDkgMC4yNCAtMC4wNiAwLjM2IDBjMC4xMiAwLjA5IDAuNTcgMC42IDAuOTYgMS4xMWMxLjc3IDIuMzQgMy4yMSA1Ljg1IDMuNTcgOC43M2MwLjIxIDEuNTYgMC4wMyAzLjI3IC0wLjQ1IDQuODZjLTAuNjkgMi4zMSAtMS45MiA0LjQ3IC00LjIzIDcuNDRjLTAuMyAwLjM5IC0wLjU3IDAuNzIgLTAuNiAwLjc1Yy0wLjAzIDAuMDYgMCAwLjE1IDAuMTggMC43OGMwLjU0IDEuNjggMS4zOCA0LjQ0IDEuNjggNS40OWwwLjA5IDAuNDJsMC4zOSAwYzEuNDcgMC4wOSAyLjc2IDAuNTEgMy45NiAxLjI5YzEuODMgMS4yMyAzLjA2IDMuMjEgMy4zOSA1LjUyYzAuMDkgMC40NSAwLjEyIDEuMjkgMC4wNiAxLjc0Yy0wLjA5IDEuMDIgLTAuMzMgMS44MyAtMC43NSAyLjczYy0wLjg0IDEuNzEgLTIuMjggMy4wNiAtNC4wMiAzLjcybC0wLjMzIDAuMTJsMC4wMyAxLjI2YzAgMS43NCAtMC4wNiAzLjYzIC0wLjIxIDQuNjJjLTAuNDUgMy4wNiAtMi4xOSA1LjQ5IC00LjQ3IDYuMjFjLTAuNTcgMC4xOCAtMC45IDAuMjEgLTEuNTkgMC4yMWMtMC42OSAwIC0xLjAyIC0wLjAzIC0xLjY1IC0wLjIxYy0xLjE0IC0wLjI3IC0yLjEzIC0wLjg0IC0yLjk0IC0xLjY1Yy0wLjk5IC0wLjk5IC0xLjU2IC0yLjE2IC0xLjcxIC0zLjU0Yy0wLjA5IC0wLjgxIDAuMDYgLTEuNTMgMC40NSAtMi4xM2MwLjYzIC0wLjk5IDEuODMgLTEuNTYgMyAtMS41M2MxLjUgMC4wOSAyLjY0IDEuMzIgMi43MyAyLjk0YzAuMDYgMS40NyAtMC45MyAyLjcgLTIuMzcgMi45N2MtMC40NSAwLjA2IC0wLjg0IDAuMDMgLTEuMjkgLTAuMDlsLTAuMjEgLTAuMDlsMC4wOSAwLjEyYzAuMzkgMC41NCAwLjc4IDAuOTMgMS4zMiAxLjI2YzEuMzUgMC44NyAzLjA2IDEuMDIgNC4zNSAwLjM2YzEuNDQgLTAuNzIgMi41MiAtMi4yOCAyLjk3IC00LjM1YzAuMTUgLTAuNjYgMC4yNCAtMS41IDAuMyAtMy4wM2MwLjAzIC0wLjg0IDAuMDMgLTIuOTQgMCAtM2MtMC4wMyAwIC0wLjE4IDAgLTAuMzYgMC4wM2MtMC42NiAwLjEyIC0wLjk5IDAuMTIgLTEuODMgMC4xMmMtMS4wNSAwIC0xLjcxIC0wLjA2IC0yLjYxIC0wLjNjLTQuMDIgLTAuOTkgLTcuMTEgLTQuMzUgLTcuOCAtOC40NmMtMC4xMiAtMC42NiAtMC4xMiAtMC45OSAtMC4xMiAtMS44M2MwIC0wLjg0IDAgLTEuMTQgMC4xNSAtMS45MmMwLjM2IC0yLjI4IDEuNDEgLTQuNjIgMy4zIC03LjI5bDIuNzkgLTMuNmMwLjU0IC0wLjY2IDAuOTYgLTEuMiAwLjk2IC0xLjIzYzAgLTAuMDMgLTAuMDkgLTAuMzMgLTAuMTggLTAuNjljLTAuOTYgLTMuMjEgLTEuNDEgLTUuMjggLTEuNTkgLTcuNjhjLTAuMTIgLTEuMzggLTAuMTUgLTMuMDkgLTAuMDYgLTMuOTZjMC4zMyAtMi42NyAxLjM4IC01LjA3IDMuMTIgLTcuMDhjMC4zNiAtMC40MiAwLjk5IC0xLjA1IDEuMTcgLTEuMTR6bTIuMDEgNC43MWMtMC4xNSAtMC4zIC0wLjMgLTAuNTQgLTAuMyAtMC41NGMtMC4wMyAwIC0wLjE4IDAuMDkgLTAuMyAwLjIxYy0yLjQgMS43NCAtMy44NyA0LjIgLTQuMjYgNy4xMWMtMC4wNiAwLjU0IC0wLjA2IDEuNDEgLTAuMDMgMS44OWMwLjA5IDEuMjkgMC40OCAzLjEyIDEuMDggNS4yMmMwLjE1IDAuNDIgMC4yNCAwLjc4IDAuMjQgMC44MWMwIDAuMDMgMC44NCAtMS4xMSAxLjIzIC0xLjY4YzEuODkgLTIuNzMgMi44OCAtNS4wNyAzLjE1IC03LjUzYzAuMDkgLTAuNTcgMC4xMiAtMS43NCAwLjA2IC0yLjM3Yy0wLjA5IC0xLjIzIC0wLjI3IC0xLjkyIC0wLjg3IC0zLjEyem0tMi45NCAyMC43Yy0wLjIxIC0wLjcyIC0wLjM5IC0xLjMyIC0wLjQyIC0xLjMyYzAgMCAtMS4yIDEuNDcgLTEuODYgMi4zN2MtMi43OSAzLjYzIC00LjAyIDYuMyAtNC4zNSA5LjNjLTAuMDMgMC4yMSAtMC4wMyAwLjY5IC0wLjAzIDEuMDhjMCAwLjY5IDAgMC43NSAwLjA2IDEuMTFjMC4xMiAwLjU0IDAuMjcgMC45OSAwLjUxIDEuNDdjMC42OSAxLjM4IDEuODMgMi41NSAzLjQyIDMuNDJjMC45NiAwLjU0IDIuMDcgMC45IDMuMjEgMS4wOGMwLjc4IDAuMTIgMi4wNCAwLjEyIDIuOTQgLTAuMDNjMC41MSAtMC4wNiAwLjQ1IC0wLjAzIDAuNDIgLTAuM2MtMC4yNCAtMy4zMyAtMC43MiAtNi4zMyAtMS42MiAtMTAuMDhjLTAuMDkgLTAuMzkgLTAuMTggLTAuNzUgLTAuMTggLTAuNzhjLTAuMDMgLTAuMDMgLTAuNDIgMCAtMC44MSAwLjA5Yy0wLjkgMC4xOCAtMS42NSAwLjU3IC0yLjIyIDEuMTRjLTAuNzIgMC43MiAtMS4wOCAxLjY1IC0xLjA1IDIuNjRjMC4wNiAwLjk2IDAuNDggMS44MyAxLjIzIDIuNThjMC4zNiAwLjM2IDAuNzIgMC42MyAxLjE3IDAuOWMwLjMzIDAuMTggMC4zNiAwLjIxIDAuNDIgMC4zM2MwLjE4IDAuNDIgLTAuMTggMC45IC0wLjYgMC44N2MtMC4xOCAtMC4wMyAtMC44NCAtMC4zNiAtMS4yNiAtMC42M2MtMC43OCAtMC41MSAtMS4zOCAtMS4xMSAtMS44NiAtMS44M2MtMS43NyAtMi43IC0wLjk5IC02LjQyIDEuNzEgLTguMTljMC4zIC0wLjIxIDAuODEgLTAuNDggMS4xNyAtMC42M2MwLjMgLTAuMDkgMS4wMiAtMC4zIDEuMTQgLTAuM2MwLjA2IDAgMC4wOSAwIDAuMDkgLTAuMDNjMC4wMyAtMC4wMyAtMC41MSAtMS45MiAtMS4yMyAtNC4yNnptMy43OCA3LjQxYy0wLjE4IC0wLjAzIC0wLjM2IC0wLjA2IC0wLjM5IC0wLjA2Yy0wLjAzIDAgMCAwLjIxIDAuMTggMS4wMmMwLjc1IDMuMTggMS4yNiA2LjMgMS41IDkuMDljMC4wNiAwLjcyIDAgMC42OSAwLjUxIDAuNDJjMC43OCAtMC4zNiAxLjQ0IC0wLjk2IDEuOTggLTEuNzdjMS4wOCAtMS42MiAxLjIgLTMuNjkgMC4zIC01LjU1Yy0wLjgxIC0xLjYyIC0yLjMxIC0yLjc5IC00LjA4IC0zLjE1eicgZmlsbD0nYmxhY2snLz48bGluZSB4MT0nNTkuNjcwOTY3NzQxOTM1NDg1JyB5MT0nNTQnIHgyPSc4MC4zMjkwMzIyNTgwNjQ1MicgeTI9JzU0JyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nMS4yJy8+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoNjMuNjcxIDU0KSBzY2FsZSgxLjI5KScgZD0nTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6JyBmaWxsPSdibGFjaycvPjxsaW5lIHgxPSc3NS44ODknIHkxPSc1Mi41NicgeDI9Jzc1Ljg4OScgeTI9JzI2JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuMDQnLz48dGV4dCB4PSc3MCcgeT0nNzMuMicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTQnPmMgwrcgZG88L3RleHQ+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTE4LjY3MSA1MCkgc2NhbGUoMS4yOSknIGQ9J002LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeicgZmlsbD0nYmxhY2snLz48bGluZSB4MT0nMTMwLjg4OScgeTE9JzQ4LjU2JyB4Mj0nMTMwLjg4OScgeTI9JzIyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuMDQnLz48dGV4dCB4PScxMjUnIHk9JzczLjInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzE0Jz5kIMK3IHJlPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE3My42NzEgNDYpIHNjYWxlKDEuMjkpJyBkPSdNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnonIGZpbGw9J2JsYWNrJy8+PGxpbmUgeDE9JzE4NS44ODknIHkxPSc0NC41NicgeDI9JzE4NS44ODknIHkyPScxOCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxLjA0Jy8+PHRleHQgeD0nMTgwJyB5PSc3My4yJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxNCc+ZSDCtyBtaTwvdGV4dD48cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgyMjguNjcxIDQyKSBzY2FsZSgxLjI5KScgZD0nTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6JyBmaWxsPSdibGFjaycvPjxsaW5lIHgxPScyNDAuODg5JyB5MT0nNDAuNTYnIHgyPScyNDAuODg5JyB5Mj0nMTQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS4wNCcvPjx0ZXh0IHg9JzIzNScgeT0nNzMuMicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTQnPmYgwrcgZmE8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoMjgzLjY3MSAzOCkgc2NhbGUoMS4yOSknIGQ9J002LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeicgZmlsbD0nYmxhY2snLz48bGluZSB4MT0nMjk1Ljg4OScgeTE9JzM2LjU2JyB4Mj0nMjk1Ljg4OScgeTI9JzEwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuMDQnLz48dGV4dCB4PScyOTAnIHk9JzczLjInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmb250LXNpemU9JzE0Jz5nIMK3IHNvPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.23030303030303031,
+     "breite": 65,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Lies die Frage. Schreibe die Notennamen darunter. Spiele sie.",
+     "sym": [
+      "lesen",
+      "schreiben"
+     ],
+     "modus": "benennen",
+     "bis": "7",
+     "n": 4,
+     "wn": 6,
+     "oktave": false,
+     "erste": false,
+     "items": [
+      2,
+      2,
+      3,
+      4
+     ],
+     "typ": "notennamen",
+     "niveau": 1
+    },
+    {
+     "anw": "Erfinde eine Antwort mit vier Schlägen, die auf **c** endet. Schreibe in Takt 1 die Frage ab. Schreibe in Takt 2 deine Antwort.",
+     "loesung": "Zum Beispiel: Takt 1 e e f g, Takt 2 f e d c.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "partner"
+     ]
+    },
+    {
+     "n": 1,
+     "gr": "gross",
+     "schl": "an",
+     "takte": 2,
+     "typ": "notenlinien"
+    },
+    {
+     "anw": "Erfinde eine zweite Frage, die nicht auf c endet. Erfinde dazu eine Antwort, die auf **c** endet. Nutze auch Achtel oder eine Halbe.",
+     "loesung": "Zum Beispiel: Takt 1 c d e g, Takt 2 f d c als Viertel, Viertel und Halbe.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "denken"
+     ]
+    },
+    {
+     "n": 1,
+     "gr": "gross",
+     "schl": "an",
+     "takte": 2,
+     "typ": "notenlinien"
+    }
+   ]
+  }
+ ]
+}

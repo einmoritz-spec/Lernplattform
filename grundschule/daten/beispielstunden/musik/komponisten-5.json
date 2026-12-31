@@ -1,0 +1,510 @@
+{
+ "thema": "musik/komponisten",
+ "titel": "Wer hat sich das ausgedacht? Vier Kinder, vier Klänge, ein Stück",
+ "kurz": "Jedes Kind erfindet einen Klang. Vier Klänge in einer Reihe werden ein Stück, das zweimal gleich klingt und die Namen seiner Erfinder trägt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "musik/koerperklaenge"
+ ],
+ "plan": {
+  "grobziel": "Klänge mit Stimme und Körper erfinden und zu einem kleinen Stück ordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "experimentelle Klänge mit Musik- und Körperinstrumenten, Naturmaterialien und Gebrauchsgegenständen erzeugen (BO) sowie handlungs- und situationsgerecht anwenden"
+   }
+  },
+  "kinderziel": "Heute denke ich mir mit drei anderen Kindern Musik aus.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Stimme, Händen oder Füßen",
+     "mass": "nach eigener Wahl",
+     "inhalt": "einen Klang",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer gezogenen Bildkarte als Starthilfe",
+     "erw": "mit zwei verschiedenen Fassungen, aus denen das Kind eine auswählt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "zweimal in derselben Reihenfolge",
+     "inhalt": "ein Stück aus vier Klängen",
+     "op": "vortragen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach dem Zeigefinger der Lehrkraft",
+     "erw": "ohne Zeigen, nur durch Hinhören auf das Kind davor"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einem Bild und dem eigenen Namen",
+     "mass": "gut sichtbar",
+     "inhalt": "den eigenen Klang",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "auf einer Bildkarte, auf die nur noch der Name kommt",
+     "erw": "mit einer Zeichnung, an der auch laut oder leise zu sehen ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Lied und am eigenen Stück",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass Menschen sich Musik ausdenken"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das haben sich … ausgedacht“",
+     "erw": "auch dafür, was beim Umhängen der Karten passiert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Apfel und das Lied",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stimmt „Alle meine Entchen“ an, erste Strophe. Dazu machen alle Schwimm- und Tauchbewegungen.\nLegt einen Apfel in die Mitte: „Woher kommt der Apfel?“ Wartet, dann: „Und das Lied? Woher kommt das Lied?“\nSagt: „Im Liederbuch steht ein Name: Ernst Anschütz. Von ihm sind die Worte. Bei der Musik steht kein Name, nur Volkslied.“\nNennt das Ziel: „Lieder wachsen nicht am Baum. Jemand denkt sie sich aus. Heute denken wir uns Musik aus, und unsere Namen stehen dabei.“",
+    "kinder": "Singen mit und bewegen sich dazu.\nAntworten: „Vom Baum.“ Stutzen beim Lied und vermuten: „Aus dem Radio“, „Von Mama“, „Das hat einer erfunden.“\nSprechen den Namen nach.\nWiederholen: „Wir denken uns Musik aus.“",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Alle meine Entchen“"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Apfel"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem Apfel macht eine Frage aus etwas Selbstverständlichem. Offen bleibt, wer die Musik zum Lied erfand. Dass ein Name fehlen kann, gibt den eigenen Namensschildern später Gewicht."
+   },
+   {
+    "phase": "Klangsuche: Was kann mein Körper?",
+    "min": 7,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erkunden",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Reibt die Hände, schnalzt mit der Zunge, tippt mit den Füßen. Jeder Klang wird einmal als Echo wiederholt.\nSagt: „Sucht alle gleichzeitig einen eigenen Klang. Mund, Hände oder Füße. Wenn mein Arm oben ist, ist Stille.“\nLässt nach einer Minute zeigen: „Wer mag, macht seinen Klang vor. Wir machen ihn nach.“ Nimmt etwa sechs Kinder dran.\nSagt: „Jetzt entscheide dich für einen Klang. Mach ihn dreimal genau gleich.“ Gibt Kindern ohne Idee eine Bildkarte.",
+    "kinder": "Machen die Klänge nach.\nProbieren aus: schnalzen, pusten, brummen, reiben, patschen, stampfen. Werden beim Armzeichen still.\nMachen freiwillig vor, alle wiederholen den Klang.\nWählen einen Klang und wiederholen ihn dreimal leise für sich.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangkarten zum Aussuchen"
+     }
+    ],
+    "kommentar": "Das gleichzeitige Suchen schützt: Niemand wird beim Probieren einzeln gehört. Erst das Wiederholen macht aus einem zufälligen Geräusch einen Klang, für den sich ein Kind entschieden hat.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Klangkarte ziehen, den Klang darauf ausprobieren und auf die eigene Weise machen: laut, leise, kurz oder lang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Klänge suchen, beide einem Nachbarkind zeigen und einen auswählen."
+     }
+    ]
+   },
+   {
+    "phase": "Vier Klänge werden ein Stück",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lernspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt vier Kinder nebeneinander und zeigt langsam auf eines nach dem anderen: „Mein Finger spielt euer Stück.“ Spielt es zweimal.\nFragt: „War es beide Male gleich?“ Lässt zwei Kinder die Plätze tauschen und spielt noch einmal: „Ist das noch dasselbe Stück?“\nZeigt die drei Auftragskarten und schickt die Gruppen an ihre Plätze im Raum oder Flur.\nGeht von Gruppe zu Gruppe und zeigt einmal mit. Fragt: „Wer fängt an? Womit hört euer Stück auf?“",
+    "kinder": "Machen ihren Klang, wenn der Finger auf sie zeigt.\nAntworten: „Ja, gleich.“ Nach dem Tausch: „Nein, jetzt ist es anders.“\nWiederholen die drei Schritte mit eigenen Worten.\nStellen sich in eine Reihe, tauschen Plätze, entscheiden sich und spielen ihr Stück zweimal gleich.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Kinder stehen selbst in der Reihenfolge der Klänge. So hören und sehen sie beim Tauschen sofort ein neues Stück, ganz ohne Schrift.",
+    "auftrag": [
+     "6 Minuten",
+     "Stellt euch in eine Reihe und spielt eure vier Klänge nacheinander. Tauscht und entscheidet.",
+     "Zu viert",
+     "Auftragskarten mit Bildern, Lehrkraft",
+     "Fertig, wenn ihr euer Stück zweimal gleich gespielt habt.",
+     "Das erste Kind fragt: „War es gleich?“ Alle zeigen den Daumen.",
+     "Stück aus vier Klängen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Kind geht vor der Reihe entlang und zeigt, wer dran ist. Am Ende macht es selbst den letzten Klang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Niemand zeigt. Jedes Kind hört auf das Kind davor. Ein Klang darf am Schluss noch einmal kommen."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Klang bekommt ein Bild",
+    "min": 6,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt eine Malkarte: „Male, womit du klingst: Mund, Hand oder Fuß. Schreibe deinen Namen dazu.“\nHilft beim Namen und legt bei Bedarf eine Klangkarte zum Beschriften hin.\nHeftet die Karten jeder Gruppe in Spielreihenfolge von links nach rechts an Leine oder Tafel.",
+    "kinder": "Malen groß und einfach und machen dabei leise ihren Klang.\nSchreiben ihren Namen.\nZeigen, an welcher Stelle ihre Karte hängen muss.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Malkarten mit Namenslinie"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangkarten zum Aussuchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, Leine mit Klammern oder Magnete"
+     }
+    ],
+    "kommentar": "Ein Bild je Klang reicht, um die Reihenfolge zu behalten. Der Name ist für Klasse 1 eine schaffbare Schreibaufgabe und hier wirklich nötig.",
+    "auftrag": [
+     "4 Minuten",
+     "Male, womit du klingst, und schreibe deinen Namen.",
+     "Jedes Kind für sich",
+     "Klangkarten als Vorlage, Namensschild",
+     "Fertig, wenn Bild und Name auf der Karte sind.",
+     "Ein Kind der Gruppe schaut das Bild an und macht den Klang.",
+     "Klangkarte mit Namen"
+    ]
+   },
+   {
+    "phase": "Konzert an der Klangleine",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Ruft eine Gruppe nach der anderen auf. Sie stellt sich unter ihre Karten.\nZeigt von Karte zu Karte. Die Gruppe spielt ihr Stück, danach spielen es alle zusammen.\nFragt nach jedem Stück: „Wer hat sich das ausgedacht?“ Spricht den Antwortsatz mit den Namen im Rhythmus vor.\nAchtet auf einen zügigen Wechsel: Die nächste Gruppe steht schon bereit.",
+    "kinder": "Stellen sich in der Reihenfolge der Karten auf.\nSpielen vor. Beim zweiten Mal macht die ganze Klasse mit.\nAntworten im Chor, zum Beispiel: „Das haben sich Mia, Ole, Ben und Lina ausgedacht!“\nHören zu und klatschen am Ende leise mit zwei Fingern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klangleine mit den Karten aller Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sprechsatz und Tafelbild"
+     }
+    ],
+    "kommentar": "Die Gruppe spielt immer gemeinsam, niemand steht allein vorn. Wenn die Klasse das Stück nachspielt, merken die Erfinder: Unsere Musik können auch andere machen."
+   },
+   {
+    "phase": "Reflexion: Ist das noch euer Stück?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hängt bei einem Stück zwei Karten um und lässt alle spielen: „Ist das noch das Stück der Gruppe?“\nLegt den Apfel daneben: „Woher kommt der Apfel? Woher kommt unsere Musik?“\nFragt: „Was habt ihr heute entschieden?“ Danach Daumenprobe: „Ich habe mir Musik ausgedacht.“\nSingt mit allen noch einmal „Alle meine Entchen“ und fragt vorher: „Was hat sich hier jemand ausgedacht?“",
+    "kinder": "Spielen die neue Reihe und sagen: „Nein, das ist jetzt ein anderes“ oder „Fast, zwei sind vertauscht.“\nAntworten: „Der Apfel vom Baum, die Musik von uns.“\nNennen: „Meinen Klang“, „Wer anfängt.“ Zeigen den Daumen.\nAntworten: „Die Worte und die Musik.“ Singen mit Bewegungen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klangleine, Apfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sprechsatz und Tafelbild"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Alle meine Entchen“"
+     }
+    ],
+    "kommentar": "Der Apfel führt zur Frage vom Anfang zurück. Jetzt können die Kinder mit der eigenen Erfahrung antworten statt zu raten."
+   }
+  ],
+  "material": "1 Apfel\nLeine mit 28 Klammern oder Magnete an der Tafel\nJe Kind: Buntstifte, Namensschild als Schreibhilfe",
+  "notizen": "Plan B\n– Ohne digitale Tafel: „Alle meine Entchen“ frei anstimmen.\n– Zeit knapp: Im Konzert spielt die Klasse nur jedes zweite Stück nach.\n– Zahl nicht durch vier teilbar: Dreier- oder Fünfergruppen, das Stück hat dann drei oder fünf Klänge.\nErwartete Ergebnisse\n– Zum Beispiel: schnalzen, patschen, brummen, stampfen.\n– Klingt ein Kind zu früh, hilft ein zweiter Durchgang mit langsam geführtem Zeigefinger.\nOrganisation\n– Niemand muss allein vorsingen oder vormachen. Beim Suchen klingen alle zugleich, vorgespielt wird in der Gruppe.\n– Gruppen vorher festlegen. Zwei Gruppen bleiben im Raum, zwei gehen auf den Flur, zwei in eine freie Ecke. Tür offen lassen.\n– Stillezeichen: Arm hoch.\nSicherheit\n– Stampfen nur im Stehen auf festem Boden, nicht direkt in ein Ohr rufen oder klatschen.",
+  "sachanalyse": "Jemand denkt sich Musik aus\n– Wer ein Musikwerk schafft, heißt Komponistin oder Komponist [[mudkompn 1]]\n– Ein solches Werk zu schreiben, heißt komponieren [[mudkompv 1]]\n– Davon zu unterscheiden sind Interpretinnen und Interpreten, die das Werk künstlerisch wiedergeben [[mudinter 1]]\n– Hat die Musik einen Text, gehört auch eine Textdichterin oder ein Textdichter dazu [[mudtextd 1]]\n– Mozart bekam von seinem Vater ab dem sechsten Lebensjahr Unterricht in Komposition [[mudndmoz 1]]\n– Mozarts erhaltene Skizzen zeigen eine abwägende und überlegte Arbeitsweise [[mudndmoz 1]]\nKlänge, die jedes Kind dabeihat\n– Der eigene Körper lässt sich als Instrument verwenden [[muawege 9]]\n– Möglich sind zum Beispiel klatschen, schnipsen, patschen, die Hände reiben, auf den Körper klopfen oder stampfen [[mucmorz 2]]\n– Am Anfang genügen Klatschen, Stampfen und Patschen [[mudflpm 15]]\n– Beim Klatschen schlagen die flachen Hände aufeinander und erzeugen einen hellen, kurzen Laut [[mucdwkla 1]]",
+  "lernvoraussetzungen": "„Alle meine Entchen“ ist bekannt oder wird durch Mitsingen gelernt. Der eigene Name kann geschrieben oder vom Namensschild abgeschrieben werden. Lesen ist nicht nötig, alle Aufträge kommen mündlich und als Bild.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf ein Zeichen still werden",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen Klang oder eine Bewegung nachmachen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "den eigenen Namen schreiben oder abschreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Mögliche Antwort auf die Einstiegsfrage: Lieder kommen aus dem Radio oder waren schon immer da."
+    },
+    {
+     "t": "Mögliche Schwierigkeit: Beim zweiten Spielen nimmt ein Kind einen anderen Klang als beim ersten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Klangkarten als Starthilfe und zum Beschriften",
+     "art": "diff"
+    },
+    {
+     "t": "Spielen ohne Zeigen und ein wiederkehrender Schlussklang für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Den Satz „Das haben sich … ausgedacht“ nach jedem Stück im Chor sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen und Plätze für die Klangsuche vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Malkarten, Klangkarten und Auftragskarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Vierergruppen und ihre Plätze in Raum und Flur festlegen",
+    "tage": 1
+   },
+   {
+    "t": "Leine spannen oder sechs Reihen an der Tafel freihalten, Apfel bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Klangkarten zum Aussuchen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Hände",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "Klopfen",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Mund",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Reiben",
+      "bild": "zeichen:fuehlen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1  Reihe",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "2  Tauschen",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "3  Zweimal gleich",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Malkarten mit Namenslinie",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "__________________",
+      "bild": "malen",
+      "n": 28
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Sprechsatz und Tafelbild",
+    "art": "text",
+    "text": "Sprechsatz nach jedem Stück\nFrage:   Wer hat sich das ausgedacht?\nAlle:   Das haben sich (vier Namen) ausgedacht!\n\nTafelbild: Unsere Klangleine\nJede Gruppe hat eine Reihe. Gespielt wird von links nach rechts.\n\nReihe 1:   Karte   Karte   Karte   Karte\nReihe 2:   Karte   Karte   Karte   Karte\nund so weiter bis Reihe 6"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welches Stück ist das?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Spielt die vier Klänge einer Reihe vor, ohne auf die Leine zu zeigen: „Welches Stück ist das? Wer hat es sich ausgedacht?“\nLässt danach eine Gruppe gemeinsam das Stück einer anderen Gruppe spielen, die Klasse rät.",
+   "kinder": "Hören zu, suchen die Reihe an der Leine und nennen die Namen.\nSpielen zu viert und lassen die anderen raten.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Klangleine mit den Karten aller Gruppen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Konzert zügig lief. Beim Raten müssen die Kinder auf die Reihenfolge hören, denn einzelne Klänge kommen in mehreren Stücken vor."
+  },
+  "dida": {
+   "exemplar": "Das Stück aus vier Klängen steht für jede erfundene Musik: Jemand sucht Klänge aus, legt eine Reihenfolge fest und bleibt dabei. An vier Klängen lässt sich das mit bloßem Ohr prüfen, denn ein Tausch ist sofort zu hören.",
+   "gegenwart": "Die Kinder singen im Morgenkreis, summen beim Malen und machen mit dem Mund Motoren und Tiere nach. Lieder begegnen ihnen als etwas Fertiges. Dass am Anfang ein Mensch mit einer Idee stand, wird an einem Lied zum Thema, das sie mitsingen können.",
+   "zukunft": "Auf dem Satz „Das haben wir uns ausgedacht“ baut in Klasse 3 die Frage auf, wer berühmte Stücke schuf und wer sie spielt. Auch die Reihe von links nach rechts wird wieder gebraucht, wenn später Rhythmen mit Zeichen notiert werden.",
+   "struktur": "Aus einem Geräusch wird Musik der Kinder durch zwei Entscheidungen: Welcher Klang? An welcher Stelle? Beide zusammen machen das Stück aus. Ändert sich die Reihenfolge, ist es ein neues Stück, auch wenn alle vier Klänge geblieben sind.",
+   "zugang": "Der Apfel neben dem Lied macht aus etwas Vertrautem eine Frage: Ein Apfel wächst, aber ein Lied? Danach braucht es kein Instrument und kein Lesen: Mund, Hände und Füße sind sofort da, und jedes Kind hat etwas beizutragen.",
+   "reduktion": "Es geht um Klangfarbe und Reihenfolge, nicht um Tonhöhe, Takt oder Notenwerte. Das Wort Komponist fällt nicht, die Kinder sagen „ausgedacht“ und „erfunden“. Das bleibt richtig, denn auch ein kurzes Stück hat Menschen, die es geschaffen haben.",
+   "methodik": "Zuerst sucht jedes Kind für sich, dann ordnet die Gruppe. Umgekehrt würden die Schnellen für alle entscheiden. Die Kinder stellen sich selbst in die Reihe, statt gleich Karten zu legen, weil sie das Tauschen so mit dem ganzen Körper erleben. Gemalt wird erst, wenn das Stück feststeht.",
+   "diff": "Alle erfinden einen Klang und spielen im Stück mit. Basis hat eine Klangkarte als Idee und ein Kind, das zeigt. Erweitert spielt ohne Zeigen und lässt einen Klang wiederkehren. Entschieden wird bei der Klangsuche: Wer nach dem Armzeichen noch keinen Klang gefunden hat, zieht eine Karte.",
+   "schwierig": "Alle klingen durcheinander: Der Zeigefinger der Lehrkraft geht noch einmal sehr langsam die Reihe entlang. Ein Kind möchte seinen Klang nicht zeigen: Es übernimmt das Zeigen oder klingt zusammen mit einem anderen Kind. Zwei Kinder haben denselben Klang: Einer wird leise, der andere laut gespielt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Stimme, Händen oder Füßen nach eigener Wahl einen Klang erfinden.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe zweimal in derselben Reihenfolge ein Stück aus vier Klängen vortragen.",
+   "Die Schülerinnen und Schüler können mit einem Bild und dem eigenen Namen gut sichtbar den eigenen Klang darstellen.",
+   "Die Schülerinnen und Schüler können am Lied und am eigenen Stück mit eigenen Worten erklären, dass Menschen sich Musik ausdenken."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,672 @@
+{
+ "thema": "musik/tonleiter-dur-moll",
+ "titel": "Ist Moll immer traurig? Wir prüfen einen Merksatz",
+ "kurz": "In einem Hörversuch mit vier Fassungen einer Melodie prüfen die Kinder einen Merksatz und schreiben ihn neu.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eigene Gedanken zur Wirkung von Dur, Moll und Tempo formulieren und mit Hörergebnissen begründen",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-15",
+    "t": "eigene Gedanken zur Wirkung von Musik formulieren und begründen (DS) (DB)"
+   }
+  },
+  "kinderziel": "Heute prüfe ich mit meinen Ohren, ob Moll immer traurig klingt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei vier Fassungen einer Melodie",
+     "mass": "unabhängig von anderen",
+     "inhalt": "die Wirkung auf sich selbst mit einer Skala",
+     "op": "bewerten"
+    },
+    "th": [
+     "selbst",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "nach zweimaligem Hören jeder Fassung",
+     "erw": "dazu mit einem Stichwort, woran es lag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Summen der Gruppe",
+     "mass": "jeweils nur in einem Merkmal",
+     "inhalt": "zwei Fassungen",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Tabelle auf dem Blatt",
+     "erw": "dazu mit der Frage, welches Merkmal in der Gruppe mehr verändert hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Hörversuch",
+     "mass": "mit eigenen Ergebnissen",
+     "inhalt": "den Merksatz „Dur ist fröhlich, Moll ist traurig“",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem der Wörter oft, manchmal, nicht immer",
+     "erw": "mit einem Beispiel aus dem Versuch und einer Einschränkung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf einer Silbe",
+     "mass": "im angegebenen Tempo",
+     "inhalt": "die Testmelodie in Dur und in Moll",
+     "op": "singen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "gemeinsam mit der Lehrkraft",
+     "erw": "in der Gruppe, ein Kind gibt das Tempo vor"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Stimmt der Satz?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Vier Ecken",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt den Satz an der Tafel: „Dur ist fröhlich, Moll ist traurig.“\nSpielt oder singt drei Töne in Dur und drei in Moll: d, fis, a und d, f, a. Erinnert: „In Moll liegt der dritte Ton einen Halbton tiefer.“\nSagt: „Stellt euch zu der Antwort, die ihr jetzt gebt.“ Zeigt auf die vier Ecken: immer, oft, selten, weiß ich nicht.\nFragt: „Wie könnten wir das herausfinden?“",
+    "kinder": "Stellen sich in eine Ecke und tauschen sich dort kurz aus.\nEin Kind je Ecke nennt einen Grund.\nSchlagen vor: „Wir hören etwas an und sagen, wie es klingt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schilder für die vier Ecken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Jedes Kind bezieht mit den Füßen Stellung, bevor es etwas gehört hat. Die Verteilung wird notiert, damit sie am Ende verglichen werden kann."
+   },
+   {
+    "phase": "Ein fairer Versuch",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Singt die Testmelodie in Dur auf „no“ vor, Takt für Takt zum Nachsingen. Danach in Moll.\nFragt: „Wenn ich Dur schnell und Moll langsam spiele: Was habe ich dann geprüft?“\nEntwickelt den Plan: vier Fassungen, dieselbe Melodie, derselbe Grundton, dasselbe Instrument, dieselbe Lautstärke. Nur Tempo und Tongeschlecht wechseln.\nZeigt im Rhythmusbaukasten die beiden Tempi: 60 und 132 Schläge in der Minute.",
+    "kinder": "Singen die Melodie nach und wiegen sich im Grundschlag.\nSagen: „Dann weiß man nicht, ob es am Tempo lag.“\nNennen, was gleich bleiben muss.\nKlatschen den Grundschlag langsam und schnell mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Testmelodie und Ablauf für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Rhythmusbaukasten der App (Musik) für das Tempo"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Wer die Melodie selbst gesungen hat, hört im Versuch nicht mehr auf das Neue, sondern auf den Unterschied. Die Frage nach dem fairen Vergleich führt die Kinder zu vier statt zwei Fassungen."
+   },
+   {
+    "phase": "Der Hörversuch",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt das umgeknickte Blatt, zu sehen ist nur Aufgabe 1, und erklärt die Skala von 1 bis 5.\nSagt: „Ich nenne nur den Buchstaben. Ihr hört zweimal, kreist ein und deckt ab.“\nSpielt oder singt auf „no“ in dieser Reihenfolge: A, B, C, D, jede Fassung zweimal, dazwischen kurz Stille.\nVerrät erst danach, welche Fassung was war.",
+    "kinder": "Hören still, gern mit geschlossenen Augen.\nKreisen in Aufgabe 1 für jede Fassung eine Zahl ein und decken die Zeile ab.\nSprechen erst nach der letzten Fassung miteinander.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Testmelodie und Ablauf für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Klavier, Stabspiel oder Stimme"
+     }
+    ],
+    "kommentar": "Der Buchstabe verrät nichts, so urteilt das Ohr und nicht der Merksatz. Das Abdecken schützt vor nachträglichem Angleichen.",
+    "auftrag": [
+     "9 Minuten",
+     "Höre jede Fassung zweimal und kreise ein, wie sie auf dich wirkt.",
+     "Jedes Kind für sich, ohne zu sprechen",
+     "Skala auf dem Blatt",
+     "Fertig, wenn in jeder Zeile eine Zahl eingekreist ist.",
+     "Es gibt keine richtige Zahl, prüfe nur, ob jede Zeile ausgefüllt ist",
+     "Blatt „Hörprotokoll“, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zahl einkreisen. Wer unsicher ist, hört die Fassung in einer kurzen Zusatzrunde noch einmal."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Neben die Zeile ein Stichwort schreiben, das zur Entscheidung geführt hat."
+     }
+    ]
+   },
+   {
+    "phase": "Was sagen unsere Zahlen?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt das Blatt aufklappen und löst auf: A Dur langsam, B Moll schnell, C Dur schnell, D Moll langsam.\nLässt die Punkte in der Gruppe addieren und in die zweite Tabelle eintragen.\nFragt: „Welche zwei Fassungen unterscheiden sich nur im Tempo? Welche nur in Dur und Moll?“\nSammelt die Ergebnisse der Gruppen in einer Tafeltabelle, ohne sie zu bewerten.",
+    "kinder": "Addieren ihre Zahlen und tragen die Summen ein.\nVergleichen A mit C und D mit B, dann A mit D und C mit B.\nSchreiben ihre Beobachtung auf.\nFormulieren den Merksatz neu und einigen sich auf einen Satz der Gruppe für das Plakat.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wörter für den neuen Satz"
+     },
+     {
+      "typ": "frei",
+      "name": "Papierstreifen für die Sätze"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Tabelle ordnet das Ergebnis nach zwei Merkmalen. So sehen die Kinder, dass eine Wirkung mehrere Ursachen haben kann, und ihr neuer Satz stützt sich auf eigene Zahlen.",
+    "auftrag": [
+     "15 Minuten",
+     "Wertet den Hörversuch aus und verbessert den Merksatz.",
+     "In der Gruppe, jedes Kind schreibt",
+     "Tabelle auf dem Blatt, Wortkarten",
+     "Fertig, wenn euer neuer Satz auf dem Papierstreifen steht.",
+     "Prüft: Passt der Satz zu euren Summen?",
+     "Blatt „Hörprotokoll“, Aufgaben 2 bis 5"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe nutzt die Wortkarten „oft“, „nicht immer“, „auch das Tempo“ und baut damit den Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Der Satz nennt ein Beispiel aus den eigenen Zahlen. Zusätzlich überlegt die Gruppe, ob Tempo oder Tongeschlecht bei ihr mehr verändert hat."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser neuer Satz",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt die Papierstreifen vorlesen und auf das Plakat kleben.\nLiest die Sachkarte vor: „Was andere herausgefunden haben“.\nFragt: „Was passt zu unserem Versuch? Wo ist es bei uns anders?“ Ergänzt: „Unser Versuch gilt für diese Melodie und unsere Klasse, nicht für alle Menschen.“\nRuft noch einmal die Ecken auf: „Wo steht ihr jetzt? Wer hat gewechselt und warum?“ Trägt die Zahlen bei „Nachher“ ins Tafelbild ein.\nSchließt mit einer Fassung der Testmelodie, die sich die Klasse aussucht.",
+    "kinder": "Lesen ihren Satz vor.\nVergleichen mit der Sachkarte und nennen Unterschiede.\nZeigen auf ihre neue Ecke und begründen einen Wechsel.\nSingen gemeinsam auf „no“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Sachkarte zum Vorlesen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schilder für die vier Ecken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat, Kleber"
+     }
+    ],
+    "kommentar": "Der zweite Blick auf die Ecken macht sichtbar, ob der Versuch etwas bewegt hat. Die Sachkarte ordnet das eigene Ergebnis ein, ohne es zu ersetzen."
+   }
+  ],
+  "material": "Je Kind: Bleistift, ein Blatt zum Abdecken\nJe Gruppe: 1 Papierstreifen, dicker Stift\nKlasse: Plakat, Kleber, Gerät für den Rhythmusbaukasten\nLehrkraft: Klavier oder Stabspiel mit f und fis, wenn vorhanden, sonst die Stimme auf „no“",
+  "notizen": "Plan B\n– Ohne Instrument: Alle Fassungen singen, mit möglichst gleichem Gesichtsausdruck. Dabei hinter der Klasse stehen.\n– Ohne Gerät: Das Tempo mit dem Sekundenzeiger finden, 60 ist ein Schlag in der Sekunde, 132 gut doppelt so schnell.\n– Zeit knapp: Aufgabe 5 nur als Gruppensatz auf dem Papierstreifen.\nErwartete Ergebnisse\n– Offen. Gruppen dürfen verschieden urteilen. Auch ein Ergebnis, das nicht zum Merksatz passt, ist ein gutes Ergebnis.\n– Eine Klasse ist kein Beweis für alle Menschen. Das wird in der Reflexion gesagt.\nOrganisation\n– In einer Gruppe werden nur die eigenen Summen verglichen. Unterschiedlich große Gruppen stören deshalb nicht.\n– Vier Ecken im freien Raum oder auf dem Flur.",
+  "sachanalyse": "Ein Merksatz mit Grenzen\n– In westlicher Musik drückt Moll oft Trauer und andere gedrückte Stimmungen aus, aber nicht immer [[mudomtmol 1]]\n– Auch das Tempo bestimmt, ob ein Stück fröhlich oder traurig wirkt [[muddalla 1]]\nWas eine Untersuchung zeigte\n– Bei veränderten Musikausschnitten urteilten Erwachsene und Kinder von 6 bis 8 Jahren nach Tempo und Tongeschlecht [[muddalla 1]]\n– Fünfjährige urteilten in dieser Untersuchung nur nach dem Tempo [[muddalla 1]]\n– Kinder von 3 und 4 Jahren unterschieden fröhlich und traurig nicht sicher [[muddalla 1]]\nNicht überall gleich\n– Zwei Volksgruppen im Nordwesten Pakistans war westliche Musik unvertraut. Für sie spielten westliche Harmonien beim Gefühlsausdruck keine Rolle, wenn Tempo, Tonhöhe, Artikulation und Klangfarbe etwa gleich blieben [[mudathan 1]]\nWorin sich die Fassungen unterscheiden\n– Der dritte Ton liegt in der Molltonleiter einen Halbton tiefer als in der Durtonleiter mit demselben Grundton [[mudomtmol 1]]\n– Dur und Moll sind die beiden Tongeschlechter [[muddwgesc 1]]",
+  "lernvoraussetzungen": "Die Kinder haben Dur und Moll schon gehört und wissen, dass der dritte Ton den Unterschied macht. Sie können in der Gruppe kleine Zahlen addieren und eine Tabelle lesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dur und Moll im direkten Vergleich hören",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine Tabelle mit zwei Merkmalen lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "ein eigenes Urteil abgeben, auch wenn andere anders urteilen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eigene Planung: Wer den Merksatz schon kennt, könnte einkreisen, was er für erwünscht hält. Deshalb nennt die Lehrkraft vorher nur Buchstaben."
+    },
+    {
+     "t": "Eigene Planung: Es kann schwerfallen, das Tempo und das Tongeschlecht getrennt zu betrachten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortkarten für den neuen Satz und eine Zusatzrunde beim Hören",
+     "art": "diff"
+    },
+    {
+     "t": "Beleg aus den eigenen Zahlen und Vergleich beider Merkmale",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter zum Einschränken anbieten: oft, manchmal, nicht immer",
+     "art": "sprache"
+    },
+    {
+     "t": "Fassungen vorher nicht benennen, Zeilen abdecken",
+     "art": "methode"
+    },
+    {
+     "t": "Reihenfolge der Fassungen für die Lehrkraft gut lesbar bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Alle vier Fassungen üben, besonders das gleichmäßige Tempo und die gleiche Lautstärke",
+    "tage": 3
+   },
+   {
+    "t": "Schilder und Wortkarten drucken, Blätter kopieren und unter der ersten Tabelle nach hinten knicken. Sonst verrät die zweite Tabelle, welche Fassung Dur oder Moll ist.",
+    "tage": 1
+   },
+   {
+    "t": "Im Rhythmusbaukasten vier Viertel einstellen und die Tempi 60 und 132 ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Schilder in die vier Ecken hängen, Merksatz an die Tafel schreiben. Die Summentabelle kommt erst nach dem Hörversuch an die Tafel.",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schilder für die vier Ecken",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Das stimmt immer.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das stimmt oft.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das stimmt selten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das weiß ich nicht.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Testmelodie und Ablauf für die Lehrkraft",
+    "art": "text",
+    "text": "Eigene Melodie für diesen Versuch, 4/4-Takt, alle Töne sind Viertel, der letzte Ton ist eine Halbe.\n\nDur:  d  e  fis  d  |  a  g  fis  e  |  fis  g  a  fis  |  e  e  d (Halbe)\nMoll: d  e  f  d  |  a  g  f  e  |  f  g  a  f  |  e  e  d (Halbe)\nStufen: 1 2 3 1 | 5 4 3 2 | 3 4 5 3 | 2 2 1\n\nReihenfolge im Versuch, jede Fassung zweimal:\nA  Dur, langsam (60 Schläge in der Minute)\nB  Moll, schnell (132 Schläge in der Minute)\nC  Dur, schnell (132)\nD  Moll, langsam (60)\n\nImmer gleich: Melodie, Rhythmus, Grundton d, Instrument, Lautstärke, Art zu spielen."
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "„Dur ist fröhlich, Moll ist traurig.“ Stimmt das?\n\nVorher: immer __   oft __   selten __   weiß ich nicht __\nNachher: immer __   oft __   selten __   weiß ich nicht __\n\nUnser fairer Versuch\nGleich bleiben: Melodie, Grundton, Instrument, Lautstärke\nAnders sind nur: Tempo und Tongeschlecht (Dur oder Moll)\n\nSummen der Gruppen\nA  Dur langsam: …\nB  Moll schnell: …\nC  Dur schnell: …\nD  Moll langsam: …"
+   },
+   {
+    "id": "k4",
+    "name": "Wörter für den neuen Satz",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "oft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "manchmal",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "nicht immer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bei uns",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "auch das Tempo",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wirkt",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Sachkarte zum Vorlesen",
+    "art": "text",
+    "text": "Was andere herausgefunden haben\n\nIn unserer westlichen Musik drückt Moll oft Trauer aus, aber nicht immer.\nAuch das Tempo bestimmt mit, ob ein Stück fröhlich oder traurig wirkt.\n\nForschende haben Menschen veränderte Musikstücke vorgespielt. Erwachsene und Kinder von 6 bis 8 Jahren urteilten nach dem Tempo und nach Dur oder Moll. Fünfjährige urteilten nur nach dem Tempo.\n\nZwei Volksgruppen im Nordwesten von Pakistan war westliche Musik nicht vertraut. Für sie spielten westliche Harmonien beim Gefühl keine Rolle, wenn Tempo, Tonhöhe, Spielweise und Klangfarbe etwa gleich blieben."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Dieselbe Melodie, unsere Absicht",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Singen und Musizieren",
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Wählt Dur oder Moll und langsam oder schnell. Singt die Testmelodie auf ‚no‘ so, dass sie auf euch müde, feierlich oder lustig wirkt.“\nGibt den Anfangston d.\nLässt zwei Gruppen vorsingen und fragt die Klasse: „Wie wirkt es auf euch?“",
+   "kinder": "Einigen sich auf eine Wirkung und eine Fassung und üben zweimal.\nVergleichen, ob die Zuhörenden dasselbe empfunden haben wie geplant.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Testmelodie und Ablauf für die Lehrkraft"
+    }
+   ],
+   "kommentar": "Aus dem Urteilen wird Gestalten. Die Gruppe erfährt, dass Absicht und Wirkung auseinandergehen können. Lohnt sich, wenn die Auswertung zügig gelingt. Der neue Merksatz steht auch ohne diese Runde."
+  },
+  "dida": {
+   "exemplar": "Der Satz über Dur und Moll steht für viele Faustregeln, die bequem sind und doch nicht in jedem Fall stimmen. An ihm üben die Kinder, eine Behauptung über Musik mit den eigenen Ohren zu prüfen, statt sie zu übernehmen oder abzulehnen.",
+   "gegenwart": "Ob ein Stück fröhlich oder traurig klingt, sagen Kinder über Musik, die sie hören und mögen. Selten fragen sie, woran das liegt. In dieser Stunde wird aus dem Geschmacksurteil eine Beobachtung, die man vergleichen kann.",
+   "zukunft": "Die Trennung von Tempo und Tongeschlecht hilft bei jedem weiteren Gespräch über Musik, etwa bei Filmmusik oder beim Gestalten einer Klanggeschichte. Auch das Prinzip, im Versuch nur ein Merkmal zu ändern, wird in anderen Fächern wieder gebraucht.",
+   "struktur": "Die Wirkung einer Melodie hängt nicht an einem einzigen Merkmal. Vier Fassungen entstehen, wenn zwei Merkmale je zwei Ausprägungen haben. Erst der paarweise Vergleich zeigt, was das Tempo und was das Tongeschlecht verändert hat. Dazu kommt, wer hört und welche Musik ihm vertraut ist.",
+   "zugang": "Eine knappe Behauptung reizt zum Widerspruch. Die vier Ecken fordern sofort eine Haltung, der Versuch gibt jedem Kind eine eigene Stimme. Weil eine kleine unbekannte Melodie ohne Text benutzt wird, lenken weder Worte noch Erinnerungen ab.",
+   "reduktion": "Untersucht werden nur zwei Merkmale und nur die Richtung von traurig bis fröhlich. Andere Stimmungen, Lautstärke und Klangfarbe bleiben gleich oder außen vor. Die Testmelodie nutzt nur die ersten fünf Töne, damit zwischen Dur und Moll allein der dritte Ton wechselt. Das Ergebnis gilt für diese Melodie und diese Klasse, und so wird es auch benannt.",
+   "methodik": "Erst Stellung beziehen, dann planen, hören, auswerten und neu urteilen. Bekannte Musikstücke vorzuspielen läge nahe, doch dort ändern sich viele Merkmale zugleich. Die Einzelarbeit beim Hören sichert unabhängige Urteile, die Gruppe wird erst für die Summen gebraucht. Gesungen wird vor dem Versuch, damit die Melodie vertraut ist.",
+   "diff": "Alle hören, bewerten und schreiben einen eigenen Satz. Basis nutzt Wortkarten und bekommt eine weitere Hörrunde. Erweitert belegt den Satz mit Zahlen und wägt beide Merkmale ab. Ob eine Gruppe die Wortkarten braucht, zeigt sich beim ersten Vergleich: Kann sie sagen, was zwischen A und C gleich geblieben ist?",
+   "schwierig": "Kinder schauen auf die Zahlen der anderen: Zeilen abdecken und die Stille einfordern. Die Gruppe vergleicht A mit B und damit zwei Merkmale auf einmal: in der Tabelle nur waagerecht oder nur senkrecht schauen lassen. Jemand sagt, das Ergebnis sei falsch, weil Moll traurig sein müsse: auf die eigenen Summen zeigen und fragen, was der Satz dann genau behaupten darf."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können bei vier Fassungen einer Melodie unabhängig von anderen die Wirkung auf sich selbst mit einer Skala bewerten.",
+   "Die Schülerinnen und Schüler können mit den Summen der Gruppe jeweils nur in einem Merkmal zwei Fassungen vergleichen.",
+   "Die Schülerinnen und Schüler können nach dem Hörversuch mit eigenen Ergebnissen den Merksatz „Dur ist fröhlich, Moll ist traurig“ beurteilen.",
+   "Die Schülerinnen und Schüler können auf einer Silbe im angegebenen Tempo die Testmelodie in Dur und in Moll singen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Hörprotokoll: Fröhlich oder traurig?",
+   "s": {
+    "titel": "Fröhlich oder traurig? Unser Hörversuch",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Höre vier Fassungen derselben Melodie. Kreise in jeder Zeile eine Zahl ein. Es gibt kein Richtig oder Falsch.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Fassung",
+       "eher traurig",
+       "",
+       "dazwischen",
+       "",
+       "eher fröhlich"
+      ],
+      [
+       "**A**",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      [
+       "**B**",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      [
+       "**C**",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      [
+       "**D**",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ]
+     ],
+     "zl": 5,
+     "sp": 6,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "blau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Zählt eure Punkte je Fassung zusammen. Tragt die Summen ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "langsam",
+       "schnell"
+      ],
+      [
+       "**Dur**",
+       "A: ",
+       "C: "
+      ],
+      [
+       "**Moll**",
+       "D: ",
+       "B: "
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "blau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Vergleicht A mit C und D mit B. Was hat das Tempo bei euch verändert?",
+     "loesung": "Eigene Ergebnisse. Beispiel: Schnell haben wir die Melodie fröhlicher gefunden als langsam.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Vergleicht A mit D und C mit B. Was hat Moll bei euch verändert?",
+     "loesung": "Eigene Ergebnisse. Beispiel: In Moll hat die Melodie weniger Punkte bekommen als in Dur.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Ein Merksatz heißt: „Dur ist fröhlich, Moll ist traurig.“ Schreibe ihn so um, dass er zu euren Ergebnissen passt.",
+     "loesung": "Beispiel: Moll klingt oft trauriger als Dur, aber nicht immer. Es kommt auch auf das Tempo an.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

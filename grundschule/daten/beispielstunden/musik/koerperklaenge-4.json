@@ -1,0 +1,587 @@
+{
+ "thema": "musik/koerperklaenge",
+ "titel": "Vier Stimmen, ein Körper: Unsere Partitur zum Selberleiten",
+ "kurz": "Gruppen lesen Rhythmusbausteine nach Noten, bauen daraus eine mehrstimmige Körperpartitur und führen sie mit eigenen Leitungszeichen auf.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Bekannte rhythmische Patterns nach traditioneller Notenschrift umsetzen und zu einem mehrstimmigen Körperstück gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "bekannte rhythmische und melodische Patterns nach traditioneller Notenschrift umsetzen,"
+   }
+  },
+  "kinderziel": "Heute bauen wir aus Rhythmusbausteinen ein Körperstück mit mehreren Stimmen und leiten es selbst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach traditioneller Notenschrift",
+     "mass": "im gleichbleibenden Tempo",
+     "inhalt": "Rhythmusbausteine im 2/4-Takt mit Körperklängen",
+     "op": "umsetzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "bei Bausteinen mit Vierteln und Pausen und mit Mitsprechen der Silben",
+     "erw": "bei allen acht Bausteinen ohne lautes Mitsprechen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "mit gut hörbaren Stimmen",
+     "inhalt": "aus Rhythmusbausteinen eine Körperpartitur",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Stimmen aus den Bausteinen A, B, C und G",
+     "erw": "mit vier Stimmen, einem eigenen Baustein und Zeichen für die Lautstärke"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim gemeinsamen Spiel",
+     "mass": "mit Blick auf die Leitung",
+     "inhalt": "die eigene Stimme gegen die anderen Stimmen",
+     "op": "halten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in einer Stimme, die auf jedem ersten Schlag eines Taktes klingt",
+     "erw": "in einer Stimme mit Pausen oder Achteln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor der eigenen Gruppe",
+     "mass": "mit vereinbarten und eindeutigen Zeichen",
+     "inhalt": "Einsatz, Lautstärke und Schluss",
+     "op": "anzeigen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei Einsatz und Schluss",
+     "erw": "auch bei leise und laut und mit selbst erfundenen Zeichen"
+    }
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach traditioneller Notenschrift im gleichbleibenden Tempo Rhythmusbausteine im 2/4-Takt mit Körperklängen umsetzen.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit gut hörbaren Stimmen aus Rhythmusbausteinen eine Körperpartitur gestalten.",
+   "Die Schülerinnen und Schüler können beim gemeinsamen Spiel mit Blick auf die Leitung die eigene Stimme gegen die anderen Stimmen halten.",
+   "Die Schülerinnen und Schüler können vor der eigenen Gruppe mit vereinbarten und eindeutigen Zeichen Einsatz, Lautstärke und Schluss anzeigen."
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Schleife",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stampft wortlos abwechselnd links und rechts, langsam wie beim Gehen, und winkt die Klasse dazu.\nPatscht über die Schritte den Baustein „ta, ti-ti, ta, ti-ti“ und lässt die halbe Klasse übernehmen. Die andere Hälfte stampft weiter.\nSchließt die Faust: Alle sind still. Sagt: „Die Faust heißt Schluss. Das war eine Schleife mit zwei Stimmen.“\nHebt beide Arme und hält sie still: „Das ist unser Stopp-Zeichen für alle.“\nFragt: „Wie könnte man das aufschreiben, damit eine andere Klasse es spielen kann?“",
+    "kinder": "Stampfen mit.\nÜbernehmen das Muster nach Gehör, zwei Stimmen klingen zugleich.\nHören auf das Schlusszeichen.\nMerken sich das Stopp-Zeichen.\nVermuten: „Mit Noten“, „Mit Zeichen“, „Eine Zeile für die Füße und eine für die Hände“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ablauf, Zeichen und Tafelbild"
+     }
+    ],
+    "kommentar": "Zuerst klingt die Mehrstimmigkeit, dann entsteht der Bedarf nach einer Schrift."
+   },
+   {
+    "phase": "Bausteine nach Noten lesen",
+    "min": 14,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Singen und Musizieren",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt die großen Bausteinkarten A bis H an. Spricht A, D und G vor: ta für Viertel, ti-ti für zwei Achtel, „sch“ für die Pause, ta-a für die Halbe.\nZählt „eins, zwei, eins, zwei“ und lässt jeden Baustein viermal nacheinander klatschen.\nÜberträgt auf andere Körperklänge: „A wird gestampft, D gepatscht, B geklatscht.“\nSpielt zu zweit: „Eines spielt einen Baustein, das andere zeigt auf die passende Karte an der Tafel. Dann tauschen.“",
+    "kinder": "Sprechen die Silben und zeigen auf die Noten.\nKlatschen im Schlag, bei der Pause öffnen sie die Hände.\nSpielen denselben Rhythmus mit Füßen, Oberschenkeln und Händen.\nSpielen und erraten Bausteine.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Bausteinkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ablauf, Zeichen und Tafelbild"
+     }
+    ],
+    "kommentar": "Die Silben verbinden das Notenbild mit dem Klang. Beim Erraten muss das Kind lesen, hören und vergleichen.",
+    "auftrag": [
+     "6 Minuten in Partnerarbeit",
+     "Spielt einen Baustein und lasst ihn auf den Karten finden.",
+     "Zu zweit, abwechselnd",
+     "Silben ta, ti-ti, sch und ta-a, Nachbarpaar",
+     "Fertig, wenn jedes Kind drei Bausteine gespielt hat.",
+     "Das Partnerkind spricht die Silben zur Karte mit",
+     "Acht Bausteine A bis H"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet mit A, B, C und G und spricht die Silben beim Spielen mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeitet mit allen acht Bausteinen und spielt sie ohne Sprechen."
+     }
+    ]
+   },
+   {
+    "phase": "Zwei Stimmen übereinander",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Heftet A unter die Überschrift „Füße“ und B unter „Hände klatschen“. Sagt: „Was untereinander steht, klingt zur selben Zeit.“\nTeilt die Klasse in zwei Hälften, lässt jede ihre Stimme allein spielen und dann beide zusammen.\nErsetzt B durch E und fragt: „Wo treffen sich beide Stimmen?“\nTauscht die Hälften und zeigt Einsatz und Schluss.",
+    "kinder": "Lesen die zwei Zeilen.\nSpielen erst allein, dann gleichzeitig.\nZeigen auf die Schläge: „Auf dem ersten Schlag klingen beide.“\nSpielen die andere Stimme und achten auf die Hand.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Bausteinkarten"
+     }
+    ],
+    "kommentar": "Die Partitur wird an einem kleinen Beispiel gelesen, bevor die Gruppen selbst bauen. So ist klar, was untereinander stehen bedeutet."
+   },
+   {
+    "phase": "Gruppen bauen ihre Körperpartitur",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt fünf Gruppen ein. Jede bekommt Bausteinkarten, ein A3-Plakat mit vier Zeilen und die Gruppenkarte.\nLiest die Regeln vor: Die Füße halten einen ruhigen Baustein. Jede Stimme ist eine Zeile. Erst allein üben, dann nacheinander zusammensetzen.\nGeht herum, zählt bei Bedarf leise mit und fragt: „Hört man noch jede Stimme? Was nehmt ihr weg?“\nRuft nach 15 Minuten „Jetzt kommt die Schrift“: Die Karten werden aufgeklebt und Lautstärken eingetragen.",
+    "kinder": "Verteilen die Stimmen und eine Leitung. Bei vier Kindern und vier Zeilen spielt die Leitung mit.\nWählen Bausteine, probieren sie aus und schieben Karten um.\nTauschen einen Baustein oder machen eine Stimme leiser, wenn eine untergeht.\nKleben die Karten in die Zeilen und schreiben p, mf oder f darunter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bausteinkarten für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Gruppenkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A3-Plakat mit 4 Zeilen, Klebestift, Stift"
+     }
+    ],
+    "kommentar": "Die Karten lassen sich umlegen, bis es gut klingt. Die Entscheidung fällt mit dem Ohr, das Aufkleben sichert sie.",
+    "auftrag": [
+     "22 Minuten",
+     "Baut eine Körperpartitur mit drei oder vier Stimmen und übt sie.",
+     "In Gruppen zu vier oder fünf Kindern",
+     "Gruppenkarte, Bausteinkarten, die Lehrkraft",
+     "Fertig, wenn die Partitur aufgeklebt ist und alle Stimmen zusammen viermal durchlaufen.",
+     "Die Leitung hört zu und prüft jede Zeile",
+     "Plakat „Unsere Körperpartitur“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut drei Zeilen für Stampfen, Patschen und Klatschen aus den Bausteinen A, B, C und G."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut vier Zeilen mit Schnipsen oder Fingertippen, erfindet einen eigenen Baustein auf einer leeren Karte und plant leise und laute Durchgänge."
+     }
+    ]
+   },
+   {
+    "phase": "Leiten mit Zeichen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Macht die Zeichen vor: auf eine Gruppe zeigen heißt Einsatz, die flache Hand langsam senken heißt leiser, die offene Hand langsam anheben heißt lauter, Faust heißt Schluss.\nÜbt die Zeichen zwei Minuten mit der ganzen Klasse an der Schleife vom Anfang.\nSagt: „Probt euren Ablauf: Die Stimmen setzen nacheinander ein, alle spielen zusammen, dann hören sie nacheinander auf.“\nGeht zu den Gruppen und fragt die Leitung: „Woher wissen alle, dass es losgeht?“",
+    "kinder": "Schauen zu und ahmen die Zeichen nach.\nReagieren auf leiser, lauter und Schluss.\nProben mit Leitung. Wer leitet, darf mit einer anderen Person tauschen.\nAntworten: „Ich zähle eins, zwei, eins, zwei und zeige dann.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ablauf, Zeichen und Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "die Plakate der Gruppen"
+     }
+    ],
+    "kommentar": "Erst wenn die Partitur steht, ist Aufmerksamkeit für die Leitung frei. Feste Zeichen machen Anfang und Ende ohne Worte möglich."
+   },
+   {
+    "phase": "Aufführung der Partituren",
+    "min": 18,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder zuhörenden Gruppe einen Auftrag: auf den Anfang, auf die Hörbarkeit der Stimmen, auf die Lautstärke oder auf den Schluss achten.\nLässt jede Gruppe vorführen, das Plakat hängt sichtbar daneben.\nBittet nach jeder Gruppe um eine Stärke und einen Tipp zum eigenen Hörauftrag.",
+    "kinder": "Merken sich ihren Hörauftrag.\nFühren auf, die Leitung zählt vor.\nSagen zum Beispiel: „Alle haben zugleich aufgehört. Das Klatschen könnte leiser sein.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakate der Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ablauf, Zeichen und Tafelbild"
+     }
+    ],
+    "kommentar": "Höraufträge geben dem Zuhören ein Ziel. Die Rückmeldung zeigt jeder Gruppe, was bei anderen wirklich ankommt."
+   },
+   {
+    "phase": "Reflexion: Was macht ein Stück spielbar?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Was musste auf dem Plakat stehen, damit andere es spielen können? Was fehlt noch?“\nFragt: „Wann blieben alle Stimmen hörbar?“\nZielscheibe mit zwei Feldern an der Tafel: „Ich habe meine Stimme gehalten“ und „Unsere Zeichen waren klar“.\nSagt: „Musik zum Tanzen oder aus dem Stegreif wurde über Jahrhunderte meist gar nicht in Noten aufgeschrieben. Was könnte dabei verloren gehen, was kann man nicht aufschreiben?“",
+    "kinder": "Nennen Zeilen, Bausteine, Reihenfolge und Lautstärke.\nAntworten: „Wenn nicht alle Achtel hatten“, „Wenn die Füße ruhig blieben“.\nSetzen je einen Punkt.\nVermuten: „Wie man sich dabei bewegt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Zielscheibe, Plakate"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen ihre eigene Notation an der Erfahrung des Spielens und denken über Grenzen des Aufschreibens nach."
+   }
+  ],
+  "material": "Lehrkraft: 1 Satz große Bausteinkarten A bis H, Magnete\nJe Gruppe (5): 1 Satz Bausteinkarten (dazu 1 Ersatzsatz für alle), 1 Gruppenkarte, 2 leere Karten, 1 A3-Plakat mit 4 Zeilen und 1 Feld je Zeile, 1 Klebestift, 1 dicker Stift\nFünf Übeplätze, wenn möglich auch Flur oder Nebenraum",
+  "notizen": "Plan B\n– Gruppen finden nicht zusammen: Die Klasse baut eine gemeinsame Partitur an der Tafel, jede Gruppe übernimmt eine Zeile.\n– Zeit knapp: Lautstärkezeichen weglassen, nur Einsatz und Schluss üben.\nErwartete Ergebnisse\n– Plakat mit drei oder vier Zeilen. Jeder Baustein hat zwei Takte, also vier Schläge. Alle Zeilen sind gleich lang.\nOrganisation\n– Stopp-Zeichen für alle sind beide erhobenen Arme der Lehrkraft, in der Gruppe die Faust der Leitung. Geprobt wird leise.\n– Niemand muss leiten oder allein spielen.\nSicherheit\n– Gestampft wird nur im Stehen mit Abstand. Nicht neben einem Ohr klatschen.",
+  "lernvoraussetzungen": "Die Kinder kennen ta und ti-ti oder haben Viertel und Achtel schon gehört, können in Gruppen planen und einander zuhören. Sicheres Notenlesen wird nicht vorausgesetzt, die Silben werden wiederholt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Viertel und Achtel mit ta und ti-ti sprechen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen gleichmäßigen Schlag mit den Füßen halten",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen und eine Leitung annehmen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Pause ist keine Zeit, die mitgezählt werden muss."
+    },
+    {
+     "t": "Je mehr und je lauter, desto besser klingt ein mehrstimmiges Stück."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bausteine A, B, C und G und drei Stimmen für Kinder, die Sicherheit brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigener Baustein, vierte Stimme und Lautstärkeplan für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Zeichen p leise, mf mittellaut und f laut mit Wort und Klang einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fünf Übeplätze vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bausteinkarten groß und für die Gruppen drucken, schneiden und bündeln, Gruppenkarten dazulegen",
+    "tage": 1
+   },
+   {
+    "t": "Fünf A3-Plakate mit vier beschrifteten Zeilen (Füße, Oberschenkel, Hände, Finger) vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Alle acht Bausteine selbst einmal mit Silben durchspielen",
+    "tage": 1
+   },
+   {
+    "t": "Übeplätze mit dem Kollegium absprechen",
+    "tage": 2
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Bausteinkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='64' cy='50' rx='7' ry='5' transform='rotate(-20 64 50)' fill='black'/><path d='M70 48V18'/><path fill='black' stroke='none' transform='translate(104 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><ellipse cx='184' cy='50' rx='7' ry='5' transform='rotate(-20 184 50)' fill='black'/><path d='M190 48V18'/><path fill='black' stroke='none' transform='translate(224 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/></svg>"
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><path fill='black' stroke='none' transform='translate(60 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><ellipse cx='108' cy='50' rx='7' ry='5' transform='rotate(-20 108 50)' fill='black'/><path d='M114 48V18'/><path fill='black' stroke='none' transform='translate(180 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><ellipse cx='228' cy='50' rx='7' ry='5' transform='rotate(-20 228 50)' fill='black'/><path d='M234 48V18'/></svg>"
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='64' cy='50' rx='7' ry='5' transform='rotate(-20 64 50)' fill='black'/><path d='M70 48V18'/><ellipse cx='108' cy='50' rx='7' ry='5' transform='rotate(-20 108 50)' fill='black'/><path d='M114 48V18'/><ellipse cx='184' cy='50' rx='7' ry='5' transform='rotate(-20 184 50)' fill='black'/><path d='M190 48V18'/><ellipse cx='228' cy='50' rx='7' ry='5' transform='rotate(-20 228 50)' fill='black'/><path d='M234 48V18'/></svg>"
+     },
+     {
+      "v": "D",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='56' cy='50' rx='7' ry='5' transform='rotate(-20 56 50)' fill='black'/><path d='M62 48V18'/><ellipse cx='80' cy='50' rx='7' ry='5' transform='rotate(-20 80 50)' fill='black'/><path d='M86 48V18'/><path d='M62 18H86' stroke-width='6'/><ellipse cx='108' cy='50' rx='7' ry='5' transform='rotate(-20 108 50)' fill='black'/><path d='M114 48V18'/><ellipse cx='176' cy='50' rx='7' ry='5' transform='rotate(-20 176 50)' fill='black'/><path d='M182 48V18'/><ellipse cx='200' cy='50' rx='7' ry='5' transform='rotate(-20 200 50)' fill='black'/><path d='M206 48V18'/><path d='M182 18H206' stroke-width='6'/><ellipse cx='228' cy='50' rx='7' ry='5' transform='rotate(-20 228 50)' fill='black'/><path d='M234 48V18'/></svg>"
+     },
+     {
+      "v": "E",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='64' cy='50' rx='7' ry='5' transform='rotate(-20 64 50)' fill='black'/><path d='M70 48V18'/><ellipse cx='100' cy='50' rx='7' ry='5' transform='rotate(-20 100 50)' fill='black'/><path d='M106 48V18'/><ellipse cx='124' cy='50' rx='7' ry='5' transform='rotate(-20 124 50)' fill='black'/><path d='M130 48V18'/><path d='M106 18H130' stroke-width='6'/><ellipse cx='184' cy='50' rx='7' ry='5' transform='rotate(-20 184 50)' fill='black'/><path d='M190 48V18'/><ellipse cx='220' cy='50' rx='7' ry='5' transform='rotate(-20 220 50)' fill='black'/><path d='M226 48V18'/><ellipse cx='244' cy='50' rx='7' ry='5' transform='rotate(-20 244 50)' fill='black'/><path d='M250 48V18'/><path d='M226 18H250' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "F",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='56' cy='50' rx='7' ry='5' transform='rotate(-20 56 50)' fill='black'/><path d='M62 48V18'/><ellipse cx='80' cy='50' rx='7' ry='5' transform='rotate(-20 80 50)' fill='black'/><path d='M86 48V18'/><path d='M62 18H86' stroke-width='6'/><ellipse cx='100' cy='50' rx='7' ry='5' transform='rotate(-20 100 50)' fill='black'/><path d='M106 48V18'/><ellipse cx='124' cy='50' rx='7' ry='5' transform='rotate(-20 124 50)' fill='black'/><path d='M130 48V18'/><path d='M106 18H130' stroke-width='6'/><ellipse cx='184' cy='50' rx='7' ry='5' transform='rotate(-20 184 50)' fill='black'/><path d='M190 48V18'/><path fill='black' stroke='none' transform='translate(224 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/></svg>"
+     },
+     {
+      "v": "G",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='64' cy='50' rx='7' ry='5' transform='rotate(-20 64 50)' fill='white'/><path d='M70 48V18'/><ellipse cx='184' cy='50' rx='7' ry='5' transform='rotate(-20 184 50)' fill='white'/><path d='M190 48V18'/></svg>"
+     },
+     {
+      "v": "H",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><path fill='black' stroke='none' transform='translate(60 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><path fill='black' stroke='none' transform='translate(104 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><path fill='black' stroke='none' transform='translate(180 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><ellipse cx='228' cy='50' rx='7' ry='5' transform='rotate(-20 228 50)' fill='black'/><path d='M234 48V18'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bausteinkarten für die Gruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='64' cy='50' rx='7' ry='5' transform='rotate(-20 64 50)' fill='black'/><path d='M70 48V18'/><path fill='black' stroke='none' transform='translate(104 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><ellipse cx='184' cy='50' rx='7' ry='5' transform='rotate(-20 184 50)' fill='black'/><path d='M190 48V18'/><path fill='black' stroke='none' transform='translate(224 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/></svg>"
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><path fill='black' stroke='none' transform='translate(60 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><ellipse cx='108' cy='50' rx='7' ry='5' transform='rotate(-20 108 50)' fill='black'/><path d='M114 48V18'/><path fill='black' stroke='none' transform='translate(180 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><ellipse cx='228' cy='50' rx='7' ry='5' transform='rotate(-20 228 50)' fill='black'/><path d='M234 48V18'/></svg>"
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='64' cy='50' rx='7' ry='5' transform='rotate(-20 64 50)' fill='black'/><path d='M70 48V18'/><ellipse cx='108' cy='50' rx='7' ry='5' transform='rotate(-20 108 50)' fill='black'/><path d='M114 48V18'/><ellipse cx='184' cy='50' rx='7' ry='5' transform='rotate(-20 184 50)' fill='black'/><path d='M190 48V18'/><ellipse cx='228' cy='50' rx='7' ry='5' transform='rotate(-20 228 50)' fill='black'/><path d='M234 48V18'/></svg>"
+     },
+     {
+      "v": "D",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='56' cy='50' rx='7' ry='5' transform='rotate(-20 56 50)' fill='black'/><path d='M62 48V18'/><ellipse cx='80' cy='50' rx='7' ry='5' transform='rotate(-20 80 50)' fill='black'/><path d='M86 48V18'/><path d='M62 18H86' stroke-width='6'/><ellipse cx='108' cy='50' rx='7' ry='5' transform='rotate(-20 108 50)' fill='black'/><path d='M114 48V18'/><ellipse cx='176' cy='50' rx='7' ry='5' transform='rotate(-20 176 50)' fill='black'/><path d='M182 48V18'/><ellipse cx='200' cy='50' rx='7' ry='5' transform='rotate(-20 200 50)' fill='black'/><path d='M206 48V18'/><path d='M182 18H206' stroke-width='6'/><ellipse cx='228' cy='50' rx='7' ry='5' transform='rotate(-20 228 50)' fill='black'/><path d='M234 48V18'/></svg>"
+     },
+     {
+      "v": "E",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='64' cy='50' rx='7' ry='5' transform='rotate(-20 64 50)' fill='black'/><path d='M70 48V18'/><ellipse cx='100' cy='50' rx='7' ry='5' transform='rotate(-20 100 50)' fill='black'/><path d='M106 48V18'/><ellipse cx='124' cy='50' rx='7' ry='5' transform='rotate(-20 124 50)' fill='black'/><path d='M130 48V18'/><path d='M106 18H130' stroke-width='6'/><ellipse cx='184' cy='50' rx='7' ry='5' transform='rotate(-20 184 50)' fill='black'/><path d='M190 48V18'/><ellipse cx='220' cy='50' rx='7' ry='5' transform='rotate(-20 220 50)' fill='black'/><path d='M226 48V18'/><ellipse cx='244' cy='50' rx='7' ry='5' transform='rotate(-20 244 50)' fill='black'/><path d='M250 48V18'/><path d='M226 18H250' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "F",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='56' cy='50' rx='7' ry='5' transform='rotate(-20 56 50)' fill='black'/><path d='M62 48V18'/><ellipse cx='80' cy='50' rx='7' ry='5' transform='rotate(-20 80 50)' fill='black'/><path d='M86 48V18'/><path d='M62 18H86' stroke-width='6'/><ellipse cx='100' cy='50' rx='7' ry='5' transform='rotate(-20 100 50)' fill='black'/><path d='M106 48V18'/><ellipse cx='124' cy='50' rx='7' ry='5' transform='rotate(-20 124 50)' fill='black'/><path d='M130 48V18'/><path d='M106 18H130' stroke-width='6'/><ellipse cx='184' cy='50' rx='7' ry='5' transform='rotate(-20 184 50)' fill='black'/><path d='M190 48V18'/><path fill='black' stroke='none' transform='translate(224 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/></svg>"
+     },
+     {
+      "v": "G",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><ellipse cx='64' cy='50' rx='7' ry='5' transform='rotate(-20 64 50)' fill='white'/><path d='M70 48V18'/><ellipse cx='184' cy='50' rx='7' ry='5' transform='rotate(-20 184 50)' fill='white'/><path d='M190 48V18'/></svg>"
+     },
+     {
+      "v": "H",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 76' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 50H274M154 18v40M270 18v40M274 18v40'/><g fill='black' stroke='none' font-family='sans-serif' font-size='24' font-weight='bold' text-anchor='middle'><text x='18' y='48'>2</text><text x='18' y='71'>4</text></g><path fill='black' stroke='none' transform='translate(60 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><path fill='black' stroke='none' transform='translate(104 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><path fill='black' stroke='none' transform='translate(180 31) scale(.85)' d='M3 0L13 12C9 17 8 20 9 23C10 26 12 29 15 32C10 30 6 32 6 35C6 38 8 41 10 44C4 41 0 37 1 33C2 29 6 28 10 29L1 18C5 14 7 11 7 8C7 5 5 2 3 0Z'/><ellipse cx='228' cy='50' rx='7' ry='5' transform='rotate(-20 228 50)' fill='black'/><path d='M234 48V18'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ablauf, Zeichen und Tafelbild",
+    "art": "text",
+    "text": "Silben: ta = Viertel, ti-ti = zwei Achtel, sch = Viertelpause, ta-a = Halbe.\nHalbe mit dem Körper: einmal klatschen und die Hände zwei Schläge geschlossen halten.\nTempo: so schnell wie ruhiges Gehen. Vorzählen: eins, zwei, eins, zwei.\n\nZeichen: auf die Gruppe zeigen = Einsatz, flache Hand langsam senken = leiser,\noffene Hand langsam anheben = lauter, Faust = Schluss.\nStopp für alle: die Lehrkraft hebt beide Arme.\n\nAblauf: Jede Stimme spielt ihren Baustein immer wieder.\nEinsatz nacheinander: Füße, Oberschenkel, Hände, Finger. Je einen Baustein abwarten.\nAlle zusammen viermal. Dann hören sie in derselben Reihenfolge nacheinander auf.\n\nTafelbild: Unsere Körperpartitur\nEine Zeile je Stimme. Untereinander klingt zugleich.\np leise, mf mittellaut, f laut"
+   },
+   {
+    "id": "k4",
+    "name": "Gruppenkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "1. Verteilt Zeilen und Leitung.\n2. Die Füße wählen A oder C.\n3. Legt je Zeile eine Karte.\n4. Übt einzeln, dann zusammen.\n5. Hört man alle? Klebt auf.\n6. Schreibt p, mf oder f dazu.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "sachanalyse": "Mehrere Stimmen aufschreiben\n– Gibt man jeder Klangart eine eigene Zeile, entsteht eine kleine Partitur, in der die Rhythmen übereinanderstehen [[mucbaehr 436]]\n– In einem Mitspielsatz zu einem Stück von Händel steht ein Kreuz für Patschen, ein Punkt für leises Aufstampfen und ein Dreieck für Schnipsen [[muabrun 91]]\n– Körpernahe, tänzerische und aus dem Stegreif gespielte Musik wurde über Jahrhunderte meist gar nicht in Noten aufgezeichnet [[muckugl 182]]\nMusizieren in Schichten\n– Rhythmisches Spiel mit Körperklängen baut häufig auf wiederkehrenden Mustern auf, den Patterns [[muabrun 79]]\n– Beim Arrangieren setzen Instrumentengruppen nacheinander ein und werden am Ende nacheinander ausgeblendet; Beginn und Ende brauchen eindeutige Zeichen [[muawege 9]]\n– Mit einem Grundvorrat an Mustern erfinden Kinder Eigenes, etwa ein Rondo oder eine Choreografie aus Körperklängen [[muabrun 82]]\nKörper vor Instrument\n– Carl Orff wollte 1933 rhythmische Beispiele zuerst mit dem Körper und erst dann auf Instrumenten ausführen lassen [[mucorfkp 1]]\n– Das Werk „Musik für Kinder“ von Orff und Keetman schlägt rund 200 rhythmische Bausteine für vier Klanggesten vor [[mucorfkp 1]]",
+  "reserve": {
+   "phase": "Didaktische Reserve: Plakate tauschen",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Singen und Musizieren",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Tauscht die Plakate. Spielt das fremde Stück nur nach den Noten und sagt der anderen Gruppe, wo ihr unsicher wart.“",
+   "kinder": "Lesen die fremde Partitur Zeile für Zeile, spielen sie und geben eine Rückmeldung.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Plakate der Gruppen"
+    }
+   ],
+   "kommentar": "Wer ein fremdes Stück liest, übt die Notenschrift ohne Erinnerung an den Klang. Lohnt sich, wenn alle Gruppen aufgeführt haben und Zeit bleibt."
+  },
+  "dida": {
+   "gegenwart": "Schlagzeugmuster auf dem Tisch, Klatschspiele und Becherspiele sind Körpermusik, die man ohne Instrument in der Pause spielen kann. In der Gruppe erleben die Kinder, dass ein Muster erst dann trägt, wenn die anderen ihre Stimme daneben halten.",
+   "zukunft": "Eine Partitur mit übereinanderstehenden Zeilen zu lesen bereitet auf das Spiel nach Noten im Ensemble und auf den Musikunterricht der weiterführenden Schule vor. Das Leiten mit Zeichen übt Verantwortung für das Gelingen aller.",
+   "struktur": "Jeder Baustein füllt zwei Takte im 2/4-Takt. Gleiche Länge und gemeinsames Tempo lassen die Stimmen aufeinander passen. Wie dicht ein Baustein ist und wie laut er gespielt wird, entscheidet, ob man die anderen noch hört.",
+   "exemplar": "Die kleine Körperpartitur zeigt das Prinzip mehrstimmiger Musik: eigene Stimme, gemeinsamer Schlag, Ordnung des Ablaufs. Dasselbe gilt für Begleitsätze auf Stabspielen und Trommeln.",
+   "zugang": "Eine Schleife, die ohne Erklärung entsteht, macht Lust, selbst so etwas zu bauen. Die Frage, wie andere das nachspielen können, begründet die Notenschrift.",
+   "reduktion": "Verwendet werden nur Viertel, Achtel, Viertelpause und Halbe im 2/4-Takt. Punktierungen, Sechzehntel, Auftakt und andere Taktarten bleiben weg. Vier Zeilen genügen, damit jede Stimme hörbar bleibt.",
+   "methodik": "Lesen und Spielen der Bausteine kommt vor dem Gestalten, weil sonst beim Bauen nur geraten wird. Das Legen der Karten geht dem Aufkleben voraus, damit verändert werden darf. Zeichen werden erst eingeführt, wenn die Gruppen ihr Stück kennen.",
+   "diff": "Alle lesen, gestalten, spielen und leiten mindestens ein Zeichen. Basis: vier einfache Bausteine, drei Stimmen, Silben mitsprechen. Erweitert: alle Bausteine, vierte Stimme, eigener Baustein, Lautstärkeplan. Die Lehrkraft entscheidet beim gemeinsamen Lesen: Wer D und E sicher klatscht, startet erweitert.",
+   "schwierig": "Die Pause wird verkürzt: „sch“ deutlich mitsprechen und die Hände öffnen. Eine Stimme zieht die anderen mit: Gruppe neu einsetzen lassen und die Füße hervorheben. Alles klingt durcheinander: eine Zeile stumm schalten und eine dichte Karte gegen A oder G tauschen."
+  }
+ },
+ "blaetter": []
+}

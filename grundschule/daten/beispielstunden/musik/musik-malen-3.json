@@ -1,0 +1,825 @@
+{
+ "thema": "musik/musik-malen",
+ "titel": "Spielt das ohne uns! Eine Partitur, die alles verrät",
+ "kurz": "Zu dritt lesen und erfinden die Kinder eine Partitur für Stimme, Tisch und Papier. Eine fremde Gruppe spielt sie, ohne nachfragen zu dürfen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eigene Zeichen für Klänge erfinden, in einer Partitur ordnen und danach spielen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-16",
+    "t": "einfache grafische Zeichen zur Notation von Musik und Bewegung erfinden und anwenden"
+   }
+  },
+  "kinderziel": "Heute schreiben wir ein Stück so auf, dass andere es ohne uns spielen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu dritt mit Stimme, Tisch und Papier",
+     "mass": "im gemeinsamen Zählen",
+     "inhalt": "eine Partitur mit drei Zeilen",
+     "op": "spielen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Kind, das die Felder mit dem Finger zeigt",
+     "erw": "ohne Zeigen, nur mit leisem Zählen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel eines Feldes",
+     "mass": "mit dem Wort „gleichzeitig“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum Klänge in einer Partitur untereinander stehen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „In Feld 3 klingen …“",
+     "erw": "auch am Fehler von Ben in Aufgabe 3"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach vereinbarten Regeln",
+     "mass": "mit einer Zeichenerklärung",
+     "inhalt": "ein eigenes Stück für drei Klänge",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei bekannten Zeichen und einem eigenen",
+     "erw": "nur mit eigenen Zeichen und mit laut und leise"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Spiel einer fremden Gruppe",
+     "mass": "anhand der Prüfkarte",
+     "inhalt": "die eigene Partitur",
+     "op": "überarbeiten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Verbessern eines Zeichens oder einer Erklärung",
+     "erw": "mit einer Begründung, welche Angabe gefehlt hat"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Bitte genau noch einmal!",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Versuch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt drei Kindern je eine Auftragskarte und sagt nur: „Los!“ Danach: „Und jetzt bitte ganz genau noch einmal.“\nFragt die Zuhörenden: „War es dasselbe Stück? Was stand nicht auf den Karten?“\nSchreibt die Antworten an: „wann“, „wer mit wem“, „wie lange“.\nNennt das Ziel: „Heute schreibt ihr ein Stück so auf, dass andere es ohne euch spielen können.“",
+    "kinder": "Drei Kinder klopfen, summen und rascheln, wann sie wollen. Beim zweiten Mal klingt es anders.\nSagen: „Das Summen kam vorher später.“, „Keiner wusste, wann er dran ist.“\nSchlagen vor: „Man müsste zählen.“, „Man müsste es aufmalen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Auftragskarten für den Einstieg"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Blatt Altpapier zum Rascheln"
+     }
+    ],
+    "kommentar": "Die Wiederholung misslingt, und genau daraus entsteht der Bedarf nach einer Schrift. Die drei Stichwörter sind später Prüffragen."
+   },
+   {
+    "phase": "Eine Partitur lesen und spielen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt mit zwei Kindern Feld 1 und 2 von Aufgabe 1 vor und zählt laut: „Eins. Zwei.“\nZeigt in Feld 2 von oben nach unten: „Was steht untereinander? Wie klingt das?“\nLässt die Gruppen üben, erst langsam laut gezählt, dann geflüstert.\nDirigiert am Ende alle Gruppen gemeinsam durch die sechs Felder und vergleicht die Lücken.",
+    "kinder": "Teilen Stimme, Tisch und Papier auf und spielen die Partitur dreimal, jedes Mal mit getauschten Zeilen.\nFüllen die Lücken: „In Feld 4 ist es still.“, „In Feld 5 spielen alle drei.“\nSpielen am Ende gemeinsam mit der ganzen Klasse.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Blatt Altpapier"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke-Ampel"
+     }
+    ],
+    "kommentar": "Durch den Rollentausch liest jedes Kind jede Zeile. Die stille Stelle zeigt, ob wirklich alle mitzählen.",
+    "auftrag": [
+     "10 Minuten üben, dann gemeinsam spielen",
+     "Zählt langsam bis 6. Jedes Kind spielt eine Zeile.",
+     "Zu dritt, nach jedem Durchgang Zeilen tauschen",
+     "Ein Kind zeigt die Felder mit dem Finger",
+     "Fertig, wenn ihr dreimal gespielt und die Lücken gefüllt habt.",
+     "Feld 4 muss ganz still sein",
+     "Arbeitsblatt „Drei Klänge, eine Partitur“, Aufgabe 1"
+    ]
+   },
+   {
+    "phase": "Den Regen aufschreiben",
+    "min": 16,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt Aufgabe 2 satzweise lesen: „Welche Zeile? Welche Felder? Welches Zeichen?“\nVergleicht mit einer Gruppe, die ihren Regen spielt. Alle anderen fahren auf ihrem Blatt mit.\nFragt nach Feld 5: „Wer klingt hier? Zeigt es mit dem Finger von oben nach unten.“\nSichert an der Tafel: „Untereinander heißt gleichzeitig. Nebeneinander heißt nacheinander.“",
+    "kinder": "Tragen die Zeichen in die Partitur ein und spielen den Regen.\nHören der Gruppe zu und melden sich, wenn etwas nicht zu ihrem Blatt passt.\nAntworten: „In Feld 5 klingen der Wind und die Blätter.“\nSchreiben den Merksatz auf die Rückseite des Blatts.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Altpapier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Vom Lesen geht es zum Schreiben, aber noch mit gegebenen Klängen und Zeichen. So bleibt der Kopf frei für die Ordnung der Zeilen.",
+    "auftrag": [
+     "11 Minuten arbeiten, 5 Minuten vergleichen",
+     "Lest die Sätze, tragt die Zeichen ein und spielt den Regen.",
+     "Zu dritt, jedes Kind schreibt auf sein eigenes Blatt",
+     "Zeichen von Aufgabe 1, Lehrkraft",
+     "Fertig, wenn ihr den Regen einmal ohne Halt gespielt habt.",
+     "Beim Spiel der anderen Gruppe auf dem Blatt mitfahren",
+     "Arbeitsblatt, Aufgabe 2 und 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 2. Bei jedem Satz zuerst den Finger auf Zeile und Feld legen, dann zeichnen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Dazu Aufgabe 3: Bens Fehler mit Feld 3 erklären, zuerst mündlich, dann schriftlich."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Drei Reihen, eine Partitur",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt die Klasse in drei Reihen: Reihe 1 streckt die Arme (Stimme), Reihe 2 stampft (Tisch), Reihe 3 zappelt mit den Fingern (Papier).\nZählt langsam bis 6. Alle bewegen sich nach der Partitur aus Aufgabe 1. Danach wechseln die Reihen.",
+    "kinder": "Bewegen sich nur in ihren Feldern und stehen in Feld 4 ganz still.\nWechseln die Reihe und machen es noch einmal.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Gleichzeitigkeit wird mit dem ganzen Körper sichtbar. Zugleich lockert die Pause vor der längsten Gruppenphase."
+   },
+   {
+    "phase": "Unser Stück für eine andere Gruppe",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Schreiben"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt je Gruppe ein Blatt „Unsere Partitur“ und eine Regelkarte.\nBetont: „Erst ausprobieren, dann aufschreiben. Gefällt euch der Klang nicht, ändert ihn.“\nFragt beim Umhergehen: „Woher weiß die andere Gruppe, was dieses Zeichen bedeutet?“\nKündigt nach 17 Minuten an: „Spielt es einmal ganz nach eurem Blatt. Stimmt alles?“",
+    "kinder": "Probieren Klänge mit Stimme, Tisch, Papier oder Stiften aus und einigen sich auf drei.\nZeichnen das Stück ein und erklären jedes Zeichen in der unteren Tabelle.\nSpielen nach dem eigenen Blatt und verbessern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarte Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regelkarte Erweitert"
+     },
+     {
+      "typ": "frei",
+      "name": "Altpapier, Stifte, wenn vorhanden kleine Schlaginstrumente"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die fremde Gruppe ist ein echtes Gegenüber. Darum wird die Zeichenerklärung nötig und bleibt keine Pflichtübung.",
+    "auftrag": [
+     "22 Minuten, die letzten 5 zum Probespielen",
+     "Erfindet ein Stück mit drei Klängen und schreibt es auf.",
+     "Zu dritt: Alle probieren, ein Kind schreibt, ein Kind zählt, ein Kind prüft die Regeln",
+     "Regelkarte, Partitur von Aufgabe 1",
+     "Fertig, wenn alle Regeln erfüllt und alle Zeichen erklärt sind.",
+     "Einmal genau nach dem Blatt spielen",
+     "Blatt „Unsere Partitur“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Regelkarte Basis: drei bekannte Zeichen dürfen übernommen werden, eines wird neu erfunden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Regelkarte Erweitert: nur eigene Zeichen, dazu ein Zeichen für laut und eines für leise."
+     }
+    ]
+   },
+   {
+    "phase": "Tauschen: Klappt es ohne euch?",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppentausch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt immer zwei Gruppen ihre Blätter tauschen und sagt: „Die Komponisten schweigen und haken auf der Prüfkarte ab.“\nZeigt die Zeiten an: 4 Minuten üben, dann spielt Gruppe 1 vor, danach Gruppe 2.\nLeitet das Überarbeiten an: „Ändert eine Stelle, damit es beim nächsten Mal besser klappt.“",
+    "kinder": "Üben das fremde Stück nur mit dem Blatt und spielen es vor.\nKomponisten hören zu, schweigen und füllen die Prüfkarte aus.\nBekommen ihr Blatt zurück und verbessern ein Zeichen oder eine Erklärung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Prüfkarte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Schweigen macht Lücken hörbar, die man sonst mit einem Zuruf füllen würde. Die Verbesserung hat dadurch einen klaren Anlass.",
+    "auftrag": [
+     "4 Minuten üben, 6 Minuten vorspielen, 5 Minuten verbessern",
+     "Spielt das fremde Stück nur nach dem Blatt. Danach verbessert ihr euer eigenes.",
+     "Zwei Dreiergruppen zusammen",
+     "Zeichenerklärung auf dem Blatt, keine Zurufe",
+     "Fertig, wenn beide Stücke gespielt sind und jede Gruppe eine Stelle verbessert hat.",
+     "Prüfkarte der Komponisten",
+     "Gespieltes Stück und verbesserte Partitur"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was muss in einer Partitur stehen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Bittet eine Gruppe, ein fremdes Stück vorzuspielen. Die Komponisten berichten: „Das hat geklappt. Das haben wir geändert.“\nZeigt auf die drei Stichwörter vom Anfang: „Wo steht das in eurer Partitur?“\nLässt auf einen Zettel schreiben: „Damit andere unser Stück spielen können, brauchen sie …“",
+    "kinder": "Hören zu und lesen auf der hochgehaltenen Partitur mit.\nAntworten: „Wann, das sind die Felder. Wer mit wem, das steht untereinander.“\nSchreiben den Satz zu Ende und geben den Zettel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Partitur einer Gruppe"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 kleiner Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Stichwörter aus dem misslungenen Einstieg sind jetzt beantwortet. Der Satz auf dem Zettel zeigt, was bei jedem Kind angekommen ist."
+   }
+  ],
+  "material": "Je Gruppe (3 Kinder): 1 Tisch, 3 Blätter Altpapier zum Rascheln, Stifte\nWenn vorhanden: kleine Schlaginstrumente wie Klanghölzer oder Triangel, Ersatz: zwei Stifte, Lineal auf der Tischkante\nJe Kind: 1 kleiner Zettel für den Schluss\nFür die Reserve: 2 Partituren der Kinder",
+  "notizen": "Plan B\n– Zeit knapp: Das Probespielen kürzen und nur eine Stelle nach dem Tausch markieren, nicht mehr verbessern.\n– Klasse nicht durch drei teilbar: Eine Vierergruppe bekommt ein Kind, das zählt und zeigt.\n– Ungerade Zahl von Gruppen: Drei Gruppen tauschen im Kreis.\n– Zu laut: Eine Gruppe spielt im Flur, geklopft wird mit den Fingerspitzen.\nErwartete Ergebnisse\n– Aufgabe 1: still in Feld 4, alle drei in Feld 5, in Feld 2 Tisch und Papier.\n– Aufgabe 2: Tropfen 1 (ein Punkt), 2 und 3 (viele Punkte). Wind 3, 4, 5. Blätter 5 (viele Punkte). Feld 6 bleibt leer.\n– Aufgabe 3: In Feld 3 stehen Wind und Tropfen untereinander und klingen gleichzeitig.\n– Im Tausch fehlt vermutlich am ehesten die Angabe, wie oft oder wie laut gespielt wird.\nOrganisation\n– Auf „Ruhe“ liegen alle Hände flach auf dem Tisch.",
+  "sachanalyse": "Wozu man Musik aufschreibt\n– Wer Musik aufschreibt, hält sie fest, kann sie anderen mitteilen und wiedergeben lassen [[mudoenot 1]]\n– Nicht jede Musikkultur braucht dafür eine Schrift [[mudoenot 1]]\nWas eine Partitur ordnet\n– In einer Partitur stehen die Stimmen so übereinander, wie sie gleichzeitig erklingen sollen [[mudoepart 1]]\n– Klassische Partituren geben meist Metrum, Tonhöhen und Rhythmen an, manchmal auch die Lautstärke [[mudrede 163]]\n– Aus Klangbildern lassen sich Partituren legen, „lesen“ und mit Instrumenten abspielen [[mudhoer 2–4]]\nZeichen und ihre Erklärung\n– Für Arten von Klängen kann jeweils ein eigenes Zeichen stehen [[mudgoll 24–25]]\n– Komponisten erklären ihre Zeichen oft ausführlich, denn allgemein vereinbart sind nur wenige [[mudoenot 1]]\n– Auch die Zeit kann verschieden dargestellt werden, als Zeitleiste in Sekunden oder ganz ohne Angabe [[mudomtgr 1]]\n– Lautstärke lässt sich durch Farben, Farbintensität oder Sonderzeichen wiedergeben [[mudnrwhp 1]]\n– Ein Bewegungsklang entsteht durch sehr rasche Wiederholungen, ein Hallklang verhallt allmählich [[mudgoll 25]]\n– In einer erprobten Einheit (Klasse 7 eines Gymnasiums) beurteilten die anderen beim Anhören der Aufnahme, ob Zeichen und Ausführung übereinstimmen [[mudgoll 10, 11, 14]]",
+  "lernvoraussetzungen": "Kurze Texte werden gelesen, Tabellenfelder nach Zeile und Spalte gefunden. Zeichen für kurze und lange Klänge sind von Vorteil, werden aber auf dem Blatt erklärt. Gruppenarbeit mit Rollen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Felder in einer Tabelle nach Zeile und Spalte finden",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "gleichmäßig bis 6 zählen und dabei etwas tun",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "sich zu dritt auf eine Lösung einigen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Zeilen könnten nacheinander gespielt werden, so wie man einen Text liest. Aufgabe 3 greift das auf."
+    },
+    {
+     "t": "Das eigene Zeichen könnte den Komponisten so klar erscheinen, dass sie die Erklärung vergessen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Regelkarten in zwei Stufen",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgabe 3 schriftlich für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Merksatz mit untereinander und nebeneinander an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Rollen in der Gruppe: schreiben, zählen, Regeln prüfen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Altpapier sammeln, für jede Gruppe mindestens drei Blätter",
+    "tage": 3
+   },
+   {
+    "t": "Je Gruppe ein Blatt „Unsere Partitur“ kopieren, am besten auf A3 vergrößert, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tische für Dreiergruppen stellen und festlegen, welche Gruppen tauschen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Auftragskarten für den Einstieg",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Klopfe dreimal auf den Tisch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Summe einen langen Ton.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Raschle zweimal mit dem Papier.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regelkarte Basis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Unsere Regeln\n1. Jedes Kind hat einen Klang.\n2. In einem Feld ist es still.\n3. In einem Feld spielen alle.\n4. Ein Zeichen habt ihr selbst erfunden.\n5. Jedes Zeichen ist erklärt.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Regelkarte Erweitert",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "Unsere Regeln\n1. Jedes Kind hat einen Klang.\n2. In einem Feld ist es still, in einem spielen alle.\n3. Alle Zeichen sind selbst erfunden.\n4. Man sieht, was laut und was leise ist.\n5. Jedes Zeichen ist erklärt.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Prüfkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 10,
+    "liste": [
+     {
+      "v": "Wir schweigen und prüfen.\n☐ Klänge im richtigen Feld\n☐ still im leeren Feld\n☐ Zeichen richtig verstanden\nRückseite: Das ändern wir.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was muss man wissen?\n\nwann?          die Felder 1 bis 6\nwer mit wem?          die Zeilen\nwie klingt es?          die Zeichenerklärung\n\nUntereinander heißt gleichzeitig.\nNebeneinander heißt nacheinander.\n\nDamit andere unser Stück spielen können, brauchen sie …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Partituren zugleich",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Singen und Musizieren",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Legt zwei Partituren untereinander: „Jetzt habt ihr sechs Zeilen. Wer zählt für alle?“\nFragt nach dem Spiel: „In welchem Feld klang am meisten gleichzeitig? Woran seht ihr das vorher?“",
+   "kinder": "Zwei Gruppen spielen beide Stücke gleichzeitig, ein Kind zählt laut.\nSuchen das vollste Feld auf dem Papier und prüfen es beim zweiten Spiel mit den Ohren.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b2"
+    }
+   ],
+   "kommentar": "Mit sechs Zeilen wird deutlich, wie viel eine Partitur auf einen Blick zeigt. Lohnt sich, wenn der Tausch glatt lief. Für das Ziel der Stunde ist sie nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Das kleine Stück für Stimme, Tisch und Papier steht für jede Musik mit mehreren Stimmen. Sechs Felder und drei Zeilen reichen, um das Prinzip der Partitur zu zeigen: Die Stimmen stehen untereinander, die Zeit läuft nach rechts.",
+   "gegenwart": "Kinder dieser Klasse geben einander Anleitungen, etwa für Spiele, Bauwerke oder Tänze, und merken schnell, wenn etwas fehlt. Klopfen, Summen und Rascheln können alle sofort, niemand braucht ein Instrument zu beherrschen.",
+   "zukunft": "Wer Zeilen gleichzeitig liest, findet sich später in Liedern mit zweiter Stimme und in Begleitsätzen für Instrumente zurecht. In Klasse 4 kommt die Frage dazu, wie viel eine Partitur überhaupt festlegen muss.",
+   "struktur": "Drei Angaben hängen zusammen: Die Spalte sagt, wann etwas klingt, die Zeile sagt, wer es spielt, das Zeichen sagt, wie es klingt. Fehlt die Zeichenerklärung, nützt auch die beste Ordnung der Felder wenig.",
+   "zugang": "Drei Auftragskarten ohne Zeitangabe führen zu einem Durcheinander, das sich nicht wiederholen lässt. Daraus entsteht die Frage der Stunde. Die Probe mit der fremden Gruppe beantwortet sie, ohne dass die Lehrkraft urteilen muss.",
+   "reduktion": "Tonhöhe, Takt und Notenwerte bleiben weg. Ein Feld ist eine gezählte Zahl, mehr wird über die Dauer nicht gesagt. Auch lange Klänge enden mit dem Feld. Das ist grob, aber in sich stimmig, weil grafische Partituren selbst bestimmen, wie sie Zeit darstellen.",
+   "methodik": "Lesen, Aufschreiben und Erfinden folgen aufeinander, damit in der freien Phase nur eine Sache neu ist. Dreiergruppen passen genau zu den drei Zeilen. Statt einer Vorführung vor allen gibt es den Tausch zwischen zwei Gruppen, weil dabei alle gleichzeitig spielen oder prüfen.",
+   "diff": "Alle spielen Aufgabe 1 und 2 und schreiben eine Partitur mit sechs Feldern. Basis übernimmt drei bekannte Zeichen und erfindet eines. Erweitert erfindet alle Zeichen und zeigt laut und leise. Die Regelkarte bekommt eine Gruppe nach Aufgabe 2: Wer den Regen ohne Halt gespielt hat, nimmt Erweitert.",
+   "schwierig": "Eine Gruppe kommt aus dem Takt: Ein Kind hört auf zu spielen und zeigt nur die Felder. Eine Gruppe probiert lange und schreibt nichts: nach acht Minuten Feld 1 und 2 festhalten lassen. Die Komponisten rufen dazwischen: auf die Prüfkarte zeigen, dort hat der Einwand seinen Platz."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zu dritt mit Stimme, Tisch und Papier im gemeinsamen Zählen eine Partitur mit drei Zeilen spielen.",
+   "Die Schülerinnen und Schüler können am Beispiel eines Feldes mit dem Wort „gleichzeitig“ erklären, warum Klänge in einer Partitur untereinander stehen.",
+   "Die Schülerinnen und Schüler können nach vereinbarten Regeln mit einer Zeichenerklärung ein eigenes Stück für drei Klänge aufschreiben.",
+   "Die Schülerinnen und Schüler können nach dem Spiel einer fremden Gruppe anhand der Prüfkarte die eigene Partitur überarbeiten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Partitur für Stimme, Tisch und Papier",
+   "s": {
+    "titel": "Drei Klänge, eine Partitur",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: zwei andere Kinder, einen Tisch und Papier zum Rascheln.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Zählt langsam bis 6. Jeder spielt eine Zeile. Fülle die Lücken.",
+     "sym": [
+      "spielen"
+     ],
+     "modus": "spielen",
+     "zeilen": "Stimme\nTisch\nPapier",
+     "felder": 6,
+     "legende": true,
+     "items": [
+      [
+       "",
+       "",
+       "linie",
+       "",
+       "linie",
+       ""
+      ],
+      [
+       "punkt",
+       "punkt",
+       "",
+       "",
+       "punkt",
+       "punkt"
+      ],
+      [
+       "",
+       "punkte",
+       "",
+       "",
+       "punkte",
+       ""
+      ]
+     ],
+     "typ": "klangpartitur",
+     "niveau": 1
+    },
+    {
+     "anw": "",
+     "text": "Still: Feld [4]. Alle drei: Feld [5]. In Feld 2 spielen [Tisch] und [Papier].",
+     "speicher": false,
+     "laenge": "passend",
+     "reihe": [
+      3,
+      1,
+      2,
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Schreibe den Regen mit den Zeichen von oben auf. Spielt ihn.\nIn Feld 1 fällt **ein** Tropfen. In Feld 2 und 3 fallen **viele** Tropfen. In Feld 3, 4 und 5 heult der Wind. In Feld 5 rascheln viele Blätter.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4ODggMjA2JyB3aWR0aD0nODg4JyBoZWlnaHQ9JzIwNicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzI4MC4wJyB5PScyNCcgZm9udC1zaXplPScyNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0ncmdiKDkwLDkwLDkwKScgPjE8L3RleHQ+PHRleHQgeD0nMzkwLjAnIHk9JzI0JyBmb250LXNpemU9JzI0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdyZ2IoOTAsOTAsOTApJyA+MjwvdGV4dD48dGV4dCB4PSc1MDAuMCcgeT0nMjQnIGZvbnQtc2l6ZT0nMjQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYig5MCw5MCw5MCknID4zPC90ZXh0Pjx0ZXh0IHg9JzYxMC4wJyB5PScyNCcgZm9udC1zaXplPScyNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0ncmdiKDkwLDkwLDkwKScgPjQ8L3RleHQ+PHRleHQgeD0nNzIwLjAnIHk9JzI0JyBmb250LXNpemU9JzI0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdyZ2IoOTAsOTAsOTApJyA+NTwvdGV4dD48dGV4dCB4PSc4MzAuMCcgeT0nMjQnIGZvbnQtc2l6ZT0nMjQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYig5MCw5MCw5MCknID42PC90ZXh0Pjx0ZXh0IHg9JzQnIHk9JzcxJyBmb250LXNpemU9JzI0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+V2luZCA8dHNwYW4gZm9udC13ZWlnaHQ9J25vcm1hbCc+KFN0aW1tZSk8L3RzcGFuPjwvdGV4dD48cmVjdCB4PScyMjUnIHk9JzM0JyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzU2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9JzMzNScgeT0nMzQnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNDQ1JyB5PSczNCcgd2lkdGg9JzExMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc1NTUnIHk9JzM0JyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzU2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9JzY2NScgeT0nMzQnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNzc1JyB5PSczNCcgd2lkdGg9JzExMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMicgLz48dGV4dCB4PSc0JyB5PScxMjcnIGZvbnQtc2l6ZT0nMjQnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5Ucm9wZmVuIDx0c3BhbiBmb250LXdlaWdodD0nbm9ybWFsJz4oVGlzY2gpPC90c3Bhbj48L3RleHQ+PHJlY3QgeD0nMjI1JyB5PSc5MCcgd2lkdGg9JzExMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSczMzUnIHk9JzkwJyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzU2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9JzQ0NScgeT0nOTAnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNTU1JyB5PSc5MCcgd2lkdGg9JzExMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc2NjUnIHk9JzkwJyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzU2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9Jzc3NScgeT0nOTAnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHRleHQgeD0nNCcgeT0nMTgzJyBmb250LXNpemU9JzI0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+QmzDpHR0ZXIgPHRzcGFuIGZvbnQtd2VpZ2h0PSdub3JtYWwnPihQYXBpZXIpPC90c3Bhbj48L3RleHQ+PHJlY3QgeD0nMjI1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMzM1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNDQ1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNTU1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNjY1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNzc1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PC9zdmc+",
+     "ratio": 0.232,
+     "breite": 96,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4ODggMjA2JyB3aWR0aD0nODg4JyBoZWlnaHQ9JzIwNicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzI4MC4wJyB5PScyNCcgZm9udC1zaXplPScyNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0ncmdiKDkwLDkwLDkwKScgPjE8L3RleHQ+PHRleHQgeD0nMzkwLjAnIHk9JzI0JyBmb250LXNpemU9JzI0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdyZ2IoOTAsOTAsOTApJyA+MjwvdGV4dD48dGV4dCB4PSc1MDAuMCcgeT0nMjQnIGZvbnQtc2l6ZT0nMjQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYig5MCw5MCw5MCknID4zPC90ZXh0Pjx0ZXh0IHg9JzYxMC4wJyB5PScyNCcgZm9udC1zaXplPScyNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0ncmdiKDkwLDkwLDkwKScgPjQ8L3RleHQ+PHRleHQgeD0nNzIwLjAnIHk9JzI0JyBmb250LXNpemU9JzI0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdyZ2IoOTAsOTAsOTApJyA+NTwvdGV4dD48dGV4dCB4PSc4MzAuMCcgeT0nMjQnIGZvbnQtc2l6ZT0nMjQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYig5MCw5MCw5MCknID42PC90ZXh0Pjx0ZXh0IHg9JzQnIHk9JzcxJyBmb250LXNpemU9JzI0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+V2luZCA8dHNwYW4gZm9udC13ZWlnaHQ9J25vcm1hbCc+KFN0aW1tZSk8L3RzcGFuPjwvdGV4dD48cmVjdCB4PScyMjUnIHk9JzM0JyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzU2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9JzMzNScgeT0nMzQnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNDQ1JyB5PSczNCcgd2lkdGg9JzExMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc1NTUnIHk9JzM0JyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzU2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9JzY2NScgeT0nMzQnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNzc1JyB5PSczNCcgd2lkdGg9JzExMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMicgLz48dGV4dCB4PSc0JyB5PScxMjcnIGZvbnQtc2l6ZT0nMjQnIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5Ucm9wZmVuIDx0c3BhbiBmb250LXdlaWdodD0nbm9ybWFsJz4oVGlzY2gpPC90c3Bhbj48L3RleHQ+PHJlY3QgeD0nMjI1JyB5PSc5MCcgd2lkdGg9JzExMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSczMzUnIHk9JzkwJyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzU2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9JzQ0NScgeT0nOTAnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNTU1JyB5PSc5MCcgd2lkdGg9JzExMCcgaGVpZ2h0PSc1Nicgcng9JzAnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMicgLz48cmVjdCB4PSc2NjUnIHk9JzkwJyB3aWR0aD0nMTEwJyBoZWlnaHQ9JzU2JyByeD0nMCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyJyAvPjxyZWN0IHg9Jzc3NScgeT0nOTAnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHRleHQgeD0nNCcgeT0nMTgzJyBmb250LXNpemU9JzI0JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+QmzDpHR0ZXIgPHRzcGFuIGZvbnQtd2VpZ2h0PSdub3JtYWwnPihQYXBpZXIpPC90c3Bhbj48L3RleHQ+PHJlY3QgeD0nMjI1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nMzM1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNDQ1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNTU1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNjY1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHJlY3QgeD0nNzc1JyB5PScxNDYnIHdpZHRoPScxMTAnIGhlaWdodD0nNTYnIHJ4PScwJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzInIC8+PHBhdGggZD0nTTQ1NyA2Mkg3NjMnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIwMCwzMCw0NSknIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxjaXJjbGUgY3g9JzI4MicgY3k9JzExOCcgcj0nMTAnIGZpbGw9J3JnYigyMDAsMzAsNDUpJy8+PGNpcmNsZSBjeD0nMzU3JyBjeT0nMTA4JyByPSc3JyBmaWxsPSdyZ2IoMjAwLDMwLDQ1KScvPjxjaXJjbGUgY3g9JzM4MCcgY3k9JzEzMCcgcj0nNycgZmlsbD0ncmdiKDIwMCwzMCw0NSknLz48Y2lyY2xlIGN4PSc0MDEnIGN5PScxMDYnIHI9JzcnIGZpbGw9J3JnYigyMDAsMzAsNDUpJy8+PGNpcmNsZSBjeD0nNDI1JyBjeT0nMTI4JyByPSc3JyBmaWxsPSdyZ2IoMjAwLDMwLDQ1KScvPjxjaXJjbGUgY3g9JzQ2NycgY3k9JzEwOCcgcj0nNycgZmlsbD0ncmdiKDIwMCwzMCw0NSknLz48Y2lyY2xlIGN4PSc0OTAnIGN5PScxMzAnIHI9JzcnIGZpbGw9J3JnYigyMDAsMzAsNDUpJy8+PGNpcmNsZSBjeD0nNTExJyBjeT0nMTA2JyByPSc3JyBmaWxsPSdyZ2IoMjAwLDMwLDQ1KScvPjxjaXJjbGUgY3g9JzUzNScgY3k9JzEyOCcgcj0nNycgZmlsbD0ncmdiKDIwMCwzMCw0NSknLz48Y2lyY2xlIGN4PSc2ODcnIGN5PScxNjQnIHI9JzcnIGZpbGw9J3JnYigyMDAsMzAsNDUpJy8+PGNpcmNsZSBjeD0nNzEwJyBjeT0nMTg2JyByPSc3JyBmaWxsPSdyZ2IoMjAwLDMwLDQ1KScvPjxjaXJjbGUgY3g9JzczMScgY3k9JzE2Micgcj0nNycgZmlsbD0ncmdiKDIwMCwzMCw0NSknLz48Y2lyY2xlIGN4PSc3NTUnIGN5PScxODQnIHI9JzcnIGZpbGw9J3JnYigyMDAsMzAsNDUpJy8+PC9zdmc+",
+       "ratio": 0.232
+      }
+     ]
+    },
+    {
+     "anw": "Ben will erst die ganze Zeile Wind spielen, dann die Tropfen, dann die Blätter. Warum ist das falsch? Erkläre es mit Feld 3.",
+     "loesung": "In Feld 3 stehen Wind und Tropfen untereinander. Sie klingen gleichzeitig, nicht nacheinander.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/musik-malen#k3"
+  },
+  {
+   "id": "b2",
+   "name": "Unsere Partitur für eine andere Gruppe",
+   "s": {
+    "titel": "Unsere Partitur",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Dieses Blatt spielt eine **andere** Gruppe. Sie darf euch nichts fragen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Schreibt links auf, womit jedes Kind spielt.\nZeichnet in die Felder, was in 1 bis 6 klingt.",
+     "loesung": "Zum Beispiel: Stimme, Tisch, Papier. Ein Feld ist leer, in einem Feld spielen alle.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Womit?",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 7,
+     "kopf": true,
+     "zh": 22,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "40,0,0,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Erklärt jedes Zeichen, das ihr benutzt.",
+     "loesung": "Zum Beispiel: Punkt heißt einmal klopfen.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Zeichen",
+       "So klingt es:"
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 12,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "40,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

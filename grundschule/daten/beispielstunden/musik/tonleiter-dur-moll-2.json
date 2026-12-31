@@ -1,0 +1,749 @@
+{
+ "thema": "musik/tonleiter-dur-moll",
+ "titel": "Der Bauplan der Durtonleiter: Warum G-Dur ein fis braucht",
+ "kurz": "Als lebende Tastatur finden die Kinder den Bauplan von C-Dur, bauen einen Dur-Schieber und singen damit G-Dur.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Aufbau der Durtonleiter aus Ganz- und Halbtonschritten beschreiben und auf einen neuen Grundton übertragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-23",
+    "t": "Aufbau der Dur-Tonleiter, Halbtonschritt, Vorzeichen"
+   }
+  },
+  "kinderziel": "Heute finde ich den Bauplan der Durtonleiter und baue damit eine neue Tonleiter.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der lebenden Tastatur",
+     "mass": "durch Abzählen der Felder",
+     "inhalt": "Ganz- und Halbtonschritte",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "für zwei Töne, die nebeneinanderstehen",
+     "erw": "für die ganze Leiter, auch mit geschlossenen Augen nach dem Gehör"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "vollständig",
+     "inhalt": "den Bauplan der Tonleiter C-Dur",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Tastatur auf dem Blatt und den Handzeichen",
+     "erw": "dazu den Bauplan von a-Moll zum Vergleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einem selbst gebauten Dur-Schieber",
+     "mass": "von verschiedenen Grundtönen aus",
+     "inhalt": "Durtonleitern",
+     "op": "bilden"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "für C-Dur und G-Dur",
+     "erw": "für C-Dur, G-Dur und D-Dur"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel G-Dur",
+     "mass": "mit dem Bauplan",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum aus f ein fis wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „f passt nicht, weil …“",
+     "erw": "mit der Angabe, zwischen welchen Tönen die Halbtonschritte liegen müssen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim gemeinsamen Singen",
+     "mass": "im gleichen Tempo und sauber abgestimmt",
+     "inhalt": "eine Tonleiter aufwärts und abwärts",
+     "op": "vortragen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der ganzen Klasse und Handzeichen",
+     "erw": "in einer kleinen Gruppe mit Tonnamen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Da fehlt doch etwas",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Singt oder spielt c, d, e, f, g, a, h und bricht ab. Wartet mit offener Hand.\nSingt danach mit allen die ganze Leiter von c bis c, aufwärts und abwärts.\nZeigt die Tonkarten c bis c an der Tafel mit gleich großen Lücken: „Sind alle Schritte gleich groß? Vermutet mit den Fingern: 1 heißt ja, 2 heißt nein.“\nSagt das Ziel: „Wir suchen den Bauplan dieser Leiter.“",
+    "kinder": "Singen den fehlenden Ton oder beschreiben: „Das ist noch nicht fertig.“\nSingen die Leiter auf Tonnamen.\nStimmen ab. Einige sagen, warum sie das vermuten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tonkarten für die lebende Tastatur"
+     },
+     {
+      "typ": "frei",
+      "name": "Stimme, Stabspiel oder Klavier"
+     }
+    ],
+    "kommentar": "Die abgebrochene Leiter macht aus einer bekannten Tonfolge eine offene Sache. Die Abstimmung legt eine Vermutung fest, die gleich am Boden geprüft wird."
+   },
+   {
+    "phase": "Die lebende Tastatur",
+    "min": 17,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Hat 13 Stühle in eine Reihe gestellt. Jeder Stuhl ist ein Feld, jedes Feld einen Halbton höher als das links daneben.\nVerteilt die Karten c, grau, d, grau, e, f, grau, g, grau, a, grau, h, c an 13 Kinder.\nFührt ein: „Direkt daneben heißt Halbtonschritt. Liegt ein Feld dazwischen, heißt es Ganztonschritt.“\nTippt nacheinander die weißen Töne an und singt mit. Fragt bei jedem Paar: „Ganzton oder Halbton?“\nSingt e und f, dann f und g je zweimal: „Hört hin. Welcher Schritt ist kleiner?“\nTauscht nach der Hälfte die Tastaturkinder.",
+    "kinder": "Sitzen in der Reihe. Weiße Töne stehen auf, wenn sie erklingen, graue bleiben sitzen.\nDie anderen singen die Tonnamen und zeigen: Ganzton mit weiten Armen, Halbton mit den Handflächen eng beieinander.\nRufen: „Zwischen e und f sitzt niemand!“ Finden ebenso h und c.\nLegen Schrittkarten G oder H vor die Reihe: G, G, H, G, G, G, H.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tonkarten für die lebende Tastatur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "13 Stühle in einer Reihe"
+     }
+    ],
+    "kommentar": "Die Kinder sind selbst die Tasten. Dass zwischen e und f kein Kind sitzt, sehen alle gleichzeitig, und beim Singen hören sie den engen Schritt dazu."
+   },
+   {
+    "phase": "Den Bauplan sichern",
+    "min": 12,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Verteilt das Blatt. Lässt den blauen Kasten vorlesen und klärt die Zeichen G und H.\nVergleicht mit dem Tafelbild: „Zwischen welchen Tönen liegen die Halbtonschritte?“\nSingt den Bauplan mit allen im Stehen: Bei jedem Halbtonschritt gehen alle kurz in die Knie.",
+    "kinder": "Tragen bei Aufgabe 1 die Schritte ein und ergänzen den Satz: 3. und 4. Ton, 7. und 8. Ton.\nVergleichen mit dem Nachbarkind.\nSingen die Leiter und gehen bei e, f und bei h, c in die Knie.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst nach dem Erleben wird geschrieben. Die Bewegung im Stehen löst die lange Sitzphase auf und verankert zugleich die Lage der beiden Halbtonschritte.",
+    "auftrag": [
+     "6 Minuten schreiben, 6 Minuten vergleichen und singen",
+     "Trage den Bauplan von C-Dur ein.",
+     "Allein, dann mit dem Nachbarkind vergleichen",
+     "Blauer Kasten auf dem Blatt, Schrittkarten am Boden",
+     "Fertig, wenn Aufgabe 1 und der Satz darunter ausgefüllt sind.",
+     "Partnerkontrolle, dann Tafelbild",
+     "Blatt „Der Bauplan der Durtonleiter“, Aufgabe 1"
+    ]
+   },
+   {
+    "phase": "Jetzt beginnt die Leiter bei g",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Setzt die lebende Tastatur neu: g, grau, a, grau, h, c, grau, d, grau, e, f, grau, g.\nSingt g, a, h, c, d, e, f, g: „Gleicher Bauplan oder nicht? Prüft mit den Schrittkarten.“\nGibt eine Minute zum Denken und eine zum Austausch zu zweit.\nFragt: „Welcher Ton muss weiterrücken? Wohin?“\nFührt ein: „Ein Kreuz erhöht einen Ton um einen Halbton. Aus f wird fis.“ Gibt dem grauen Feld rechts neben f die Karte fis.\nSingt die Leiter mit f und mit fis im Vergleich.",
+    "kinder": "Legen den Bauplan G, G, H, G, G, G, H vor die Reihe und prüfen Schritt für Schritt.\nMerken: „Von e zu f ist ein Halbtonschritt, dort muss aber ein Ganztonschritt sein.“\nSchlagen vor, das graue Feld neben f zu nehmen.\nSingen g, a, h, c, d, e, fis, g und zeigen die Handzeichen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tonkarten für die lebende Tastatur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Vorzeichen wird gebraucht, bevor es einen Namen hat. So bleibt fis kein Lernwort, sondern ist die Lösung eines Problems, das die Kinder selbst gefunden haben."
+   },
+   {
+    "phase": "Wir bauen einen Dur-Schieber",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt einen fertigen Dur-Schieber und stellt ihn auf c: „Über den farbigen Feldern steht jetzt C-Dur.“\nLässt die Bauanleitung vorlesen und klärt die Maße: ein Feld ist 1 cm breit.\nPrüft bei jedem Paar vor dem Beschriften der grauen Felder, ob e und f sowie h und c direkt nebeneinanderstehen.\nBittet jedes Paar, eine Tonleiter vom Schieber leise zu singen.",
+    "kinder": "Zeichnen zwei Streifen auf Karopapier, schneiden sie aus und beschriften sie nach der Anleitung.\nFärben auf dem kurzen Streifen die Felder 1, 3, 5, 6, 8, 10, 12 und 13.\nSchieben Feld 1 unter c, dann unter g und lesen die Töne ab.\nLösen Aufgabe 2 mit dem Schieber und begründen, warum f nicht passt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bauanleitung Dur-Schieber"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Karopapier, Lineal, Schere, Buntstift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der kurze Streifen ist der Bauplan zum Anfassen. Beim Verschieben sehen die Kinder, dass sich die Abstände nie ändern und nur die Töne darunter wechseln.",
+    "auftrag": [
+     "22 Minuten",
+     "Baut einen Dur-Schieber und findet damit G-Dur.",
+     "Zu zweit, jedes Kind baut einen Streifen",
+     "Bauanleitung, fertiges Muster an der Tafel",
+     "Fertig, wenn Aufgabe 2 gelöst ist und ihr G-Dur singen könnt.",
+     "Mit der Lösung am Tafelbild vergleichen",
+     "Dur-Schieber und Aufgabe 2 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Streifen mit vorgezeichneten Feldern. Schieber auf c und g stellen, Aufgabe 2 lösen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Streifen selbst messen. Nach G-Dur auch d einstellen, die Töne notieren und die zwei Töne mit Kreuz nennen. Danach Aufgabe 3 zu a-Moll."
+     }
+    ]
+   },
+   {
+    "phase": "Klangprobe der Baumeister",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Bildet aus je zwei Paaren eine Gruppe, gibt zwei Minuten zum Üben und ruft drei Gruppen auf, die mögen. Jede stellt ihren Schieber auf einen Grundton und singt die Leiter vor. Gibt den ersten Ton an und stützt mit Stimme oder Instrument.\nFragt die Klasse: „Stimmt der Bauplan? Woran habt ihr es gemerkt?“\nSingt zum Schluss mit allen G-Dur.",
+    "kinder": "Singen ihre Leiter gemeinsam auf Tonnamen.\nDie anderen zeigen bei den Halbtonschritten die engen Hände.\nGeben eine Rückmeldung: „Euer fis war deutlich höher als f.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Dur-Schieber der Paare"
+     },
+     {
+      "typ": "frei",
+      "name": "Stabspiel, Klavier oder Stimme"
+     }
+    ],
+    "kommentar": "Was auf Papier stimmt, muss auch klingen. Das Vorsingen prüft den Bauplan mit dem Ohr und gibt dem Schieber einen musikalischen Sinn."
+   },
+   {
+    "phase": "Reflexion: Unser Bauplan",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Kommt auf die Abstimmung vom Anfang zurück: „Sind alle Schritte gleich groß?“\nLässt den Satz auf einem Zettel beenden: „G-Dur braucht ein fis, weil …“\nLiest drei Antworten vor und lässt die Klasse ergänzen.\nSchließt mit der Leiter, diesmal hören alle auf, bevor der letzte Ton kommt, und singen ihn erst auf ein Zeichen.",
+    "kinder": "Antworten: „Nein, es gibt fünf Ganztonschritte und zwei Halbtonschritte.“\nSchreiben ihren Satz und kleben ihn ins Heft. Den Dur-Schieber hebt jedes Paar gemeinsam auf.\nSingen den letzten Ton auf das Zeichen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind ein kleiner Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die eigene Vermutung wird überprüft und nicht nur bestätigt. Der begründete Satz zeigt, ob der Bauplan verstanden oder bloß abgeschrieben ist."
+   }
+  ],
+  "material": "Je Paar: 1 Bogen Karopapier mit 5 mm Kästchen (quer), Lineal, Schere, Buntstift\nJe Kind: Bleistift, 1 kleiner Zettel, Klebestift\nBasis: Karopapier mit vorgezeichneten Streifen\nKlasse: 13 Stühle, 1 fertiger Dur-Schieber als Muster, Klebeband\nWenn vorhanden: Klavier oder Stabspiel mit fis, sonst die Stimme",
+  "notizen": "Plan B\n– Ohne Instrument: Alles wird gesungen. Die Lehrkraft übt vorher g, a, h, c, d, e einmal mit f und einmal mit fis.\n– Weniger als 21 Kinder: Die grauen Felder bleiben leere Stühle mit Karte, dann reichen acht Kinder als Töne.\n– Zeit knapp: Der Schieber wird nur für G-Dur genutzt, Klangprobe mit einer Gruppe.\nErwartete Ergebnisse\n– C-Dur: c, d, e, f, g, a, h, c. G-Dur: g, a, h, c, d, e, fis, g. D-Dur: d, e, fis, g, a, h, cis, d.\n– a-Moll (Aufgabe 3): G, H, G, G, H, G, G.\nSicherheit\n– Die Kinder stehen neben den Stühlen auf, niemand steigt hinauf.\nOrganisation\n– Lage: Ist G-Dur bis zum hohen g zu hoch, beginnt die Klasse eine Oktave tiefer. Wem die ersten Töne dann zu tief sind, der setzt beim c ein.",
+  "sachanalyse": "Halbton und Ganzton\n– Der kleinste Abstand zwischen zwei Tönen ist in der westlichen Notenschrift der Halbton, zwei Halbtöne ergeben einen Ganzton [[mudomtac 1]]\n– Einen Halbton höher liegt auf dem Klavier die unmittelbar nächste Taste rechts, schwarze Tasten zählen mit [[mudomtac 1]]\n– Zwischen e und f sowie zwischen h und c fehlt die schwarze Taste, dort liegen Halbtöne [[mudomtac 1]]\nDer Bauplan\n– Aufwärts folgen in der Durtonleiter Ganzton, Ganzton, Halbton, Ganzton, Ganzton, Ganzton, Halbton [[mudomtdur 1]]\n– Die Halbtöne liegen zwischen der dritten und vierten und zwischen der siebten und achten Stufe [[mudomtdur 1]]\n– Diese Folge ist in jeder Durtonleiter dieselbe [[mudomtdur 1]]\n– C-Dur braucht deshalb keine Vorzeichen [[mudomtdur 1]]\n– Der erste und letzte Ton, der Grundton, gibt der Tonleiter ihren Namen [[mudomtdur 1]] [[muddwgrun 1]]\nWarum Vorzeichen\n– Das Kreuz erhöht einen Ton um einen Halbton, das Be erniedrigt ihn um einen Halbton [[mudomtac 1]]\n– Von g aus stimmt die Folge erst mit fis statt f, denn e und fis sind einen Ganzton, fis und g einen Halbton entfernt [[mudomtac 1]] [[mudomtdur 1]]\n– Vorzeichen stehen gesammelt nach dem Notenschlüssel und vor der Taktart und gelten für alle Töne dieses Namens in jeder Oktave [[mudomtdur 1]]\n– Zu jeder Durtonleiter gibt es eine Molltonleiter mit denselben Vorzeichen, zu C-Dur gehört a-Moll [[mudomtmol 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Tonnamen von c bis c und können Tonschritte von Tonsprüngen unterscheiden. Sie zeichnen und schneiden mit dem Lineal. Klavierspielen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Tonnamen in der richtigen Reihenfolge nennen, auch über h hinaus weiter mit c",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Strecke mit dem Lineal in 1-cm-Felder teilen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "beim Singen auf andere hören",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eigene Planung: Zu erwarten ist die Vermutung, alle Schritte seien gleich groß, weil die Tonnamen gleichmäßig aufeinanderfolgen."
+    },
+    {
+     "t": "Eigene Planung: Beim Abzählen könnte das Startfeld mitgezählt werden. Dann erscheint ein Ganztonschritt um ein Feld zu groß."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgezeichnete Streifen und zwei Grundtöne für Kinder, die mehr Zeit brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "D-Dur und der Vergleich mit a-Moll für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „f passt nicht, weil zwischen … und … ein … liegen muss“",
+     "art": "sprache"
+    },
+    {
+     "t": "Karopapier, damit alle Felder gleich breit werden",
+     "art": "material"
+    },
+    {
+     "t": "Wechsel der Tastaturkinder nach der Hälfte der Zeit",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Einen Dur-Schieber selbst bauen und auf c, g und d ausprobieren",
+    "tage": 3
+   },
+   {
+    "t": "Tonkarten und Schrittkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Für Basis auf Karopapier die beiden Streifen mit 20 und 13 Feldern vorzeichnen",
+    "tage": 1
+   },
+   {
+    "t": "13 Stühle in eine Reihe stellen und den ersten Ton mit Instrument oder Stimme prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tonkarten für die lebende Tastatur",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "c",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "d",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "e",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "f",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "g",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "a",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "h",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "c",
+      "r": "",
+      "bild": "zeichen:oben"
+     },
+     {
+      "v": "fis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "g",
+      "r": "",
+      "bild": "zeichen:oben"
+     },
+     {
+      "v": "grau",
+      "r": "",
+      "bild": "",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schrittkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "G",
+      "r": "Ganztonschritt: Ein Feld liegt dazwischen.",
+      "bild": "",
+      "n": 5
+     },
+     {
+      "v": "H",
+      "r": "Halbtonschritt: Kein Feld liegt dazwischen.",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Der Bauplan der Durtonleiter\n\nTon:       1    2    3    4    5    6    7    8\nC-Dur:   c, d, e, f, g, a, h, c\nSchritte: G, G, H, G, G, G, H\n\nG-Dur:   g, a, h, c, d, e, fis, g\nSchritte: G, G, H, G, G, G, H\n\nHalbtonschritte: vom 3. zum 4. Ton und vom 7. zum 8. Ton\nEin Kreuz erhöht einen Ton um einen Halbton: Aus f wird fis."
+   },
+   {
+    "id": "k4",
+    "name": "Bauanleitung Dur-Schieber",
+    "art": "text",
+    "text": "1. Nehmt Karopapier quer. Zeichnet einen Streifen, der 20 cm lang und 2 cm hoch ist. Teilt ihn in 20 Felder, jedes 1 cm breit.\n2. Schreibt in die Felder von links nach rechts:\nc, grau, d, grau, e, f, grau, g, grau, a, grau, h, c, grau, d, grau, e, f, grau, g\n„Grau“ heißt: Malt das Feld hell aus.\n3. Schreibt fis in jedes graue Feld zwischen f und g.\n4. Zeichnet einen zweiten Streifen, der 13 cm lang und 2 cm hoch ist. Teilt ihn in 13 Felder und nummeriert sie.\n5. Malt die Felder 1, 3, 5, 6, 8, 10, 12 und 13 farbig an.\n6. Schneidet beide Streifen aus. Legt den farbigen Streifen unter den langen.\n7. Schiebt Feld 1 unter c. Lest über den farbigen Feldern die Töne ab. Schiebt danach Feld 1 unter das erste g.\n\nNur für Erweitert: Schiebt Feld 1 unter das erste d. Ein farbiges Feld trifft das graue Feld zwischen c und d. Ein Kreuz erhöht c um einen Halbton. Wie heißt der Ton?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was macht der Bauplan in a-Moll?",
+   "min": 10,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Singt a, h, c, d, e, f, g, a und verweist auf Aufgabe 3: „Tim sagt, das sei auch Dur. Hat er recht?“\nLässt die Paare zuerst mit dem Dur-Schieber prüfen, dann schreiben. Wer Aufgabe 3 schon gelöst hat, prüft die weißen Felder von d bis d: „Ist das Dur?“\nSammelt eine Begründung an der Tafel.",
+   "kinder": "Tragen G, H, G, G, H, G, G ein.\nSchieben Feld 1 unter a und merken: „Schon der dritte Ton trifft ein graues Feld. Der Schieber passt nicht.“\nBegründen: „Die Halbtonschritte liegen zwischen dem 2. und 3. und zwischen dem 5. und 6. Ton.“\nFinden von d bis d die Schritte G, H, G, G, G, H, G. Auch das ist nicht der Bauplan von Dur.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "frei",
+     "name": "Dur-Schieber der Paare"
+    }
+   ],
+   "kommentar": "Dieselben Töne ergeben von einem anderen Grundton aus eine andere Leiter. Das schärft den Blick dafür, dass die Lage der Halbtonschritte zählt. Lohnt sich, wenn G-Dur schnell gefunden ist. Für das Stundenziel ist die Aufgabe nicht nötig."
+  },
+  "dida": {
+   "exemplar": "C-Dur zeigt die Folge der Schritte ohne ein einziges Vorzeichen, G-Dur zeigt denselben Bauplan mit genau einer Veränderung. An diesem Paar wird sichtbar, was für alle Durtonleitern gilt: Der Grundton wechselt, die Reihenfolge der Schritte bleibt.",
+   "gegenwart": "Die Lieder im Liederbuch der App stehen in verschiedenen Tonarten, und am Zeilenanfang sehen die Kinder oft ein oder mehrere Kreuze. Bisher haben sie diese Zeichen vielleicht übergangen. Nach der Stunde können sie bei einem Kreuz erklären, wozu es da ist.",
+   "zukunft": "Mit dem Bauplan lassen sich weitere Durtonleitern selbst finden, statt sie auswendig zu lernen. Der Vergleich mit Molltonleitern in dieser Klasse und die Vorzeichen in den weiterführenden Klassen greifen darauf zurück. Auch beim Verändern der Tonhöhe eines Liedes hilft das Wissen.",
+   "struktur": "Eine Tonleiter ist durch zwei Dinge bestimmt: den Grundton und die Folge der Schritte. Bleibt die Folge gleich und wandert der Grundton, müssen sich einzelne Töne ändern. Das Vorzeichen ist also eine Folge des Bauplans und keine zusätzliche Regel.",
+   "zugang": "Die Kinder werden selbst zur Tastatur. Die Lücke zwischen e und f ist daran zu sehen, dass dort niemand sitzt. Der Dur-Schieber macht aus einer Regel einen Gegenstand, den man verschieben, prüfen und behalten kann.",
+   "reduktion": "Behandelt werden der Bauplan von Dur und das Kreuz an einem Ton. Tonarten mit Be, der Quintenzirkel und die Namen der Stufen fehlen, weil der Bauplan auch ohne sie vollständig ist. Die grauen Felder heißen zunächst nur grau. Das ist zulässig, weil ein Name erst gebraucht wird, wenn eine Tonleiter das Feld trifft.",
+   "methodik": "Zuerst wird gesungen und gestanden, dann geschrieben, dann gebaut. Den Bauplan gleich an die Tafel zu schreiben ginge schneller, ließe aber offen, wozu er gut ist. Die Tonleiter von g mit dem unpassenden f schafft den Anlass, ihn anzuwenden. Der Schieber folgt erst danach, damit er als Werkzeug und nicht als Bastelarbeit verstanden wird.",
+   "diff": "Alle bilden C-Dur und G-Dur und singen mit. Basis erhält vorgezeichnete Streifen und einen Satzanfang. Erweitert misst selbst, bildet D-Dur und vergleicht mit a-Moll. Die Lehrkraft entscheidet nach Aufgabe 1: Wer den Satz zu den Halbtonschritten ohne Hilfe ergänzt hat, nimmt das leere Karopapier.",
+   "schwierig": "Felder werden falsch abgezählt: mit dem Finger springen und nur zählen, was dazwischenliegt. Die Tastaturkinder verlieren die Reihenfolge: Die Karten bleiben auf den Stühlen liegen, nur die Kinder wechseln. Der Schieber zeigt falsche Töne: zuerst prüfen, ob e und f sowie h und c direkt nebeneinanderstehen, dort liegt der Fehler am ehesten."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an der lebenden Tastatur durch Abzählen der Felder Ganz- und Halbtonschritte unterscheiden.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt vollständig den Bauplan der Tonleiter C-Dur aufschreiben.",
+   "Die Schülerinnen und Schüler können mit einem selbst gebauten Dur-Schieber von verschiedenen Grundtönen aus Durtonleitern bilden.",
+   "Die Schülerinnen und Schüler können am Beispiel G-Dur mit dem Bauplan begründen, warum aus f ein fis wird.",
+   "Die Schülerinnen und Schüler können beim gemeinsamen Singen im gleichen Tempo und sauber abgestimmt eine Tonleiter aufwärts und abwärts vortragen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wie ist eine Durtonleiter gebaut?",
+   "von": "ab:musik/tonleiter-dur-moll#k4",
+   "s": {
+    "titel": "Der Bauplan der Durtonleiter",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "Jedes Feld ist einen Halbton höher als das Feld links daneben.\n**H** Halbtonschritt: zum nächsten Feld\n**G** Ganztonschritt: ein Feld liegt dazwischen",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Das ist die Tonleiter C-Dur. Trage G oder H ein. Ergänze dann den Satz.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMjcnIHdpZHRoPSc5MTAnIGhlaWdodD0nMTM1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHJlY3QgeD0nMC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzcnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5jPC90ZXh0PjxyZWN0IHg9JzE0LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0ncmdiKDIyMiwyMjYsMjMxKScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cmVjdCB4PScyOC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzM1JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZDwvdGV4dD48cmVjdCB4PSc0Mi4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nNTYuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PSc2MycgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmU8L3RleHQ+PHJlY3QgeD0nNzAuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PSc3NycgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmY8L3RleHQ+PHJlY3QgeD0nODQuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSdyZ2IoMjIyLDIyNiwyMzEpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxyZWN0IHg9Jzk4LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTA1JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZzwvdGV4dD48cmVjdCB4PScxMTIuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSdyZ2IoMjIyLDIyNiwyMzEpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxyZWN0IHg9JzEyNi4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzEzMycgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmE8L3RleHQ+PHJlY3QgeD0nMTQwLjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0ncmdiKDIyMiwyMjYsMjMxKScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cmVjdCB4PScxNTQuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxNjEnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5oPC90ZXh0PjxyZWN0IHg9JzE2OC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzE3NScgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmM8L3RleHQ+PHBhdGggZD0nTTguMiAxMy4yIFEgMjEgMTguNCAzMy44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzE2LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScyMScgeT0nMjMuNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5HPC90ZXh0PjxwYXRoIGQ9J00zNi4yIDEzLjIgUSA0OSAxOC40IDYxLjggMTMuMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9Jy40Jy8+PHJlY3QgeD0nNDQuNycgeT0nMTcnIHdpZHRoPSc4LjYnIGhlaWdodD0nOScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzQ5JyB5PScyMy40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPkc8L3RleHQ+PHBhdGggZD0nTTY0LjIgMTMuMiBRIDcwIDE4LjQgNzUuOCAxMy4yJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nLjQnLz48cmVjdCB4PSc2NS43JyB5PScxNycgd2lkdGg9JzguNicgaGVpZ2h0PSc5JyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHBhdGggZD0nTTc4LjIgMTMuMiBRIDkxIDE4LjQgMTAzLjggMTMuMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9Jy40Jy8+PHJlY3QgeD0nODYuNycgeT0nMTcnIHdpZHRoPSc4LjYnIGhlaWdodD0nOScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxwYXRoIGQ9J00xMDYuMiAxMy4yIFEgMTE5IDE4LjQgMTMxLjggMTMuMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9Jy40Jy8+PHJlY3QgeD0nMTE0LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cGF0aCBkPSdNMTM0LjIgMTMuMiBRIDE0NyAxOC40IDE1OS44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzE0Mi43JyB5PScxNycgd2lkdGg9JzguNicgaGVpZ2h0PSc5JyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHBhdGggZD0nTTE2Mi4yIDEzLjIgUSAxNjggMTguNCAxNzMuOCAxMy4yJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nLjQnLz48cmVjdCB4PScxNjMuNycgeT0nMTcnIHdpZHRoPSc4LjYnIGhlaWdodD0nOScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjwvc3ZnPg==",
+     "ratio": 0.1484,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMjcnIHdpZHRoPSc5MTAnIGhlaWdodD0nMTM1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHJlY3QgeD0nMC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzcnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5jPC90ZXh0PjxyZWN0IHg9JzE0LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0ncmdiKDIyMiwyMjYsMjMxKScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cmVjdCB4PScyOC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzM1JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZDwvdGV4dD48cmVjdCB4PSc0Mi4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nNTYuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PSc2MycgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmU8L3RleHQ+PHJlY3QgeD0nNzAuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PSc3NycgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmY8L3RleHQ+PHJlY3QgeD0nODQuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSdyZ2IoMjIyLDIyNiwyMzEpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxyZWN0IHg9Jzk4LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTA1JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZzwvdGV4dD48cmVjdCB4PScxMTIuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSdyZ2IoMjIyLDIyNiwyMzEpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxyZWN0IHg9JzEyNi4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzEzMycgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmE8L3RleHQ+PHJlY3QgeD0nMTQwLjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0ncmdiKDIyMiwyMjYsMjMxKScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cmVjdCB4PScxNTQuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxNjEnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5oPC90ZXh0PjxyZWN0IHg9JzE2OC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzE3NScgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmM8L3RleHQ+PHBhdGggZD0nTTguMiAxMy4yIFEgMjEgMTguNCAzMy44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzE2LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScyMScgeT0nMjMuNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5HPC90ZXh0PjxwYXRoIGQ9J00zNi4yIDEzLjIgUSA0OSAxOC40IDYxLjggMTMuMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9Jy40Jy8+PHJlY3QgeD0nNDQuNycgeT0nMTcnIHdpZHRoPSc4LjYnIGhlaWdodD0nOScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzQ5JyB5PScyMy40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPkc8L3RleHQ+PHBhdGggZD0nTTY0LjIgMTMuMiBRIDcwIDE4LjQgNzUuOCAxMy4yJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nLjQnLz48cmVjdCB4PSc2NS43JyB5PScxNycgd2lkdGg9JzguNicgaGVpZ2h0PSc5JyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nNzAnIHk9JzIzLjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjEwLDQ3LDM5KScgdGV4dC1hbmNob3I9J21pZGRsZScgPkg8L3RleHQ+PHBhdGggZD0nTTc4LjIgMTMuMiBRIDkxIDE4LjQgMTAzLjggMTMuMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9Jy40Jy8+PHJlY3QgeD0nODYuNycgeT0nMTcnIHdpZHRoPSc4LjYnIGhlaWdodD0nOScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzkxJyB5PScyMy40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIxMCw0NywzOSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5HPC90ZXh0PjxwYXRoIGQ9J00xMDYuMiAxMy4yIFEgMTE5IDE4LjQgMTMxLjggMTMuMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9Jy40Jy8+PHJlY3QgeD0nMTE0LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxMTknIHk9JzIzLjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjEwLDQ3LDM5KScgdGV4dC1hbmNob3I9J21pZGRsZScgPkc8L3RleHQ+PHBhdGggZD0nTTEzNC4yIDEzLjIgUSAxNDcgMTguNCAxNTkuOCAxMy4yJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nLjQnLz48cmVjdCB4PScxNDIuNycgeT0nMTcnIHdpZHRoPSc4LjYnIGhlaWdodD0nOScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzE0NycgeT0nMjMuNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+RzwvdGV4dD48cGF0aCBkPSdNMTYyLjIgMTMuMiBRIDE2OCAxOC40IDE3My44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzE2My43JyB5PScxNycgd2lkdGg9JzguNicgaGVpZ2h0PSc5JyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTY4JyB5PScyMy40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIxMCw0NywzOSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5IPC90ZXh0Pjwvc3ZnPg=="
+      }
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Die Halbtonschritte liegen zwischen dem [3.] und [4.] Ton und zwischen dem [7.] und [8.] Ton.",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Jede Durtonleiter hat denselben Bauplan wie C-Dur. Baue die Tonleiter G-Dur. Beginne links bei g und umrande alle acht Töne.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMTMnIHdpZHRoPSc5MTAnIGhlaWdodD0nNjUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz48cmVjdCB4PScwLjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nNycgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmc8L3RleHQ+PHJlY3QgeD0nMTQuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSdyZ2IoMjIyLDIyNiwyMzEpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxyZWN0IHg9JzI4LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMzUnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5hPC90ZXh0PjxyZWN0IHg9JzQyLjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0ncmdiKDIyMiwyMjYsMjMxKScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cmVjdCB4PSc1Ni4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzYzJyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+aDwvdGV4dD48cmVjdCB4PSc3MC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9Jzc3JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+YzwvdGV4dD48cmVjdCB4PSc4NC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nOTguMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxMDUnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5kPC90ZXh0PjxyZWN0IHg9JzExMi4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nMTI2LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTMzJyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZTwvdGV4dD48cmVjdCB4PScxNDAuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxNDcnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5mPC90ZXh0PjxyZWN0IHg9JzE1NC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nMTY4LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTc1JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZzwvdGV4dD48cmVjdCB4PScwLjcnIHk9JzEuNScgd2lkdGg9JzEyLjYnIGhlaWdodD0nMTAnIHJ4PScxJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMScvPjwvc3ZnPg==",
+     "ratio": 0.0714,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMTMnIHdpZHRoPSc5MTAnIGhlaWdodD0nNjUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJz48cmVjdCB4PScwLjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nNycgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmc8L3RleHQ+PHJlY3QgeD0nMTQuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSdyZ2IoMjIyLDIyNiwyMzEpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxyZWN0IHg9JzI4LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMzUnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5hPC90ZXh0PjxyZWN0IHg9JzQyLjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0ncmdiKDIyMiwyMjYsMjMxKScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cmVjdCB4PSc1Ni4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzYzJyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+aDwvdGV4dD48cmVjdCB4PSc3MC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9Jzc3JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+YzwvdGV4dD48cmVjdCB4PSc4NC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nOTguMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxMDUnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5kPC90ZXh0PjxyZWN0IHg9JzExMi4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nMTI2LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTMzJyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZTwvdGV4dD48cmVjdCB4PScxNDAuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxNDcnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5mPC90ZXh0PjxyZWN0IHg9JzE1NC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nMTY4LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTc1JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZzwvdGV4dD48cmVjdCB4PScwLjcnIHk9JzEuNScgd2lkdGg9JzEyLjYnIGhlaWdodD0nMTAnIHJ4PScxJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzEnLz48cmVjdCB4PScyOC43JyB5PScxLjUnIHdpZHRoPScxMi42JyBoZWlnaHQ9JzEwJyByeD0nMScgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjEwLDQ3LDM5KScgc3Ryb2tlLXdpZHRoPScxJy8+PHJlY3QgeD0nNTYuNycgeT0nMS41JyB3aWR0aD0nMTIuNicgaGVpZ2h0PScxMCcgcng9JzEnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIxMCw0NywzOSknIHN0cm9rZS13aWR0aD0nMScvPjxyZWN0IHg9JzcwLjcnIHk9JzEuNScgd2lkdGg9JzEyLjYnIGhlaWdodD0nMTAnIHJ4PScxJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzEnLz48cmVjdCB4PSc5OC43JyB5PScxLjUnIHdpZHRoPScxMi42JyBoZWlnaHQ9JzEwJyByeD0nMScgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjEwLDQ3LDM5KScgc3Ryb2tlLXdpZHRoPScxJy8+PHJlY3QgeD0nMTI2LjcnIHk9JzEuNScgd2lkdGg9JzEyLjYnIGhlaWdodD0nMTAnIHJ4PScxJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzEnLz48cmVjdCB4PScxNTQuNycgeT0nMS41JyB3aWR0aD0nMTIuNicgaGVpZ2h0PScxMCcgcng9JzEnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIxMCw0NywzOSknIHN0cm9rZS13aWR0aD0nMScvPjx0ZXh0IHg9JzE2MScgeT0nOC40JyBmb250LXNpemU9JzUuNCcgZmlsbD0ncmdiKDIxMCw0NywzOSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5maXM8L3RleHQ+PHJlY3QgeD0nMTY4LjcnIHk9JzEuNScgd2lkdGg9JzEyLjYnIGhlaWdodD0nMTAnIHJ4PScxJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzEnLz48L3N2Zz4="
+      }
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Der Ton [f] passt nicht in den Bauplan. Ein Kreuz erhöht ihn um einen [Halbton]. Der neue Ton heißt fis. Schreibe fis in das richtige Feld.",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Das ist die Tonleiter a-Moll. Trage G oder H ein. Tim sagt: „Das ist auch Dur. Die Töne sind ja dieselben wie in C-Dur.“ Hat er recht? Begründe mit dem Bauplan.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMjcnIHdpZHRoPSc5MTAnIGhlaWdodD0nMTM1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHJlY3QgeD0nMC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzcnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5hPC90ZXh0PjxyZWN0IHg9JzE0LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0ncmdiKDIyMiwyMjYsMjMxKScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cmVjdCB4PScyOC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzM1JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+aDwvdGV4dD48cmVjdCB4PSc0Mi4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzQ5JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+YzwvdGV4dD48cmVjdCB4PSc1Ni4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nNzAuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PSc3NycgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmQ8L3RleHQ+PHJlY3QgeD0nODQuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSdyZ2IoMjIyLDIyNiwyMzEpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxyZWN0IHg9Jzk4LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTA1JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZTwvdGV4dD48cmVjdCB4PScxMTIuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxMTknIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5mPC90ZXh0PjxyZWN0IHg9JzEyNi4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nMTQwLjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTQ3JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZzwvdGV4dD48cmVjdCB4PScxNTQuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSdyZ2IoMjIyLDIyNiwyMzEpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxyZWN0IHg9JzE2OC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzE3NScgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmE8L3RleHQ+PHBhdGggZD0nTTguMiAxMy4yIFEgMjEgMTguNCAzMy44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzE2LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cGF0aCBkPSdNMzYuMiAxMy4yIFEgNDIgMTguNCA0Ny44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzM3LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cGF0aCBkPSdNNTAuMiAxMy4yIFEgNjMgMTguNCA3NS44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzU4LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cGF0aCBkPSdNNzguMiAxMy4yIFEgOTEgMTguNCAxMDMuOCAxMy4yJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nLjQnLz48cmVjdCB4PSc4Ni43JyB5PScxNycgd2lkdGg9JzguNicgaGVpZ2h0PSc5JyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHBhdGggZD0nTTEwNi4yIDEzLjIgUSAxMTIgMTguNCAxMTcuOCAxMy4yJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nLjQnLz48cmVjdCB4PScxMDcuNycgeT0nMTcnIHdpZHRoPSc4LjYnIGhlaWdodD0nOScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxwYXRoIGQ9J00xMjAuMiAxMy4yIFEgMTMzIDE4LjQgMTQ1LjggMTMuMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9Jy40Jy8+PHJlY3QgeD0nMTI4LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cGF0aCBkPSdNMTQ4LjIgMTMuMiBRIDE2MSAxOC40IDE3My44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzE1Ni43JyB5PScxNycgd2lkdGg9JzguNicgaGVpZ2h0PSc5JyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PC9zdmc+",
+     "ratio": 0.1484,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxODIgMjcnIHdpZHRoPSc5MTAnIGhlaWdodD0nMTM1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHJlY3QgeD0nMC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzcnIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5hPC90ZXh0PjxyZWN0IHg9JzE0LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0ncmdiKDIyMiwyMjYsMjMxKScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48cmVjdCB4PScyOC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzM1JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+aDwvdGV4dD48cmVjdCB4PSc0Mi4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzQ5JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+YzwvdGV4dD48cmVjdCB4PSc1Ni4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nNzAuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PSc3NycgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmQ8L3RleHQ+PHJlY3QgeD0nODQuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSdyZ2IoMjIyLDIyNiwyMzEpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxyZWN0IHg9Jzk4LjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTA1JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZTwvdGV4dD48cmVjdCB4PScxMTIuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxMTknIHk9JzguNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMiwzMiw0MyknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5mPC90ZXh0PjxyZWN0IHg9JzEyNi4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3JnYigyMjIsMjI2LDIzMSknIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHJlY3QgeD0nMTQwLjInIHk9JzEnIHdpZHRoPScxMy42JyBoZWlnaHQ9JzExJyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTQ3JyB5PSc4LjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjIsMzIsNDMpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+ZzwvdGV4dD48cmVjdCB4PScxNTQuMicgeT0nMScgd2lkdGg9JzEzLjYnIGhlaWdodD0nMTEnIHJ4PScxJyBmaWxsPSdyZ2IoMjIyLDIyNiwyMzEpJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjxyZWN0IHg9JzE2OC4yJyB5PScxJyB3aWR0aD0nMTMuNicgaGVpZ2h0PScxMScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzE3NScgeT0nOC40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIyLDMyLDQzKScgdGV4dC1hbmNob3I9J21pZGRsZScgPmE8L3RleHQ+PHBhdGggZD0nTTguMiAxMy4yIFEgMjEgMTguNCAzMy44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzE2LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScyMScgeT0nMjMuNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+RzwvdGV4dD48cGF0aCBkPSdNMzYuMiAxMy4yIFEgNDIgMTguNCA0Ny44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzM3LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PSc0MicgeT0nMjMuNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+SDwvdGV4dD48cGF0aCBkPSdNNTAuMiAxMy4yIFEgNjMgMTguNCA3NS44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzU4LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PSc2MycgeT0nMjMuNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+RzwvdGV4dD48cGF0aCBkPSdNNzguMiAxMy4yIFEgOTEgMTguNCAxMDMuOCAxMy4yJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nLjQnLz48cmVjdCB4PSc4Ni43JyB5PScxNycgd2lkdGg9JzguNicgaGVpZ2h0PSc5JyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nOTEnIHk9JzIzLjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjEwLDQ3LDM5KScgdGV4dC1hbmNob3I9J21pZGRsZScgPkc8L3RleHQ+PHBhdGggZD0nTTEwNi4yIDEzLjIgUSAxMTIgMTguNCAxMTcuOCAxMy4yJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nLjQnLz48cmVjdCB4PScxMDcuNycgeT0nMTcnIHdpZHRoPSc4LjYnIGhlaWdodD0nOScgcng9JzEnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigyMiwzMiw0MyknIHN0cm9rZS13aWR0aD0nMC4zNScvPjx0ZXh0IHg9JzExMicgeT0nMjMuNCcgZm9udC1zaXplPSc1LjYnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+SDwvdGV4dD48cGF0aCBkPSdNMTIwLjIgMTMuMiBRIDEzMyAxOC40IDE0NS44IDEzLjInIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScuNCcvPjxyZWN0IHg9JzEyOC43JyB5PScxNycgd2lkdGg9JzguNicgaGVpZ2h0PSc5JyByeD0nMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDIyLDMyLDQzKScgc3Ryb2tlLXdpZHRoPScwLjM1Jy8+PHRleHQgeD0nMTMzJyB5PScyMy40JyBmb250LXNpemU9JzUuNicgZmlsbD0ncmdiKDIxMCw0NywzOSknIHRleHQtYW5jaG9yPSdtaWRkbGUnID5HPC90ZXh0PjxwYXRoIGQ9J00xNDguMiAxMy4yIFEgMTYxIDE4LjQgMTczLjggMTMuMicgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9Jy40Jy8+PHJlY3QgeD0nMTU2LjcnIHk9JzE3JyB3aWR0aD0nOC42JyBoZWlnaHQ9JzknIHJ4PScxJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMjIsMzIsNDMpJyBzdHJva2Utd2lkdGg9JzAuMzUnLz48dGV4dCB4PScxNjEnIHk9JzIzLjQnIGZvbnQtc2l6ZT0nNS42JyBmaWxsPSdyZ2IoMjEwLDQ3LDM5KScgdGV4dC1hbmNob3I9J21pZGRsZScgPkc8L3RleHQ+PC9zdmc+"
+      }
+     ]
+    },
+    {
+     "anw": "",
+     "loesung": "Nein. In a-Moll liegen die Halbtonschritte zwischen dem 2. und 3. und dem 5. und 6. Ton. In Dur liegen sie an anderen Stellen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

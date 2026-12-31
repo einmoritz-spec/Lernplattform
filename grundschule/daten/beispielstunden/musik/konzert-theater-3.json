@@ -1,0 +1,849 @@
+{
+ "thema": "musik/konzert-theater",
+ "titel": "Pannenprobe! Wer rettet das Stück vom Kuckuck und vom Esel?",
+ "kurz": "Drei Ensembles wählen Aufgaben aus dem Theater, planen den Ablauf und führen das Lied als Stück in drei Szenen zweimal auf.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Lied in der Gruppe ausdrucksvoll singen und als kleine Szene aufführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-6",
+    "t": "allein und in der Gruppe ausdrucksvoll singen (DB)"
+   }
+  },
+  "kinderziel": "Heute führen wir ein Lied als Theaterstück auf und finden heraus, welche Aufgaben es dafür braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Arbeitsblatt",
+     "mass": "richtig",
+     "inhalt": "Berufe am Theater ihren Aufgaben",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den vorgegebenen Paaren zum Verbinden",
+     "erw": "auch bei Pannen, in denen der Beruf nicht genannt ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für die eigene Szene",
+     "mass": "mit einem Grund",
+     "inhalt": "drei wichtige Aufgaben hinter der Bühne",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Was geht sonst schief?“",
+     "erw": "mit einem Grund, warum eine andere Aufgabe entfallen kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Ensemble",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "Auftritte und Zeichen in einem Ablaufplan",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Stichwort je Zeile",
+     "erw": "mit genauer Angabe, wer wem ein Zeichen gibt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf das Zeichen des dirigierenden Kindes",
+     "mass": "gemeinsam und mit passendem Ausdruck",
+     "inhalt": "eine Strophe von „Der Kuckuck und der Esel“",
+     "op": "vortragen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "im Chor mit dem Liedtext",
+     "erw": "als Kuckuck oder Esel mit eigener Stimme und Haltung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der ersten Vorstellung",
+     "mass": "freundlich und genau",
+     "inhalt": "anderen Ensembles eine Rückmeldung",
+     "op": "geben"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen an der Tafel",
+     "erw": "mit dem Hinweis, wer hinter der Bühne helfen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Pannenprobe",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt vier Freiwilligen heimlich je eine Pannenkarte und kündigt an: „Sehen Sie nun das große Stück vom Kuckuck und vom Esel!“\nLässt die vier die erste Strophe so vorführen und bricht nach der zweiten Zeile lachend ab.\nFragt: „Was ist schiefgegangen? Wer hätte das vorher merken müssen?“\nSammelt die Pannen an der Tafel und nennt das Ziel: „Am Ende der Stunde steht unser eigenes Stück. Ohne diese Pannen.“",
+    "kinder": "Vier Kinder spielen ihre Panne, die anderen schauen zu.\nBenennen: „Einer war zu schnell.“ „Der Kuckuck war gar nicht da.“ „Sie spielten nicht zusammen.“\nVermuten: „Jemand muss den Anfang zeigen.“ „Jemand muss sagen, wann man auftritt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pannenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Liedtext"
+     }
+    ],
+    "kommentar": "Die Pannen sind verabredet, niemand wird bloßgestellt. An jeder hängt eine Aufgabe, die erst auffällt, wenn sie fehlt."
+   },
+   {
+    "phase": "Das Lied sicher singen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Singt die drei Strophen vor und klärt „hub an“ und „fiel ein“.\nÜbt mit der Klasse alle Strophen und zeigt den Einsatz: „eins, zwei, eins, zwei, und“. Auf „und“ kommt „Der“.\nLässt drei Kinder nacheinander Einsatz und Schluss zeigen.\nFragt: „Wie klingt ein Kuckuck, der angibt? Wie klingt ein beleidigter Esel?“",
+    "kinder": "Singen die Strophen mit und achten auf den gemeinsamen Beginn.\nDrei Kinder dirigieren, die Klasse folgt ihrem Zeichen.\nProbieren die Zeile „Das kann ich!“ prahlerisch, beleidigt und schüchtern.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Der Kuckuck und der Esel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Liedtext"
+     }
+    ],
+    "kommentar": "Nur ein sicheres Lied lässt sich spielen. Das Dirigieren wird hier schon als eine der Aufgaben erlebt."
+   },
+   {
+    "phase": "Wer macht was im Theater?",
+    "min": 15,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt das Blatt „Wer macht was im Theater?“ aus.\nLässt Aufgabe 1 und 2 allein lösen und mit dem Nachbarkind vergleichen.\nBildet drei Ensembles mit je etwa acht Kindern. Sie beraten Aufgabe 3 gemeinsam.\nFragt nach: „Welche Panne aus unserer Probe verhindert dieser Beruf?“",
+    "kinder": "Verbinden Berufe und Aufgaben und entscheiden bei den Pannen.\nEinigen sich im Ensemble auf drei Aufgaben und schreiben Gründe auf.\nStreiten sachlich: „Ohne Schminke geht es, ohne Einsatz nicht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Drei Aufgaben für ein echtes Stück verlangen eine Entscheidung. Die Begründung hat Folgen, denn gleich wird so geprobt.",
+    "auftrag": [
+     "15 Minuten",
+     "Löse Aufgabe 1 und 2. Beratet dann Aufgabe 3.",
+     "Erst allein, dann im Ensemble",
+     "Tafelanschrieb mit den Pannen",
+     "Fertig, wenn drei Aufgaben mit Grund feststehen.",
+     "Partnerkontrolle, dann Abstimmung im Ensemble",
+     "Arbeitsblatt „Wer macht was im Theater?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 vollständig, bei Aufgabe 2 die ersten drei Pannen. In Aufgabe 3 schreibt das Kind einen Grund aus der Beratung auf."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle Aufgaben, dazu eine eigene Panne erfinden, bei der zwei Berufe zusammen helfen müssen."
+     }
+    ]
+   },
+   {
+    "phase": "Planen und proben",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Ensemble eine Szenenkarte und einen Ablaufplan. Ensemble 1 spielt Strophe 1, Ensemble 2 Strophe 2, Ensemble 3 Strophe 3.\nSagt: „Erst sieben Minuten planen, dann proben. Haltet euch an eure drei Aufgaben.“\nBesucht jedes Ensemble und fragt das Kind mit der Regie: „Was soll das Publikum über den Esel denken?“\nRuft nach 15 Minuten: „Jetzt einmal ohne Pause!“",
+    "kinder": "Verteilen Rollen und Aufgaben und füllen den Ablaufplan aus.\nProben Auftritt, Lied, Standbild und Abgang.\nVerbessern: „Der Esel muss früher losgehen.“\nKreuzen an, was klappt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Szenenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Liedtext"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Ablaufplan macht die Absprachen sichtbar. Wer nicht singen oder spielen möchte, trägt mit seiner Aufgabe trotzdem das Stück.",
+    "auftrag": [
+     "22 Minuten, davon 7 zum Planen",
+     "Plant eure Szene und probt sie mindestens zweimal.",
+     "Im Ensemble mit etwa acht Kindern",
+     "Szenenkarte, Liedtext, Lehrkraft",
+     "Fertig, wenn ihr ohne Pause durchspielt.",
+     "Die drei Kästchen unten auf dem Ablaufplan",
+     "Arbeitsblatt „Unser Ablaufplan“ und Probe"
+    ],
+    "teile": [
+     {
+      "n": "Auf der Bühne",
+      "t": "Kuckuck und Esel spielen ihre Rolle, der Chor singt. Wer unsicher ist, singt im Chor mit dem Liedtext."
+     },
+     {
+      "n": "Hinter der Bühne",
+      "t": "Drei Kinder übernehmen die gewählten Aufgaben. Sie singen im Chor mit, wenn ihre Aufgabe es erlaubt."
+     }
+    ]
+   },
+   {
+    "phase": "Umbau mit Rhythmus",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt die Rhythmuskarte an die Tafel oder legt sie im Rhythmusbaukasten im 2/4-Takt.\nSpricht und klatscht vor: „ta, ti-ti, ta, ti-ti, ti-ti, ti-ti, ta, ta.“\nErklärt: „Das ist unsere Umbaumusik. Solange sie läuft, wechseln die Ensembles. Mit dem letzten Schlag ist es still.“",
+    "kinder": "Sprechen und klatschen den Rhythmus nach, dann auf den Oberschenkeln.\nÜben einen Wechsel: Ein Ensemble geht ab, das nächste stellt sich auf.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Umbaumusik"
+     },
+     {
+      "typ": "frei",
+      "name": "Rhythmusbaukasten der App (Fach Musik), sonst die Tafel"
+     }
+    ],
+    "kommentar": "Aus drei Szenen wird ein Stück, wenn der Wechsel dazugehört. Zugleich ist die Klasse nach dem langen Proben wieder beieinander."
+   },
+   {
+    "phase": "Erste und zweite Vorstellung",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Eröffnet die Vorstellung. Zwischen den Szenen klatscht das Publikum die Umbaumusik.\nGibt nach dem ersten Durchgang den Satzanfängen Raum: „Gut zu sehen war … Beim nächsten Mal könnt ihr …“\nLässt jedes Ensemble genau eine Sache verändern und startet nach zwei Minuten die zweite Vorstellung.",
+    "kinder": "Führen ihre Szenen nacheinander auf.\nGeben Rückmeldung: „Gut zu sehen war, dass der Esel beleidigt ist. Beim nächsten Mal könnt ihr zusammen anfangen.“\nBeraten eine Änderung und spielen noch einmal.\nVerbeugen sich gemeinsam, auch die Kinder hinter der Bühne.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzanfänge"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die zweite Vorstellung gibt der Rückmeldung einen Sinn. Eine einzige Änderung ist in zwei Minuten zu schaffen."
+   },
+   {
+    "phase": "Reflexion: Wer hat das Stück getragen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Legt die Pannen vom Anfang und die Ablaufpläne in die Mitte.\nFragt: „Welche Panne ist nicht mehr passiert? Wer hat dafür gesorgt?“\nFragt: „Welche Aufgabe würdet ihr beim nächsten Stück dazunehmen?“\nBlitzlicht: „Heute habe ich zum Gelingen beigetragen, indem …“",
+    "kinder": "Antworten: „Alle fingen zusammen an, weil Mia dirigiert hat.“\nSchlagen vor: „Kostüme, damit man den Esel gleich erkennt.“\nNennen ihren eigenen Beitrag in einem Satz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Pannenkarten"
+     }
+    ],
+    "kommentar": "Der Rückblick auf die Pannen zeigt, was jede Aufgabe bewirkt hat. Alle Beiträge zählen, nicht nur die Hauptrollen."
+   }
+  ],
+  "material": "Freie Fläche als Bühne, zwei Stühle markieren den Auftritt links und rechts\nJe Ensemble 1 Klemmbrett oder Buch als Unterlage für den Ablaufplan\nFalls ein Ensemble Kostüm oder Bühnenbild wählt: 3 Bögen Papier, Schere, Klebeband (Papierohren, Schnabel, Baum)\nKeine Instrumente nötig. Wenn vorhanden, 1 Paar Klanghölzer für die Umbaumusik",
+  "notizen": "Plan B\n– Zeit knapp: nur eine Vorstellung, die Rückmeldung gilt dann für das nächste Mal.\n– Kleine Klasse: zwei Ensembles spielen Strophe 1 und 2, Strophe 3 singen alle zusammen als Schluss.\n– Kein Gerät: Die Lehrkraft singt vor und gibt den Anfangston mit der Stimme.\nErwartete Ergebnisse\n– Pannen auf dem Blatt: Hexe Maskenbildner, Geigen Dirigentin, König und Königin Regisseur, Drache Inspizientin, Mantel Kostümbildnerin.\n– Häufig passend sind Dirigat, Regie und Inspizienz. Andere Entscheidungen gelten, wenn der Grund trägt. Das Ensemble merkt beim Proben, was fehlt.\nOrganisation\n– Drei Probenorte, einer darf der Flur sein. Eine Strophe hat 12 Takte und dauert etwa 15 Sekunden.\n– Umbaumusik: vier Takte mit je zwei Schlägen, bei Bedarf wiederholen.\nSicherheit\n– Laufwege auf der Bühne frei halten, nicht auf Tische steigen.",
+  "sachanalyse": "Leitung und Gestaltung\n– Die Dirigentin oder der Dirigent leitet die musikalische Aufführung [[muadirw 1]]\n– Die Regie sorgt für die einheitliche künstlerische Gestaltung und leitet das Stück [[dwdsregie 1]]\n– Das Bühnenbild ist die Ausstattung der Bühne [[mudbuehn 1]]\nHinter der Bühne\n– Die Inspizientin oder der Inspizient sorgt für den reibungslosen Ablauf von Proben und Aufführungen [[mudinsp 1]]\n– Maskenbildnerinnen und Maskenbildner schminken und frisieren die Darstellenden [[mudmaske 1]]\n– Kostümbildnerinnen und Kostümbildner entwerfen die Kostüme [[mudkostb 1]]\n– Am Staatstheater Meiningen arbeiten außerdem Souffleurinnen und Souffleure und Fachleute für Requisite, Beleuchtung, Ton, Bühnentechnik, Schneiderei und Werkstätten [[mudmeins 188–189]]\nStück und Raum\n– Die Handlung ist in Akte gegliedert, die auch Aufzüge heißen [[dwdsakt 1]]\n– Im Opernhaus sitzt das Orchester im Orchestergraben, einem eingelassenen Raum zwischen Bühne und Publikum [[mudgrab 1]]\n– In Klasse 3 und 4 setzen Kinder Ausschnitte aus Musiktheater szenisch um, führen sie auf und geben einander Rückmeldung [[mudflpm 25]]",
+  "lernvoraussetzungen": "Die Kinder singen mehrstrophige Lieder und haben schon kleine Szenen oder Standbilder gespielt. Sie können in einer größeren Gruppe Aufgaben verteilen. Fachwörter aus dem Theater werden nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Strophenlied nach Vorsingen lernen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe verteilen und einhalten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Stichwörter in eine Tabelle schreiben",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eingeplante Schwierigkeit: Nur die Rollen auf der Bühne gelten als wichtig."
+    },
+    {
+     "t": "Eingeplante Schwierigkeit: Regie und Dirigat werden verwechselt, weil beide etwas leiten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Beiträge auf und hinter der Bühne, sodass niemand allein singen muss",
+     "art": "diff"
+    },
+    {
+     "t": "Offene Aufgabe 3 und eine selbst erfundene Panne für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Berufsnamen beim Proben als Anrede benutzen: „Frau Inspizientin, bitte!“",
+     "art": "sprache"
+    },
+    {
+     "t": "Der Ablaufplan gibt der großen Gruppe eine gemeinsame Ordnung",
+     "art": "methode"
+    },
+    {
+     "t": "Drei Probenorte festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Karten drucken und schneiden, je Kind Liedtext und Berufeblatt, je Ensemble einen Ablaufplan kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Das Lied mit Auftakt und Einsatz üben",
+    "tage": 2
+   },
+   {
+    "t": "Bühne und drei Probenorte frei räumen",
+    "tage": 0
+   },
+   {
+    "t": "Bei Interesse eine andere Klasse zur zweiten Vorstellung einladen",
+    "tage": 7
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Pannenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Singe die erste Zeile viel zu früh.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Singe doppelt so schnell wie die anderen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spiele den Esel ganz traurig statt streitlustig.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Du bist der Kuckuck. Komm erst, wenn alle schon singen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Liedtext",
+    "art": "text",
+    "text": "Der Kuckuck und der Esel\nText: August Heinrich Hoffmann von Fallersleben, Melodie: Carl Friedrich Zelter\n\n1. Der Kuckuck und der Esel, die hatten großen Streit,\nwer wohl am besten sänge, wer wohl am besten sänge,\nzur schönen Maienzeit, zur schönen Maienzeit.\n\n2. Der Kuckuck sprach: „Das kann ich!“ und hub gleich an zu schrei’n.\n„Ich aber kann es besser! Ich aber kann es besser!“,\nfiel gleich der Esel ein, fiel gleich der Esel ein.\n\n3. Das klang so schön und lieblich, so schön von fern und nah;\nsie sangen alle beide, sie sangen alle beide:\n„Kuckuck, Kuckuck, i-a! Kuckuck, Kuckuck, i-a!“\n\nhub an: fing an          fiel ein: machte mit"
+   },
+   {
+    "id": "k3",
+    "name": "Szenenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Szene: Der Streit\nIhr singt Strophe 1.\nDas Publikum soll sehen: Jeder hält sich für den Besten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2. Szene: Der Wettstreit\nIhr singt Strophe 2.\nDas Publikum soll sehen: Einer will den anderen übertönen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3. Szene: Das Duett\nIhr singt Strophe 3.\nDas Publikum soll sehen: So schön klingt es gar nicht!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Umbaumusik",
+    "art": "text",
+    "text": "Umbaumusik (2/4-Takt)\n\n|  ta     ti-ti  |  ta     ti-ti  |  ti-ti     ti-ti  |  ta     ta  |\n\nta = eine Viertelnote, ein Schlag\nti-ti = zwei Achtelnoten, zusammen ein Schlag"
+   },
+   {
+    "id": "k5",
+    "name": "Satzanfänge",
+    "art": "text",
+    "text": "Rückmeldung nach der ersten Vorstellung\n\nGut zu sehen war …\nGut zu hören war …\nBeim nächsten Mal könnt ihr …\nDabei kann helfen: Dirigat, Regie, Inspizienz, …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Theater ohne …",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Standbild",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Flüstert jedem Ensemble einen Beruf vom Arbeitsblatt zu: „Zeigt als Standbild ein Theater, in dem genau dieser Beruf fehlt.“\nLässt raten und fragt: „Woran habt ihr es gemerkt?“",
+   "kinder": "Bauen ein Bild, zum Beispiel lauter Figuren, die in verschiedene Richtungen spielen.\nRaten: „Da fehlt die Regie, denn nichts passt zusammen.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Regie, Dirigat und Inspizienz noch verwechselt werden. Die Kinder müssen die Folge einer fehlenden Aufgabe zeigen und nicht nur den Namen wissen. Die Aufführung gelingt auch ohne diesen Zusatz."
+  },
+  "dida": {
+   "exemplar": "„Der Kuckuck und der Esel“ steht für jedes Stück, in dem Musik eine Geschichte erzählt. Drei Strophen geben drei Szenen mit Streit, Steigerung und Schluss. Schon für diese kurze Handlung braucht es Leitung, Gestaltung und Ablauf, also dieselben Aufgaben wie im großen Haus.",
+   "gegenwart": "Viele Viertklässler wirken an Schulfesten, Abschlussfeiern oder Chorauftritten mit. Dabei kann es vorkommen, dass jemand den Einsatz verpasst oder zu früh auf die Bühne läuft. Die Stunde gibt solchen Pannen einen Namen und eine Lösung.",
+   "zukunft": "Einen Ablauf planen und Aufgaben verteilen brauchen die Kinder für die nächste eigene Aufführung und für jedes größere Vorhaben. Zugleich bekommen sie einen Einblick in Berufe rund um Musik und Theater, an den Lerngänge anknüpfen können.",
+   "struktur": "Eine Aufführung ist ein Zusammenspiel: Die Regie bestimmt, was das Publikum sehen soll, das Dirigat hält die Musik zusammen, die Inspizienz sorgt für den Ablauf. Maske, Kostüm und Bühnenbild formen das Aussehen. Fällt eine Aufgabe aus, wirkt sich das auf die anderen aus.",
+   "zugang": "Eine absichtlich misslungene Probe bringt die Klasse zum Lachen und zum Nachdenken. Jede Panne zeigt, was gefehlt hat. Danach haben alle ein gemeinsames Ziel, das am selben Tag zu sehen und zu hören ist.",
+   "reduktion": "Behandelt werden sechs Berufe vom Arbeitsblatt, erprobt werden drei. Souffleuse, Requisite, Beleuchtung und Technik werden nur genannt, wenn Kinder danach fragen. Das Stück ist eine einzige Strophe je Ensemble, damit Zeit für Planung und zweite Vorstellung bleibt. Die Aufgaben sind vereinfacht, der Zweck jeder Aufgabe stimmt.",
+   "methodik": "Die Panne kommt vor den Berufsnamen, weil die Kinder so nach der Aufgabe fragen, bevor sie das Wort lernen. Ein Text über Theaterberufe wäre der kürzere Weg, bliebe aber ohne Folge für das eigene Handeln. Drei große Ensembles statt vieler kleiner Gruppen sind bewusst gewählt: Erst mit acht Kindern wird Leitung wirklich nötig. Der Ablaufplan ist das einzige Schreibprodukt der Probe.",
+   "diff": "Alle singen, planen und führen auf. Basis löst die Zuordnung und drei Pannen und singt im Chor mit Text. Erweitert erfindet eine Panne für zwei Berufe oder spielt eine Solorolle mit eigener Stimme. Entschieden wird beim Vergleichen von Aufgabe 1: Wer Regie und Dirigat vertauscht, bekommt in der Probe eine der beiden Aufgaben und erlebt den Unterschied.",
+   "schwierig": "Alle wollen Kuckuck oder Esel sein: Die Solorollen werden ausgelost oder doppelt besetzt. Ein Ensemble plant zu lange: Nach sieben Minuten beginnt die Probe, der Plan wird dabei ergänzt. Das dirigierende Kind wird übersehen: Es steht zwischen Bühne und Publikum, und niemand singt, bevor alle hinschauen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit dem Arbeitsblatt richtig Berufe am Theater ihren Aufgaben zuordnen.",
+   "Die Schülerinnen und Schüler können für die eigene Szene mit einem Grund drei wichtige Aufgaben hinter der Bühne auswählen.",
+   "Die Schülerinnen und Schüler können im Ensemble in der richtigen Reihenfolge Auftritte und Zeichen in einem Ablaufplan festhalten.",
+   "Die Schülerinnen und Schüler können auf das Zeichen des dirigierenden Kindes gemeinsam und mit passendem Ausdruck eine Strophe von „Der Kuckuck und der Esel“ vortragen.",
+   "Die Schülerinnen und Schüler können nach der ersten Vorstellung freundlich und genau anderen Ensembles eine Rückmeldung geben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wer hilft, wenn im Theater etwas schiefgeht?",
+   "s": {
+    "titel": "Wer macht was im Theater?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Verbinde jeden Beruf mit seiner Aufgabe.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Dirigentin = leitet die Musik\nRegisseur = leitet das Spiel auf der Bühne\nBühnenbildner = plant, wie die Bühne aussieht\nKostümbildnerin = entwirft die Kleidung\nMaskenbildner = schminkt und frisiert\nInspizientin = sorgt für den richtigen Ablauf",
+     "reihe": [
+      3,
+      5,
+      0,
+      4,
+      2,
+      1
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Bei der Probe geht einiges schief. Wer muss helfen? Schreibe den Beruf auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Die Hexe sieht im Gesicht viel zu jung aus.",
+       "[Maskenbildner]"
+      ],
+      [
+       "Die Geigen spielen schneller als die Trompeten.",
+       "[Dirigentin]"
+      ],
+      [
+       "Der König spielt ernst, die Königin albern. Das passt nicht zusammen.",
+       "[Regisseur]"
+      ],
+      [
+       "Der Drache soll gleich auftreten. Er ist noch nicht an der Bühne.",
+       "[Inspizientin]"
+      ],
+      [
+       "Der Zwerg stolpert über seinen langen Mantel.",
+       "[Kostümbildnerin]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,55",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Eure Klasse spielt ein Lied als kleines Theaterstück vor. Ihr könnt nur drei Aufgaben aus dem Theater verteilen. Welche? Worauf verzichtet ihr? Begründet.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Aufgabe",
+       "Warum?"
+      ],
+      [
+       "[Regisseur]",
+       "[Zum Beispiel: Alle sollen wissen, wie sie spielen.]"
+      ],
+      [
+       "[Dirigentin]",
+       "[Wir sollen gemeinsam anfangen zu singen.]"
+      ],
+      [
+       "[Inspizientin]",
+       "[Jeder soll zur richtigen Zeit auf die Bühne gehen.]"
+      ],
+      [
+       "Wir verzichten auf:",
+       "[Maskenbildner, denn wir spielen ohne Schminke.]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ],
+   "von": "ab:musik/konzert-theater#k4"
+  },
+  {
+   "id": "b2",
+   "name": "Ablaufplan für unsere Szene",
+   "s": {
+    "titel": "Unser Ablaufplan",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Verteilt die Rollen und eure drei Aufgaben. Schreibt die Namen auf.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Rolle oder Aufgabe",
+       "Wer?"
+      ],
+      [
+       "Kuckuck",
+       "[ein Kind]"
+      ],
+      [
+       "Esel",
+       "[ein Kind]"
+      ],
+      [
+       "Chor",
+       "[alle anderen Kinder]"
+      ],
+      [
+       "1. Aufgabe: [Dirigentin]",
+       "[ein Kind]"
+      ],
+      [
+       "2. Aufgabe: [Regisseur]",
+       "[ein Kind]"
+      ],
+      [
+       "3. Aufgabe: [Inspizientin]",
+       "[ein Kind]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 2,
+     "kopf": true,
+     "zh": 10,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "75,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Plant eure Szene. Schreibt auf, was wann passiert und wer das Zeichen gibt.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wann?",
+       "Was passiert auf der Bühne?",
+       "Wer gibt das Zeichen?"
+      ],
+      [
+       "vor dem Lied",
+       "[Kuckuck und Esel treten auf.]",
+       "[Inspizientin]"
+      ],
+      [
+       "1. Zeile",
+       "[Beide zeigen: Ich singe besser!]",
+       "[Dirigentin]"
+      ],
+      [
+       "2. und 3. Zeile",
+       "[Beide drehen sich weg.]",
+       "[Dirigentin]"
+      ],
+      [
+       "nach dem letzten Ton",
+       "[Alle bleiben wie ein Foto stehen.]",
+       "[Dirigentin]"
+      ],
+      [
+       "Abgang",
+       "[Alle gehen leise nach links.]",
+       "[Inspizientin]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "kh": 9,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "38,0,48",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Probt zweimal. Kreuzt an, was klappt.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wir fangen gemeinsam an.",
+       "☐"
+      ],
+      [
+       "Alle kommen zur richtigen Zeit.",
+       "☐"
+      ],
+      [
+       "Man versteht jedes Wort.",
+       "☐"
+      ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,20",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

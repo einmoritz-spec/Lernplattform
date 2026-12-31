@@ -1,0 +1,464 @@
+{
+ "thema": "musik/musik-erzaehlt",
+ "titel": "Klipp klapp: Unser Weg zur Mühle, nur aus Klängen",
+ "kurz": "Die Kinder singen von der Mühle, verklanglichen in Gruppen Stationen eines Weges und führen eine Klanggeschichte ohne Worte auf.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Alltagssituationen und Bilder eines Weges in Gruppen verklanglichen und mit Lautstärke und Tempo gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "Alltagssituationen, Bilder oder Bewegungen verklanglichen"
+   }
+  },
+  "kinderziel": "Heute erzählen wir einen Weg nur mit Klängen, und die anderen hören, wo wir sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Stimme, Körper und Instrumenten",
+     "mass": "passend zum Bild der Station",
+     "inhalt": "einen Klang",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Instrument und einem festen Zeichen für Anfang und Ende",
+     "erw": "mit zwei Klängen, die nacheinander einsetzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den Zeichen der Dirigentin oder des Dirigenten",
+     "mass": "deutlich hörbar",
+     "inhalt": "laut und leise sowie langsam und schnell",
+     "op": "spielen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit nur laut und leise",
+     "erw": "mit einem allmählichen Übergang"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Aufführung",
+     "mass": "ohne dazwischenzureden",
+     "inhalt": "die eigene Station an der richtigen Stelle",
+     "op": "spielen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "neben einem Kind, das das Einsatzzeichen mitzeigt",
+     "erw": "mit der Aufgabe, den Einsatz selbst zu geben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Zuhören",
+     "mass": "mit dem Wort laut, leise, langsam oder schnell",
+     "inhalt": "ein Klangmittel einer anderen Gruppe",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf eine Zeichenkarte",
+     "erw": "mit einem Satz, warum das zur Station passt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was hörst du hinter dem Tuch?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht hinter einem Tuch drei Geräusche: Papier knüllen, mit den Fingern auf den Tisch trommeln, zwei Klanghölzer schlagen.\nFragt nach jedem: „Woran denkst du?“\nStellt die Aufgabe: „Heute erzählen wir einen ganzen Weg, ohne ein Wort.“",
+    "kinder": "Schließen die Augen und hören.\nSagen: „Feuer“, „Regen“, „ein Pferd“, „eine Uhr“.\nMerken, dass nicht alle dasselbe hören.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tuch, 1 Blatt Papier, 2 Klanghölzer"
+     }
+    ],
+    "kommentar": "Verschiedene Antworten sind erwünscht. Sie zeigen, dass ein Klang eindeutiger werden muss, wenn er erzählen soll."
+   },
+   {
+    "phase": "Lied: Die Mühle klappert",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Singt die erste Strophe von „Es klappert die Mühle am rauschenden Bach“ vor oder spielt sie in der App ab.\nGibt die Klanghölzer aus: „Nur bei klipp klapp.“\nFragt: „Was erzählt hier die Mühle?“\nSingt mit den Kindern noch einmal, erst leise, dann laut.",
+    "kinder": "Singen mit und schlagen bei „klipp klapp“.\nAntworten: „Sie klappert immer gleich.“\nWer nicht singen mag, spielt nur mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied in der App: Musik, Lieder, „Es klappert die Mühle am rauschenden Bach“"
+     },
+     {
+      "typ": "frei",
+      "name": "Klanghölzer je Paar"
+     }
+    ],
+    "kommentar": "Das „klipp klapp“ ist ein fertiges Beispiel dafür, wie ein Klang ein Ding aus der Welt nachmacht."
+   },
+   {
+    "phase": "Dirigent sein: laut, leise, langsam, schnell",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt die Zeichenkarten auf und zeigt die Zeichen: Hände weit auseinander heißt laut, nah zusammen heißt leise, langsames oder schnelles Kreisen heißt Tempo, Faust heißt Schluss.\nDirigiert Schritte auf den Oberschenkeln.\nLässt zwei Kinder dirigieren.",
+    "kinder": "Patschen nach den Zeichen und hören bei der Faust sofort auf.\nDirigieren selbst, wenn sie wollen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "c2",
+      "name": "Dirigierzeichen"
+     }
+    ],
+    "kommentar": "Die Zeichen werden geübt, bevor sie in der Gruppe gebraucht werden. So bleibt die Gruppenarbeit beim Gestalten."
+   },
+   {
+    "phase": "Gruppen vertonen den Weg",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt fünf Gruppen ein und gibt jeder eine Stationskarte: Losgehen, Wind im Wald, Kuckuck, Bach, Mühle.\nSagt: „Sucht einen Klang. Entscheidet: laut oder leise, langsam oder schnell. Übt Anfang und Ende.“\nGeht herum und fragt: „Woran soll man eure Station hören?“\nGibt nach der halben Zeit ein Zeichen: „Jetzt dreimal üben.“",
+    "kinder": "Probieren Klänge aus, einigen sich und üben.\nLegen fest, wer anfängt und wer die Faust zum Schluss zeigt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "c1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Instrumentenkiste: Handtrommel, Klanghölzer, Glockenspiel, Triangel, Rassel, Zeitungspapier"
+     }
+    ],
+    "kommentar": "Jede Gruppe hat nur ein Bild. Das macht die Entscheidung über Tempo und Lautstärke überschaubar.",
+    "auftrag": [
+     "12 Minuten",
+     "Findet Klänge für eure Station und übt sie.",
+     "In der Gruppe mit vier oder fünf Kindern",
+     "Stationskarte, Dirigierzeichen",
+     "Fertig, wenn ihr dreimal gleich anfangen und aufhören könnt.",
+     "Die Lehrkraft hört jede Gruppe einmal",
+     "Station des Weges vertonen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Klang, gleich gespielt. Ein Kind zeigt Anfang und Faust."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Klänge nacheinander oder ein Übergang, zum Beispiel der Wind, der immer lauter wird. Sie malen dafür ein eigenes Zeichen."
+     }
+    ]
+   },
+   {
+    "phase": "Aufführung: Augen zu, wir gehen zur Mühle",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt die Gruppen in der Reihenfolge des Weges auf.\nSagt: „Wer nicht spielt, hört mit geschlossenen Augen.“\nZeigt jeder Gruppe nur den Einsatz und lässt die ganze Geschichte ohne Unterbrechung laufen.\nAm Ende singen alle den Schluss „klipp klapp“.",
+    "kinder": "Spielen nacheinander ihre Station.\nWarten still, bis sie dran sind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Instrumente der Gruppen"
+     }
+    ],
+    "kommentar": "Ohne Unterbrechung wird aus fünf Klängen eine Geschichte. Das Warten auf den Einsatz gehört zum Musizieren."
+   },
+   {
+    "phase": "Reflexion: Wo waren wir gerade?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „An welcher Stelle wusstest du, wo wir sind? Woran?“\nSchreibt an die Tafel: laut, leise, langsam, schnell, und sammelt je ein Beispiel.\nDaumenprobe: „Unser Weg war zu hören.“",
+    "kinder": "Nennen ein Mittel: „Beim Bach war es leise und gleichmäßig.“\nSagen, was sie beim nächsten Mal ändern würden.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "c2",
+      "name": "Dirigierzeichen"
+     }
+    ],
+    "kommentar": "Die vier Wörter an der Tafel halten fest, womit die Klasse erzählt hat."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Rückweg",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Fragt: „Wir gehen nach Hause. Was hört ihr zuerst?“\nLässt die Gruppen in umgekehrter Reihenfolge spielen, die Schritte am Ende immer langsamer.",
+   "kinder": "Überlegen die Reihenfolge: Mühle, Bach, Kuckuck, Wind, Schritte. Spielen sie und werden am Ende müde und leise.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Instrumente der Gruppen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Aufführung schnell gelingt: Die Kinder müssen die Reihenfolge umdenken und ein Ende gestalten."
+  },
+  "material": "Tuch, Zeitungspapier\nje Paar 2 Klanghölzer\n1 Handtrommel, 1 Glockenspiel, 1 Triangel, 2 Rasseln\n5 Stationskarten, 5 Karten mit Dirigierzeichen",
+  "notizen": "Plan B\n– Wenige Instrumente: Körperinstrumente nehmen. Losgehen mit Patschen, Wind mit der Stimme, Kuckuck rufen, Bach mit Fingerschnippen oder Zungenschnalzen, Mühle mit Klatschen.\n– Lied nicht abspielbar: Die Lehrkraft spricht den Text im Takt, die Kinder klappern.\nErwartetes Ergebnis\n– Fünf kurze Klangbilder in fester Reihenfolge, je mit hörbarem Anfang und Ende.\nSicherheit und Organisation\n– Schlägel bleiben unten, solange gesprochen wird. Triangel und Trommel nie am Ohr anderer spielen.\n– Niemand muss allein singen oder vorspielen.\n– Gruppen möglichst weit auseinander setzen oder eine in den Flur mit Blickkontakt.",
+  "sachanalyse": "Mit Klängen erzählen\n– Programmmusik ist Musik, die bestimmte geschichtliche oder dichterische Vorstellungen ausdrückt [[muaprogm 1]]\n– Die Sprünge der Kängurus im „Karneval der Tiere“ werden schneller und wieder langsamer [[muawskar 6]]\n– Das Löwengebrüll wird mit den steigenden Läufen lauter und mit den fallenden leiser [[muawskar 5]]\n– In den „Vier Jahreszeiten“ ahmt die Musik Vogelstimmen und Gewitter nach [[muahogw 1]]\nFiguren und Klangfarben\n– Bei „Peter und der Wolf“ hat jede Figur eigene Instrumente und eine eigene Melodie [[muanwd 8–9]]\n– Ein wiederkehrendes Motiv für eine Person, Stimmung oder Situation heißt Leitmotiv, der Begriff wird für Opern und sinfonische Dichtungen verwendet [[mualeitm 1]]\n– Programmmusik nutzt, was Hörende mit Klangfarben verbinden: Hörner stehen für das Landleben [[muaobers 17]]\n– Ein vorgegebenes Programm lenkt das Hören auf eine bestimmte Deutung [[muaobers 18]]",
+  "lernvoraussetzungen": "Die Kinder können in einer kleinen Gruppe einen Vorschlag annehmen, Instrumente nach Absprache benutzen und auf ein Schlusszeichen hören. Kurze Wörter auf Karten lesen sie selbst.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Instrumente nach einem Schlusszeichen still ablegen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "laut und leise unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "sich zu viert auf einen Vorschlag einigen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je mehr und je lauter, desto besser klingt die Geschichte."
+    },
+    {
+     "t": "Ein Klang bedeutet für alle dasselbe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ein Klang mit festem Zeichen für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Übergänge und eigenes Zeichen für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter laut, leise, langsam, schnell beim Dirigieren sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Instrumentenkiste und Platz je Gruppe vorbereiten",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Instrumente für fünf Gruppen zusammenstellen",
+    "tage": 1
+   },
+   {
+    "t": "Stationskarten und Dirigierzeichen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Das Lied in der App anhören und das „klipp klapp“ selbst mitschlagen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "c1",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Losgehen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "2 Wind im Wald",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "3 Kuckuck",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "4 Der Bach",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "5 Die Mühle",
+      "r": "",
+      "bild": "zeichen:haus"
+     }
+    ]
+   },
+   {
+    "id": "c2",
+    "name": "Dirigierzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "laut: Hände weit",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "leise: Hände nah",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "langsam kreisen",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "schnell kreisen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Faust: Schluss",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Weg zur Mühle steht für jede Geschichte, die sich in eine Folge von Situationen zerlegen lässt. An fünf Stationen erfahren die Kinder, dass Erzählen mit Klängen zwei Dinge braucht: einen passenden Klang je Situation und eine Reihenfolge, der man folgen kann.",
+   "gegenwart": "Die Kinder machen beim Spielen Motoren, Türen und Regen mit dem Mund nach und hören Geschichten, in denen Geräusche dazukommen. In dieser Stunde tun sie das geplant, mit Absprachen in der Gruppe und vor Zuhörenden.",
+   "zukunft": "Wer selbst entschieden hat, ob der Wind leise beginnt oder laut, hört solche Entscheidungen später auch in Orchesterstücken. Hörspiel und Klanggeschichte in höheren Klassen und das Spielen nach Zeichen bauen direkt darauf auf.",
+   "struktur": "Die Situation bestimmt die Wahl: Schritte brauchen Gleichmaß, der Wind einen Übergang, der Vogel eine kurze Tonfolge mit Pause. Erst die Reihenfolge verbindet die Einzelklänge. Lautstärke und Tempo sind die beiden Regler, an denen jede Gruppe drehen kann.",
+   "zugang": "Das Geräuschrätsel macht fraglich, ob Klänge eindeutig sind. Das Mühlenlied zeigt danach ein Geräusch, das alle wiedererkennen, weil Wort und Schlag zusammenpassen. Von dort ist der Schritt zum eigenen Weg klein und lohnend.",
+   "reduktion": "Ausgewählt sind nur Lautstärke und Tempo. Tonhöhe, Form und Notenschrift bleiben weg. Die Zeichen für laut und leise sind vereinbarte Handzeichen und keine Fachzeichen. Dass ein Klang „wie Wind“ ist, bleibt eine Verabredung der Klasse und keine feste Bedeutung.",
+   "methodik": "Lied und Dirigierspiel liegen vor der Gruppenarbeit, damit Klang nachahmen und Zeichen beachten schon geübt sind. Fünf kleine Aufträge statt einer langen Geschichte je Gruppe halten die Probezeit kurz. Die Aufführung mit geschlossenen Augen prüft, ob das Ohr allein folgen kann.",
+   "diff": "Alle singen oder spielen das Lied, folgen den Zeichen und spielen eine Station. Basis: ein gleichbleibender Klang und Hilfe beim Einsatz. Erweitert: zwei Klänge oder ein Übergang, dazu ein selbst gemaltes Zeichen. Entschieden wird nach vier Minuten Probe: Gruppen, die schon gleichzeitig enden, bekommen den Übergang.",
+   "schwierig": "Alle spielen durcheinander: Faustzeichen, dann ein Kind nach dem anderen vormachen lassen. Eine Gruppe wählt nur das lauteste Instrument: fragen, wie der Bach wirklich klingt, und zwei Varianten vergleichen. Streit um ein Instrument: nach jedem Durchgang tauschen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Stimme, Körper und Instrumenten passend zum Bild der Station einen Klang erfinden.",
+   "Die Schülerinnen und Schüler können nach den Zeichen der Dirigentin oder des Dirigenten deutlich hörbar laut und leise sowie langsam und schnell spielen.",
+   "Die Schülerinnen und Schüler können in der Aufführung ohne dazwischenzureden die eigene Station an der richtigen Stelle spielen.",
+   "Die Schülerinnen und Schüler können nach dem Zuhören mit dem Wort laut, leise, langsam oder schnell ein Klangmittel einer anderen Gruppe benennen."
+  ]
+ },
+ "blaetter": []
+}

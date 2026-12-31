@@ -1,0 +1,676 @@
+{
+ "thema": "musik/musik-malen",
+ "titel": "Hinauf, hinunter, gleich: Deine Stimme legt eine Spur",
+ "kurz": "Die Kinder singen Linien, zeichnen den Weg ihrer Stimme und legen im Hörrätsel mit einem Wollfaden, was das Partnerkind singt.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Den Weg der eigenen Stimme in Linien und Punkten notieren und wieder singen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-17",
+    "t": "Klangverläufe und musikalische Strukturen in bildhafter Form notieren"
+   }
+  },
+  "kinderziel": "Heute zeichne ich, wohin meine Stimme geht, und singe, was andere gezeichnet haben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Zeigefinger auf dem Blatt",
+     "mass": "im gleichen Tempo",
+     "inhalt": "eine vorgegebene Linie",
+     "op": "singen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an den Linien A bis C mit der Klasse zusammen",
+     "erw": "auch an Linie D und an einer selbst gelegten Spur allein"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "mit Höhe und Pause an der richtigen Stelle",
+     "inhalt": "den Weg einer Stimme",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in Aufgabe 1 und 2, zuerst mit dem Finger in der Luft",
+     "erw": "auch in Aufgabe 3 mit einer Lücke für die Pause"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach zweimaligem Hören",
+     "mass": "mit Anfang und Ende in der richtigen Höhe",
+     "inhalt": "die gesungene Spur mit einem Faden",
+     "op": "legen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "bei Karten mit einem einzigen Bogen oder einer geraden Linie",
+     "erw": "bei Karten mit Punkten, Pausen oder Richtungswechsel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der fertigen Fadenspur",
+     "mass": "mit den Wörtern hoch, tief, hinauf und hinunter",
+     "inhalt": "den Weg der Stimme",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Meine Stimme geht …“",
+     "erw": "mit Anfang, Mitte und Ende der Spur"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Seil, das singt",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ohne Worte ein Seil in einem großen Bogen auf den Boden, von der Klasse aus gesehen von links nach rechts: unten beginnen, in der Mitte hinauf, wieder hinunter.\nGeht am Seil entlang und lässt die Stimme auf „u“ mitgleiten. Bleibt stehen, die Stimme bleibt auch stehen.\nWartet auf Vermutungen und fragt: „Was hat das Seil mit meiner Stimme zu tun?“\nLässt zwei Kinder gehen, die Klasse singt mit. Nennt das Ziel: „Heute zeichnen wir, wohin die Stimme geht.“",
+    "kinder": "Schauen und hören zu.\nVermuten: „Oben am Seil klingt es hoch.“, „Wenn du stehst, bleibt der Ton gleich.“\nZwei Kinder gehen am Seil, alle anderen singen auf „u“ und schauen auf die Füße.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Seil oder dicke Schnur, etwa 4 Meter"
+     }
+    ],
+    "kommentar": "Die Regel wird entdeckt und nicht angesagt. Wer das Seil abgeht, spürt, dass die Spur von links nach rechts Zeit braucht."
+   },
+   {
+    "phase": "Vier Spuren singen",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Singen und Musizieren",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt die vier Spurkarten auf und fährt jede langsam mit dem Finger ab.\nSagt: „Fahrt auf eurem Blatt mit. Der Finger führt, die Stimme folgt.“ Singt dabei auch die hohen Stellen leise.\nFragt nach jeder Linie: „Wo war deine Stimme am Anfang? Wo war sie am Ende?“\nGibt Aufgabe 1 frei und vergleicht: „Zeigt mit der Hand in der Luft, was bei B passiert.“",
+    "kinder": "Singen die Linien A bis D auf „u“ und fahren sie auf dem Blatt nach.\nAntworten: „Bei C fängt sie tief an und hört hoch auf.“\nTragen in Aufgabe 1 die Buchstaben ein und zeigen die Wege mit der Hand.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spurkarten für die Tafel"
+     }
+    ],
+    "kommentar": "Finger und Stimme bewegen sich gleichzeitig. So wird aus dem Strich eine Anweisung und nicht nur ein Bild."
+   },
+   {
+    "phase": "Vom Satz zur Spur",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest Aufgabe 2, Spur 1 vor und zeichnet sie nur mit der Hand in die Luft.\nGibt den Auftrag: „Erst in der Luft, dann auf dem Blatt, dann singen.“\nAchtet auf den Anfang der Linie: „Deine Stimme beginnt hoch. Wo muss der Stift beginnen?“\nKlärt am Ende gemeinsam: „Wie sieht man auf dem Papier, dass die Stimme kurz nichts tut?“",
+    "kinder": "Zeichnen Spur 1 und 2 in das Feld und singen sie dem Partnerkind vor.\nDas Partnerkind fährt beim Zuhören mit dem Finger auf dem Blatt mit und sagt, ob es passt.\nAntworten: „Da ist nichts gemalt.“, „Da ist eine Lücke.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Singen prüft die Zeichnung. Das Partnerkind muss nicht wissen, was richtig ist, es hört und fährt mit.",
+    "auftrag": [
+     "8 Minuten, danach gemeinsam über die Lücke sprechen",
+     "Lies den Satz, zeichne die Spur und singe sie vor.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Luftzeichnen, Spurkarten an der Tafel",
+     "Fertig, wenn Spur 1 und 2 gezeichnet und gesungen sind.",
+     "Das Nachbarkind fährt beim Singen mit dem Finger mit",
+     "Arbeitsblatt „Deine Stimme malt Linien“, Aufgabe 2 und 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 2. Die Lehrkraft oder das Nachbarkind liest den Satz vor, beide zeichnen ihn zuerst in die Luft."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach Aufgabe 2 den Fehler in Jans Bild finden, aufschreiben und das Bild richtig zeichnen."
+     }
+    ]
+   },
+   {
+    "phase": "Hörrätsel mit Faden",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Macht eine Runde mit einem Kind vor: Karte ziehen, verdeckt halten, zum Vergleich kurz den eigenen tiefen Ton summen, dann die Karte zweimal singen. Das andere Kind legt.\nErklärt die Regel: „Nicht zeigen, nicht reden, nur singen. Danach die Karte daneben legen.“\nGeht umher und fragt bei Unterschieden: „Lag es am Singen oder am Hören? Singt es noch einmal.“\nKündigt nach 9 Minuten an: „Klebt jetzt eure schönste Spur auf.“",
+    "kinder": "Ein Kind summt seinen tiefen Ton und singt dann die Karte zweimal, das andere legt den Faden auf das Legefeld.\nVergleichen Karte und Faden, singen bei Unterschieden noch einmal und tauschen die Rollen.\nKleben eine Fadenspur mit dem Klebestift fest.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rätselkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rätselkarten Erweitert"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Legefeld"
+     },
+     {
+      "typ": "frei",
+      "name": "Wollfäden und Papierkügelchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebestifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Nur die Stimme trägt die Nachricht. Stimmen Faden und Karte überein, hat die Spur wirklich etwas mitgeteilt.",
+    "auftrag": [
+     "Nach dem Vormachen 10 Minuten, die letzten 3 zum Aufkleben",
+     "Summe deinen tiefen Ton. Singe dann deine Karte zweimal. Dein Partnerkind legt, was es hört.",
+     "Zu zweit, nach jeder Karte Rollentausch",
+     "Noch einmal singen lassen, Spurkarten an der Tafel",
+     "Fertig, wenn jedes Kind zweimal gelegt hat und eine Spur klebt.",
+     "Karte neben den Faden legen und vergleichen",
+     "Hörrätsel und aufgeklebte Fadenspur"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sechs Karten mit einer Linie ohne Unterbrechung. Zum Legen reicht der lange Faden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sechs Karten mit Punkten, Pausen oder Richtungswechsel. Dafür liegen zwei kurze Fäden und drei Papierkügelchen bereit."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welche Spur ist das?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hängt drei Fadenspuren nebeneinander und singt eine davon: „Welche war das? Beschreibt sie.“\nStimmt „Summ, summ, summ“ an und wiederholt nur die ersten drei Töne: „Wohin geht das Lied hier?“\nSingt mit der Klasse die ganze Strophe, alle zeigen die ersten drei Töne mit der Hand.\nFragt: „Kannst du zeichnen, wohin deine Stimme geht?“ und lässt den Daumen zeigen.",
+    "kinder": "Zeigen auf eine Spur und sagen: „Meine Stimme geht erst hinauf und bleibt dann hoch.“\nHören und zeigen drei Stufen hinunter, vergleichen mit Linie A.\nSingen das Lied und schätzen sich mit dem Daumen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Fadenspuren der Kinder"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Summ, summ, summ“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das bekannte Lied zeigt, dass die Spur auch in richtigen Melodien steckt. Das Beschreiben sichert die vier Wörter der Stunde."
+   }
+  ],
+  "material": "Lehrkraft: 1 Seil oder dicke Schnur (etwa 4 Meter), Magnete\nJe Paar: 1 Wollfaden (30 cm), 2 kurze Wollfäden (je 12 cm), 3 Papierkügelchen, 1 Klebestift\nJe Kind: Bleistift, Arbeitsblatt\nFür die Reserve: nichts zusätzlich",
+  "notizen": "Plan B\n– Kein Gerät für das Liederbuch: Das Lied ohne Begleitung singen, es ist nur Zugabe.\n– Zu laut beim Hörrätsel: Die Hälfte der Paare geht in den Flur oder alle summen statt zu singen.\n– Keine Wolle: Die Spur mit dem Finger auf das Legefeld zeichnen und danach mit Buntstift.\nErwartete Ergebnisse\n– Aufgabe 1: gleich B, hinunter A, hinauf und wieder hinunter D.\n– Aufgabe 2: Spur 1 fällt und bleibt unten, Spur 2 hat zwei Punkte unten und einen Strich oben.\n– Aufgabe 3: Die Pause fehlt, an ihrer Stelle muss eine Lücke sein.\n– „Summ, summ, summ“ beginnt mit drei Tönen, die abwärts gehen.\nOrganisation\n– Jedes Kind wählt seine eigene bequeme Höhe. Hoch und tief gelten im Vergleich zum eigenen tiefen Ton, der vor jeder Rätselkarte gesummt wird. Sonst sind die gerade hohe und die gerade tiefe Linie nicht zu unterscheiden.",
+  "sachanalyse": "Hoch und tief auf dem Papier\n– Klänge lassen sich an einer waagrechten Zeitachse anordnen, höhere stehen dann weiter oben als tiefere [[mudnrwhp 1]]\n– Auch eine Partitur wirkt wie ein Koordinatensystem: senkrecht die Tonhöhe, waagrecht der Verlauf in der Zeit [[mudoenot 1]]\n– Für Impulse eignen sich Punkte, für gleichbleibende Klänge rechteckige Flächen [[mudnrwhp 1]]\n– Feste Regeln hat die grafische Notation so gut wie keine [[mudomtgr 1]]\n– Nur einige wenige Zeichen haben sich allgemein durchgesetzt, etwa für gleitende Töne [[mudoenot 1]]\nWas die Stimme kann\n– Beim Glissando gleitet der Klang über mehrere Töne auf- oder abwärts [[mudgoll 25]]\n– Ein Liegeklang hält lang und gleichmäßig an [[mudgoll 25]]\n– Ein Punktklang ist sehr kurz [[mudgoll 25]]\n– Eine Klanglinie ist eine zusammenhängende Tonfolge, zum Beispiel mit der Stimme [[mudgoll 25]]\n– Je schneller ein Körper schwingt, desto höher ist der Ton [[ubaknall 6]]",
+  "lernvoraussetzungen": "Kurze Sätze werden gelesen. Hohe und tiefe Töne sind aus dem Singen vertraut, die Wörter dafür werden in der Stunde gefestigt. „Summ, summ, summ“ ist aus dem Singen bekannt. Noten sind nicht nötig. Arbeiten zu zweit mit Rollentausch ist geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit der Stimme auf einem Ton bleiben und gleiten",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen und danach handeln",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter hoch und tief verwenden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Hoch und laut könnten verwechselt werden. Darum wird beim Vormachen leise hoch und leise tief gesungen."
+    },
+    {
+     "t": "Die Pause könnte als Strich gezeichnet werden, weil das Zeichnen einer Lücke ungewohnt ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rätselkarten in zwei Stufen",
+     "art": "diff"
+    },
+    {
+     "t": "Aufgabe 3 für Kinder, die Spur 1 und 2 sicher zeichnen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfang „Meine Stimme geht …“ an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Fäden zugeschnitten in Umschlägen je Paar",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Spurkarten, Rätselkarten und Legefelder drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Je Paar einen Umschlag packen: 1 Faden (30 cm), 2 Fäden (je 12 cm), 3 Papierkügelchen",
+    "tage": 1
+   },
+   {
+    "t": "Seil bereitlegen und die vier Linien auf „u“ einmal selbst singen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Spurkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 15C40 15 60 45 88 45'/></svg>"
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 45H88'/></svg>"
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 45C40 45 60 15 88 15'/></svg>"
+     },
+     {
+      "v": "D",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 45C32 45 34 15 50 15S68 45 88 45'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rätselkarten Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 45C40 45 60 15 88 15'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 15C40 15 60 45 88 45'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 15H88'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 45H88'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 45C32 45 34 15 50 15S68 45 88 45'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 15C32 15 34 45 50 45S68 15 88 15'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rätselkarten Erweitert",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 15H40M60 45H88'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 45H40M60 15H88'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><circle cx='18' cy='45' r='2.5' fill='black'/><circle cx='34' cy='45' r='2.5' fill='black'/><circle cx='50' cy='45' r='2.5' fill='black'/><path d='M64 15H90'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><circle cx='20' cy='15' r='2.5' fill='black'/><circle cx='50' cy='30' r='2.5' fill='black'/><circle cx='80' cy='45' r='2.5' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 45C28 45 34 15 46 15H88'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 60' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 15h92M4 45h92' stroke-width='0.7' stroke-dasharray='3 3'/><path d='M12 15H46C58 15 64 45 72 45H88'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Legefeld",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 14,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 14h132M22 58h132' stroke-width='1' stroke-dasharray='4 4'/><g fill='black' stroke='none' font-family='sans-serif' font-size='8'><text x='1' y='17'>hoch</text><text x='1' y='61'>tief</text></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wohin geht deine Stimme?\n\nhoch   (Spurkarten A, B, C, D nebeneinander hängen)\n\ntief\n\nhinauf          hinunter          gleich          Pause: eine Lücke\n\nMeine Stimme geht …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Spuren hintereinander",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Lässt zwei Paare ihre Legefelder nebeneinander schieben: „Aus zwei Spuren wird ein langes Stück.“\nFragt: „Klingt es anders, wenn ihr die Felder tauscht?“",
+   "kinder": "Singen beide Spuren ohne Pause hintereinander, ein Kind zeigt mit.\nTauschen die Felder und beschreiben: „Jetzt hört es tief auf.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Legefeld"
+    }
+   ],
+   "kommentar": "Die Leserichtung wird zur Reihenfolge im Stück. Lohnt sich, wenn das Aufkleben schnell ging. Das Ziel der Stunde ist auch ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Die gezeichnete Spur der Stimme steht für jede Schrift, die Tonhöhe zeigt: Oben heißt hoch, unten heißt tief, gelesen wird von links nach rechts. An einem gleitenden Ton auf „u“ sieht man das ohne Notenlinien und ohne Notennamen.",
+   "gegenwart": "Beim Singen, Rufen und Nachmachen von Sirenen gleitet die Stimme der Kinder ständig hinauf und hinunter. In dieser Stunde verfolgen sie diesen Weg bewusst. Im Liederbuch sehen sie Noten, die ebenfalls steigen und fallen.",
+   "zukunft": "Wer eine Spur singen kann, liest später leichter, ob eine Melodie steigt, fällt oder gleich bleibt. Darauf bauen Tonschritt und Tonsprung, das Fünfliniensystem und in Klasse 3 die Partitur mit mehreren Zeilen auf.",
+   "struktur": "Zwei Richtungen ordnen das Bild. Senkrecht steht die Tonhöhe, waagrecht die Zeit. Fehlt der Strich, schweigt die Stimme. Erst beides zusammen macht aus einer Zeichnung eine Anweisung, der eine andere Stimme folgen kann.",
+   "zugang": "Das Seil auf dem Boden macht die Tonhöhe begehbar, ohne ein Wort der Erklärung. Fragwürdig wird die Sache im Hörrätsel: Kann ich nur mit meiner Stimme so genau singen, dass mein Partnerkind dieselbe Linie legt?",
+   "reduktion": "Ausgewählt sind Höhe, Verlauf und Pause. Lautstärke, Klangfarbe und genaue Töne bleiben weg. Hoch und tief gelten nur im Vergleich zum eigenen tiefen Ton. Das ist vereinfacht, bleibt aber richtig, weil höhere Klänge im Bild weiter oben stehen als tiefere. Das Wort Glissando brauchen die Kinder nicht.",
+   "methodik": "Zuerst wird gesungen, dann gezeichnet, dann nach Gehör gelegt. So wechselt die Richtung vom Bild zum Klang und wieder zum Bild. Der Faden ist besser als der Stift, weil man ihn beim zweiten Hören verschieben kann, ohne zu radieren. Partnerarbeit gibt jedem Kind viele Singgelegenheiten, die im Klassenkreis fehlen würden.",
+   "diff": "Alle singen die Linien A bis D, zeichnen Aufgabe 2 und spielen das Hörrätsel. Basis hat Karten mit einer durchgehenden Linie und den langen Faden. Erweitert hat Karten mit Punkten und Pausen und zusätzlich Aufgabe 3. Entschieden wird bei Aufgabe 2: Wer Spur 2 mit zwei Punkten und einem Strich zeichnet, nimmt die schwierigen Karten.",
+   "schwierig": "Ein Kind singt lauter statt höher: leise vorsingen und mit der Hand steigen lassen. Ein Kind mag nicht allein singen: Es legt zuerst und singt danach im Duett mit dem Partnerkind. Der Faden passt nicht zur Karte: Beide singen die Karte gemeinsam und schieben den Faden dabei zurecht."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit dem Zeigefinger auf dem Blatt im gleichen Tempo eine vorgegebene Linie singen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt mit Höhe und Pause an der richtigen Stelle den Weg einer Stimme zeichnen.",
+   "Die Schülerinnen und Schüler können nach zweimaligem Hören mit Anfang und Ende in der richtigen Höhe die gesungene Spur mit einem Faden legen.",
+   "Die Schülerinnen und Schüler können an der fertigen Fadenspur mit den Wörtern hoch, tief, hinauf und hinunter den Weg der Stimme beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Hoch und tief: Male, was deine Stimme macht",
+   "s": {
+    "titel": "Deine Stimme malt Linien",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Singe auf „u“. Fahre jede Linie mit dem Finger nach.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTAgMTU4JyB3aWR0aD0nODkwJyBoZWlnaHQ9JzE1OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzY4JyB5PSc3NC44OCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snID5ob2NoPC90ZXh0Pjx0ZXh0IHg9JzY4JyB5PScxMzUuMzYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdlbmQnIGZpbGw9J2JsYWNrJyA+dGllZjwvdGV4dD48cmVjdCB4PSc4NCcgeT0nNDAnIHdpZHRoPScxOTAnIGhlaWdodD0nMTEyJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHBhdGggZD0nTTkwIDY2Ljg4SDI2OE05MCAxMjcuMzZIMjY4JyBzdHJva2U9J3JnYigxNzAsMTcwLDE3MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nNyA3Jy8+PHRleHQgeD0nMTc5LjAnIHk9JzMwJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkE8L3RleHQ+PHJlY3QgeD0nMjg4JyB5PSc0MCcgd2lkdGg9JzE5MCcgaGVpZ2h0PScxMTInIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzIuNScgLz48cGF0aCBkPSdNMjk0IDY2Ljg4SDQ3Mk0yOTQgMTI3LjM2SDQ3Micgc3Ryb2tlPSdyZ2IoMTcwLDE3MCwxNzApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzcgNycvPjx0ZXh0IHg9JzM4My4wJyB5PSczMCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz5CPC90ZXh0PjxyZWN0IHg9JzQ5MicgeT0nNDAnIHdpZHRoPScxOTAnIGhlaWdodD0nMTEyJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHBhdGggZD0nTTQ5OCA2Ni44OEg2NzZNNDk4IDEyNy4zNkg2NzYnIHN0cm9rZT0ncmdiKDE3MCwxNzAsMTcwKScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc3IDcnLz48dGV4dCB4PSc1ODcuMCcgeT0nMzAnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+QzwvdGV4dD48cmVjdCB4PSc2OTYnIHk9JzQwJyB3aWR0aD0nMTkwJyBoZWlnaHQ9JzExMicgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMi41JyAvPjxwYXRoIGQ9J003MDIgNjYuODhIODgwTTcwMiAxMjcuMzZIODgwJyBzdHJva2U9J3JnYigxNzAsMTcwLDE3MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nNyA3Jy8+PHRleHQgeD0nNzkxLjAnIHk9JzMwJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkQ8L3RleHQ+PHBhdGggZD0nTTEwNCA2Ni44OEMxNjQgNjYuODggMTk0IDEyNy4zNiAyNTQgMTI3LjM2JyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNMzA4IDEyNy4zNkg0NTgnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J001MTIgMTI3LjM2QzU3MiAxMjcuMzYgNjAyIDY2Ljg4IDY2MiA2Ni44OCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PHBhdGggZD0nTTcxNiAxMjcuMzZDNzU2IDEyNy4zNiA3NTYgNjYuODggNzkxIDY2Ljg4UzgyNiAxMjcuMzYgODY2IDEyNy4zNicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9zdmc+",
+     "ratio": 0.1775,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Was macht die Stimme? Schreibe den Buchstaben.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Sie geht hinauf.",
+       "C",
+       "Sie bleibt gleich.",
+       "[B]"
+      ],
+      [
+       "Sie geht hinunter.",
+       "[A]",
+       "Sie geht hinauf und wieder hinunter.",
+       "[D]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": false,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "52,18,0,18",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Zeichne, was die Stimme macht. Singe es dann.\n1: Sie beginnt hoch. Sie geht hinunter. Dann bleibt sie tief.\n2: Zwei kurze Töne sind tief. Dann ist ein langer Ton hoch.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTAgMTU4JyB3aWR0aD0nODkwJyBoZWlnaHQ9JzE1OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzY4JyB5PSc3NC44OCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snID5ob2NoPC90ZXh0Pjx0ZXh0IHg9JzY4JyB5PScxMzUuMzYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdlbmQnIGZpbGw9J2JsYWNrJyA+dGllZjwvdGV4dD48cmVjdCB4PSc4NCcgeT0nNDAnIHdpZHRoPSczOTQnIGhlaWdodD0nMTEyJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHBhdGggZD0nTTkwIDY2Ljg4SDQ3Mk05MCAxMjcuMzZINDcyJyBzdHJva2U9J3JnYigxNzAsMTcwLDE3MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nNyA3Jy8+PHRleHQgeD0nMjgxLjAnIHk9JzMwJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE8L3RleHQ+PHJlY3QgeD0nNDkyJyB5PSc0MCcgd2lkdGg9JzM5NCcgaGVpZ2h0PScxMTInIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzIuNScgLz48cGF0aCBkPSdNNDk4IDY2Ljg4SDg4ME00OTggMTI3LjM2SDg4MCcgc3Ryb2tlPSdyZ2IoMTcwLDE3MCwxNzApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzcgNycvPjx0ZXh0IHg9JzY4OS4wJyB5PSczMCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4yPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.1775,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTAgMTU4JyB3aWR0aD0nODkwJyBoZWlnaHQ9JzE1OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzY4JyB5PSc3NC44OCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snID5ob2NoPC90ZXh0Pjx0ZXh0IHg9JzY4JyB5PScxMzUuMzYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdlbmQnIGZpbGw9J2JsYWNrJyA+dGllZjwvdGV4dD48cmVjdCB4PSc4NCcgeT0nNDAnIHdpZHRoPSczOTQnIGhlaWdodD0nMTEyJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHBhdGggZD0nTTkwIDY2Ljg4SDQ3Mk05MCAxMjcuMzZINDcyJyBzdHJva2U9J3JnYigxNzAsMTcwLDE3MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nNyA3Jy8+PHRleHQgeD0nMjgxLjAnIHk9JzMwJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE8L3RleHQ+PHJlY3QgeD0nNDkyJyB5PSc0MCcgd2lkdGg9JzM5NCcgaGVpZ2h0PScxMTInIHJ4PSc4JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoOTAsOTAsOTApJyBzdHJva2Utd2lkdGg9JzIuNScgLz48cGF0aCBkPSdNNDk4IDY2Ljg4SDg4ME00OTggMTI3LjM2SDg4MCcgc3Ryb2tlPSdyZ2IoMTcwLDE3MCwxNzApJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzcgNycvPjx0ZXh0IHg9JzY4OS4wJyB5PSczMCcgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4yPC90ZXh0PjxwYXRoIGQ9J00xMTQgNjYuODhDMTk0IDY2Ljg4IDIxNCAxMjcuMzYgMjk0IDEyNy4zNkg0NDknIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIwMCwzMCw0NSknIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxjaXJjbGUgY3g9JzU0MicgY3k9JzEyNy4zNicgcj0nMTEnIGZpbGw9J3JnYigyMDAsMzAsNDUpJy8+PGNpcmNsZSBjeD0nNjEyJyBjeT0nMTI3LjM2JyByPScxMScgZmlsbD0ncmdiKDIwMCwzMCw0NSknLz48cGF0aCBkPSdNNjc3IDY2Ljg4SDg1NycgZmlsbD0nbm9uZScgc3Ryb2tlPSdyZ2IoMjAwLDMwLDQ1KScgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnIC8+PC9zdmc+",
+       "ratio": 0.1775
+      }
+     ]
+    },
+    {
+     "anw": "Jan singt hoch. Er macht eine **Pause**. Dann singt er tief. Was ist an seinem Bild falsch? Schreibe es auf. Zeichne es richtig.",
+     "loesung": "Die Pause fehlt. Dort muss eine Lücke sein.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTAgMTU4JyB3aWR0aD0nODkwJyBoZWlnaHQ9JzE1OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzY4JyB5PSc3NC44OCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snID5ob2NoPC90ZXh0Pjx0ZXh0IHg9JzY4JyB5PScxMzUuMzYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdlbmQnIGZpbGw9J2JsYWNrJyA+dGllZjwvdGV4dD48cmVjdCB4PSc4NCcgeT0nNDAnIHdpZHRoPSczOTQnIGhlaWdodD0nMTEyJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHBhdGggZD0nTTkwIDY2Ljg4SDQ3Mk05MCAxMjcuMzZINDcyJyBzdHJva2U9J3JnYigxNzAsMTcwLDE3MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nNyA3Jy8+PHRleHQgeD0nMjgxLjAnIHk9JzMwJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkphbnMgQmlsZDwvdGV4dD48cmVjdCB4PSc0OTInIHk9JzQwJyB3aWR0aD0nMzk0JyBoZWlnaHQ9JzExMicgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMi41JyAvPjxwYXRoIGQ9J000OTggNjYuODhIODgwTTQ5OCAxMjcuMzZIODgwJyBzdHJva2U9J3JnYigxNzAsMTcwLDE3MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nNyA3Jy8+PHRleHQgeD0nNjg5LjAnIHk9JzMwJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPnJpY2h0aWc8L3RleHQ+PHBhdGggZD0nTTExNCA2Ni44OEgyNjlMMjk5IDEyNy4zNkg0NDknIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjwvc3ZnPg==",
+     "ratio": 0.1775,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTAgMTU4JyB3aWR0aD0nODkwJyBoZWlnaHQ9JzE1OCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzY4JyB5PSc3NC44OCcgZm9udC1zaXplPScyNicgdGV4dC1hbmNob3I9J2VuZCcgZmlsbD0nYmxhY2snID5ob2NoPC90ZXh0Pjx0ZXh0IHg9JzY4JyB5PScxMzUuMzYnIGZvbnQtc2l6ZT0nMjYnIHRleHQtYW5jaG9yPSdlbmQnIGZpbGw9J2JsYWNrJyA+dGllZjwvdGV4dD48cmVjdCB4PSc4NCcgeT0nNDAnIHdpZHRoPSczOTQnIGhlaWdodD0nMTEyJyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHBhdGggZD0nTTkwIDY2Ljg4SDQ3Mk05MCAxMjcuMzZINDcyJyBzdHJva2U9J3JnYigxNzAsMTcwLDE3MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nNyA3Jy8+PHRleHQgeD0nMjgxLjAnIHk9JzMwJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkphbnMgQmlsZDwvdGV4dD48cmVjdCB4PSc0OTInIHk9JzQwJyB3aWR0aD0nMzk0JyBoZWlnaHQ9JzExMicgcng9JzgnIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYig5MCw5MCw5MCknIHN0cm9rZS13aWR0aD0nMi41JyAvPjxwYXRoIGQ9J000OTggNjYuODhIODgwTTQ5OCAxMjcuMzZIODgwJyBzdHJva2U9J3JnYigxNzAsMTcwLDE3MCknIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nNyA3Jy8+PHRleHQgeD0nNjg5LjAnIHk9JzMwJyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPnJpY2h0aWc8L3RleHQ+PHBhdGggZD0nTTExNCA2Ni44OEgyNjlMMjk5IDEyNy4zNkg0NDknIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjxwYXRoIGQ9J001MjIgNjYuODhINjQyJyBmaWxsPSdub25lJyBzdHJva2U9J3JnYigyMDAsMzAsNDUpJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgLz48cGF0aCBkPSdNNzM3IDEyNy4zNkg4NTcnIGZpbGw9J25vbmUnIHN0cm9rZT0ncmdiKDIwMCwzMCw0NSknIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyAvPjwvc3ZnPg==",
+       "ratio": 0.1775
+      }
+     ]
+    }
+   ],
+   "von": "ab:musik/musik-malen#k2"
+  }
+ ]
+}

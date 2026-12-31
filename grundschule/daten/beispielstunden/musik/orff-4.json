@@ -1,0 +1,648 @@
+{
+ "thema": "musik/orff",
+ "titel": "Klang auf Befehl still: Wir erforschen die Schwingung",
+ "kurz": "An vier Stationen erforschen die Kinder Schwingung und Dämpfen und gestalten danach das Stück „Klang und Stille“ mit Handzeichen.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit Instrumenten experimentelle Klänge erzeugen und sie durch Dämpfen gezielt beenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "experimentelle Klänge mit Musik- und Körperinstrumenten, Naturmaterialien und Gebrauchsgegenständen erzeugen (BO) sowie handlungs- und situationsgerecht anwenden,"
+   }
+  },
+  "kinderziel": "Heute erforsche ich, warum etwas klingt, und bestimme selbst, wann Ruhe ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an vier Stationen",
+     "mass": "vor und nach jedem Versuch",
+     "inhalt": "die eigenen Vermutungen und Beobachtungen",
+     "op": "notieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Stichwörtern in der Tabelle",
+     "erw": "mit ganzen Sätzen und dem Vergleich mit der Vermutung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Triangel und Trommel",
+     "mass": "mit den Wörtern „schwingen“ und „dämpfen“",
+     "inhalt": "den Zusammenhang zwischen Schwingung und Klang",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wenn ich festhalte, …“",
+     "erw": "mit dem Lineal als zweitem Beispiel für Höhe und Länge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Versuch mit dem tanzenden Sand",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie die Schwingung zur zweiten Trommel gelangt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Wörtern Trommel, Luft, Sand an der Tafel",
+     "erw": "mit einer Begründung, warum sich die Trommeln nicht berühren dürfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Stück „Klang und Stille“",
+     "mass": "genau auf die Zeichen der Leitung",
+     "inhalt": "mit dem eigenen Instrument",
+     "op": "einsetzen und dämpfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Stimme im Stück",
+     "erw": "als Leitung mit eigener Reihenfolge der Gruppen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Stationen",
+     "mass": "mit angemessener Lautstärke",
+     "inhalt": "mit den Instrumenten",
+     "op": "umgehen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Rolle „Wächter der Stille“ als Erinnerung",
+     "erw": "als Stationsleitung, die die Rollen verteilt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kannst du den Klang anhalten?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt ein Becken am Riemen und schlägt es mit dem Filzschlägel sanft am Rand an. Alle zählen leise mit, bis nichts mehr zu hören ist.\nSchlägt noch einmal an und bittet ein Kind: „Halte den Klang an, ohne zu reden.“\nFragt: „Was hat deine Hand gemacht? Warum klingt es vorher überhaupt?“\nSchreibt die Vermutungen mit Namen an die Tafel, ohne sie zu bewerten.",
+    "kinder": "Zählen mit: „einundzwanzig, zweiundzwanzig …“\nEin Kind fasst das Becken an, sofort ist Ruhe.\nVermuten: „Weil es zittert.“ „Weil Luft drin ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Becken am Riemen, 1 Filzschlägel"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Der Gegensatz zwischen Ausklingen und sofortiger Stille stellt die Frage nach dem Warum. Die Vermutungen werden später geprüft."
+   },
+   {
+    "phase": "Forschungsauftrag: Regeln und Stationen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Zeigt die vier Stationskarten und verteilt den Forscherbogen.\nSagt: „Vor jedem Versuch schreibt ihr eure Vermutung. Dann probiert ihr. Dann schreibt ihr, was ihr beobachtet.“\nMacht den sanften Anschlag vor und das Zeichen für Ruhe: die Faust.\nVerteilt Rollen in den Gruppen: Leitung, Spieler, Wächter der Stille, Schreiber; jeder schreibt trotzdem selbst. Die Rollen wechseln an jeder Station.",
+    "kinder": "Wiederholen die Reihenfolge: vermuten, probieren, beobachten.\nVerabreden die Rollen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     }
+    ],
+    "kommentar": "Die feste Reihenfolge verhindert, dass nur gespielt und nicht gedacht wird. Die Rollen verteilen die Verantwortung für Lautstärke und Ablauf."
+   },
+   {
+    "phase": "Vier Stationen: Klang unter der Lupe",
+    "min": 32,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "lehrer": "Gibt 1 Minute zum Ankommen. Dann arbeiten vier Gruppen viermal 7 Minuten, dazwischen ist dreimal 1 Minute Wechsel. Der Timer gibt jedes Zeichen.\nGeht herum und fragt: „Was hast du vermutet? Was spürst du unter dem Finger?“\nAchtet bei Station 3 darauf, dass die Trommeln sich nicht berühren, und bei Station 2 auf ruhiges Biegen.\nErinnert an den Forscherbogen, bevor gewechselt wird.",
+    "kinder": "Arbeiten nacheinander an allen Stationen.\nSchreiben erst die Vermutung, dann die Beobachtung.\nRäumen die Station vor dem Wechsel auf.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärkeampel"
+     }
+    ],
+    "kommentar": "An jeder Station erleben die Kinder die Schwingung anders: mit dem Finger, mit den Augen, mit dem Ohr. Mehrere Belege stützen dieselbe Erklärung.",
+    "auftrag": [
+     "4 Runden zu je 7 Minuten",
+     "Vermute, probiere, beobachte und schreibe.",
+     "In der Sechsergruppe mit Rollen",
+     "Stationskarte, Gruppenleitung, Lehrkraft",
+     "Fertig, wenn die Zeile auf dem Bogen ausgefüllt ist.",
+     "Vergleich in der Gruppe vor dem Wechsel",
+     "Forscherbogen Station 1 bis 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stichwörter in die Tabelle schreiben, die Stationskarte hilft beim Vorgehen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ganze Sätze schreiben, an Station 4 die Sekunden zählen und vergleichen."
+     },
+     {
+      "n": "Wechsel",
+      "t": "Gruppe 1 geht zu Station 2, 2 zu 3, 3 zu 4, 4 zu 1."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Schwingen und Einfrieren",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Solange das Becken klingt, schwingen Arme und Oberkörper. Fasse ich es an, friert ihr ein.“\nSpielt drei Runden mit verschieden langen Klängen.",
+    "kinder": "Schwingen locker mit den Armen.\nFrieren ein, sobald die Hand am Becken liegt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Becken, 1 Filzschlägel"
+     }
+    ],
+    "kommentar": "Der eigene Körper wird zur Schwingung. Nebenbei üben die Kinder, auf ein Dämpfsignal zu reagieren."
+   },
+   {
+    "phase": "Forscherkonferenz: Was schwingt?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt nacheinander: „Was habt ihr an Station 1 gespürt?“, „Welches Ende am Lineal klang höher?“, „Warum hüpft der Sand?“, „Wie lange klang Metall, wie lange Holz?“\nLässt die Kinder die Lückensätze auf dem Bogen füllen und die Sätze 2 und 3 schreiben.\nLenkt zurück zu den Vermutungen an der Tafel: „Welche halten stand?“\nSchreibt für die Basis den Satzanfang „Wenn ich festhalte, …“ und die Wörter Trommel, Luft, Sand an die Tafel.\nZeigt die Lösung.",
+    "kinder": "Berichten und widersprechen einander sachlich.\nSagen: „Die Trommel schwingt, die Luft nimmt es mit, das zweite Fell wackelt auch.“\nFüllen den Bogen aus und prüfen die Vermutungen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Forscherbogen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Vermutungen"
+     }
+    ],
+    "kommentar": "Die Kette Fell, Luft, Fell wird gemeinsam gebaut. Das Schreiben sichert, was vorher nur gesehen und gespürt wurde.",
+    "auftrag": [
+     "12 Minuten",
+     "Erkläre mit den Wörtern schwingen und dämpfen.",
+     "Alle gemeinsam, dann jedes Kind für sich",
+     "Vermutungen und Beobachtungen an der Tafel",
+     "Fertig, wenn die Sätze auf dem Bogen stehen.",
+     "Vergleich mit der Lösung",
+     "Forscherbogen Aufgaben 1 bis 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lückensätze mit dem Wortspeicher füllen, Frage 2 mündlich beantworten und den Sand mit den Tafelwörtern Trommel, Luft, Sand erklären."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle drei Aufgaben schriftlich, Aufgabe 3 mit dem Wort „Luft“. Dazu sagen, warum sich die Trommeln nicht berühren dürfen."
+     }
+    ]
+   },
+   {
+    "phase": "Stück „Klang und Stille“ aufführen",
+    "min": 17,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Lernspiel"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Teilt drei Gruppen: Holz (Klanghölzer, Xylophon nur mit dem Stab c), Fell (Handtrommeln), Metall (Triangeln, Becken, Metallophon nur mit dem Stab c). Wer kein Instrument hat, klopft mit seiner Gruppe leise auf den Oberschenkel und tauscht nach jedem Durchgang.\nÜbt jeden Takt einzeln und dann das ganze Stück mit den Handzeichen: offene Hand, Faust, Hände unten.\nLässt zwei Kinder nacheinander leiten und die Reihenfolge der Takte 1 und 2 tauschen oder die Lautstärke ändern.\nNimmt die beste Fassung als Aufführung.",
+    "kinder": "Spielen nach den Zeichen und dämpfen bei der Faust mit der Hand.\nLeiten und entscheiden: „Erst Fell, dann Holz, und am Schluss leise.“\nHören in der Stille, ob wirklich nichts mehr klingt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Partitur „Klang und Stille“"
+     },
+     {
+      "typ": "frei",
+      "name": "Klanghölzer, Xylophon, Handtrommeln, Triangeln, Becken, Metallophon"
+     }
+    ],
+    "kommentar": "Das Dämpfen wird vom Versuch zum musikalischen Mittel. Wer leitet, muss Klang und Stille planen und sieht sofort, ob die Gruppe folgt.",
+    "auftrag": [
+     "17 Minuten",
+     "Spiele und dämpfe genau auf die Zeichen.",
+     "In Klanggruppen",
+     "Takte auf der Partitur, Vormachen",
+     "Fertig, wenn das Stück zweimal ganz gelingt.",
+     "Ist nach der Faust wirklich Stille?",
+     "Aufgeführtes Stück „Klang und Stille“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Stimme im Stück spielen und bei der Faust dämpfen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Stück leiten und eine Variante festlegen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Meine Erklärung",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Zielscheibe",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Wie hast du den Klang heute angehalten? Warum ging das?“\nLässt auf einer Zielscheibe an der Tafel einen Punkt setzen: „Ich kann erklären, warum etwas klingt.“\nBlitzlicht: „Am meisten überrascht hat mich …“",
+    "kinder": "Erklären: „Ich habe festgehalten, dann kann es nicht mehr schwingen.“\nSetzen ihren Punkt und sagen einen Satz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder vergleichen mit ihrer Vermutung vom Anfang und schätzen selbst ein, ob sie die Erklärung sicher geben können."
+   }
+  ],
+  "material": "Station 1: 1 Triangel an der Schnur, 1 Handtrommel\nStation 2: 2 Lineale, Tisch\nStation 3: 2 Handtrommeln, 1 Löffel Sand, 1 flacher Kartondeckel als Unterlage\nStation 4: 1 Metallophon und 1 Xylophon mit Schlägeln, je ein Stab wird angeschlagen und bleibt auf dem Instrument\nFür Einstieg und Stück: 1 Becken mit Filzschlägel, 6 Paar Klanghölzer, 6 Handtrommeln, 2 Triangeln, 1 Metallophon, 1 Xylophon\nJe Kind: Forscherbogen, Stift",
+  "notizen": "Plan B\n– Kein Sand: Reiskörner auf dem Fell. Nur eine Trommel: die Schwingung am eigenen Kehlkopf beim Summen spüren.\n– Ohne Instrumente beim Stück: Klopfen auf den Tisch (Holz), Patschen (Fell), Summen (Metall), Faust = Mund zu.\nErwartetes Ergebnis\n– Festhalten macht still, das kurze Linealende klingt höher, der Sand tanzt, An Station 4 zählen die Kinder selbst, wie lange Metall und Holz klingen. Vorher an den eigenen Instrumenten ausprobieren.\nSicherheit\n– Lineal nicht gegen das Gesicht biegen. Sand nicht pusten und nicht in die Augen reiben, nach Station 3 Hände abwischen.\n– Kein Instrument direkt neben dem Ohr anschlagen.\nOrganisation\n– Stoppzeichen: Faust, wie im Stück. Stationen weit auseinander, Station 3 am ruhigsten Platz.\n– Den Linealversuch und den Sand vorher ausprobieren.",
+  "sachanalyse": "Schwingung und Gehör\n– Ein Klang braucht etwas, das sich schnell hin und her bewegt [[kintsch 12]]\n– Zum Ohr kommt die Schwingung über die Luft [[kintsch 13]]\n– Sand auf dem Fell einer zweiten Trommel tanzt, wenn die erste daneben angeschlagen wird, ohne dass sich beide berühren [[kintsch 13]]\nDämpfen und Ausklingen\n– Wer Triangel, Gong oder Trommelfell festhält, hört nichts mehr, weil die Schwingung stoppt [[kintsch 11]]\n– Die Triangel hängt an einer Schnur, damit der Stahlstab frei bleibt [[muatria]] [[kintsch 11]]\n– Zwei Becken werden nur an den Lederriemen gehalten, damit das Metall schwingen kann (Stingl 1960) [[mucsting 178–182]]\nHöhe, Lautstärke, Verstärkung\n– Ein größerer Ausschlag macht den Ton lauter, ein leiserer Ton wird nicht tiefer [[kintsch 12]]\n– Beim Lineal über der Tischkante schwingt ein kurzes Stück höher als ein langes [[kintsch 11]]\n– Der Korpus vieler Instrumente schwingt durch Resonanz mit und macht den Ton voller [[kintsch 26]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Instrumente des Klassenzimmers und das Dämpfen aus dem eigenen Spiel. Sie arbeiten in Gruppen an Stationen und schreiben kurze Sätze.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung aufschreiben, bevor etwas ausprobiert wird",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Wörter schwingen und Klang verwenden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "auf Handzeichen einer Leitung reagieren",
+     "kb": "selbst",
+     "tz": [
+      4,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn der Ton leiser wird, wird er auch tiefer.",
+     "b": [
+      "kintsch",
+      "12"
+     ]
+    },
+    {
+     "t": "Der Sand bewegt sich, weil der Tisch wackelt oder jemand pustet."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Stichwörter und Wortspeicher für Kinder mit Schreibschwierigkeiten",
+     "art": "diff"
+    },
+    {
+     "t": "Leitung im Stück und Begründungen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter „schwingen“ und „dämpfen“ mit Geste an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen mit allem Material vor der Stunde aufbauen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Sand und zwei Handtrommeln besorgen, Sandversuch, Linealversuch und Nachklang an Station 4 ausprobieren",
+    "tage": 3
+   },
+   {
+    "t": "Stationskarten und Partitur drucken, Forscherbogen kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Vier Stationstische mit Material aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Station 1 Festhalten: Schlag Triangel oder Trommel an. Berühr ganz leicht. Schlag noch einmal an und halte fest.",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Station 2 Lineal: Halte ein Ende auf der Tischkante fest. Biege das freie Ende und lass los. Dann lass weniger überstehen. Was klingt höher?",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Station 3 Sand: Streu Sand auf eine Trommel. Schlag die zweite daneben an. Sie dürfen sich nicht berühren.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Station 4 Nachklang: Schlag Metall und Holz an. Zähle, bis es still ist. Schlag noch einmal an und lege den Finger auf.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Partitur „Klang und Stille“",
+    "art": "text",
+    "text": "„Klang und Stille“, 4/4-Takt, gemäßigt, die Leitung zählt „eins zwei drei vier“.\nTakt 1  Holz: vier Schläge\nTakt 2  Fell: vier Schläge\nTakt 3  Metall: ein Schlag auf „eins“, ausklingen lassen\nTakt 4  Metall dämpft auf „eins“, alle vier Schläge still\nTakt 5  alle: Holz und Fell vier Schläge, Metall ein Schlag auf „eins“\nTakt 6  Faust auf „eins“: alle dämpfen sofort, vier Schläge still\n\nZeichen: offene Hand zur Gruppe = spielen, Faust = sofort dämpfen (auch das Stoppzeichen), Hände unten = still."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klangkette mit Dämpfen",
+   "min": 7,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Legt sechs Instrumente in die Mitte. Ein Kind beginnt, das nächste setzt ein, das erste dämpft und legt ab. So geht es reihum weiter.",
+   "kinder": "Spielen, hören auf den Einsatz des nächsten und dämpfen im richtigen Moment.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "6 Instrumente aus dem Stück"
+    }
+   ],
+   "kommentar": "Die Kinder wählen selbst den Moment zum Dämpfen und hören aufeinander. Lohnt sich, wenn das Stück schnell gelingt."
+  },
+  "dida": {
+   "exemplar": "Triangel, Lineal und Trommel zeigen an drei verschiedenen Gegenständen, dass Klang Schwingung ist und dass man Klänge gezielt beenden kann. Was die Kinder an ihnen prüfen, lässt sich auf jedes Instrument und auf Geräusche im Alltag übertragen.",
+   "gegenwart": "Ein vibrierendes Handy oder eine angeschlagene Tasse kann man im Alltag anfassen und dabei etwas spüren. An den Stationen haben die Kinder Zeit, genau zu beschreiben, was beim Anschlagen und Festhalten passiert.",
+   "zukunft": "Im Sachunterricht und später in der Physik kommen Schall, Frequenz und Amplitude dazu. Beim Musizieren hilft bewusstes Dämpfen, Pausen und gemeinsame Schlüsse sauber zu spielen.",
+   "struktur": "Anschlag erzeugt Schwingung, die Luft trägt sie weiter, das Ohr nimmt sie auf. Festhalten unterbricht die Schwingung. Länge bestimmt am Lineal die Höhe, der Ausschlag die Lautstärke.",
+   "zugang": "Das Becken, das sofort verstummt, macht neugierig. An den Stationen wird Schwingung mit Finger, Auge und Ohr erfahren. Im Stück bekommt die Entdeckung eine Aufgabe, weil Stille nun hörbar gestaltet wird.",
+   "reduktion": "Von Frequenz und Amplitude wird nicht gesprochen, sondern von schnell und weit. Der Nachklang wird nur grob mit Zählen verglichen. Dass auch der Tisch das Geräusch am Lineal beeinflusst, bleibt unbesprochen, solange es niemand fragt.",
+   "methodik": "Vermutungen stehen vor den Versuchen, damit die Kinder etwas prüfen können. Stationen statt Vorführung geben jedem Kind das Instrument in die Hand. Erst danach wird erklärt und dann musikalisch angewendet. Die Bewegungspause liegt nach der langen Stationsarbeit.",
+   "diff": "Alle arbeiten an vier Stationen und spielen im Stück. Basis schreibt Stichwörter, nutzt den Wortspeicher und hat eine Stimme. Erweitert schreibt ganze Sätze, erklärt den Sand mit der Luft und leitet das Stück. Die Lehrkraft entscheidet nach der ersten Station, wer die Sätze ausführlicher schreiben soll.",
+   "schwierig": "Die Gruppen probieren, ohne zu vermuten: Vor dem Anschlag den Bogen zeigen lassen. Der Sand fliegt herunter: nur eine Prise und sanft schlagen. Beim Stück dämpft niemand rechtzeitig: erst nur Faust üben, dann die Takte."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an vier Stationen vor und nach jedem Versuch die eigenen Vermutungen und Beobachtungen notieren.",
+   "Die Schülerinnen und Schüler können an Triangel und Trommel mit den Wörtern „schwingen“ und „dämpfen“ den Zusammenhang zwischen Schwingung und Klang erklären.",
+   "Die Schülerinnen und Schüler können am Versuch mit dem tanzenden Sand in eigenen Worten erklären, wie die Schwingung zur zweiten Trommel gelangt.",
+   "Die Schülerinnen und Schüler können im Stück „Klang und Stille“ genau auf die Zeichen der Leitung mit dem eigenen Instrument einsetzen und dämpfen.",
+   "Die Schülerinnen und Schüler können an den Stationen mit angemessener Lautstärke mit den Instrumenten umgehen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherbogen: Klang und Schwingung",
+   "kurz": "Vermuten und beobachten an vier Stationen, dann erklären.",
+   "s": {
+    "titel": "Erst vermuten, dann probieren",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Station",
+       "Ich vermute",
+       "Ich beobachte"
+      ],
+      [
+       "1 Festhalten",
+       "",
+       "[Ich spüre ein Zittern. Festgehalten ist es still.]"
+      ],
+      [
+       "2 Lineal",
+       "",
+       "[Das kurze Ende klingt höher.]"
+      ],
+      [
+       "3 Sand",
+       "",
+       "[Die Körner hüpfen auf der zweiten Trommel.]"
+      ],
+      [
+       "4 Nachklang",
+       "",
+       "[Zum Beispiel: Metall klang länger als Holz. Mit Finger war es kurz.]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 13,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "32,62,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Setze die passenden Wörter ein.",
+     "text": "Ein Klang entsteht, wenn etwas schnell hin und her [schwingt]. Wer das Instrument [festhält], stoppt den Klang. Die Schwingung gelangt durch die [Luft] zum Ohr.",
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "niveau": 1,
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "Ein Becken klingt aus und wird leiser. Wird sein Ton dabei tiefer? Begründe.",
+     "loesung": "Nein. Nur der Ausschlag wird kleiner. Die Tonhöhe bleibt gleich.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "Niemand berührt die zweite Trommel. Warum hüpft ihr Sand trotzdem?",
+     "loesung": "Die Luft trägt die Schwingung von der ersten Trommel zur zweiten. Ihr Fell schwingt mit.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

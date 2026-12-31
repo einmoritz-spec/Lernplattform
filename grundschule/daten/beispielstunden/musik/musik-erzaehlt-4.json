@@ -1,0 +1,574 @@
+{
+ "thema": "musik/musik-erzaehlt",
+ "titel": "Die Moldau: Womit erzählt ein Orchester von einem Fluss?",
+ "kurz": "Die Kinder singen vom Wasser, verfolgen Smetanas Flussreise, belegen die Stationen mit musikalischen Mitteln und erfinden eine Gewitterstation.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Musikalische Mittel einer sinfonischen Dichtung benennen und eigene Gedanken zu ihrer Wirkung begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-mu-15",
+    "t": "eigene Gedanken zur Wirkung von Musik formulieren und begründen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, womit Musik von einer Reise erzählt, und erfinde selbst eine neue Station.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören der Ausschnitte",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Stationen der Flussreise",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die Stationskarten an der Tafel",
+     "erw": "ohne Blick auf die Tafel aus der Erinnerung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "mit den Fachwörtern für Instrumente und Spielweise",
+     "inhalt": "den Stationen die musikalischen Mittel",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zweimaligem Hören der strittigen Stellen",
+     "erw": "mit einem eigenen Satz zur Wirkung eines Mittels"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "mit begründeter Wahl von Instrumenten, Tempo und Lautstärke",
+     "inhalt": "eine Gewitterstation",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit drei vorgegebenen Entscheidungen auf der Planungskarte",
+     "erw": "mit einem Verlauf vom Aufziehen bis zum Abklingen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den Vorführungen",
+     "mass": "an einem gehörten Mittel",
+     "inhalt": "die Wirkung einer Station",
+     "op": "begründen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das klingt nach …, weil …“",
+     "erw": "mit einem Vergleich zu einer Station von Smetana"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Vom Wasser haben wir’s gelernt",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Singt mit der Klasse die ersten beiden Strophen von „Das Wandern ist des Müllers Lust“.\nFragt: „Das Wasser ist stets auf Wanderschaft. Wie könnte ein Orchester ohne Worte davon erzählen?“\nSammelt Vermutungen zu Instrumenten, Tempo und Lautstärke an der Tafel.",
+    "kinder": "Singen oder summen mit.\nVermuten: „Mit Flöten, die plätschern.“, „Leise an der Quelle, laut in der Stadt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied in der App: Musik, Lieder, „Das Wandern ist des Müllers Lust“"
+     },
+     {
+      "typ": "karten",
+      "ref": "c1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Vermutungen sind später am Werk prüfbar und machen das Hören gezielt."
+   },
+   {
+    "phase": "Eine Flussreise hören",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erzählen",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt kurz: „Bedřich Smetana erzählt vom Fluss Moldau, von den Quellen bis über Prag hinaus. Er hörte damals nichts mehr.“\nSpielt je einen Ausschnitt in der Reihenfolge der Reise: zwei Quellen, Jagd, Bauernhochzeit, Mondschein, Stromschnellen, Prag.\nHeftet vor jedem die Stationskarte an.\nSagt: „Zeigt mit den Händen, wie das Wasser hier fließt.“",
+    "kinder": "Hören und zeigen mit den Händen: feine Wellen, hüpfende Schritte, ruhiges Streichen, wilde Wirbel.\nPatschen bei der Hochzeit den Puls mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Aufnahme „Die Moldau“ von Bedřich Smetana mit notierten Startzeiten"
+     },
+     {
+      "typ": "karten",
+      "ref": "c2",
+      "name": "Stationskarten"
+     }
+    ],
+    "kommentar": "Beim ersten Hören steht der Name dabei. So verknüpft sich jeder Klang mit einer Station, ohne dass geraten wird."
+   },
+   {
+    "phase": "Belege sammeln: Womit erzählt die Musik?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt Aufgabe 1 bearbeiten.\nSpielt zu Aufgabe 2 die Ausschnitte noch einmal, jetzt in gemischter Folge, und nennt die Station nicht.\nFragt: „Was genau hast du gehört?“\nVergleicht kurz mit den Vermutungen an der Tafel.",
+    "kinder": "Nummerieren die Stationen und verbinden jedes Mittel mit seiner Station.\nVergleichen zu zweit und prüfen ihre Vermutungen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k4",
+      "name": "Die Moldau erzählt eine Reise"
+     },
+     {
+      "typ": "frei",
+      "name": "Aufnahme des Werks"
+     }
+    ],
+    "kommentar": "Die gemischte Folge verlangt, die Station am Klang zu erkennen und nicht an der Position.",
+    "auftrag": [
+     "10 Minuten",
+     "Ordne die Stationen und verbinde die Mittel.",
+     "Erst allein, dann zu zweit",
+     "Reisetext auf dem Blatt",
+     "Fertig, wenn alle sechs Mittel verbunden sind.",
+     "Partnervergleich und Hören der strittigen Stelle",
+     "Aufgaben 1 und 2"
+    ]
+   },
+   {
+    "phase": "Neue Station: Ein Gewitter am Fluss",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt Aufgabe 3 vor: „Der Fluss kommt in ein Gewitter.“\nSagt: „Erst allein überlegen, dann in der Gruppe entscheiden und ausprobieren. Zu jeder Wahl gehört ein Grund.“\nFragt an den Gruppen: „Beginnt euer Gewitter plötzlich oder zieht es auf?“",
+    "kinder": "Notieren eine Idee, einigen sich auf Instrumente, Tempo und Lautstärke, proben etwa 30 Sekunden Musik und schreiben die Begründung auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k4",
+      "name": "Aufgabe 3"
+     },
+     {
+      "typ": "karten",
+      "ref": "c3",
+      "name": "Planungskarte"
+     },
+     {
+      "typ": "frei",
+      "name": "Handtrommeln, Becken, Stabspiele, Rasseln, Zeitungspapier"
+     }
+    ],
+    "kommentar": "Das Ausprobieren prüft den Plan am Klang. Die Begründung verbindet die Wahl mit der beabsichtigten Wirkung.",
+    "auftrag": [
+     "11 Minuten",
+     "Erfindet, probt und begründet eure Gewitterstation.",
+     "Allein, dann in der Gruppe",
+     "Planungskarte, Mittel aus Aufgabe 2",
+     "Fertig, wenn ihr spielen und jede Wahl begründen könnt.",
+     "Probelauf vor der Nachbargruppe",
+     "Aufgabe 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Planungskarte gibt drei Entscheidungen vor: ein Instrument wählen, schnell oder langsam, laut oder leise."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant einen Verlauf mit Aufziehen, Höhepunkt und Abklingen und wählt ein Zeichen für das Dirigieren."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Hören wir das Gewitter?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt zwei oder drei Gruppen spielen, die wollen.\nFragt die Zuhörenden: „Welches Mittel hat was bewirkt?“\nSchließt: „Hätte man ohne Überschrift auch an etwas anderes denken können?“\nSpielt zum Schluss den Ausschnitt Prag.",
+    "kinder": "Spielen, hören und begründen: „Das Becken klang wie ein Blitz, weil es plötzlich kam.“\nÜberlegen: „Ohne Titel hätte es auch ein Zug sein können.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "c1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Schlussfrage zeigt, dass der Titel das Hören lenkt und Mittel allein nicht eindeutig sind."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ohne Überschrift",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Lässt eine Gruppe noch einmal spielen: „Stellt euch vor, niemand hat Gewitter gesagt. Was könnte es sonst sein? Woran liegt das?“",
+   "kinder": "Überlegen zu zweit eine zweite passende Überschrift und nennen das Mittel, das beide Deutungen erlaubt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Instrumente einer Gruppe"
+    }
+   ],
+   "kommentar": "Lohnt sich bei schnellen Gruppen: Sie prüfen, wie weit Mittel eine Deutung festlegen."
+  },
+  "material": "Gerät mit Lautsprecher und Aufnahme von „Die Moldau“\nje Gruppe 1 Handtrommel oder Becken, 1 Stabspiel, 1 Rassel, Zeitungspapier\nArbeitsblatt je Kind, 6 Stationskarten für die Tafel",
+  "notizen": "Plan B\n– Keine Aufnahme: Sechs Gruppen spielen die Stationen nach den Mitteln vom Blatt: zwei Stabspiele nacheinander, Hornruf mit der Stimme, Polka im Zweivierteltakt patschen und klatschen, leises Streichen über das Stabspiel, wildes Durcheinander, breiter Klang aller. Die anderen ordnen zu.\n– Wenig Zeit: Aufgabe 1 mündlich an der Tafel.\nErwartetes Ergebnis\n– Reihenfolge: Quellen 1, Jagd 2, Hochzeit 3, Mondschein 4, Stromschnellen 5, Prag 6.\nSicherheit und Organisation\n– Becken und Trommel nur mit Abstand zu den Ohren, Lautstärke begrenzen.\n– Niemand muss allein singen oder vorspielen. Gruppen mit Abstand setzen.",
+  "sachanalyse": "Das Werk\n– „Die Moldau“ ist eine sinfonische Dichtung [[muasinfd 1]]\n– Eine sinfonische Dichtung ist ein einsätziges Orchesterstück in freier Form, dem ein Kunstwerk oder eine geschichtliche, geografische oder dichterische Vorstellung zugrunde liegt [[muasinfd 1]]\n– Das Stück gehört zum sechsteiligen Zyklus „Mein Vaterland“ [[muamphil 19–20]]\n– Smetana schloss sich nach seiner Rückkehr nach Prag 1862 der tschechischen Nationalbewegung an [[muamphil 19–22]]\n– Smetana arbeitete es aus, als er völlig ertaubt war, seit Oktober 1874 hörte er nichts mehr [[muamphil 20–21]]\nStationen und Mittel\n– Die Musik begleitet den Fluss von den Quellen über Prag bis zur Mündung in die Elbe [[muamphil 23]]\n– Die erste Quelle erklingt in den Flöten, kurz danach die zweite in der Klarinette [[muamphil 23]]\n– Hörner lassen eine Jagdgesellschaft hören [[muamphil 23–25]]\n– Die Bauernhochzeit ist eine hüpfende Polka im schnellen Zweivierteltakt [[muamphil 23–25]]\n– Beim Mondschein spielen Violinen mit Dämpfer, dazu zarte Flöten und Klarinetten [[muamphil 23–25]]\n– Die Stromschnellen klingen durch Missklänge, schrille Bläserfanfaren und wirbelnde Streicher [[muamphil 23–25]]\n– In Prag strömt der Fluss breit und mächtig [[muamphil 23–25]]\n– Ein Selbstzitat Smetanas, das auf den Prager Burgfelsen verweist, zeigt die Ankunft in der Hauptstadt an [[muamphil 23–25]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Texte lesen, einige Orchesterinstrumente benennen, sich beim Hören auf eine Aufgabe konzentrieren und in Gruppen Entscheidungen aushandeln.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Flöte, Klarinette, Horn und Violine als Instrumente benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "beim Hören eine Zuordnung notieren",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jede Musik erzählt genau eine Geschichte, die jeder gleich hört.",
+     "b": [
+      "muaobers",
+      "18"
+     ]
+    },
+    {
+     "t": "Ein Komponist muss hören können, um zu komponieren."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Planungskarte mit drei Entscheidungen für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Verlauf und Dirigierzeichen für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Tempo, Lautstärke, Dämpfer, Polka kurz klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Startzeiten der sechs Ausschnitte vorher notieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Aufnahme von Smetanas „Die Moldau“ besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Die sechs Stationen in der Aufnahme suchen und die Startzeiten notieren",
+    "tage": 2
+   },
+   {
+    "t": "Arbeitsblatt kopieren, Stationskarten und Planungskarten schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "c1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Womit erzählt die Musik?\n\nInstrumente:\nSpielweise:\nTempo:\nLautstärke:\n\nUnsere Vermutung          Gehört"
+   },
+   {
+    "id": "c2",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zwei Quellen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Jagd",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Bauernhochzeit",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Mondschein",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Stromschnellen",
+      "r": "",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "Prag",
+      "r": "",
+      "bild": "zeichen:haus"
+     }
+    ]
+   },
+   {
+    "id": "c3",
+    "name": "Planungskarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Instrument: Was klingt nach Regen oder Donner?",
+      "r": ""
+     },
+     {
+      "v": "Tempo: schnell oder langsam? Warum?",
+      "r": ""
+     },
+     {
+      "v": "Lautstärke: laut oder leise? Warum?",
+      "r": ""
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Moldau steht für Orchestermusik, die einem Programm folgt. An sechs klar verschiedenen Stationen lässt sich zeigen, womit ein Orchester schildert: mit Instrumentenwahl, Spielweise, Taktart und Dichte des Klangs. Diese Fragen taugen für jedes weitere erzählende Werk.",
+   "gegenwart": "Musik, die Landschaften, Verfolgungen oder Ruhe zeigt, kann Viertklässlern in Filmen und Spielen begegnen, auch ohne dass sie darauf achten. Am Fluss lernen sie, das Gehörte an einem Mittel festzumachen, statt nur zu sagen, es klinge spannend oder schön.",
+   "zukunft": "Das Belegen eines Höreindrucks mit einem Mittel ist die Grundlage für jede spätere Werkbetrachtung. Die eigene Station bereitet Hörspiel und Vertonungsprojekte vor, und die Frage nach der Überschrift führt zum Unterschied zwischen Musik mit und ohne Programm.",
+   "struktur": "Jede Station hat einen Gegenstand, ein Mittel und eine Wirkung. Die Mittel wirken im Zusammenhang: Ein Horn lässt an Jagd denken, weil die Station so heißt und der Klang dazu passt. Die Reihenfolge der Stationen folgt dem Lauf des Flusses.",
+   "zugang": "Das Wanderlied bringt das Wasser ins Ohr und in den Mund und führt zur Frage, was ein Orchester ohne Worte an dessen Stelle tun kann. Die Vermutungen an der Tafel geben dem ersten Hören ein Ziel, das am Werk geprüft wird.",
+   "reduktion": "Gehört werden kurze Ausschnitte, nicht das ganze Werk, und Melodiebau sowie Selbstzitate bleiben unbesprochen. Die Zuordnung eines Mittels je Station vereinfacht, weil immer mehrere zusammenwirken. Smetanas Bezug zur tschechischen Nationalbewegung wird nur auf Nachfrage erwähnt.",
+   "methodik": "Zuerst hören die Kinder mit Stationsnamen, dann gemischt ohne Namen: Aus dem Mitverfolgen wird ein Erkennen. Erst wer die Mittel an Smetana belegt hat, wählt sie für das Gewitter selbst. Allein denken vor der Gruppe verhindert, dass nur die lauteste Idee gewinnt.",
+   "diff": "Alle singen oder summen, hören, ordnen und spielen in der Gruppe. Basis: die Stationskarten an der Tafel als Hilfe beim Ordnen und die Planungskarte mit drei Entscheidungen. Erweitert: Verlauf vom Aufziehen bis zum Abklingen mit Dirigierzeichen. Entschieden wird nach Aufgabe 2: Wer mehr als zwei Mittel unsicher zuordnet, arbeitet mit der Karte.",
+   "schwierig": "Ausschnitte werden verwechselt: nur die zwei strittigen direkt nacheinander vorspielen. Das Gewitter wird bloß Lärm: nach dem Anfang fragen und eine leise erste Sekunde verlangen. Ein Kind findet die Musik langweilig: ihm die Aufgabe geben, ein Mittel zu nennen, das stören oder fehlen würde."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören der Ausschnitte in der richtigen Reihenfolge die Stationen der Flussreise ordnen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt mit den Fachwörtern für Instrumente und Spielweise den Stationen die musikalischen Mittel zuordnen.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit begründeter Wahl von Instrumenten, Tempo und Lautstärke eine Gewitterstation gestalten.",
+   "Die Schülerinnen und Schüler können nach den Vorführungen an einem gehörten Mittel die Wirkung einer Station begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Die Moldau: eine Reise in Musik",
+   "kurz": "Smetanas „Die Moldau“ vorspielen: Stationen ordnen, musikalische Mittel zuordnen und eine neue Station erfinden.",
+   "s": {
+    "titel": "Die Moldau erzählt eine Reise",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: „Die Moldau“ von Bedřich Smetana zum Hören.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Die Moldau entspringt aus zwei Quellen. Sie fließt an einer Jagd und an einer Bauernhochzeit vorbei. Nachts scheint der Mond. Dann kommen die St.-Johann-Stromschnellen. Schließlich erreicht sie die Stadt Prag.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Nummeriere die Stationen in der Reihenfolge der Reise.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Station",
+       "Nummer"
+      ],
+      [
+       "Mondschein",
+       "[4]"
+      ],
+      [
+       "Jagd",
+       "[2]"
+      ],
+      [
+       "Prag",
+       "[6]"
+      ],
+      [
+       "Zwei Quellen",
+       "1"
+      ],
+      [
+       "Stromschnellen",
+       "[5]"
+      ],
+      [
+       "Bauernhochzeit",
+       "[3]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 2,
+     "kopf": true,
+     "zh": 6,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "70, 30",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Höre. Womit erzählt die Musik? Verbinde jedes Mittel mit seiner Station.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Hörner schallen = Jagd\nerst Flöten, dann Klarinette = Zwei Quellen\nschrille Bläser, wirbelnde Streicher = Stromschnellen\nhüpfende Polka = Bauernhochzeit\nbreit und mächtig = Prag\nViolinen mit Dämpfer = Mondschein",
+     "reihe": [
+      5,
+      2,
+      4,
+      1,
+      3,
+      0
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Der Fluss kommt in ein Gewitter. Wie soll diese neue Station klingen? Nenne Instrumente, Tempo und Lautstärke und begründe.",
+     "loesung": "Zum Beispiel: Pauken spielen laut, Geigen ganz schnell. Das klingt nach Sturm.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/musik-erzaehlt#k4"
+  }
+ ]
+}

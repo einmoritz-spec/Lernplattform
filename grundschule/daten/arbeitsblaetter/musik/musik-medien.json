@@ -1,0 +1,253 @@
+{
+ "thema": "musik/musik-medien",
+ "blaetter": [
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Die Testaufnahme: Was macht eine Aufnahme gut?",
+   "kurz": "Mit Tablet oder Handy der Schule drei Testaufnahmen machen, Lautstärkebilder lesen, Störungen erklären und herausschneiden.",
+   "s": {
+    "titel": "Die Testaufnahme",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Du brauchst: ein Gerät zum Aufnehmen, Papier und zwei andere Kinder.\nNehmt nur Kinder auf, die das möchten und deren Eltern es erlaubt haben.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Sprecht dreimal den gleichen Satz ins Gerät. Wie klingt er? Kreuzt an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Aufnahme",
+       "gut",
+       "zu leise",
+       "gestört"
+      ],
+      [
+       "1. nah am Gerät",
+       "☐[x]",
+       "☐",
+       "☐"
+      ],
+      [
+       "2. fünf Schritte weit weg",
+       "☐",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "3. nah, ein Kind raschelt laut",
+       "☐",
+       "☐",
+       "☐[x]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 8,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "76,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Je höher der Strich, desto lauter ist die Aufnahme. A ist gut gelungen. Finde die Bilder zu den Fehlern und schreibe Tipps.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTcyJyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE3MicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzMnIHk9JzMnIHdpZHRoPScyODInIGhlaWdodD0nMTM0JyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHRleHQgeD0nMTcnIHk9JzM1JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nc3RhcnQnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+QTwvdGV4dD48cGF0aCBkPSdNMjggNTAuOVYxMDEuMScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTM2IDUyLjhWOTkuMicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTQ0IDQ4LjZWMTAzLjQnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J001MiA1Mi4wVjEwMC4wJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNjAgNTMuM1Y5OC43JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNjggNDguNVYxMDMuNScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTc2IDQxLjBWMTExLjAnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J004NCA0Mi43VjEwOS4zJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNOTIgNDMuMlYxMDguOCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTEwMCA1MS4xVjEwMC45JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTA4IDQ2LjVWMTA1LjUnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xMTYgNTAuM1YxMDEuNycgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTEyNCA1MS44VjEwMC4yJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTMyIDUyLjhWOTkuMicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTE0MCA1MS4yVjEwMC44JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTQ4IDQwLjlWMTExLjEnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xNTYgNDIuM1YxMDkuNycgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTE2NCA0Mi42VjEwOS40JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTcyIDQyLjdWMTA5LjMnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00xODAgNTEuNVYxMDAuNScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTE4OCA0OS44VjEwMi4yJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMTk2IDQ1LjJWMTA2LjgnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00yMDQgNDMuN1YxMDguMycgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTIxMiA0MS45VjExMC4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMjIwIDQxLjZWMTEwLjQnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00yMjggNTMuMFY5OS4wJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMjM2IDQ1LjVWMTA2LjUnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00yNDQgNDQuNlYxMDcuNCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTI1MiA0Ny4wVjEwNS4wJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cmVjdCB4PSczMDknIHk9JzMnIHdpZHRoPScyODInIGhlaWdodD0nMTM0JyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHRleHQgeD0nMzIzJyB5PSczNScgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkI8L3RleHQ+PHBhdGggZD0nTTMzNCA1MS43VjEwMC4zJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMzQyIDQ3LjRWMTA0LjYnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00zNTAgNTMuMFY5OS4wJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMzU4IDQwLjhWMTExLjInIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00zNjYgNDEuOFYxMTAuMicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTM3NCA0Ni40VjEwNS42JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNMzgyIDQ5LjlWMTAyLjEnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J00zOTAgNDEuMVYxMTAuOScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTM5OCA0Ni4wVjEwNi4wJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNDA2IDQxLjVWMTEwLjUnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J000MTQgNDIuMFYxMTAuMCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTQyMiA0Ni45VjEwNS4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNDMwIDc0LjVWNzcuNScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTQzOCA3NC41Vjc3LjUnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J000NDYgMjEuMVYxMzAuOScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc3JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNDU0IDIxLjFWMTMwLjknIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTQ2MiAyMS4xVjEzMC45JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J000NzAgNzQuNVY3Ny41JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNDc4IDUzLjdWOTguMycgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTQ4NiA1My42Vjk4LjQnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J000OTQgNDUuMlYxMDYuOCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTUwMiA1MC4yVjEwMS44JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNTEwIDQ2LjZWMTA1LjQnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J001MTggNDcuNVYxMDQuNScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTUyNiA0OS4zVjEwMi43JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNTM0IDM5LjlWMTEyLjEnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J001NDIgNTEuNVYxMDAuNScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTU1MCA0OC4zVjEwMy43JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNTU4IDUxLjRWMTAwLjYnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjx0ZXh0IHg9JzQ3MC42NCcgeT0nMzMnIGZvbnQtc2l6ZT0nMjInIHRleHQtYW5jaG9yPSdzdGFydCcgZmlsbD0nYmxhY2snID5LbmFsbDwvdGV4dD48cmVjdCB4PSc2MTUnIHk9JzMnIHdpZHRoPScyODInIGhlaWdodD0nMTM0JyByeD0nOCcgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDkwLDkwLDkwKScgc3Ryb2tlLXdpZHRoPScyLjUnIC8+PHRleHQgeD0nNjI5JyB5PSczNScgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPkM8L3RleHQ+PHBhdGggZD0nTTY0MCA0NS4xVjEwNi45JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNjQ4IDUxLjFWMTAwLjknIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J002NTYgNTAuOFYxMDEuMicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTY2NCA0Ni41VjEwNS41JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNjcyIDUzLjBWOTkuMCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTY4MCA1MC45VjEwMS4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNjg4IDQ3LjhWMTA0LjInIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J002OTYgNTcuOVY5NC4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNzA0IDU5LjFWOTIuOScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTcxMiA1OC4xVjkzLjknIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J003MjAgNTMuNVY5OC41JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNzI4IDU2LjBWOTYuMCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTczNiA2MC4zVjkxLjcnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J003NDQgNjAuM1Y5MS43JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNzUyIDYyLjRWODkuNicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTc2MCA2MS4wVjkxLjAnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J003NjggNjQuOVY4Ny4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNNzc2IDYxLjJWOTAuOCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTc4NCA2MC45VjkxLjEnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J003OTIgNjEuN1Y5MC4zJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNODAwIDY0LjBWODguMCcgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTgwOCA2My45Vjg4LjEnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J004MTYgNjkuMlY4Mi44JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNODI0IDY4LjhWODMuMicgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTgzMiA2Ny4yVjg0LjgnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J004NDAgNjguOVY4My4xJyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48cGF0aCBkPSdNODQ4IDcwLjlWODEuMScgc3Ryb2tlPSdyZ2IoOTUsOTUsOTUpJyBzdHJva2Utd2lkdGg9JzQuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHBhdGggZD0nTTg1NiA3MC42VjgxLjQnIHN0cm9rZT0ncmdiKDk1LDk1LDk1KScgc3Ryb2tlLXdpZHRoPSc0LjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxwYXRoIGQ9J004NjQgNzIuM1Y3OS43JyBzdHJva2U9J3JnYig5NSw5NSw5NSknIHN0cm9rZS13aWR0aD0nNC41JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PSczODAuNCcgeT0nMTY2JyBmb250LXNpemU9JzIyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgPlNhdHogMTwvdGV4dD48dGV4dCB4PSc1MjYuNTYnIHk9JzE2NicgZm9udC1zaXplPScyMicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snID5TYXR6IDI8L3RleHQ+PC9zdmc+",
+     "ratio": 0.1911,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "zellen": [
+      [
+       "Das ist passiert",
+       "Bild",
+       "Tipp für die nächste Aufnahme"
+      ],
+      [
+       "Ida läuft langsam weg.",
+       "[C]",
+       "[immer gleich weit weg bleiben]"
+      ],
+      [
+       "Eine Tür knallt.",
+       "[B]",
+       "[einen ruhigen Ort suchen]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "66,18,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schaut Bild B an. Hier könnt ihr den Knall herausschneiden, ohne dass ein Wort fehlt. Warum? Wann geht das nicht?",
+     "loesung": "Es knallt in der Pause zwischen den Sätzen. Es geht nicht, wenn es knallt, während jemand spricht. Dann fehlt ein Wort.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Darf das Lied ins Internet?",
+   "kurz": "Regeln zum Urheberrecht an Fällen anwenden, ausrechnen, ab wann ein Lied frei ist, und Lied und Aufnahme unterscheiden.",
+   "s": {
+    "titel": "Darf das Lied ins Internet?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Wem gehört ein Lied?",
+     "text": "Wer ein Lied erfindet, bestimmt darüber. Wer ein fremdes Lied ins Internet stellt, braucht eine Erlaubnis. Im Unterricht darf man es meist einfach singen.\n**Freie Lieder:** Nach dem Tod bleibt ein Lied 70 Jahre geschützt. Am 1. Januar danach ist es frei. Bei zwei Erfindern zählt, wer länger gelebt hat.\n**Aufnahmen** sind auch geschützt, bis 70 Jahre nach der Veröffentlichung.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Braucht man hier eine Erlaubnis? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Das passiert",
+       "ja",
+       "nein"
+      ],
+      [
+       "Die Klasse singt im Unterricht ein neues Lied aus dem Radio.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Tom stellt einen Film ins Internet. Hinten läuft leise ein neues Lied.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "Eine Frau stellt ein Lied ins Internet, das sie erfunden hat.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Eine Band stellt das neue Lied einer anderen Band ins Internet.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "0,20,20",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ab wann ist das Lied frei? Rechne.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Wer hat das Lied gemacht?",
+       "frei ab dem 1. Januar"
+      ],
+      [
+       "Eine Frau hat Melodie und Text erfunden. Sie starb 1940.",
+       "2011"
+      ],
+      [
+       "Ein Mann hat Melodie und Text erfunden. Er starb 1958.",
+       "[2029]"
+      ],
+      [
+       "Melodie: Anna, gestorben 1930. Text: Karl, gestorben 1960.",
+       "[2031]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "0,48",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ein altes Lied ist frei. Jonas nimmt es von einer CD aus dem Jahr 2020 für seinen Film. Er sagt: „Der Film darf ohne Erlaubnis ins Internet.“ Hat er recht? Begründe. Was könnte er sonst tun?",
+     "loesung": "Nein. Das Lied ist frei, aber die Aufnahme von 2020 ist noch geschützt. Er kann das Lied selbst singen und aufnehmen oder um Erlaubnis fragen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

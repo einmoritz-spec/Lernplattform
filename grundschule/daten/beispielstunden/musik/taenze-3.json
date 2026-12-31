@@ -1,0 +1,430 @@
+{
+ "thema": "musik/taenze",
+ "titel": "Durch den Tunnel: Ein Gassentanz, bei dem jedes Paar führt",
+ "kurz": "Die Kinder tanzen zu „Jack saß in der Küche“ eine Gasse mit Tunnel und erfinden den Schluss ihrer Gasse selbst.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Bewegungsabläufe eines Gassentanzes in der Gruppe synchron ausführen und gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-3",
+    "t": "Bewegungsabläufe allein oder in der Gruppe interaktiv gestalten (DB)."
+   }
+  },
+  "kinderziel": "Heute tanzen wir in der Gasse, jedes Paar führt einmal, und wir erfinden unseren eigenen Schluss.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören von „Jack saß in der Küche“",
+     "mass": "durch eine Geste beim Wechsel",
+     "inhalt": "Strophe und Kehrreim",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeichen beim Wort „Fli“",
+     "erw": "und die 32 Schläge jedes Teils in Achtergruppen zählen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einer Gasse aus sechs Paaren",
+     "mass": "passend zu den Schlägen",
+     "inhalt": "den Gassentanz mit Tunnel",
+     "op": "tanzen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Ansagen durch ein Tanzleiterkind",
+     "erw": "ohne Ansagen und als erstes Paar"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der eigenen Gasse",
+     "mass": "mit genau acht Schlägen",
+     "inhalt": "eine Schlussfigur",
+     "op": "entwickeln"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "aus zwei bekannten Gesten zu je vier Schlägen",
+     "erw": "mit Richtungswechsel oder nacheinander einsetzenden Paaren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vortanzen der Gassen",
+     "mass": "an einem beobachteten Merkmal",
+     "inhalt": "eine Rückmeldung",
+     "op": "geben"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zur Frage, ob alle gleichzeitig begannen",
+     "erw": "mit einem Vorschlag, was die Gasse ändern kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer darf nach vorn?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Singen und Musizieren",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeichnet zwei Reihen mit je sechs Punkten an die Tafel und kreist das oberste Paar ein.\nFragt: „Nur dieses Paar steht vorn. Wie kommt jedes Paar einmal dorthin?“\nSpielt „Jack saß in der Küche“: „Hebt die Hand, wenn sich die Musik ändert.“",
+    "kinder": "Vermuten: „Das erste geht nach hinten“, „Alle rücken auf.“\nHören und heben bei „Fli flei“ die Hand.\nNennen: erst die Strophe mit Jack, dann der Kehrreim.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Jack saß in der Küche“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tanzplan der Gasse"
+     }
+    ],
+    "kommentar": "Die Frage nach der Gerechtigkeit macht das Aufrücken zum Ziel. Das Heben der Hand zeigt, wo im Lied der Tunnel beginnen kann."
+   },
+   {
+    "phase": "Teil A: Die Strophe",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet Gassen zu je sechs Paaren, die Reihen etwa 3 m auseinander, und nummeriert die Paare von oben 1 bis 6.\nÜbt mit Zählen: 3 kleine Schritte vor und auf 4 klatschen, 3 zurück und auf 8 klatschen, noch einmal. Dann mit dem Gegenüber Platz tauschen (6 Schritte hinüber, rechte Schultern aneinander vorbei, 2 Schritte umdrehen) und genauso zurücktauschen.\nSpielt die Strophe mit dem Lied und sagt jeweils die nächste Figur einen Schlag vorher an.",
+    "kinder": "Stellen sich gegenüber auf.\nGehen vor und zurück, ohne sich zu berühren.\nTauschen die Plätze und kommen wieder zurück.\nZählen halblaut mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tanzplan der Gasse"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App"
+     }
+    ],
+    "kommentar": "Vor und zurück und Platztausch sind vertraute Wege. So kann die Aufmerksamkeit auf das gleichzeitige Beginnen gehen."
+   },
+   {
+    "phase": "Teil B: Der Tunnel",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt die Paare 2 bis 6 zwei Schritte aufeinander zugehen, sich an beiden Händen fassen und die Arme heben: ein Tunnel.\nSchickt Paar 1 hintereinander hindurch, erst ohne Musik: Beide gehen in die Mitte, das Kind aus der linken Reihe voran. Unten geht jedes wieder auf seine Seite, unter Paar 6.\nZeigt das Aufrücken: Alle anderen gehen in ihre Reihe zurück und einen Platz nach oben, Paar 1 steht jetzt unten.\nBis der Schluss erfunden ist, klatschen alle auf den letzten 8 Schlägen.\nSpielt das Lied ganz, mehrmals nacheinander, bis jedes Paar einmal Paar 1 war.",
+    "kinder": "Bauen den Tunnel.\nPaar 1 geht gebückt hintereinander durch, ohne die Arme zu berühren.\nRücken auf, die neuen Ersten rufen „Wir sind Paar 1“.\nTanzen Runde für Runde und zählen die Plätze mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tanzplan der Gasse"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App, je Runde neu starten"
+     }
+    ],
+    "kommentar": "Jede Runde wiederholt denselben Ablauf mit neuem Führungspaar. Wiederholen wird nötig und nicht langweilig, weil jedes Kind die Rolle wechselt.",
+    "auftrag": [
+     "10 Minuten",
+     "Tanzt Strophe und Tunnel nach dem Plan.",
+     "In der Gasse, zu sechs Paaren",
+     "Ansage und Plankarte",
+     "Fertig, wenn jedes Paar einmal geführt hat.",
+     "Steht Paar 1 nach sechs Runden wieder oben?",
+     "Gassentanz"
+    ],
+    "teile": [
+     {
+      "n": "Tänzerpaar",
+      "t": "Geht und tunnelt nach dem Plan."
+     },
+     {
+      "n": "Tanzleiterkind",
+      "t": "Wer nicht mittanzen kann, liest den Plan, zählt und sagt die nächste Figur an. Gibt es kein solches Kind, sagt die Lehrkraft an."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Schluss",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stoppt und erklärt: „Die letzten 8 Schläge des Lieds gehören eurer Gasse.“ Singt sie vor: „spielten auf dem alten Banjo“, ganz am Ende des Kehrreims.\nGibt jeder Gasse 6 Minuten zum Erfinden und eine Schlusskarte zum Notieren.\nLässt jede Gasse ihre Figur in das ganze Lied einbauen und vortanzen, die anderen beobachten: „Fangen alle zugleich an? Sind sie bei 8 fertig?“",
+    "kinder": "Probieren Vorschläge aus und einigen sich auf zwei Bewegungen zu je vier Schlägen.\nSchreiben die Figur auf die Karte.\nTanzen vor.\nSagen: „Ihr wart genau mit dem Banjo fertig“ oder „Ein Paar kam zu spät.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schlusskarte je Gasse"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App"
+     }
+    ],
+    "kommentar": "Die festen acht Schläge sind eine klare Grenze für das Erfinden. Die Zuschauenden haben zwei Fragen und können sachlich antworten.",
+    "auftrag": [
+     "6 Minuten",
+     "Erfindet eine Figur für die letzten 8 Schläge.",
+     "In eurer Gasse",
+     "Gesten, die ihr kennt, und die Schlusskarte",
+     "Fertig, wenn ihr sie zweimal gleich tanzen könnt.",
+     "Eine andere Gasse prüft die zwei Fragen",
+     "Schlussfigur auf der Karte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei bekannte Gesten wählen, zum Beispiel viermal klatschen und viermal stampfen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Richtung wechseln oder die Paare nacheinander einsetzen lassen: Paar 1 beginnt auf Schlag 1, Paar 2 auf Schlag 2 und so weiter bis Paar 6. Alle hören gemeinsam auf 8 auf."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Kommt jeder einmal nach vorn?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt wieder die zwölf Punkte: „Spielt mit dem Finger nach, wie Paar 1 wandert.“\nFragt: „Woran habt ihr in der Musik gemerkt, was als Nächstes kommt?“\nBlitzlicht: „Unsere Gasse hat gut … und übt noch …“",
+    "kinder": "Zeigen den Weg durch die Mitte nach unten und das Aufrücken der anderen.\nAntworten: „Bei Fli flei kommt der Tunnel“, „Beim letzten Banjo der Schluss.“\nSagen je einen Satz zur eigenen Gasse.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tanzplan der Gasse"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Der Weg wird jetzt von außen beschrieben, nachdem er getanzt wurde. So verbinden die Kinder Liedteile und Figuren."
+   }
+  ],
+  "material": "Turnhalle oder großer freigeräumter Raum (je Gasse etwa 3 m mal 7 m)\nGerät mit Lautsprecher für das Liederbuch der App\nTanzplan für jede Gasse, 1 Schlusskarte und 1 Stift je Gasse",
+  "notizen": "Plan B\n– Ohne Gerät: singen und auf den Grundschlag klatschen, ein Kind zählt je Teil bis 32.\n– Nur ein kleiner Raum: eine Gasse tanzt, die anderen singen und zählen, dann Wechsel.\n– Andere Zahl: 24 Kinder sind zwei Gassen. Bei weniger Paaren wartet Paar 1 unten, bei sieben Paaren sind es sieben Runden. Ein einzelnes Kind sagt an und wechselt sich ab.\nSicherheit\n– Im Tunnel nur gehen, Arme hoch genug halten, niemanden unter den Armen einklemmen.\n– Am Kopfende und Fußende der Gasse 1 m frei lassen.\nOrganisation\n– Stopp-Zeichen: zweimal klatschen, alle senken die Arme und bleiben stehen; die Musik wird angehalten.\n– Paare frei bilden.",
+  "sachanalyse": "Gasse und Brücken\n– Eine Gasse entsteht, wenn Menschen ein Spalier mit Durchgang bilden [[mubtagas]]\n– Brücken aus erhobenen Händen, durch die andere Paare ziehen, sind eine Figur der Polonaise in Polen [[mubtaplu]]\n– Dabei folgen die Paare dem Weg des ersten Paares [[mubtaplu]]\nAufstellung und Fassung\n– Die Art, sich zu halten, heißt Fassung [[mubtavk 34–35]]\n– Zwei, die sich gegenüber an beiden Händen locker halten, tanzen in der Zweihandfassung [[mubtavk 34–35]]\n– Bei der französischen Quadrille tanzten vier Paare im Viereck [[mubtaquad]]\nReigen und Gemeinschaft\n– Der Reigen ist eine alte Form des Rundtanzes, meist mit Vortänzer und Gesang [[mubtareig]]\n– Ein Volkstanz ist im Volk überliefert und zeigt meist die Eigenart eines Landes oder einer Landschaft [[mubtavt]]\nAnleiten\n– Außer bei Aufführungen muss man beim Paartanz nicht auf Paare aus Junge und Mädchen bestehen [[muawege 9]]",
+  "lernvoraussetzungen": "Die Kinder können einer Ansage folgen, in Achtergruppen zählen und in einer Gruppe einen Vorschlag annehmen. Kurze Pläne mit Zahlen lesen sie selbst.",
+  "lv": {
+   "vw": [
+    {
+     "t": "gleichmäßig bis 8 zählen und dabei gehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einen kurzen Tanzplan lesen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich in einer Gruppe auf einen Vorschlag einigen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche könnten meinen, dass nach dem Tunnel wieder dasselbe Paar vorn steht, weil es nicht zurückläuft."
+    },
+    {
+     "t": "Eine eigene Figur soll möglichst viel enthalten und passt dann nicht mehr in acht Schläge."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tanzleiterkind sagt die Figur vorher an, unsichere Paare stehen zunächst hinten",
+     "art": "diff"
+    },
+    {
+     "t": "Versetzter Einsatz als Zusatz für sichere Gassen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Gasse, Tunnel, Aufrücken an der Zeichnung klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Gassen vorher einteilen und Plätze mit Kreppband markieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lied mit Tanzplan selbst durchgehen und die Schläge mitzählen",
+    "tage": 2
+   },
+   {
+    "t": "Raum klären und je Gasse Tanzplan und Schlusskarte drucken",
+    "tage": 1
+   },
+   {
+    "t": "Kopf und Fuß jeder Gasse mit Kreppband markieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tanzplan der Gasse",
+    "art": "text",
+    "text": "„Jack saß in der Küche“, Vierertakt. Strophe 32 Schläge, Kehrreim 32 Schläge. Ein Schritt je Schlag.\n\nStrophe (Jack saß in der Küche ...)\n1 bis 8: 3 kleine Schritte vor, auf 4 klatschen, 3 zurück, auf 8 klatschen\n9 bis 16: noch einmal\n17 bis 24: mit dem Gegenüber Platz tauschen\n25 bis 32: zurücktauschen (auf 30 bis 32 singt das Lied „Sie spielten“)\n\nKehrreim (ab „Fli flei“)\n33 bis 48: Paare 2 bis 6 gehen zwei Schritte zusammen und machen den Tunnel, Paar 1 geht hintereinander durch bis unter Paar 6, dann jedes auf seine Seite\n49 bis 56: alle anderen gehen zurück in die Reihe und rücken einen Platz nach oben\n57 bis 64: Schlussfigur eurer Gasse (beginnt auf „spielten“ ganz am Ende; bis sie erfunden ist: klatschen)\n\nDann von vorn mit dem neuen Paar 1. Sechs Runden, bis jedes Paar geführt hat."
+   },
+   {
+    "id": "k2",
+    "name": "Schlusskarte je Gasse",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "1 bis 4: ______",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "5 bis 8: ______",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Tunnel wandert",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Beobachten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Fragt: „Kann Paar 1 auch ohne Tunnel nach unten? Was ändert sich für den Plan?“ Paar 1 fasst sich an beiden Händen und galoppiert seitwärts durch die Mitte der Gasse nach unten (Seitgalopp: Schritt zur Seite, der andere Fuß kommt federnd nach). Die anderen bleiben in ihren Reihen. Lässt eine Gasse es probieren.",
+   "kinder": "Galoppieren zu zweit durch die Gasse, während die anderen klatschen, und vergleichen, ob 16 Schläge reichen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Tanzplan der Gasse"
+    }
+   ],
+   "kommentar": "Ein geänderter Weg bei gleicher Schlagzahl zeigt, wie Fassungen eines Tanzes entstehen. Lohnt sich, wenn alle sechs Runden getanzt sind."
+  },
+  "dida": {
+   "exemplar": "Die Gasse mit Tunnel steht für Gruppentänze, in denen die Rollen wandern: Wer führt, wer die Brücke bildet und wer nachrückt, ergibt sich aus dem Platz. Das Muster findet sich in vielen Reihen- und Gassentänzen.",
+   "gegenwart": "Brückenspiele und das Anstellen in zwei Reihen kennen Drittklässler aus Pausen und Sportunterricht. In der Klasse ist die Frage aktuell, wer wann vorn sein darf.",
+   "zukunft": "Das Zählen in Achtergruppen und das Festlegen eines eigenen Abschnitts sind die Grundlage für selbst erfundene Choreografien in Klasse 4. Auch das Beobachten nach festen Fragen wird dort weitergeführt.",
+   "struktur": "Liedteil, Schlagzahl und Figur gehören zusammen: Die Strophe bereitet die Plätze, der Kehrreim bewegt das erste Paar nach unten, und das Aufrücken gibt die Führung weiter. Fehlt ein Glied, stockt die nächste Runde.",
+   "zugang": "Die Zeichnung mit zwölf Punkten stellt das Problem, dass nur ein Paar vorn steht. Der hörbare Wechsel zum „Fli flei“ liefert den Zeitpunkt für die Lösung, die alle mit dem Körper prüfen.",
+   "reduktion": "Nur Gehen, Tauschen und Durchgehen, keine besonderen Tanzschritte. Die Figuren sind an 8er-Gruppen gebunden, die Notenschrift bleibt weg. Der Tanz ist für den Unterricht zusammengestellt und wird nicht als überlieferter Volkstanz ausgegeben.",
+   "methodik": "Erst hören, dann Strophe und Tunnel getrennt üben, danach zusammensetzen. Das Erfinden kommt zuletzt und nur für acht Schläge, weil ein sicherer Rahmen Ideen freisetzt, ohne den Tanz zu zerreißen. Eine Gasse tanzt vor, damit die anderen mit festen Fragen zuschauen.",
+   "diff": "Alle tanzen die Gasse. Basis: Tanzleiterkind sagt an, Schluss aus zwei bekannten Gesten. Erweitert: ohne Ansage führen, Schlussfigur mit Richtungswechsel oder versetztem Einsatz. Die Lehrkraft entscheidet nach der ersten Runde: Stockt eine Gasse beim Tausch, bleibt dort die Ansage.",
+   "schwierig": "Paar 1 ist im Tunnel zu langsam: die Arme höher, kürzere Gasse, gleich auf „Fli“ losgehen. Beim Aufrücken bleiben Lücken: Kopfpunkt am Boden als Ziel zeigen. Eine Gasse streitet beim Erfinden: Jedes Paar macht einen Vorschlag, dann wird zwischen zweien abgestimmt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören von „Jack saß in der Küche“ durch eine Geste beim Wechsel Strophe und Kehrreim unterscheiden.",
+   "Die Schülerinnen und Schüler können in einer Gasse aus sechs Paaren passend zu den Schlägen den Gassentanz mit Tunnel tanzen.",
+   "Die Schülerinnen und Schüler können in der eigenen Gasse mit genau acht Schlägen eine Schlussfigur entwickeln.",
+   "Die Schülerinnen und Schüler können nach dem Vortanzen der Gassen an einem beobachteten Merkmal eine Rückmeldung geben."
+  ]
+ },
+ "blaetter": []
+}

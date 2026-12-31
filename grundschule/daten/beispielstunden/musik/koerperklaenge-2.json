@@ -1,0 +1,457 @@
+{
+ "thema": "musik/koerperklaenge",
+ "titel": "Quak und platsch: Aus einem Vers wird ein Körperstück",
+ "kurz": "Sechs Gruppen geben je einer Zeile eines Froschverses eigene Körperklänge und führen alles nach Zeichen als gemeinsames Stück auf.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zu einem Sprechvers rhythmische Muster mit Körperklängen imitieren, variieren und erfinden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "Rhythmuspatterns mit zunehmendem Schwierigkeitsgrad imitieren, variieren und erfinden."
+   }
+  },
+  "kinderziel": "Heute machen wir aus einem Froschvers ein Stück, das unser Körper spielt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim gemeinsamen Sprechen des Verses",
+     "mass": "in gleichmäßigem Tempo",
+     "inhalt": "den Grundschlag",
+     "op": "patschen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die Hände der Lehrkraft",
+     "erw": "ohne Vorbild, während die Stimme den Sprechrhythmus spricht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "mit einem Grund aus dem Inhalt",
+     "inhalt": "Körperklänge für ihre Verszeile",
+     "op": "auswählen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "aus zwei Klangkarten",
+     "erw": "mit einem zweiten Klang für die letzte Silbe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "im Rhythmus der Silben",
+     "inhalt": "ihre Verszeile mit Körperklängen",
+     "op": "begleiten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Klang und lautem Mitsprechen",
+     "erw": "mit zwei Klängen und ganz leisem Sprechen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Aufführung",
+     "mass": "aufmerksam",
+     "inhalt": "auf die Zeichen zum Einsatz und zum Schluss",
+     "op": "reagieren"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "gemeinsam mit der Gruppe beim Zeigen der Lehrkraft",
+     "erw": "als Zeichengeberin oder Zeichengeber der Gruppe"
+    }
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim gemeinsamen Sprechen des Verses in gleichmäßigem Tempo den Grundschlag patschen.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit einem Grund aus dem Inhalt Körperklänge für ihre Verszeile auswählen.",
+   "Die Schülerinnen und Schüler können in der Gruppe im Rhythmus der Silben ihre Verszeile mit Körperklängen begleiten.",
+   "Die Schülerinnen und Schüler können bei der Aufführung aufmerksam auf die Zeichen zum Einsatz und zum Schluss reagieren."
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Vers, der wippt",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Patscht ruhig auf die Oberschenkel und spricht dazu den Froschvers, vier Schläge je Zeile.\nSpricht ihn noch einmal: „Patscht mit. Eure Hände gehen so schnell wie meine.“\nFragt: „Was macht der Frosch? Wo klingt es nass, wo klingt es hart?“\nSpricht den Vers ein drittes Mal und lässt am Ende jeder Zeile das letzte Wort weg.",
+    "kinder": "Hören zu und beginnen mitzuwippen.\nPatschen den Grundschlag mit.\nErzählen: „Er hüpft ins Wasser“, „Er sitzt auf dem Stein“.\nRufen das fehlende Wort im Takt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Froschvers und Ablauf"
+     }
+    ],
+    "kommentar": "Vor jeder Erklärung liegt der Grundschlag schon in den Händen. Das Lückenwort lenkt das Ohr auf die vierte Zählzeit."
+   },
+   {
+    "phase": "Vers sprechen, Silben klatschen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Spricht Zeile für Zeile vor, die Klasse spricht nach und patscht weiter den Grundschlag.\nZeigt den Unterschied: „Erst patsche ich gleichmäßig. Jetzt klatsche ich jede Silbe.“ Macht es an Zeile 1 vor.\nLässt Zeile 1 und 2 erst mit Grundschlag, dann mit Silbenklatschen sprechen.\nTeilt die Klasse: Eine Hälfte patscht den Grundschlag, die andere klatscht Silben. Danach wird getauscht.",
+    "kinder": "Sprechen nach und halten den Schlag.\nHören und sehen: Auf den ersten drei Schlägen kommen zwei Silben, auf dem vierten nur eine.\nSprechen und spielen beide Arten.\nHalten ihre Aufgabe durch, auch wenn die andere Hälfte etwas anderes tut.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Froschvers und Ablauf"
+     }
+    ],
+    "kommentar": "Grundschlag und Sprechrhythmus werden nacheinander erlebt und erst dann übereinandergelegt. So wird hörbar, dass beides zum selben Vers gehört."
+   },
+   {
+    "phase": "Gruppen erfinden ihre Froschzeile",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hebt die Hand und sagt: „Das ist unser Stopp-Zeichen. Hand oben, alle sind still.“ Übt es einmal.\nTeilt sechs Gruppen ein und gibt jeder eine Verszeile und vier Klangkarten.\nMacht an einem Beispiel vor: „Meine Zeile ist nass. Ich reibe die Hände und klatsche am Ende einmal.“\nSagt: „Probiert zwei Klänge aus, entscheidet euch und übt dreimal hintereinander.“\nGeht von Gruppe zu Gruppe und fragt: „Warum passt dieser Klang zu eurer Zeile?“ Klopft mit, wenn das Tempo kippt.",
+    "kinder": "Werden bei erhobener Hand still.\nLesen oder hören ihre Zeile und sprechen sie gemeinsam.\nSchauen zu.\nProbieren, wählen Klangkarten, legen sie unter die Zeile und üben. Ein Kind zählt vor.\nSpielen ihre Zeile vor und nennen den Grund.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verszeilen für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Klangkarten"
+     }
+    ],
+    "kommentar": "Jede Gruppe hat eine kurze, überschaubare Zeile. Die Frage nach dem Grund verbindet den Klang mit dem Inhalt, ohne eine richtige Lösung vorzugeben.",
+    "auftrag": [
+     "13 Minuten",
+     "Findet Körperklänge zu eurer Froschzeile und übt sie.",
+     "In sechs Gruppen zu etwa vier Kindern",
+     "Klangkarten, Patschen als Schlag, die Lehrkraft",
+     "Fertig, wenn ihr die Zeile dreimal gemeinsam ohne Abbruch schafft.",
+     "Spielt sie der Nachbargruppe vor",
+     "Eure Zeile mit Körperklängen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt aus zwei Klangkarten einen Klang und spielt ihn zu jeder Silbe, die Zeile wird laut mitgesprochen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt für die letzte Silbe einen zweiten Klang und spricht die Zeile beim dritten Mal nur ganz leise."
+     }
+    ]
+   },
+   {
+    "phase": "Aufführung: Das Froschstück",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hängt die sechs Zeilen in der richtigen Reihenfolge an die Tafel, jede Gruppe legt ihre Klangkarten daneben.\nVereinbart die Zeichen: Zeigen auf eine Gruppe heißt Einsatz, Faust schließen heißt Schluss. Zählt „eins, zwei, drei, vier“ vor.\nLeitet den ersten Durchgang und zeigt jede Gruppe an.\nLässt im zweiten Durchgang Kinder die Einsätze zeigen. Am Ende patschen alle noch vier Schläge und halten dann still.",
+    "kinder": "Heften ihre Karten an.\nÜben die Zeichen kurz ohne Vers.\nSchauen auf die Hand und setzen mit ihrer Zeile ein.\nZeigen Einsätze oder spielen. Alle enden gemeinsam.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verszeilen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Klangkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Froschvers und Ablauf"
+     }
+    ],
+    "kommentar": "Aus sechs Einzelzeilen wird ein gemeinsames Stück. Die Zeichen zwingen zum Zuhören und Warten."
+   },
+   {
+    "phase": "Reflexion: Passt das zum Frosch?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Bei welcher Zeile hast du den Frosch richtig gehört? Welcher Klang hat das gemacht?“\nFragt: „Was hat geholfen, damit alle gleichzeitig begonnen haben?“\nDaumenprobe: „Ich habe auf das Zeichen geachtet.“\nSpielt mit allen noch einmal die Lieblingszeile der Klasse.",
+    "kinder": "Nennen eine Zeile und den Klang dazu, zum Beispiel: „Beim Paddeln das Patschen, das klang wie Wasser.“\nAntworten: „Das Vorzählen“, „Die Hand“.\nZeigen mit dem Daumen.\nSpielen die Zeile alle zusammen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit Zeilen und Klangkarten"
+     }
+    ],
+    "kommentar": "Die Kinder begründen am eigenen Ergebnis, was ein Klang ausdrückt und was das Zusammenspiel gelingen lässt."
+   }
+  ],
+  "material": "Je Gruppe (6): 1 Verszeilenkarte, 4 Klangkarten\nLehrkraft: Froschvers und Ablauf, Magnete oder Klebeband für die Tafel\nSechs Ecken im Raum oder im Flur zum Üben",
+  "notizen": "Plan B\n– Gruppenarbeit gelingt noch nicht: Die Klasse entscheidet gemeinsam für jede Zeile einen Klang.\n– Kleine Klasse: Jede Gruppe bekommt zwei Zeilen oder die Lehrkraft übernimmt eine.\nErwartete Ergebnisse\n– Je Zeile ein oder zwei Klänge, zum Beispiel Reiben für das Wasser, Stampfen für den Stein. Jede Zeile hat vier Schläge.\nOrganisation\n– Stopp-Zeichen ist die erhobene Hand. In der Gruppenarbeit wird nur leise geübt, niemand stampft durch.\n– Wer nicht vor der Klasse sprechen mag, spielt nur mit.\nSicherheit\n– Gestampft wird auf dem Boden. Niemand klatscht dicht an einem Ohr.",
+  "lernvoraussetzungen": "Die Kinder können kurze Verse nachsprechen, klatschen und patschen und in einer kleinen Gruppe eine Entscheidung treffen. Lesen einer Verszeile gelingt vielen, die Zeilen werden aber auch vorgesprochen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Text nachsprechen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "Klatschen und Patschen ausführen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf eine Lösung einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Grundschlag und Silben sind dasselbe, darum wird beim Patschen jede Silbe geschlagen."
+    },
+    {
+     "t": "Ein lauter Klang ist immer der bessere Klang."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Auswahl aus zwei Klängen und lautes Mitsprechen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zweiter Klang, leises Sprechen und Zeichengeben für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Unbekannte Wörter wie paddeln und hinab mit einer Bewegung klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Übeplätze vorher festlegen und die Karten bündeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Verszeilen und Klangkarten drucken, schneiden und je Gruppe bündeln",
+    "tage": 1
+   },
+   {
+    "t": "Den Froschvers mit Patschen laut üben, bis er ohne Stocken läuft",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Übeplätze im Raum festlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Verszeilen für die Gruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Kleiner Frosch am grünen Teich,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2. hüpft ins Wasser, kalt und weich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3. Paddelt, strampelt, taucht hinab,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4. schnappt sich eine Fliege, schwapp!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5. Klettert wieder auf den Stein,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6. quakt ganz laut und schläft dann ein.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Klangkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "klatschen",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "patschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 34V10c0-4 5-4 5 0v14M27 24V7c0-4 5-4 5 0v17M32 24V8c0-4 5-4 5 0v16M37 24V11c0-4 5-4 5 0v23c0 8-4 12-10 12s-9-3-12-8l-6-9c-2-4 3-6 5-3l3 4'/><rect x='8' y='50' width='48' height='9' rx='4'/><path d='M10 40l5 4M54 40l-5 4'/></svg>"
+     },
+     {
+      "v": "stampfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 6h14v26c0 5 4 6 10 8s10 4 10 10H22z'/><path d='M6 58h52M10 42l6 6M6 52h9'/></svg>"
+     },
+     {
+      "v": "reiben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 28c0-6 6-6 10-6h24c6 0 6 9 0 9H22M54 36c0 6-6 6-10 6H20c-6 0-6-9 0-9h22'/><path d='M20 12H6l5-5M6 12l5 5M44 54h14l-5-5M58 54l-5 5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Froschvers und Ablauf",
+    "art": "text",
+    "text": "Kleiner Frosch am grünen Teich,\nhüpft ins Wasser, kalt und weich.\nPaddelt, strampelt, taucht hinab,\nschnappt sich eine Fliege, schwapp!\nKlettert wieder auf den Stein,\nquakt ganz laut und schläft dann ein.\n\nVier Schläge je Zeile. Schläge an Zeile 1:\nKLEI-ner  FROSCH am  GRÜ-nen  TEICH\nSilben klatschen: kurz kurz, kurz kurz, kurz kurz, lang. So in jeder Zeile.\n\nAufführung: vorzählen, Zeile 1 bis 6 nacheinander, am Ende vier Schläge patschen, dann still."
+   }
+  ],
+  "sachanalyse": "Vom Sprechen zum Körperstück\n– In der Musikdidaktik werden zum Beispiel Sprechverse und rhythmische Muster in Körperklänge umgesetzt [[muabrun 79, 82]]\n– Muster kann man zuerst mit Rhythmussilben sprechen und dann auf Körperklänge oder Instrumente übertragen [[muabrun 82]]\n– Zur Perkussion zählen auch rhythmische Geräuschfolgen mit Körper oder Stimme, die Instrumente nachahmen [[mucdwperk 1]]\n– Das rhythmische Spiel mit dem Körper heißt Körperperkussion oder Bodypercussion [[mucorfkp 1]]\nZusammenspielen\n– Hält etwa der Fuß das Grundmetrum und führen die Hände ein Muster aus, entsteht eine Schleife für langes Musizieren [[muabrun 79]]\n– Gesten zeigen ohne Worte an, wer an der Reihe ist [[muabrun 79]]\n– Beginn und Ende brauchen eindeutige Zeichen [[muawege 9]]\n– Beim Übertragen können Kinder und Gruppen nach ihren Möglichkeiten eigene Lösungen wählen [[muabrun 79, 82]]",
+  "reserve": {
+   "phase": "Didaktische Reserve: Der stumme Frosch",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt spricht der Frosch nur in eurem Kopf. Zu hören sind nur die Körperklänge.“\nZählt vor und zeigt die Einsätze wie vorher.",
+   "kinder": "Denken die Zeile mit und spielen nur ihre Klänge, die anderen lauschen und warten.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Froschvers und Ablauf"
+    }
+   ],
+   "kommentar": "Ohne die Stimme muss jede Gruppe den Rhythmus innerlich halten. Lohnt sich, wenn die Aufführung schon beim ersten Mal gelingt."
+  },
+  "dida": {
+   "gegenwart": "Abzählverse, Klatschspiele auf dem Pausenhof und Sprüche zum Hüpfen verbinden Sprache und Bewegung. Die Kinder erfahren hier, dass sie so etwas selbst gestalten können und dass andere dabei auf ihr Zeichen warten.",
+   "zukunft": "Grundschlag und Sprechrhythmus auseinanderzuhalten ist die Grundlage für das Lesen von Rhythmen mit ta und ti-ti und für Begleitungen auf Instrumenten. Das Arbeiten mit Einsätzen bereitet das Dirigieren vor.",
+   "struktur": "Jede Zeile hat vier Schläge und sieben Silben: dreimal zwei kurze und eine lange. Der Grundschlag bleibt gleich, der Sprechrhythmus liegt darüber, und die Klangfarbe des Körpers gibt dem Inhalt Ausdruck.",
+   "exemplar": "Am Froschvers lässt sich zeigen, wie aus jedem kurzen Text mit gleichmäßigem Rhythmus ein Körperstück werden kann. Der Weg vom Sprechen über den Grundschlag zum Klang gilt ebenso für Reime, Gedichte und Raps.",
+   "zugang": "Der Vers erzählt eine kleine Geschichte mit nassen und harten Stellen. Dass man Wasser oder einen Stein mit den eigenen Händen und Füßen hörbar machen kann, regt zum Ausprobieren an.",
+   "reduktion": "Alle Zeilen sind gleich gebaut, damit sich die Kinder auf die Klänge konzentrieren können. Notenschrift, Pausen und Taktstriche bleiben weg. „Kurz“ und „lang“ beschreiben die Silben, ohne Notenwerte zu benennen.",
+   "methodik": "Erst klingt der Vers, dann werden Schlag und Silben getrennt geübt, dann wird in Gruppen erfunden. Sechs gleich lange Zeilen ergeben am Ende ohne Umbau ein gemeinsames Stück. Ein Arbeitsblatt fehlt bewusst, weil die Karten auf dem Boden gelegt und umgelegt werden.",
+   "diff": "Alle sprechen, wählen Klänge und führen auf. Basis: zwei Klangkarten zur Wahl, ein Klang, lautes Mitsprechen. Erweitert: zweiter Klang auf der letzten Silbe, leises Sprechen, Einsätze zeigen. Die Lehrkraft hört beim Silbenklatschen, wer sicher bleibt, und gibt diesen Gruppen den zweiten Klang.",
+   "schwierig": "Die Zeile wird immer schneller: Ein Kind patscht nur den Schlag, die anderen folgen ihm. Die Gruppe streitet um den Klang: beide Vorschläge nacheinander spielen und per Handzeichen wählen. Eine Gruppe verpasst den Einsatz: ihre Zeile vorzählen und gemeinsam neu beginnen."
+  }
+ },
+ "blaetter": []
+}

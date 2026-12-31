@@ -1,0 +1,552 @@
+{
+ "thema": "musik/vortragszeichen",
+ "quellenThemen": [
+  "musik/genau-hoeren"
+ ],
+ "titel": "Kleine Hände, große Hände: Wie laut summt die Biene?",
+ "kurz": "Die Kinder zeigen mit den Händen, wie laut es klingt, legen aus Kreisen einen Flugplan und lassen die Klasse danach singen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Beim Singen drei Lautstärken nach Handzeichen und Bildkarten anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "eine Dreistufigkeit in Dynamik (leise – mittel – laut) und Tempo (langsam – mittel – schnell) beim Musizieren anwenden."
+   }
+  },
+  "kinderziel": "Heute zeige ich mit meinen Händen, wie laut die anderen singen sollen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuhören mit geschlossenen Augen",
+     "mass": "mit dem Abstand der Hände",
+     "inhalt": "drei Lautstärken",
+     "op": "anzeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "leise und laut",
+     "erw": "leise, mittel und laut ohne Vorbild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach einem Handzeichen",
+     "mass": "passend laut",
+     "inhalt": "den Anfang des Bienenliedes",
+     "op": "singen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "neben einem sicheren Kind oder mit Summen",
+     "erw": "auch wenn das Zeichen bei jeder Zeile wechselt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Dreiergruppe",
+     "mass": "mit Kreiskarten",
+     "inhalt": "einen Flugplan für die Biene",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Karten",
+     "erw": "mit fünf Karten, bei denen sich eine Lautstärke wiederholt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Tafelbild",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "wie die Stimme den Flug der Biene hörbar macht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „leise“ und „laut“",
+     "erw": "mit einem Vorschlag für einen anderen Flug"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo ist die Biene?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt: „Heute besucht uns eine Biene. Man kann sie nur hören. Macht die Augen zu.“\nBleibt stehen und summt einen Ton auf „mmm“: erst leise, dann mittel, dann laut und wieder leise.\nFragt: „Was hat die Biene gemacht?“\nSagt: „Augen auf! Ich bin keinen Schritt gegangen. Wie habe ich das gemacht?“",
+    "kinder": "Schließen die Augen oder schauen auf den Boden und lauschen.\nErzählen zum Beispiel: „Sie war weit weg. Dann war sie bei mir. Dann ist sie weggeflogen.“\nWundern sich und vermuten: „Du hast leise und laut gesummt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eigene Stimme, kein Gerät nötig"
+     }
+    ],
+    "kommentar": "Mit geschlossenen Augen zählt nur, was zu hören ist. Dass die Lehrkraft am selben Platz steht, macht aus dem Hören eine Frage."
+   },
+   {
+    "phase": "Drei Kreise für drei Lautstärken",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Hält die Hände eng zusammen und summt leise. Öffnet sie halb und summt mittel. Öffnet sie weit und summt laut.\nSummt noch einmal ohne Handzeichen: „Zeigt mir mit euren Händen, wie laut es ist.“\nLegt die drei großen Kreise in die Mitte: „Welcher Kreis passt zu den kleinen Händen?“\nSingt die erste Strophe von „Summ, summ, summ“ vor und übt sie Zeile für Zeile.\nNennt das Ziel: „Heute bestimmt ihr mit den Händen, wie laut die Biene summt.“",
+    "kinder": "Machen die Handzeichen nach und summen mit.\nHören und zeigen die Lautstärke mit dem Abstand der Hände.\nOrdnen zu: „Der kleine Kreis ist leise. Der große ist laut.“\nSingen das Lied Zeile für Zeile nach und dann im Ganzen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Kreise für die Mitte"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Summ, summ, summ“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Liedtext für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Hand und Kreis zeigen dasselbe: Klein heißt leise, groß heißt laut. So können alle Kinder die Zeichen lesen, auch wenn sie noch keine Wörter lesen."
+   },
+   {
+    "phase": "Die Bienen fliegen durch den Raum",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bittet die Kinder aufzustehen: „Ihr seid Bienen. Kleine Flügel summen leise, große Flügel summen laut.“\nVereinbart: „Mache ich eine Faust, landet ihr und seid still.“ Übt das Zeichen einmal.\nHält einen Kreis hoch und singt mit der Klasse die Strophe. Wechselt den Kreis nach jeder Strophe.\nLegt die Karten weg und zeigt nur noch mit den Händen: „Wer passt genau auf?“",
+    "kinder": "Gehen im Raum umher, die Arme eng am Körper, halb oder weit geöffnet.\nSingen so laut, wie der Kreis es zeigt, und gehen dabei gleich schnell weiter.\nLanden bei der Faust und sind still.\nFolgen am Ende den Händen der Lehrkraft.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Kreise für die Mitte"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Summ, summ, summ“"
+     }
+    ],
+    "kommentar": "Der ganze Körper macht die Lautstärke mit. Weil alle zugleich singen, kann jedes Kind ausprobieren, ohne beobachtet zu werden."
+   },
+   {
+    "phase": "Unser Flugplan",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt mit zwei Kindern den Ablauf: Kreise legen, zeigen, singen, tauschen, kleben.\nHängt dazu die Bildzeichen in dieser Reihenfolge an die Tafel und verteilt Karten und Papierstreifen.\nGibt nach jeweils zwei Minuten das Zeichen zum Tauschen, dreimal insgesamt. Danach wird geklebt.\nFragt beim Herumgehen: „Wo ist eure Biene hier? Woran höre ich das?“",
+    "kinder": "Legen Kreise von links nach rechts in eine Reihe.\nEin Kind tippt auf einen Kreis und zeigt die Hände dazu. Die anderen singen „Summ, summ, summ, Bienchen summ herum“ so laut.\nTauschen, bis jedes Kind einmal gezeigt hat.\nKleben den Flugplan auf den Streifen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kleine Kreise zum Legen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bildzeichen für den Ablauf"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Papierstreifen und 1 Klebestift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Wer zeigt, muss sich vorher entscheiden. Wer singt, muss genau hinschauen. Durch das Tauschen übernimmt jedes Kind beide Aufgaben.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt Kreise in eine Reihe. Einer zeigt, die anderen singen. Dann tauscht ihr.",
+     "Zu dritt",
+     "Bildzeichen an der Tafel, Hände der Lehrkraft",
+     "Fertig, wenn jedes Kind gezeigt hat und der Flugplan klebt.",
+     "Die Gruppe hört: Klingt der große Kreis lauter als der kleine?",
+     "Flugplan der Biene"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt drei Kreise: einen kleinen, einen mittleren und einen großen. Die Reihenfolge bestimmt ihr. Wer möchte, summt statt zu singen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt fünf Kreise. Mindestens ein Kreis kommt zweimal vor. Singt den Plan ohne Pause durch."
+     }
+    ]
+   },
+   {
+    "phase": "Die Klasse singt nach Plan",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hängt alle Flugpläne auf und wählt nacheinander drei Gruppen, die das möchten.\nSagt: „Die Gruppe zeigt gemeinsam mit den Händen. Wir singen alle.“ Gibt den Anfangston und zählt bis vier.\nFragt nach jedem Plan: „Wo war die Biene am weitesten weg?“",
+    "kinder": "Eine Gruppe steht vorn und zeigt bei jedem Kreis dieselben Hände.\nAlle anderen singen zu jedem Kreis den Anfang des Liedes.\nZeigen auf den kleinen Kreis und sagen: „Da war sie leise.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Flugpläne der Gruppen, Magnete"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Summ, summ, summ“"
+     }
+    ],
+    "kommentar": "Die Gruppe führt die Klasse, ohne selbst vorsingen zu müssen. Alle hören, ob die Kreise verstanden wurden."
+   },
+   {
+    "phase": "Reflexion: So fliegt die Biene, ohne dass jemand geht",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Bittet noch einmal, die Augen zu schließen. Summt laut, mittel, leise und fragt: „Welcher Flug war das?“ Legt die Kreise nach den Antworten an die Tafel.\nFragt: „Am Anfang bin ich nicht gegangen. Wie konnte die Biene trotzdem wegfliegen?“\nZeigt auf das Tafelbild und spricht mit allen: „Klein ist leise. Groß ist laut.“\nFragt: „Konntest du mit den Händen zeigen, wie laut die anderen singen? Zeig den Daumen.“",
+    "kinder": "Zeigen beim Hören die Hände und nennen die Reihenfolge der Kreise.\nErklären zum Beispiel: „Du hast immer leiser gesummt. Da klang sie weit weg.“\nSprechen mit und zeigen die Hände dazu.\nZeigen den Daumen und nennen, was schwer war.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Kreise für die Mitte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Frage vom Anfang kommt wieder und lässt sich jetzt beantworten. Das Gehörte wird als Kreisreihe sichtbar festgehalten."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Strophe, vier Kreise",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Unsere Strophe hat vier Zeilen. Welcher Kreis passt zu ‚flieg nur aus in Wald und Heide‘?“\nHängt für jede Zeile einen Kreis auf, den die Kinder vorschlagen.\nSingt die Strophe mit der Klasse und zeigt auf die Kreise.",
+   "kinder": "Schlagen Kreise vor, zum Beispiel: „Klein, da ist sie weit weg.“\nSingen die ganze Strophe nach den vier Kreisen.\nTauschen einen Kreis aus und singen noch einmal.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Große Kreise für die Mitte"
+    },
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Liedtext für die Lehrkraft"
+    },
+    {
+     "typ": "kl",
+     "ref": "begruessung/liederbuch",
+     "name": "Liederbuch der App: „Summ, summ, summ“"
+    }
+   ],
+   "kommentar": "Aus der kurzen Zeile wird eine ganze Strophe, und der Text liefert einen Grund für die Wahl. Das lohnt sich, wenn die Gruppen schnell fertig sind. Das Stundenziel ist auch ohne diese Runde erreicht."
+  },
+  "material": "Je Dreiergruppe: 1 Papierstreifen, etwa ein längs halbiertes A3-Blatt, und 1 Klebestift\nLehrkraft: Magnete, Tafelgerät oder die eigene Stimme für das Lied\nPlatz zum Umhergehen in der Mitte des Raumes",
+  "notizen": "Plan B\n– Ohne Tafelgerät: Die Lehrkraft singt vor. Es wird keine Aufnahme gebraucht.\n– Zu wenig Platz: Die Bienen fliegen am Platz und bewegen nur die Arme.\n– Zeit knapp: Nur ein Flugplan wird gemeinsam gesungen, die anderen in den nächsten Tagen zur Begrüßung.\nErwartete Ergebnisse\n– Jede Reihenfolge der Kreise ist richtig. Entscheidend ist, dass man den Unterschied hört.\n– Reflexion: großer, mittlerer, kleiner Kreis. Die Biene fliegt weg.\nTöne für die Lehrkraft\n– Das Lied steht in der App in F-Dur. Die erste Zeile lautet c'' b' a' und g' a' b' g' f'. Sie dauert acht Schläge.\nOrganisation\n– Niemand muss allein vorsingen. Wer nicht singen möchte, summt oder zeigt die Hände.\n– Laut heißt kräftig gesungen und nicht geschrien.\n– Bei zwei oder vier Kindern in einer Gruppe wird genauso reihum getauscht.\n– Wer die Augen nicht schließen möchte, schaut auf den Boden.",
+  "sachanalyse": "Laut und leise in der Musik\n– Beim Vortragen von Musik betrifft die Dynamik die Lautstärke [[mudomt]]\n– Zwischen sehr leise und sehr laut gibt es eine Reihe von Abstufungen [[mudomt]]\n– Angaben zur Lautstärke legen kein festes Maß fest. In Aufnahmen wird dieselbe Angabe teils sehr unterschiedlich laut ausgeführt [[mudkosta 91]]\n– Leise ist, was nur schwach zu hören ist. Laut ist das Gegenteil davon [[mudleise]]\n– In einer Klasse 7 wurde erprobt, ein Vorbeigehen zu vertonen. Es wird dabei lauter und wieder leiser [[mudgoll 8]]\nWie Lautstärke entsteht\n– Bleibt die Tonhöhe gleich, ist der Schall umso lauter, je größer die Druckschwankungen sind [[muduba]]\n– An einer Saite ist das zu sehen: Je weiter sie ausschwingt, desto lauter klingt der Ton [[ubaknall]]\nHören\n– Die Ohren lassen sich nicht schließen. Sie nehmen rund um die Uhr Geräusche auf [[muaubah 4]]\n– Grundschulkinder verbinden Lautstärke mehrheitlich mit der Kraft, die man beim Erzeugen aufwendet [[boeschl18 133–134]]",
+  "lernvoraussetzungen": "Gebraucht werden die Wörter laut und leise und die Bereitschaft, auf ein Zeichen zu achten. Lesen und Schreiben sind nicht nötig. Das Lied wird in der Stunde vorgesungen und geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "laut und leise beim Hören unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine kurze Liedzeile nachsingen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "auf ein Zeichen reagieren und sich abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Grundschulkinder verbinden Lautstärke mehrheitlich mit der aufgewendeten Kraft.",
+     "b": [
+      "boeschl18",
+      "133–134"
+     ]
+    },
+    {
+     "t": "Geplante Schwierigkeit: Lautes Singen könnte zum Schreien werden."
+    },
+    {
+     "t": "Geplante Schwierigkeit: Die mittlere Lautstärke könnte sich kaum von der lauten unterscheiden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Flugplan mit drei Karten und Summen statt Singen",
+     "art": "diff"
+    },
+    {
+     "t": "Flugplan mit fünf Karten ohne Pause",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter leise, mittel und laut immer in der passenden Lautstärke sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Ablauf vormachen und mit Bildzeichen an der Tafel zeigen",
+     "art": "methode"
+    },
+    {
+     "t": "Faust als Zeichen für Stille vor dem Umhergehen üben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Große und kleine Kreiskarten und Bildzeichen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Papierstreifen zuschneiden und Dreiergruppen festlegen",
+    "tage": 1
+   },
+   {
+    "t": "Einen Ton in drei Lautstärken auf „mmm“ summen üben, ohne dabei höher zu werden",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Kreise für die Mitte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='32' cy='32' r='6'/></svg>"
+     },
+     {
+      "v": "mittel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='32' cy='32' r='15'/></svg>"
+     },
+     {
+      "v": "laut",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='32' cy='32' r='30'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kleine Kreise zum Legen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 10,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='32' cy='32' r='6'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='32' cy='32' r='15'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='32' cy='32' r='30'/></svg>",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bildzeichen für den Ablauf",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='black' stroke='none'><circle cx='32' cy='32' r='15'/></svg>"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": "zeichen:kleben"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Liedtext für die Lehrkraft",
+    "art": "text",
+    "text": "Summ, summ, summ\n\nSumm, summ, summ, Bienchen summ herum.\nEi, wir tun dir nichts zu Leide,\nflieg nur aus in Wald und Heide,\nsumm, summ, summ, Bienchen summ herum.\n\nText: August Heinrich Hoffmann von Fallersleben\nMusik: Volkslied"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie laut summt die Biene?\n\n(Die drei großen Kreise in der gehörten Reihenfolge anhängen)\n\ngroßer Kreis          mittlerer Kreis          kleiner Kreis\nlaut          mittel          leise\n\n(Darunter die Flugpläne der Gruppen)"
+   }
+  ],
+  "dida": {
+   "gegenwart": "Kinder hören jeden Tag, dass Stimmen laut und leise sein können, und werden selbst oft um eine leise Stimme gebeten. In dieser Stunde ist die Lautstärke keine Frage des Benehmens. Sie wird zu etwas, womit man eine Biene fliegen lassen kann.",
+   "zukunft": "Auf die drei Kreise folgen später Zeichen und Fachwörter für die Lautstärke. Wer weiß, dass ein Zeichen den Klang bestimmt, muss dann nur die neue Schreibweise lernen. Auch das Achten auf ein dirigierendes Kind wird bei jedem gemeinsamen Lied gebraucht.",
+   "struktur": "Klang, Handzeichen und Kreis gehören fest zusammen: Kleiner Klang, kleine Hände, kleiner Kreis. Die Zuordnung geht in beide Richtungen. Beim Hören führt sie vom Klang zum Zeichen, beim Singen vom Zeichen zum Klang. Mehrere Kreise von links nach rechts ergeben einen Ablauf.",
+   "exemplar": "Der Kreis steht für alle Zeichen, die sagen, wie laut etwas klingen soll. Das kurze Bienenlied eignet sich, weil das Summen in jeder Lautstärke gelingt. Was mit einer Biene klappt, geht genauso mit anderen Liedern.",
+   "zugang": "Die Kinder folgen einer Biene, die es nur im Ohr gibt. Fragwürdig wird es, wenn sie die Augen öffnen und die Lehrkraft am selben Platz steht. Mit Händen und Flügeln kommen auch Kinder hinein, die noch wenig Deutsch sprechen.",
+   "reduktion": "Ausgewählt sind drei Stufen: leise, mittel und laut. Das allmähliche Lauterwerden bleibt weg, ebenso Buchstaben und Fachwörter für die Lautstärke, denn sie sind erst später dran. Drei Kreise vereinfachen die vielen Abstufungen der Musik. Das ist richtig, weil auch die echten Zeichen nur Stufen und kein genaues Maß angeben.",
+   "methodik": "Zuerst wird gehört, dann gezeigt, dann gesungen und erst danach gelegt. So steht jeder Kreis für einen Klang, den die Kinder schon im Ohr haben. In Dreiergruppen hört das zeigende Kind zwei Stimmen und kommt schnell an die Reihe. Beim Vorführen singt die ganze Klasse, damit niemand allein klingt.",
+   "diff": "Alle zeigen, singen und kleben einen Flugplan. Basis legt drei verschiedene Kreise und darf summen. Erweitert legt fünf Kreise und singt sie ohne Pause. Entschieden wird nach dem ersten Tauschen: Sind die Unterschiede schon deutlich zu hören, bekommt die Gruppe den Auftrag mit fünf Kreisen.",
+   "schwierig": "Laut wird geschrien: „Die große Biene brummt kräftig, sie schreit nicht.“ Mittel klingt wie laut: Erst leise und laut singen, dann die Hände genau dazwischen halten. Ein Kind zeigt so schnell, dass niemand folgen kann: Es wartet mit dem nächsten Kreis, bis die Zeile zu Ende gesungen ist."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Zuhören mit geschlossenen Augen mit dem Abstand der Hände drei Lautstärken anzeigen.",
+   "Die Schülerinnen und Schüler können nach einem Handzeichen passend laut den Anfang des Bienenliedes singen.",
+   "Die Schülerinnen und Schüler können in der Dreiergruppe mit Kreiskarten einen Flugplan für die Biene gestalten.",
+   "Die Schülerinnen und Schüler können am Tafelbild mit eigenen Worten beschreiben, wie die Stimme den Flug der Biene hörbar macht."
+  ]
+ },
+ "blaetter": []
+}

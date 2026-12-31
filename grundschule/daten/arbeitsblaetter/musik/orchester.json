@@ -1,0 +1,337 @@
+{
+ "thema": "musik/orchester",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Wie entsteht der Ton? Vier Gruppen im Orchester",
+   "kurz": "Die Kinder erzeugen vier Klänge selbst und ordnen Instrumente danach, wie ihr Ton entsteht.",
+   "s": {
+    "titel": "So entsteht der Ton",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Gummiband und leere Flasche. Zupfe weg vom Gesicht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Probiere jeden Klang aus. Verbinde ihn mit der Gruppe.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Gummiband zupfen = Streicher (Saiten)\nüber die Flasche blasen = Holzbläser (Kante)\nmit den Lippen brummen = Blechbläser (Lippen)\nauf den Tisch klopfen = Schlagwerk (Schlagen)",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Zu welcher Gruppe gehört das Instrument? Schreibe.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Instrument",
+       "Gruppe"
+      ],
+      [
+       "Horn: Die Lippen schwingen.",
+       "[Blechbläser]"
+      ],
+      [
+       "Bratsche: Der Bogen streicht Saiten.",
+       "[Streicher]"
+      ],
+      [
+       "Becken: Man schlägt damit.",
+       "[Schlagwerk]"
+      ],
+      [
+       "Querflöte aus Metall: Luft trifft eine Kante.",
+       "[Holzbläser]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 13,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "108,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Die Harfe hat Saiten. Man zupft sie. Warum passt sie nicht ganz zu den Streichern?",
+     "loesung": "Zum Beispiel: Streicher streichen die Saiten mit dem Bogen. Die Harfe wird gezupft.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Lang klingt tief, kurz klingt hoch",
+   "kurz": "Die Kinder blasen über zwei Flaschen und übertragen die Regel von Länge und Tonhöhe auf Orchesterinstrumente.",
+   "s": {
+    "titel": "Lang klingt tief",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** zwei gleiche leere Glasflaschen und Wasser. Wischt den Rand vor dem Tauschen ab.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Fülle eine Flasche halb mit Wasser. Blase über beide Flaschen. Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Welche Flasche klingt höher?\n- die leere\n+ die mit Wasser",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl"
+    },
+    {
+     "text": "**Merke:** Langes schwingendes Stück (Luft oder Saite): tiefer Ton. Kurzes Stück: höherer Ton.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Welches Instrument klingt tiefer? Schreibe den Namen auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Diese zwei",
+       "Tiefer klingt"
+      ],
+      [
+       "Geige und der viel größere Kontrabass",
+       "[Kontrabass]"
+      ],
+      [
+       "Geige und die etwas größere Bratsche",
+       "[Bratsche]"
+      ],
+      [
+       "Trompete (Rohr 1,20 m) und Tuba (Rohr 5,60 m)",
+       "[Tuba]"
+      ],
+      [
+       "Querflöte und die kleine Piccoloflöte",
+       "[Querflöte]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "112,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ali zieht das Rohr seiner Posaune länger. Lea macht das schwingende Stück ihrer Saite kürzer. Was passiert mit jedem Ton? Begründe.",
+     "loesung": "Alis Ton wird tiefer, weil das Rohr länger ist. Leas Ton wird höher, weil das schwingende Stück kürzer ist.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Wer sitzt wo? Der Sitzplan des Orchesters",
+   "kurz": "Die Kinder setzen die Gruppen nach Regeln in den Sitzplan, vergleichen zwei Aufstellungen und prüfen eine Behauptung.",
+   "s": {
+    "titel": "Wer sitzt wo im Orchester?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Regeln für die Bühne",
+     "text": "Leise Instrumente sitzen vorne, laute hinten.\nDas Schlagwerk ist am lautesten. Die Blechbläser sitzen direkt davor. Die Bläser sitzen hinter den Streichern.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Trage die vier Gruppen in den Sitzplan ein: Holzbläser, Schlagwerk, Streicher, Blechbläser.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "ganz hinten",
+       "davor",
+       "davor",
+       "vorne beim Publikum"
+      ],
+      [
+       "[Schlagwerk]",
+       "[Blechbläser]",
+       "[Holzbläser]",
+       "[Streicher]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "Zwei Aufstellungen der Streicher",
+     "text": "Die 1. Violinen sitzen immer links. Die Bratschen nehmen den freien Platz.\n**Deutsch:** 2. Violinen ganz rechts, Celli neben den 1. Violinen.\n**Amerikanisch:** 2. Violinen neben den 1. Violinen, Celli ganz rechts.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Fülle beide Sitzpläne aus. Setze 1. Violinen, 2. Violinen, Bratschen und Celli ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "ganz links",
+       "Mitte links",
+       "Mitte rechts",
+       "ganz rechts"
+      ],
+      [
+       "deutsch",
+       "[1. Violinen]",
+       "[Celli]",
+       "[Bratschen]",
+       "[2. Violinen]"
+      ],
+      [
+       "amerikanisch",
+       "[1. Violinen]",
+       "[2. Violinen]",
+       "[Bratschen]",
+       "[Celli]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 5,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mila sagt: „Jedes Orchester muss genau gleich sitzen.“ Hat sie recht? Warum sitzt die Pauke nicht vorne?",
+     "loesung": "Zum Beispiel: Nein, es gibt verschiedene Aufstellungen, zum Beispiel die deutsche und die amerikanische. Die Pauke ist laut. Vorne würde sie die leisen Instrumente übertönen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

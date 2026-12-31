@@ -1,0 +1,483 @@
+{
+ "thema": "musik/kanon",
+ "blaetter": [
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Bruder Jakob im Kanon: nacheinander einsetzen",
+   "kurz": "Die Klasse singt „Bruder Jakob“, dann in zwei Gruppen (B ab Teil 2). Die Kinder erkennen und notieren, wer wann einsetzt.",
+   "s": {
+    "titel": "Nacheinander einsetzen",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Singt „Bruder Jakob“ im Kanon: Gruppe A beginnt. Gruppe B kommt später dazu.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4"
+      ],
+      [
+       "Bruder Jakob",
+       "Schläfst du noch?",
+       "Hörst du nicht die Glocken",
+       "Ding dang dong"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ihr habt im **Kanon** gesungen. Welches Bild passt dazu? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%20250%22%20width%3D%221000%22%20height%3D%22250%22%20font-family%3D%22sans-serif%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22160%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%201%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%2248.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2274.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22100.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22126.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22152.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22178.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22204.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22230.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%2248.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2274.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22100.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22126.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22152.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22178.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22204.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22230.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22141%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22342%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%202%3C/text%3E%3Ctext%20x%3D%22364%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%22388.0%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22413.6%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22439.2%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22464.8%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22490.4%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22516.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22541.6%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22567.2%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22364%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%22439.2%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22464.8%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22490.4%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22516.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22541.6%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22567.2%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22592.8%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22618.4%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22481%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22682%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22840%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%203%3C/text%3E%3Ctext%20x%3D%22704%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%22728.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22744.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22760.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22776.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22792.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22808.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22824.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22840.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22704%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%22856.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22872.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22888.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22904.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22920.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22936.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22952.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22968.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22821%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
+     "ratio": 0.25,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201000%20250%22%20width%3D%221000%22%20height%3D%22250%22%20font-family%3D%22sans-serif%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22160%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%201%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%2248.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2274.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22100.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22126.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22152.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22178.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22204.0%22%20y%3D%2266%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22230.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%2224%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%2248.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%2274.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22100.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22126.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22152.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22178.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22204.0%22%20y%3D%22128%22%20width%3D%2252.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22230.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22141%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3Crect%20x%3D%22342%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22500%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%202%3C/text%3E%3Ctext%20x%3D%22364%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%22388.0%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22413.6%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22439.2%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22464.8%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22490.4%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22516.0%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22541.6%22%20y%3D%2266%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22567.2%22%20y%3D%22101%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22364%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%22439.2%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22464.8%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22490.4%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22516.0%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22541.6%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22567.2%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22592.8%22%20y%3D%22128%22%20width%3D%2251.2%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22618.4%22%20y%3D%22163%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22481%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M486%20199L516%20229M516%20199L486%20229%22%20stroke%3D%22%23c0262d%22%20stroke-width%3D%227%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%22682%22%20y%3D%222%22%20width%3D%22316%22%20height%3D%22246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22840%22%20y%3D%2242%22%20font-size%3D%2232%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EBild%203%3C/text%3E%3Ctext%20x%3D%22704%22%20y%3D%22100%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EA%3C/text%3E%3Crect%20x%3D%22728.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22744.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22760.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22776.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22792.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22808.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22824.0%22%20y%3D%2266%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22840.0%22%20y%3D%22101%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22704%22%20y%3D%22162%22%20font-size%3D%2232%22%20text-anchor%3D%22middle%22%3EB%3C/text%3E%3Crect%20x%3D%22856.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22872.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Crect%20x%3D%22888.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22904.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Crect%20x%3D%22920.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22936.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Crect%20x%3D%22952.0%22%20y%3D%22128%22%20width%3D%2232.0%22%20height%3D%2248%22%20fill%3D%22%23eef1f4%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3Ctext%20x%3D%22968.0%22%20y%3D%22163%22%20font-size%3D%2229%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Crect%20x%3D%22821%22%20y%3D%22194%22%20width%3D%2240%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%23fff%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%223%22/%3E%3C/svg%3E",
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    },
+    {
+     "anw": "Jetzt wartet B länger: B beginnt, wenn A bei **3** ist. Schreibe die Zahlen für B. Wo B wartet, male einen Strich.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Gruppe A",
+       "1",
+       "2",
+       "3",
+       "4",
+       "fertig",
+       "fertig"
+      ],
+      [
+       "Gruppe B",
+       "[—]",
+       "[—]",
+       "[1]",
+       "[2]",
+       "[3]",
+       "[4]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 7,
+     "kopf": false,
+     "zh": 15,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "32,0,0,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Singt wie in deiner Tabelle. Welche Gruppe ist zuletzt fertig? Welche Teile singt sie ganz allein? Warum?",
+     "loesung": "Gruppe B. Sie singt 3 und 4 allein,\nweil sie später begonnen hat.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Kanon-Fahrplan: Wer singt gerade was?",
+   "kurz": "Die Klasse singt „Froh zu sein bedarf es wenig“. Die Kinder tragen die Einsätze in Zeilen ein und lesen ab, was zusammen erklingt.",
+   "s": {
+    "titel": "Wer singt gerade was?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Singt „Froh zu sein bedarf es wenig“. Das Lied hat vier Takte. Wir nennen sie A, B, C und D.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      [
+       "Froh zu sein be…",
+       "…darf es wenig,",
+       "und wer froh ist,",
+       "ist ein König!"
+      ]
+     ],
+     "zl": 2,
+     "sp": 4,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Die Stimmen singen das Lied immer wieder. Stimme 2 setzt in Takt 2 ein. Trage **Stimme 2** ein.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Takt",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      [
+       "Stimme 1",
+       "A",
+       "B",
+       "C",
+       "D",
+       "A",
+       "B"
+      ],
+      [
+       "Stimme 2",
+       "",
+       "A",
+       "[B]",
+       "[C]",
+       "[D]",
+       "[A]"
+      ],
+      [
+       "Stimme 3",
+       "",
+       "",
+       "[A]",
+       "[B]",
+       "[C]",
+       "[D]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 7,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "30,0,0,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "**Stimme 3** setzt in Takt 3 ein. Trage sie oben ein. Was erklingt in Takt 6 gleichzeitig? Schreibe die Buchstaben auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Stimme 1",
+       "Stimme 2",
+       "Stimme 3"
+      ],
+      [
+       "[B]",
+       "[A]",
+       "[D]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Nun kommt **Stimme 4** dazu, wieder einen Takt später. In welchem Takt setzt sie ein? Welche Stimme singt dort welchen Teil? Was fällt dir auf?",
+     "loesung": "Takt 4. Stimme 1: D, Stimme 2: C, Stimme 3: B, Stimme 4: A.\nAlle vier Teile des Liedes erklingen gleichzeitig.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Warum klingt ein Kanon zusammen?",
+   "kurz": "Die Klasse singt „Froh zu sein“ vierstimmig im Kanon. Die Kinder prüfen die Töne Schlag für Schlag und rechnen aus, wann Schluss ist.",
+   "s": {
+    "titel": "Warum klingt ein Kanon zusammen?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Singt „Froh zu sein“ im Kanon. Jede Stimme setzt **einen Takt** später ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Töne je Teil",
+       "Schlag 1",
+       "Schlag 2",
+       "Schlag 3",
+       "Schlag 4"
+      ],
+      [
+       "A: Froh zu sein be…",
+       "d",
+       "d",
+       "h",
+       "g"
+      ],
+      [
+       "B: …darf es wenig,",
+       "fis",
+       "a",
+       "g",
+       "h"
+      ],
+      [
+       "C: und wer froh ist,",
+       "a",
+       "c",
+       "h",
+       "d"
+      ],
+      [
+       "D: ist ein König!",
+       "d",
+       "fis",
+       "g",
+       "g"
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "52,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "In Takt 4 singt jede Stimme einen anderen Teil. Suche oben den Teil. Schreibe seine Töne ab.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Takt 4",
+       "Schlag 1",
+       "Schlag 2",
+       "Schlag 3",
+       "Schlag 4"
+      ],
+      [
+       "Stimme 1 singt D",
+       "d",
+       "fis",
+       "g",
+       "g"
+      ],
+      [
+       "Stimme 2 singt C",
+       "[a]",
+       "[c]",
+       "[h]",
+       "[d]"
+      ],
+      [
+       "Stimme 3 singt B",
+       "[fis]",
+       "[a]",
+       "[g]",
+       "[h]"
+      ],
+      [
+       "Stimme 4 singt A",
+       "[d]",
+       "[d]",
+       "[h]",
+       "[g]"
+      ],
+      [
+       "Akkord",
+       "[D7]",
+       "[D7]",
+       "[G]",
+       "[G]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 5,
+     "kopf": true,
+     "zh": 0,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "52,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Zum **D7-Akkord** gehören d, fis, a und c. Zum **G-Akkord** gehören g, h und d. Schreibe in die letzte Zeile D7 oder G.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Der Kanon klingt gut, weil bei jedem Schlag alle Töne zum selben [Akkord] gehören.",
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 1,
+     "typ": "lueckentext"
+    },
+    {
+     "anw": "Jede Stimme singt das Lied zweimal und hört dann auf. In welchem Takt ist Stimme 4 fertig? Warum singt eine **fünfte Stimme** ab Takt 5 nichts Neues?",
+     "loesung": "Stimme 4 singt von Takt 4 bis Takt 11.\nDas Lied hat nur vier Takte. Stimme 5 singt dasselbe wie Stimme 1.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

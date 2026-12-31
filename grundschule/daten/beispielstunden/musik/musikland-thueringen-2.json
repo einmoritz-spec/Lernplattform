@@ -1,0 +1,739 @@
+{
+ "thema": "musik/musikland-thueringen",
+ "titel": "Hier war der Sängerkrieg? Ein Schild auf dem Prüfstand",
+ "kurz": "Die Kinder trennen beim Sängerkrieg Sage und Wissen, singen eigene Strophen über einem Bordun und berichtigen ein falsches Schild.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gesungene Dichtung im Mittelalter in ihren geschichtlichen Zusammenhang einordnen und Sage von gesichertem Wissen unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-19",
+    "t": "Musik in Beziehung zu kulturellen, historischen, regionalen und funktionalen Kontexten setzen (BNE) (BO)"
+   }
+  },
+  "kinderziel": "Heute prüfe ich, was am Sängerkrieg sicher ist, und trete selbst mit einer gesungenen Strophe auf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hilfe des Infotextes",
+     "mass": "begründet",
+     "inhalt": "sicheres Wissen und Sage beim Sängerkrieg",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer unterstrichenen Beweisstelle je Zeile",
+     "erw": "mit einem Urteil über drei mögliche Beweise"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zur vorgegebenen Melodie",
+     "mass": "im passenden Silbenmaß",
+     "inhalt": "eine Strophe über etwas Schönes am Ort",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Austauschen einzelner Wörter in der Musterstrophe",
+     "erw": "mit vier eigenen Zeilen und einem Reim"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "im gemeinsamen Grundschlag",
+     "inhalt": "eine Strophe mit Bordunbegleitung",
+     "op": "vortragen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Kind mehr am Bordun und gemeinsamem Singen",
+     "erw": "mit einer solo gesungenen Zeile"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach drei Kriterien",
+     "mass": "freundlich und genau",
+     "inhalt": "zum Vortrag einer anderen Gruppe eine Rückmeldung",
+     "op": "geben"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satzanfang von der Karte",
+     "erw": "mit einem Beispiel aus dem gehörten Vortrag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Text eines Schildes",
+     "mass": "sachlich richtig",
+     "inhalt": "eine falsche Behauptung über den Sängerkrieg",
+     "op": "berichtigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „Sage“ und „ungewiss“ als Hilfe",
+     "erw": "mit einer Begründung, warum das alte Schild zu viel behauptet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer hat recht?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vorlesen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt das Schild „Hier war der Sängerkrieg.“ an die Tafel und liest die ausgedachte Szene auf der Burg vor.\nFragt: „Was müsste Frau Kern wissen, damit sie das behaupten darf?“\nGibt eine Minute zum Denken, eine Minute zum Austauschen und sammelt.\nNennt das Ziel: „Wir prüfen das Schild. Und wir probieren aus, wie es ist, mit Gesang gegeneinander anzutreten.“",
+    "kinder": "Hören zu und lesen das Schild.\nDenken erst allein nach, dann reden sie zu zweit.\nNennen zum Beispiel: „Jemand muss es damals aufgeschrieben haben“ oder „Sie muss dabei gewesen sein“.\nVermuten, was mit einem Krieg der Sänger gemeint sein könnte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schild für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Szene zum Vorlesen"
+     }
+    ],
+    "kommentar": "Der Einwand eines Kindes bringt die Frage nach dem Beweis auf. Die Klasse prüft damit ein Schild und nicht einen Text der Lehrkraft."
+   },
+   {
+    "phase": "Sicher oder nur Sage?",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Textarbeit",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus und lässt den Kasten zweimal lesen, erst still, dann zu zweit.\nSagt: „Kreuzt in Aufgabe 1 an und unterstreicht zu jedem Kreuz die Stelle im Text.“\nKlärt an der Tafel: „Hermann und Walther gab es. Beim Wettstreit wissen wir es nicht.“\nHebt heraus, was für die nächste Phase wichtig ist: „Dichter sangen ihre Gedichte vor.“",
+    "kinder": "Lesen und unterstreichen Wörter wie „erzählt“, „Sage“ und „ungewiss“.\nKreuzen an und vergleichen die Beweisstellen.\nErklären: „Die Oper gibt es sicher. Aber eine Oper beweist den Wettstreit nicht.“\nHalten fest, dass die Aufgaben 2 und 3 später drankommen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Nur Aufgabe 1 kommt jetzt. Das Schild wird erst am Ende berichtigt, damit die Frage durch die ganze Stunde trägt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zu zweit lesen, im Text zuerst „erzählt“, „Sage“ und „ungewiss“ umkreisen, dann ankreuzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Allein ankreuzen und dem Nachbarkind erklären, was die Oper beweist und was nicht."
+     }
+    ],
+    "auftrag": [
+     "10 Minuten",
+     "Lies den Kasten und kreuze in Aufgabe 1 an.",
+     "Erst allein, dann mit dem Nachbarkind",
+     "Signalwörter im Text",
+     "Fertig, wenn zu jedem Kreuz eine Stelle unterstrichen ist.",
+     "Vergleicht eure Beweisstellen.",
+     "Blatt „Der Sängerkrieg auf der Wartburg“, Aufgabe 1"
+    ]
+   },
+   {
+    "phase": "Melodie und Bordun",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren",
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Diese Melodie habe ich für heute. Sie ist nicht aus dem Mittelalter. Wie damals ist nur, dass jemand sein Gedicht singt und einfach begleitet wird.“\nSingt Teil A und Teil B der Musterstrophe vor, die Klasse singt nach.\nZeigt den Bordun: „Zwei Töne, c und g, klingen zusammen und bleiben immer gleich.“ Gespielt wird auf 1 und 3.\nTeilt die Klasse: Eine Hälfte geht im Grundschlag und singt, die andere spielt den Bordun. Nach der Strophe wird gewechselt.",
+    "kinder": "Hören zu und singen Zeile für Zeile nach.\nZählen leise „eins, zwei, drei, vier“ und spielen auf 1 und 3.\nSpielen auf Klangstäben. Wer keinen hat, summt das c oder patscht.\nGehen, singen und wechseln nach einer Strophe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Musterstrophe und Töne"
+     },
+     {
+      "typ": "frei",
+      "name": "wenn vorhanden Stabspiele oder Klangstäbe c und g, sonst Summen und Patschen"
+     }
+    ],
+    "kommentar": "Der Bordun braucht nur zwei Töne. So bleibt der Kopf frei für den Text, und die ganze Klasse erlebt Gesang mit einfacher Begleitung."
+   },
+   {
+    "phase": "Strophenwerkstatt",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet sechs Gruppen und gibt den Auftrag: „Lobt etwas, das ihr an unserem Ort, unserer Schule oder an Thüringen mögt. Niemand wird ausgelacht.“\nZeigt die Silbenprobe: „Zeile 1 und 3 haben acht Silben, Zeile 2 und 4 haben sieben.“\nGeht herum, singt die entstandenen Zeilen mit und fragt: „Wo stolpert ihr?“\nMeldet nach 12 Minuten: „Jetzt nur noch singen und spielen.“",
+    "kinder": "Sammeln, was sie loben wollen, und einigen sich.\nKlatschen die Silben, tauschen Wörter und schreiben die Strophe groß auf ein Blatt.\nVerteilen: zwei oder mehr Kinder singen, ein oder zwei Kinder spielen den Bordun.\nProben die Strophe mindestens dreimal ganz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Musterstrophe und Töne"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Strophenhilfe"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Blatt A4 und 1 dicker Stift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Melodie steht fest, der Text ist offen. Die Silbenzahl gibt ein klares Maß, an dem die Kinder selbst merken, ob eine Zeile passt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Musterstrophe behalten und mit der Strophenhilfe mindestens zwei Wörter austauschen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vier eigene Zeilen dichten, Zeile 2 und 4 reimen sich, eine Zeile singt ein Kind allein, wenn es das möchte."
+     }
+    ],
+    "auftrag": [
+     "20 Minuten, davon 8 zum Proben",
+     "Dichtet eine Strophe zur Melodie und übt sie mit Bordun.",
+     "In der Vierergruppe",
+     "Musterstrophe, Strophenhilfe, Silben klatschen",
+     "Fertig, wenn ihr die Strophe zweimal ohne Pause geschafft habt.",
+     "Ein Kind zählt die Silben jeder Zeile nach.",
+     "Eure eigene Lobstrophe"
+    ]
+   },
+   {
+    "phase": "Freundlicher Wettstreit",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Erklärt drei Kriterien: Text zu verstehen, Gesang und Bordun zusammen, aufrecht und mutig.\nBestimmt zu jeder Gruppe eine Gruppe, die die Rückmeldung gibt.\nZählt vor: „Eins, zwei, drei, vier.“ Danach tritt eine Gruppe nach der anderen auf.\nSchließt ab: „Jede Gruppe hat in einem Punkt gewonnen. In welchem?“",
+    "kinder": "Hören still zu und achten auf die Kriterien.\nSingen und spielen ihre Strophe.\nGeben eine Rückmeldung: „Euer Bordun blieb die ganze Zeit gleich.“\nNennen für jede Gruppe ihren stärksten Punkt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Kriterienkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "die beschriebenen Strophenblätter"
+     }
+    ],
+    "kommentar": "Der Wettstreit ist die Form, von der die Sage erzählt. Weil jede Gruppe in einem Punkt gewinnt, bleibt er freundlich und die Kriterien stehen im Mittelpunkt."
+   },
+   {
+    "phase": "Das Schild wird berichtigt",
+    "min": 14,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Zeigt auf das Schild: „Wir haben heute gesungen und uns gemessen. Beweist das, dass es den Sängerkrieg gab?“\nLässt Aufgabe 2 schreiben und danach Aufgabe 3 beginnen.\nLässt drei neue Schilder vorlesen und fragt: „Stimmt jetzt jedes Wort?“\nSchreibt eine gemeinsame Fassung unter das alte Schild.",
+    "kinder": "Antworten: „Nein, wir haben es nur nachgespielt.“\nSchreiben einen Text für das Schild, der stimmt.\nWählen in Aufgabe 3 den besten Beweis und begründen: „Der Gast konnte es selbst sehen.“\nVerbessern Wörter, die zu viel behaupten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schild für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild mit Lösung"
+     }
+    ],
+    "kommentar": "Das eigene Nachspielen könnte die Sage echter wirken lassen. Darum folgt die Berichtigung direkt danach und grenzt beides ab.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 2 mit den Wörtern „Sage“ und „ungewiss“ von der Tafel. Aufgabe 3 mündlich zu zweit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgaben 2 und 3 schriftlich, bei Aufgabe 3 auch erklären, warum A und C weniger helfen."
+     }
+    ],
+    "auftrag": [
+     "10 Minuten",
+     "Schreibe das Schild so, dass jedes Wort stimmt.",
+     "Allein, dann mit dem Nachbarkind",
+     "Wörter an der Tafel, Infokasten",
+     "Fertig, wenn Aufgabe 2 geschrieben ist.",
+     "Das Nachbarkind prüft: Behauptet mein Schild zu viel?",
+     "Blatt „Der Sängerkrieg auf der Wartburg“, Aufgaben 2 und 3"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was bleibt, was ist ungewiss?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Fragt: „Was würdest du Frau Kern von der Burg jetzt sagen?“\nFragt: „Eine Sage ist kein Beweis. Warum erzählt man sie trotzdem gern weiter?“\nBlitzlicht: „Beim Singen war für mich schwer oder schön, dass …“\nSingt zum Abschluss mit allen eine Strophe, die sich die Klasse wünscht.",
+    "kinder": "Antworten: „Sie soll sagen, dass eine Sage davon erzählt.“\nNennen Gründe wie Spannung oder berühmte Namen.\nSagen je einen Satz.\nSingen die gewählte Strophe mit Bordun.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schild für die Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Klangstäbe oder Stimme"
+     }
+    ],
+    "kommentar": "Die Szene vom Anfang wird aufgelöst. Die Frage nach dem Weitererzählen zeigt, dass eine Sage einen Wert hat, auch wenn sie nichts beweist."
+   }
+  ],
+  "material": "Je Kind: 1 Blatt, Stift\nJe Gruppe (6 Gruppen): Musterstrophe, 1 Blatt A4, 1 dicker Stift, wenn vorhanden Stabspiel oder Klangstäbe mit c und g\nErsatz für den Bordun: das c auf „m“ summen oder auf 1 und 3 patschen\nPlatz zum Gehen im Raum",
+  "notizen": "Plan B\n– Keine Instrumente: Zwei Kinder je Gruppe summen das c, das genügt als Begleitung.\n– Die Melodie sitzt nicht: Die Strophe im Grundschlag sprechen, der Bordun klingt darunter weiter.\n– Zeit knapp: Aufgabe 3 mündlich. Zwei Gruppen treten gleich nacheinander auf, danach folgt eine Rückmeldung für beide.\nErwartete Ergebnisse\n– Sicher: Hermann, die Wartburg, Walther in seinem Kreis, Wagners Oper von 1845. Nur Sage: der Wettstreit.\n– Neues Schild, zum Beispiel: Eine Sage erzählt, dass hier der Sängerkrieg war. Ob es ihn wirklich gab, ist ungewiss.\nSicherheit und Organisation\n– Schlägel nur zum Spielen, bei Vorträgen liegen sie.\n– Gelobt wird eine Sache oder ein Ort, keine Spottverse über Menschen.\n– Ein Besuch auf der Wartburg gehört nicht zur Stunde. Öffnungszeiten, Führungen und Kosten vorher dort anfragen.",
+  "sachanalyse": "Gesungene Dichtung\n– Minnesang ist die höfische Liebeslyrik des Mittelalters in deutscher Sprache [[mudoeminn 1]]\n– Er wurde gesungen vorgetragen, meist mit einfacher Instrumentalbegleitung [[mudoeminn 1]]\n– Der Minnesang war auf Fürstenhöfe als Förderer und Publikum angewiesen [[mudoeminn 1]]\nHermann und sein Hof\n– Landgraf Hermann I. von Thüringen baute die Wartburg bei Eisenach erstmals aus und machte sie zu einem Zentrum höfischer Dichtung [[mudndherm 642–643]]\n– In seiner Umgebung sind Heinrich von Veldeke, Wolfram von Eschenbach und Walther von der Vogelweide zu finden [[mudndherm 642–643]]\n– Walther gilt als bedeutendster deutschsprachiger Lyriker des Mittelalters [[mudoewalt 1]]\n– Von seinen gesungenen Dichtungen ist nur zum Palästinalied die Melodie erhalten [[mudoewalt 1]]\nDer Sängerkrieg als Sage\n– Eine mittelhochdeutsche Dichtung vom Wartburgkrieg erzählt von einem Wettstreit der Sänger an Hermanns Hof [[mudndherm 642–643]]\n– Ob dem sagenhaften Sängerkrieg ein geschichtliches Ereignis zugrunde liegt, ist ungewiss [[mudndherm 642–643]]\n– Richard Wagner verband die Sage 1845 in seiner Oper „Tannhäuser“ mit der Tannhäusersage [[mudndherm 642–643]]",
+  "lernvoraussetzungen": "Die Kinder lesen einen Sachtext selbstständig und kennen Sagen aus dem Deutschunterricht. Sie halten einen Grundschlag und singen eine kurze Melodie nach. Vom Mittelalter reicht die Vorstellung von Burgen und Fürsten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "wissen, dass Sagen nicht alles so erzählen, wie es war",
+     "kb": "sach",
+     "tz": [
+      1,
+      5
+     ]
+    },
+    {
+     "t": "Silben klatschen und zählen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "im Viererschlag auf 1 und 3 spielen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "anderen beim Vortrag still zuhören",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zu erwarten ist die Schwierigkeit, dass echte Personen wie Hermann und Walther auch den Wettstreit echt erscheinen lassen."
+    },
+    {
+     "t": "Das Wort „Krieg“ kann in die Irre führen. Es wird früh als Wettstreit mit Gesang geklärt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Signalwörter umkreisen, Musterstrophe mit Austauschwörtern, Aufgabe 3 mündlich",
+     "art": "diff"
+    },
+    {
+     "t": "Freie Strophe mit Reim und Solozeile, Beweise schriftlich beurteilen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter „Sage“, „ungewiss“, „Bordun“ an der Tafel festhalten",
+     "art": "sprache"
+    },
+    {
+     "t": "Töne c und g vorab bereitlegen, andere Stäbe herausnehmen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Nur bei einem geplanten Ausflug: auf der Wartburg Öffnungszeiten, Führungen für Klasse 4, Kosten und freie Termine anfragen",
+    "tage": 42
+   },
+   {
+    "t": "Melodie der Musterstrophe selbst singen und mit dem Bordun üben",
+    "tage": 2
+   },
+   {
+    "t": "Blatt für jedes Kind kopieren, Musterstrophe sechsmal drucken, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Stabspiele oder Klangstäbe holen und auf c und g reduzieren, sonst das Summen als Ersatz einplanen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schild für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Hier war der Sängerkrieg.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Szene zum Vorlesen",
+    "art": "text",
+    "text": "(Die Szene ist ausgedacht.)\n\nEine Klasse besucht eine alte Burg. Vor einer Tür bleibt Frau Kern stehen. Sie führt heute die Gruppe.\n„Seht ihr das Schild?“, sagt sie. „Hier war der Sängerkrieg. Hier sind Sänger gegeneinander angetreten.“\nJonte hebt die Hand. „Woher wissen Sie das?“\n„Das steht doch auf dem Schild“, sagt Frau Kern.\nJonte schaut das Schild an. Dann fragt er: „Und woher weiß es das Schild?“"
+   },
+   {
+    "id": "k3",
+    "name": "Musterstrophe und Töne",
+    "art": "text",
+    "text": "4/4-Takt, jede Silbe ein Schlag. Die letzte Silbe von Teil B dauert zwei Schläge.\n\nTeil A     c e g g  |  f e d d\nTeil B     f e d e  |  d d c (zwei Schläge)\n\nTeil A     Un-ser Wald hat  |  tau-send Far-ben,\nTeil B     Blät-ter ra-scheln  |  un-term Schuh.\nTeil A     Wer dort wan-dert,  |  bleibt gern ste-hen,\nTeil B     hört dem Wind ein  |  biss-chen zu.\n\nBordun     c und g zusammen, in jedem Takt auf 1 und 3\n\n(Melodie und Text sind für diese Stunde geschrieben und nicht aus dem Mittelalter.)"
+   },
+   {
+    "id": "k4",
+    "name": "Strophenhilfe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Un-ser … hat tau-send …,\n(8 Silben)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Blät-ter ra-scheln un-term Schuh.\n(7 Silben, darf so bleiben)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wer dort …, bleibt gern …,\n(8 Silben)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "hört dem … ein biss-chen zu.\n(7 Silben)",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Kriterienkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Text\nIch habe verstanden, dass …",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Zusammenspiel\nGesang und Bordun waren zusammen, als …",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Auftreten\nMir hat gefallen, wie ihr …",
+      "r": "",
+      "bild": "zeichen:gut"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild mit Lösung",
+    "art": "text",
+    "text": "Der Sängerkrieg auf der Wartburg\n\nSicher\nLandgraf Hermann baute die Wartburg aus.\nWalther von der Vogelweide gehörte zu seinem Kreis.\nWagners Oper von 1845 erzählt vom Sängerkrieg.\n\nNur Sage\nAn Hermanns Hof traten Sänger gegeneinander an.\n\nNeues Schild (Beispiel)\nEine Sage erzählt, dass hier der Sängerkrieg war. Ob es ihn wirklich gab, ist ungewiss."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Lied ohne Melodie",
+   "min": 8,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Singen und Musizieren",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Erzählt: „Von Walthers gesungenen Dichtungen ist nur zu einem Lied die Melodie erhalten. Stellt euch vor, auch von eurer Strophe findet man später nur den Text.“\nLässt jede Gruppe ihre Strophe an eine andere geben: „Erfindet eine neue Melodie aus c, d, e, f und g.“\nFragt: „Was ging verloren, was blieb?“",
+   "kinder": "Bekommen eine fremde Strophe und probieren mit der Stimme oder auf Stäben eine Melodie dazu.\nSingen zwei Fassungen nacheinander vor.\nSagen: „Der Text ist gleich geblieben, aber das Lied klingt anders.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Strophenblätter der Gruppen"
+    },
+    {
+     "typ": "frei",
+     "name": "Stimme oder Stäbe c, d, e, f, g"
+    }
+   ],
+   "kommentar": "Die Kinder erleben, was es bedeutet, dass von einem Lied nur der Text bleibt. Lohnt sich in Klassen, die beim Dichten schnell fertig waren. Das Schild lässt sich auch ohne diese Runde berichtigen."
+  },
+  "dida": {
+   "gegenwart": "Wettbewerbe, in denen gesungen wird, kennen viele Kinder aus dem Fernsehen oder von Festen. Schilder und Führungen begegnen ihnen auf Ausflügen und gelten schnell als wahr. Beides kommt in der Szene auf der Burg zusammen.",
+   "zukunft": "Die Frage „Woher weiß man das?“ gehört zu jedem Umgang mit Geschichte und mit Nachrichten. Musikalisch bereitet der Bordun auf Begleitungen mit Grundton und mehreren Stimmen vor.",
+   "struktur": "Drei Ebenen liegen übereinander: Menschen und Orte, die es gab, eine Dichtung, die von einem Wettstreit erzählt, und eine viel spätere Oper, die diese Sage aufgreift. Sicher ist, dass Dichtung und Oper entstanden sind. Ob der erzählte Wettstreit stattfand, folgt daraus nicht.",
+   "exemplar": "Der Sängerkrieg steht für viele Geschichten, die an einem wirklichen Ort spielen und wirkliche Personen nennen und trotzdem unsicher bleiben. Zugleich zeigt er, dass Dichtung einmal gesungen wurde und ein Publikum am Hof brauchte.",
+   "zugang": "Jontes Frage „Und woher weiß es das Schild?“ ist die Leitfrage. Danach wird der Wettstreit selbst ausprobiert, mit einer Melodie aus fünf Tönen und zwei Begleittönen. So steht neben dem Prüfen am Text ein eigenes Erlebnis mit Stimme und Klang.",
+   "reduktion": "Der Begriff Minnesang fällt nur mündlich, und statt Liebeslyrik entstehen Lobstrophen auf einen Ort. Heinrich von Veldeke, Wolfram von Eschenbach und die Tannhäusersage bleiben weg. Die Übungsmelodie wird ausdrücklich als neu bezeichnet, damit niemand sie für mittelalterlich hält. Übernommen ist nur der Grundgedanke: gesungener Text mit einfacher Begleitung.",
+   "methodik": "Das Blatt wird geteilt: Aufgabe 1 vor dem Singen, Aufgaben 2 und 3 danach. So rahmt das Prüfen die Musik. Eine Hörprobe mit alter Musik läge nahe, sie würde aber den Eindruck wecken, so habe der Wettstreit geklungen. Gedichtet wird in Vierergruppen, weil Gesang und Bordun mindestens zwei Aufgaben zugleich verlangen.",
+   "diff": "Alle prüfen Aussagen, treten mit einer Strophe auf und berichtigen das Schild. Basis tauscht mit der Strophenhilfe Wörter aus und bespricht die Beweise mündlich. Erweitert dichtet vier Zeilen mit Reim, singt auf Wunsch eine Zeile allein und beurteilt die Beweise schriftlich. Nach fünf Minuten Werkstatt entscheidet der Blick auf das Blatt: Steht noch keine Zeile, kommt die Strophenhilfe auf den Tisch.",
+   "schwierig": "Eine Zeile hat zu viele Silben: klatschen und ein kleines Wort streichen. Der Bordun wird schneller: Die Spielenden zählen laut mit, die Singenden warten auf die Eins. Ein Kind meint, nach dem Nachspielen sei die Sage bewiesen: auf das Schild zeigen und fragen, was unser Auftritt über Hermanns Hof verrät."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Hilfe des Infotextes begründet sicheres Wissen und Sage beim Sängerkrieg unterscheiden.",
+   "Die Schülerinnen und Schüler können zur vorgegebenen Melodie im passenden Silbenmaß eine Strophe über etwas Schönes am Ort erfinden.",
+   "Die Schülerinnen und Schüler können in der Gruppe im gemeinsamen Grundschlag eine Strophe mit Bordunbegleitung vortragen.",
+   "Die Schülerinnen und Schüler können nach drei Kriterien freundlich und genau zum Vortrag einer anderen Gruppe eine Rückmeldung geben.",
+   "Die Schülerinnen und Schüler können am Text eines Schildes sachlich richtig eine falsche Behauptung über den Sängerkrieg berichtigen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "von": "ab:musik/musikland-thueringen#k4",
+   "name": "Der Sängerkrieg auf der Wartburg: Ist das wirklich passiert?",
+   "s": {
+    "titel": "Der Sängerkrieg auf der Wartburg",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "Im Mittelalter herrschte Landgraf Hermann über Thüringen. Er baute die Wartburg bei Eisenach aus. Zu seinem Kreis gehörten berühmte Dichter. Sie sangen ihre Gedichte vor. Einer von ihnen war Walther von der Vogelweide.\nEine alte Dichtung erzählt: An Hermanns Hof traten Sänger gegeneinander an. Das ist die Sage vom **Sängerkrieg**. Ob es ihn wirklich gab, ist ungewiss.\nIm Jahr 1845 erzählte Richard Wagner die Sage in einer Oper.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Was wissen wir sicher? Was erzählt nur die Sage? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "sicher",
+       "nur Sage"
+      ],
+      [
+       "Hermann baute die Wartburg aus.",
+       "☒",
+       "☐"
+      ],
+      [
+       "An Hermanns Hof gab es einen Wettstreit der Sänger.",
+       "☐",
+       "☐[x]"
+      ],
+      [
+       "Walther gehörte zu Hermanns Kreis.",
+       "☐[x]",
+       "☐"
+      ],
+      [
+       "In Wagners Oper kommt der Sängerkrieg vor.",
+       "☐[x]",
+       "☐"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8.5,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "0,26,28",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ein Schild sagt: „Hier war der Sängerkrieg.“ Schreibe es so, dass es stimmt.",
+     "loesung": "Zum Beispiel: Eine Sage erzählt, dass hier der Sängerkrieg war. Ob es ihn wirklich gab, ist ungewiss.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Gab es den Sängerkrieg? Stell dir vor, jemand findet diese drei Dinge. Welches hilft am meisten? Warum helfen die anderen weniger?",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "**A** ein Bild vom Sängerkrieg, 600 Jahre später gemalt",
+       "**B** das Tagebuch von einem Gast an Hermanns Hof",
+       "**C** ein Zettel von Wagner zu seiner Oper"
+      ]
+     ],
+     "zl": 1,
+     "sp": 3,
+     "kopf": false,
+     "zh": 0,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "",
+     "loesung": "B hilft am meisten. Der Gast war damals an Hermanns Hof. Er konnte einen Wettstreit selbst sehen. Der Maler und Wagner lebten viel später.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,566 @@
+{
+ "thema": "musik/genau-hoeren",
+ "titel": "Wer klingt da? Instrumenten auf der Spur",
+ "kurz": "Die Kinder untersuchen Anfang und Ende von Klängen, sammeln Klangwörter und stellen sich Hörrätsel hinter einem Tuch.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Instrumente verschiedener Instrumentengruppen an ihrer Klangfarbe unterscheiden, benennen und ihren Klang mit treffenden Wörtern beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "ausgewählte Instrumente verschiedener Instrumentengruppen unterscheiden, benennen (DS) und an ihrem Klang erkennen."
+   }
+  },
+  "kinderziel": "Heute erkenne ich Instrumente nur am Klang und beschreibe, woran ich sie erkenne.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören hinter einem Sichtschutz",
+     "mass": "allein am Klang",
+     "inhalt": "bekannte Klasseninstrumente",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Instrumenten, deren Namen an der Tafel stehen",
+     "erw": "mit fünf Instrumenten, auch mit verschiedenen Schlägeln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Ausprobieren in der Gruppe",
+     "mass": "mit mindestens zwei Klangwörtern",
+     "inhalt": "Anfang und Ende eines Klangs",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Klangwörterkarten",
+     "erw": "mit eigenen Vergleichen und dem Einfluss des Schlägels"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit verteilten Rollen",
+     "inhalt": "ein Hörrätsel aus drei Klängen",
+     "op": "entwickeln"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit drei deutlich verschiedenen Instrumenten",
+     "erw": "mit zwei sehr ähnlichen Klängen als Knacknuss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Auflösen eines Hörrätsels",
+     "mass": "mit einem Satz mit „weil“",
+     "inhalt": "die eigene Vermutung",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich höre …, weil der Klang …“",
+     "erw": "mit dem Vergleich zweier ähnlicher Klänge"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Gleiche Höhe, andere Stimme",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt Xylofon, Metallophon und Stimme an die Tafel.\nSpielt hinter einem Sichtschutz nacheinander das tiefe c auf dem Xylofon und auf dem Metallophon und singt es dann in gleicher Höhe.\nFragt: „Wer war das? Alle drei hatten dieselbe Note. Woran habt ihr sie trotzdem erkannt?“\nSammelt Antworten an der Tafel und legt die Klangwörterkarten dazu.\nSagt das Ziel: „Das, woran ihr es merkt, heißt Klangfarbe. Heute untersucht ihr sie.“",
+    "kinder": "Raten mit geschlossenen Augen und melden sich.\nSagen: „Das Metall klingt länger.“ „Das Holz klingt kurz.“ „Die Stimme ist weich.“\nLesen die Klangwörter und wählen eines aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Altxylofon, Altmetallophon, Sichtschutz (Tuch oder Tafelflügel)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangwörter"
+     }
+    ],
+    "kommentar": "Weil die Höhe gleich bleibt, muss etwas anderes den Unterschied machen. Das lenkt die Ohren auf die Klangfarbe."
+   },
+   {
+    "phase": "Klangwerkstatt",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Baut vier Plätze auf: Triangel, Klangstäbe, Handtrommel, Metallophon, jeweils mit einem weichen und einem harten Schlägel oder der Fingerkuppe.\nErklärt die Regel: „In jeder Gruppe klingt immer nur ein Instrument. Die anderen in der Gruppe hören mit geschlossenen Augen.“\nGibt etwa alle zweieinhalb Minuten das Zeichen zum Wechsel.\nWeist auf Aufgabe 2 hin: an einem Instrument den Schlägel vergleichen und einen Satz schreiben.\nFragt an den Plätzen: „Wie fängt der Klang an? Wie hört er auf? Was ändert der Schlägel?“",
+    "kinder": "Probieren jedes Instrument aus, erst mit dem weichen, dann mit dem harten Anschlag.\nHalten die Triangel fest und hören, dass der Klang sofort endet.\nTragen zu jedem Instrument zwei Klangwörter und „klingt lang“ oder „klingt kurz“ in den Steckbrief ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangwörter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Triangel, Klangstäbe, Handtrommel, Metallophon, je 2 Schlägel"
+     }
+    ],
+    "kommentar": "Am selben Instrument mit anderem Schlägel wird hörbar, dass Klangfarbe auch von der Spielweise abhängt. Anfang und Ende geben eine feste Frage, an der sich Klänge vergleichen lassen.",
+    "auftrag": [
+     "12 Minuten",
+     "Untersucht an jedem Platz Anfang und Ende des Klangs.",
+     "In vier Gruppen, je etwa zweieinhalb Minuten an einem Platz",
+     "Klangwörterkarten, Stationskarten",
+     "Fertig, wenn zu jedem Instrument zwei Wörter im Steckbrief stehen.",
+     "Vergleich in der Gruppe",
+     "Klang-Steckbrief"
+    ]
+   },
+   {
+    "phase": "Wir bauen ein Hörrätsel",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Freiarbeit"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Wählt drei Klänge und legt eine Reihenfolge fest. Die anderen sollen sie nur mit den Ohren erraten.“\nVerteilt je ein Instrument-Set und einen Lösungszettel.\nGeht herum und fragt: „Sind die drei Klänge verschieden genug? Oder absichtlich ähnlich?“\nErinnert: Proben so leise, dass andere Gruppen nicht mithören.",
+    "kinder": "Verteilen die Rollen: zwei spielen, eines gibt den Einsatz, eines schreibt die Lösung.\nWählen Instrumente, Stimme oder Körperklänge und üben die Reihenfolge leise.\nSchreiben die Lösung verdeckt auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 bis 4 Instrumente oder Gegenstände, 1 Lösungszettel"
+     }
+    ],
+    "kommentar": "Ein Rätsel für andere zwingt dazu, Klänge auf Unterscheidbarkeit zu prüfen. Verteilte Rollen beteiligen auch Kinder, die nicht vorspielen wollen.",
+    "auftrag": [
+     "10 Minuten",
+     "Erfindet ein Rätsel aus drei Klängen.",
+     "In der Vierergruppe mit festen Rollen",
+     "Steckbrief als Ideensammlung",
+     "Fertig, wenn die Reihenfolge zweimal gleich gelingt.",
+     "Gruppe prüft mit geschlossenen Augen",
+     "Hörrätsel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt drei deutlich verschiedene Klänge, etwa Trommel, Triangel, Klangstäbe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut einen ähnlichen Klang ein, etwa dasselbe Instrument mit weichem und hartem Schlägel."
+     }
+    ]
+   },
+   {
+    "phase": "Wer klingt da?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt zwei bis drei Gruppen hinter dem Sichtschutz spielen.\nFragt nach jedem Rätsel: „Welche drei Klänge waren es? Woran hast du das gehört?“\nHängt die Klangwörter zu den Antworten.\nAuflösen lässt die Gruppe selbst.",
+    "kinder": "Hören mit geschlossenen Augen, beraten kurz zu zweit und antworten: „Zuerst die Triangel, weil der Ton lange nachklingt.“\nZeigen nach der Auflösung mit dem Daumen, ob sie richtig lagen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sichtschutz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Klangwörter"
+     }
+    ],
+    "kommentar": "Die Begründung zwingt, das Gehörte in Wörter zu fassen. Zu zweit beraten entlastet Kinder, die sich allein nicht trauen."
+   },
+   {
+    "phase": "Reflexion: Schwere und leichte Klänge",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Klänge waren leicht zu erkennen, welche schwer? Woran lag es?“\nSpielt zum Vergleich noch einmal die schwerste Stelle.\nLässt Aufgabe 4 auf dem Blatt in einem Satz beantworten.\nLässt an der Zielscheibe markieren: „Ich finde jetzt Wörter für Klänge.“\nAusblick: „Ein ganzes Orchester hat noch viel mehr Klangfarben.“",
+    "kinder": "Nennen Unterschiede: „Trommel war leicht, die zwei Schlägel waren schwer.“\nVergleichen mit ihrem Steckbrief.\nSchreiben zum Beispiel: „Triangel und Metallophon sind schwer zu unterscheiden, weil beide lange klingen.“\nSetzen einen Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel, je Kind 1 Klebepunkt oder Kreidestrich"
+     },
+     {
+      "typ": "frei",
+      "name": "Instrument der schwersten Stelle"
+     }
+    ],
+    "kommentar": "Der Blick auf schwere Fälle zeigt, dass Erkennen Übung braucht und Irren normal ist."
+   }
+  ],
+  "material": "Altxylofon, Altmetallophon (für den Einstieg)\nVier Plätze: Triangel, Klangstäbe, Handtrommel, Metallophon, je 1 weicher und 1 harter Schlägel\nSichtschutz (Tuch, Tafelflügel oder Kartenständer)\nJe Kind: Klang-Steckbrief\nJe Gruppe: 3 bis 4 Instrumente oder Klanggegenstände, 1 Lösungszettel\nZielscheibe an der Tafel, Klebepunkte oder Kreide",
+  "notizen": "Plan B\n– Keine Stabspiele: dreimal Gläser, Trommel und Stimme vergleichen.\n– Nur wenige Instrumente: Körperklänge und Schulsachen (Schlüssel, Papier, Lineal, Dose) dazunehmen.\n– Zu laut: nur eine Gruppe probiert, die anderen schreiben ihren Steckbrief.\nErwartete Ergebnisse\n– Triangel: hell, klingt lang. Klangstäbe: hart, kurz. Handtrommel: dumpf, kurz. Metallophon: weich oder hell, klingt lang. Andere Wörter gelten, wenn sie passen.\nSicherheit und Organisation\n– Schlägel nur am Instrument, Abstand zu Ohren.\n– Stationswechsel im Uhrzeigersinn, Instrumente bleiben liegen.",
+  "sachanalyse": "Was Klangfarbe ist\n– An der Klangfarbe unterscheidet man Klänge gleicher Tonhöhe und Lautstärke, etwa von Geige, Flöte und Klavier [[muamlkf 1]]\n– Was man im Alltag den Ton eines Instruments nennt, ist genau genommen ein Klang aus mehreren Schwingungen [[kintsch 21]]\n– Viele kräftige Obertöne lassen einen Klang scharf und rau wirken, ein Ton ohne sie wirkt weich [[muamlkf 1]]\n– Auch der zeitliche Verlauf, wie ein Klang einsetzt und ausklingt, prägt die Klangfarbe [[muamlkf 1]]\n– Hörversuche von Carl Stumpf zeigten, dass Instrumente schwer zu erkennen sind, wenn nur der gleichbleibende Teil des Klangs zu hören ist [[muamlkf 1]]\nAnfang und Ende hören\n– Wird die Schwingung gestoppt, etwa beim Festhalten der Triangel, ist nichts mehr zu hören [[kintsch 11]]\n– Manche Schwingungen klingen rasch von selbst ab, ein Klopfen auf den Tisch ist nur kurz zu hören [[muaprim 34]]\nWas Kinder heraushören\n– Schon Vorschulkinder erkennen Instrumentengruppen am Klang relativ sicher [[muawern 209]]\n– Viertklässler ordneten in einer Untersuchung mit 203 Kindern im Durchschnitt rund drei von sieben Solobeispielen richtig zu [[muawern 210, 214]]\n– Tief klingende Instrumente scheinen besonders schwer zu bestimmen zu sein [[muawern 218]]",
+  "lernvoraussetzungen": "Die Kinder kennen einige Klasseninstrumente beim Namen und haben schon in Gruppen probiert. Kurze Wörter in eine Tabelle schreiben gelingt. Absprachen für leises Proben werden gebraucht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Klasseninstrumente richtig halten und anschlagen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Namen Triangel, Klangstäbe, Trommel, Xylofon kennen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen übernehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Instrumente lassen sich leicht auseinanderhalten, auch wenn sie ähnlich klingen."
+    },
+    {
+     "t": "Klänge werden nur nach laut und leise beschrieben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Klangwörterkarten und drei deutlich verschiedene Instrumente als Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Ähnliche Klänge und eigene Vergleiche für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Klangwörter an der Tafel sammeln und beim Begründen nutzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Leise Probezeit und Wechselzeichen vorher vereinbaren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Instrumente zusammensuchen und prüfen, ob Xylofon und Metallophon denselben Ton c hörbar spielen",
+    "tage": 2
+   },
+   {
+    "t": "Klang-Steckbrief kopieren, Klangwörter und Stationskarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Sichtschutz und vier Stationstische aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Klangwörter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "hell",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "dunkel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "hart",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "scharf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "dumpf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "klingt lang",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "klingt kurz",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Triangel: erst frei hängen lassen, dann festhalten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klangstäbe: sanft und kräftig schlagen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Trommel: Schlägel, dann Finger",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Metallophon: weicher, dann harter Schlägel",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stimmen verstellen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Sprecht oder summt denselben Laut in verschiedenen Klangfarben. Euer Partner rät, welches Wort von der Tafel passt.“",
+   "kinder": "Summen „mmm“ oder sprechen „aaa“ weich, scharf oder dumpf.\nRaten das Klangwort und begründen kurz.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Klangwörter"
+    }
+   ],
+   "kommentar": "Die Kinder erzeugen Klangfarben jetzt mit der eigenen Stimme. Lohnt sich, wenn die Rätsel-Runde früh endet. Leise bleiben, niemand muss vorsingen."
+  },
+  "dida": {
+   "gegenwart": "Stimmen, Klingeltöne und manche Instrumente begegnen Drittklässlern jeden Tag, die Frage, woran man sie erkennt, stellt sich dabei selten. Im Musikunterricht sollen sie nun Wörter dafür finden und sich damit verständigen.",
+   "zukunft": "Wer Klänge beschreibt, kann später Orchesterinstrumente heraushören, bei einer Klanggeschichte Instrumente passend wählen und über Musik begründet urteilen.",
+   "struktur": "Klangfarbe ist das, was bleibt, wenn Höhe und Lautstärke gleich sind. Sie hängt unter anderem davon ab, wie der Klang einsetzt und ausklingt. Was ein anderer Schlägel daran ändert, prüfen die Kinder selbst.",
+   "exemplar": "Die vier Instrumente stehen für Metall, Holz und Fell sowie für lange und kurze Klänge. Die Fragen nach Anfang und Ende lassen sich auf jedes weitere Instrument und auch auf die Stimme anwenden.",
+   "zugang": "Drei Klänge auf derselben Note hinter einem Tuch machen die Frage dringlich, weil Höhe als Erklärung wegfällt. Raten ist der erste Schritt, das Begründen mit Wörtern der nächste.",
+   "reduktion": "Obertöne und Teiltöne werden nicht erklärt, die Kinder beschreiben nur, was sie hören. Die Klasseninstrumente spielen nicht alle dieselbe Note, deshalb gilt der Gleichheitsvergleich nur im Einstieg mit den Stabspielen und der Stimme.",
+   "methodik": "Erst gemeinsames Rätsel, dann eigenes Erkunden, dann selbst gemachte Rätsel: So werden die Wörter gebraucht, bevor sie bewertet werden. Stationen sind nötig, weil es nur wenige Instrumente gibt. Auf eine Aufnahme wird verzichtet, weil der Live-Klang direkt wiederholbar ist.",
+   "diff": "Alle erkunden, bauen und raten. Basis nutzt die Klangwörterkarten und drei deutlich verschiedene Klänge. Erweitert baut ähnliche Klänge ein und vergleicht Schlägel. Entschieden wird an den Stationen: Wer ohne Karten Wörter findet, bekommt die Knacknuss.",
+   "schwierig": "Alle probieren gleichzeitig, und man hört nichts: Regel „ein Klang zur Zeit“ vormachen, notfalls Schlägel ablegen lassen. Kinder sagen nur „laut“: fragen, wie es klingen würde, wenn man ganz leise spielt, und ob es dann noch dasselbe Instrument ist. Die Rätsellösung wird verraten: Gruppen an verschiedene Ecken setzen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören hinter einem Sichtschutz allein am Klang bekannte Klasseninstrumente benennen.",
+   "Die Schülerinnen und Schüler können beim Ausprobieren in der Gruppe mit mindestens zwei Klangwörtern Anfang und Ende eines Klangs beschreiben.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit verteilten Rollen ein Hörrätsel aus drei Klängen entwickeln.",
+   "Die Schülerinnen und Schüler können beim Auflösen eines Hörrätsels mit einem Satz mit „weil“ die eigene Vermutung begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "3",
+   "name": "Klang-Steckbrief",
+   "kurz": "Anfang und Ende von vier Klängen untersuchen und ein Hörrätsel planen.",
+   "s": {
+    "titel": "Klang-Steckbrief",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Spiele jedes Instrument. Schreibe zwei Klangwörter auf. Klingt es lang oder kurz?",
+     "loesung": "Zum Beispiel: Triangel hell und lang, Trommel dumpf und kurz.",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Instrument",
+       "zwei Klangwörter",
+       "lang oder kurz?"
+      ],
+      [
+       "Triangel",
+       "",
+       ""
+      ],
+      [
+       "Klangstäbe",
+       "",
+       ""
+      ],
+      [
+       "Handtrommel",
+       "",
+       ""
+      ],
+      [
+       "Metallophon",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "kh": 7,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "45,0,35",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wähle ein Instrument. Was ändert der andere Schlägel? Schreibe einen Satz.",
+     "loesung": "Zum Beispiel: Er klingt dann schärfer.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Euer Hörrätsel: Schreibe die drei Klänge in der Reihenfolge auf.",
+     "loesung": "Eigene Lösung der Gruppe.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welche zwei Klänge sind schwer zu unterscheiden? Begründe mit „weil“.",
+     "loesung": "Zum Beispiel: Triangel und Metallophon, weil beide lange klingen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

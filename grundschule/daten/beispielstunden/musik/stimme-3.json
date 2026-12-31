@@ -1,0 +1,613 @@
+{
+ "thema": "musik/stimme",
+ "titel": "Eine Wanze, drei Besetzungen: Solo, Duett und Chor",
+ "kurz": "Die Kinder singen „Auf der Mauer“ als Solo, Duett und Chor, planen eine eigene Besetzung und überlegen, was einer heiseren Stimme hilft.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Lied im Wechsel von Solo, Duett und Chor singen und dabei die Stimme schonen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-24",
+    "t": "Gesang: Solo, mehrstimmige Gesangsformen (Kanon, Quodlibet, Duett, Quartett usw.), Chor; Kinder-, Frauen-, Männerstimmen: Sopran, Alt, Tenor, Bass"
+   }
+  },
+  "kinderziel": "Heute plane ich mit meiner Gruppe, wer wann singt, und passe auf meine Stimme auf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören kurzer Liedzeilen",
+     "mass": "sicher",
+     "inhalt": "Solo, Duett und Chor",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Zahl der Singenden als Hilfe",
+     "erw": "mit der Begründung über die Zahl der Singenden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe zur zweiten Strophe",
+     "mass": "mit allen drei Besetzungen",
+     "inhalt": "einen Besetzungsplan",
+     "op": "entwerfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Besetzungskarten an die vier Zeilen",
+     "erw": "mit einer Begründung für jede Besetzung und einem Plan für leise und laut"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Besetzungsplan",
+     "mass": "mit klarem gemeinsamen Einsatz und ohne zu schreien",
+     "inhalt": "das Lied „Auf der Mauer“",
+     "op": "singen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "im Chor oder gemeinsam mit einem Partnerkind",
+     "erw": "als Duett oder, wer möchte, als Solo"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Fall der heiseren Nora",
+     "mass": "sachlich richtig",
+     "inhalt": "zwei Tipps zum Schonen der Stimme",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Auswählen aus zwei Vorschlägen",
+     "erw": "mit einer Begründung zum Flüstern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer singt hier?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt die Kinder die Augen schließen und singt die erste Zeile allein. Bittet dann ein Kind, das möchte, mitzusingen (meldet sich niemand, zeigt die Karte Duett und erklärt: zwei Stimmen). Zuletzt singen alle, die die Zeile schon können.\nFragt nach jedem Mal: „Wie viele haben gesungen?“\nHängt die Karten Solo, Duett, Chor dazu.",
+    "kinder": "Hören mit geschlossenen Augen und zeigen mit den Fingern: eins, zwei, viele.\nSingen beim dritten Mal mit.\nOrdnen die Wörter zu: Solo ist einer, Duett sind zwei Stimmen, Chor ist eine Gruppe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Besetzungskarten für die Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Lied „Auf der Mauer, auf der Lauer“ in der App unter Musik, Lieder"
+     }
+    ],
+    "kommentar": "Die Begriffe kommen erst, nachdem der Unterschied gehört wurde. Das Hören mit geschlossenen Augen lenkt auf den Klang."
+   },
+   {
+    "phase": "Das Lied sicher machen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt in der App die Tonart auf F (fünfmal Plus) und gibt den Anfangston f.\nLockert kurz: Schultern fallen lassen, „mmm“ auf dem Anfangston summen.\nNutzt „Vor- und nachsingen“ und zeigt den Einsatz mit beiden Händen, den Schluss mit geschlossener Hand.\nSingt die erste Strophe zweimal am Stück.",
+    "kinder": "Summen den Anfangston, singen Zeile für Zeile nach und dann die ganze Strophe.\nAchten auf Einsatz und Schluss.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied „Auf der Mauer, auf der Lauer“, F-Dur, 4/4, mit Vor- und nachsingen"
+     }
+    ],
+    "kommentar": "Erst wenn alle die Melodie tragen, kann jemand allein oder zu zweit singen, ohne sich zu fürchten."
+   },
+   {
+    "phase": "Besetzung planen und proben",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt, Aufgaben 1 und 2 zuerst. Spielt den Plan aus Aufgabe 2 einmal mit Freiwilligen durch, die Namen auf dem Blatt sind Rollen.\nGibt jeder Gruppe die Besetzungskarten und die Zeilen der zweiten Strophe: „Macht euren eigenen Plan. Solo, Duett und Chor kommen vor. Allein singt nur, wer möchte.“\nLässt alle Gruppen leise proben, danach singen sich je zwei Gruppen leise vor. Chor ist dabei die eigene Vierergruppe.",
+    "kinder": "Füllen Aufgabe 1 und 2 aus und singen nach dem Plan.\nLegen zu jeder der vier Zeilen eine Karte und verteilen die Rollen.\nProben zweimal und verbessern den Plan.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k3",
+      "name": "Wer singt? Und wie schonst du dich?"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeilen der zweiten Strophe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Besetzungskarten je Gruppe"
+     }
+    ],
+    "kommentar": "Die Gruppe entscheidet selbst, wo es dünn und wo es voll klingen soll. Das Proben zeigt sofort, ob der Plan aufgeht.",
+    "auftrag": [
+     "14 Minuten",
+     "Plant, wer welche Zeile singt, und probt leise.",
+     "In der Vierergruppe",
+     "Besetzungskarten, Erklärkasten auf dem Blatt",
+     "Fertig, wenn euer Plan zweimal ohne Stopp klingt.",
+     "Eine andere Gruppe hört zu und nennt die Besetzungen",
+     "Besetzungsplan zur zweiten Strophe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Karte Chor oder Duett an die Zeilen legen, in denen man selbst mitsingt, und gemeinsam mit anderen singen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zu jeder Zeile begründen, warum diese Besetzung passt, zusätzlich leise oder laut festlegen und den Einsatz zeigen."
+     }
+    ]
+   },
+   {
+    "phase": "Nora ist heiser",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt die zwei Vorschläge „nur flüstern“ und „wenig sprechen und Pause machen“ an die Tafel.\nLiest Aufgabe 3 vor und spricht wie Nora mit angestrengtem Flüstern, nur diesen einen Satz.\nSagt: „Erst allein denken, dann zu zweit, dann schreiben.“\nSammelt Tipps und fragt: „Warum ist weniger sprechen besser als flüstern?“\nSagt: „Bleibt die Stimme lange anders, hilft die Ärztin oder der Arzt für Hals, Nase und Ohren.“",
+    "kinder": "Denken nach, tauschen sich aus und schreiben Begründung und zwei Tipps.\nSagen zum Beispiel: „Flüstern strengt an“, „Pausen machen“, „Nicht gegen Lärm reden“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "k3",
+      "name": "Wer singt? Und wie schonst du dich?"
+     }
+    ],
+    "kommentar": "Der Fall holt eine verbreitete Annahme hervor und stellt ihr eine Begründung gegenüber.",
+    "auftrag": [
+     "5 Minuten",
+     "Schreibe, was Nora helfen kann, und warum.",
+     "Erst allein, dann zu zweit",
+     "Infokasten über Aufgabe 3",
+     "Fertig, wenn ein Grund und zwei Tipps dastehen.",
+     "Zwei Paare lesen vor",
+     "Aufgabe 3 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aus zwei Vorschlägen an der Tafel den guten wählen: „nur flüstern“ oder „wenig sprechen und Pause machen“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründen, warum Flüstern nicht schont, und zwei eigene Tipps schreiben."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Wanzenkonzert",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Lässt zwei Gruppen ihren Plan vorsingen, die Klasse ist dabei still und rät die Besetzungen. Dafür klingt der Chor der Gruppe.\nFragt: „Wo klang es anders, als du dachtest?“\nBlitzlicht: „So schone ich heute meine Stimme.“\nSingt zum Schluss die erste Strophe mit allen.",
+    "kinder": "Zwei Gruppen singen, die anderen nennen Solo, Duett, Chor.\nSagen ihre Beobachtung und einen Vorsatz.\nSingen gemeinsam.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Besetzungskarten für die Tafel"
+     }
+    ],
+    "kommentar": "Die Zuhörenden wenden die Begriffe an, die Singenden hören, wie ihr Plan wirkt. Der Schluss im Chor führt alle wieder zusammen."
+   }
+  ],
+  "material": "Stimmen der Kinder, keine Instrumente\n1 Gerät mit der App und Lautsprecher (ohne Gerät: selbst anstimmen)\nJe Kind 1 Stift, je Gruppe 1 Umschlag mit Karten",
+  "notizen": "Plan B\n– Ohne Gerät: Die erste Strophe zeilenweise vorsingen, Anfangston in bequemer Höhe.\n– Niemand will allein singen: Dann singt die Lehrkraft das Solo.\n– Zeit knapp: Nur eine Gruppe singt vor.\nErwartetes Ergebnis\n– Blatt: Chor, Solo, Duett (Aufgabe 1), Solo, Duett, Chor, Solo (Aufgabe 2). Aufgabe 3: Flüstern strengt an, weniger sprechen, Pausen, nicht rufen.\nOrganisation\n– Stopp-Zeichen: erhobene flache Hand.\n– Gruppen proben leise, niemand singt gegen eine andere Gruppe an.\n– Wer heiser ist, liest mit und zeigt Einsätze.\n– Kein Kind wird nach seiner Stimme bewertet.",
+  "sachanalyse": "Besetzungen\n– Beim Solo singt eine einzelne Person, sie heißt Solistin oder Solist [[mubst16]]\n– Ein Duett ist ein Stück für zwei gleichberechtigte Singstimmen, mit oder ohne Begleitung [[mubst17]]\n– Ein Chor ist eine Gruppe, die gemeinsam singt, auch ein Stück für mehrstimmigen Gesang heißt so [[mubst15]]\n– Ein Terzett ist ein Stück für drei Singstimmen oder die Gruppe der drei [[mubst18]]\nWenn die Stimme überlastet ist\n– Wird die Stimme lange überlastet, schwillt die Schleimhaut der Stimmlippen an [[mubst3]]\n– Die Stimme klingt dann heiser oder versagt [[mubst3]]\n– Bei Kindern sind Stimmlippenknötchen einer der häufigsten Gründe für Heiserkeit [[mubst3]]\n– Der häufigste Grund für Heiserkeit überhaupt ist eine Kehlkopfentzündung [[mubst3]]\nSchonen\n– Pausen zwischen den Belastungen schonen die Stimme [[mubst3]]\n– Eine ruhige Umgebung hilft, damit man nicht gegen Lärm anreden muss [[mubst4]]\n– Wer flüstert, strengt die Stimmbänder stark an, besser ist weniger sprechen [[mubst4]]\n– Erste Anlaufstelle für ärztlichen Rat ist die Praxis für Hals-Nasen-Ohrenheilkunde [[mubst3]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Texte lesen, ein einfaches Lied nachsingen und in einer Gruppe Aufgaben verteilen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Melodie zeilenweise nachsingen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Vorschläge machen und sich einigen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zuhören, während andere singen, und wertschätzend bleiben",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer seine Stimme schonen muss, flüstert am besten.",
+     "b": [
+      "mubst4",
+      ""
+     ]
+    },
+    {
+     "t": "Ein Solo dürfen nur Kinder singen, die besonders gut singen."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Mitsingen im Duett oder Chor für Kinder, die nicht allein singen möchten"
+    },
+    {
+     "art": "diff",
+     "t": "Begründungen und Lautstärkeplan für sichere Gruppen"
+    },
+    {
+     "art": "sprache",
+     "t": "Solo, Duett, Chor auf Karten mit Punktbild zeigen"
+    },
+    {
+     "art": "orga",
+     "t": "Karten je Gruppe in Umschläge legen"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören kurzer Liedzeilen sicher Solo, Duett und Chor benennen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe zur zweiten Strophe mit allen drei Besetzungen einen Besetzungsplan entwerfen.",
+   "Die Schülerinnen und Schüler können nach dem Besetzungsplan mit klarem gemeinsamen Einsatz und ohne zu schreien das Lied „Auf der Mauer“ singen.",
+   "Die Schülerinnen und Schüler können am Fall der heiseren Nora sachlich richtig zwei Tipps zum Schonen der Stimme begründen."
+  ],
+  "vorher": [
+   {
+    "t": "Karten drucken, schneiden und je Gruppe in Umschläge legen",
+    "tage": 1
+   },
+   {
+    "t": "Blatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Das Lied in der App auf F-Dur stellen und einmal selbst singen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Besetzungskarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Solo",
+      "r": "",
+      "bild": "punkte:1"
+     },
+     {
+      "v": "Duett",
+      "r": "",
+      "bild": "punkte:2"
+     },
+     {
+      "v": "Chor",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeilen der zweiten Strophe",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1  Auf der Mauer, auf der Lauer sitzt ’ne kleine Wanz’.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2  Auf der Mauer, auf der Lauer sitzt ’ne kleine Wanz’.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3  Seht Euch mal die Wanz’ an, wie die Wanz’ tanz’ kann!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4  Auf der Mauer, auf der Lauer sitzt ’ne kleine Wanz’.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Besetzungskarten je Gruppe",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Solo",
+      "r": "",
+      "bild": "punkte:1",
+      "n": 2
+     },
+     {
+      "v": "Duett",
+      "r": "",
+      "bild": "punkte:2",
+      "n": 2
+     },
+     {
+      "v": "Chor",
+      "r": "",
+      "bild": "zeichen:gruppe",
+      "n": 2
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Wanze verschwindet",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Singt mit allen die dritte Strophe mit „Wan“ und „tan“ und zeigt vor jeder Zeile eine Besetzungskarte.",
+   "kinder": "Schauen auf die Karte und singen nur, wenn ihre Besetzung dran ist: Chor alle, Duett zwei Freiwillige, Solo eine freiwillige Person oder die Lehrkraft.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Besetzungskarten für die Tafel"
+    }
+   ],
+   "kommentar": "Die Besetzungen wechseln jetzt spontan nach Zeichen, das übt Aufmerksamkeit für die Leitung. Lohnt sich, wenn die Pläne früh stehen."
+  },
+  "dida": {
+   "exemplar": "Ein Lied von vier Zeilen genügt, um zu zeigen, dass die Zahl der Singenden den Klang verändert und geplant werden kann. Dieselbe Entscheidung steckt in vielen Stücken, die zwischen Einzelstimme und Gruppe wechseln.",
+   "gegenwart": "Die Kinder kennen den Wechsel von einer Stimme und vielen aus Liedern mit Vorsängerin und Antwort und aus dem eigenen Singen. Nach einem lauten Sportfest heiser zu sein, können sich Kinder gut vorstellen.",
+   "zukunft": "Aus Duett und Chor werden später Kanon, zweite Stimme und Arrangement. Wer Einsatz und Schluss in der Kleingruppe zeigt, kann bald eine größere Gruppe leiten.",
+   "struktur": "Die Melodie bleibt gleich, die Besetzung wechselt von Zeile zu Zeile. Damit das Lied zusammenhält, müssen alle denselben Anfangston, dasselbe Tempo und den Plan kennen. Und je mehr eine Stimme belastet wird, desto wichtiger sind Pausen.",
+   "zugang": "Die Frage „Wie viele haben gesungen?“ ist mit geschlossenen Augen für alle lösbar. Das bekannte Spiellied mit der tanzenden Wanze lädt zum Ausprobieren ein. Noras Fall macht das Schonen zu einer Entscheidung.",
+   "reduktion": "Beschränkt auf Solo, Duett und Chor. Im Duett singen hier beide dieselbe Melodie, während ein Duett im fachlichen Sinn zwei gleichberechtigte Stimmen hat: Die Vereinfachung wird bei Nachfrage benannt. Stimmlippenknötchen und Entzündungen werden nicht besprochen.",
+   "methodik": "Die Begriffe folgen dem Hören, das Lied wird vor dem Planen gesichert, damit beim Planen nicht zugleich die Melodie gelernt werden muss. Die Karten erlauben Umlegen ohne Radieren. Das Schonen kommt nach dem Singen, weil die Kinder dann ihre Stimme gerade gespürt haben.",
+   "diff": "Alle benennen Besetzungen, planen mit und singen. Basis: Mitsingen im Duett oder Chor und Auswahl zwischen zwei Tipps. Erweitert: Begründung, Lautstärke, Einsatzzeichen und eigene Tipps. Die Lehrkraft entscheidet beim Proben: Wer sicher einsetzt, darf leiten.",
+   "schwierig": "Niemand meldet sich für das Solo: Die Lehrkraft singt es selbst, ohne zu drängen. Die Gruppen singen gegeneinander an: Stopp-Zeichen, dann nur noch zwei Gruppen gleichzeitig. Ein Kind hält Flüstern für schonend: den Infokasten gemeinsam lesen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "k3",
+   "name": "Solo, Duett, Chor und eine heisere Stimme",
+   "von": "ab:musik/stimme#k3",
+   "s": {
+    "titel": "Wer singt? Und wie schonst du dich?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "",
+     "text": "**Solo:** Eine Person singt allein. **Duett:** ein Stück für zwei Singstimmen. **Chor:** Eine Gruppe singt gemeinsam.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Jeder Punkt ist ein singendes Kind. Schreibe: Solo, Duett, Chor.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4NjIgMjQ2JyB3aWR0aD0nODYyJyBoZWlnaHQ9JzI0NicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyNjYnIGhlaWdodD0nMTcyJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxjaXJjbGUgY3g9JzcwJyBjeT0nNDgnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nMTEyJyBjeT0nNDgnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nMTU0JyBjeT0nNDgnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nMTk2JyBjeT0nNDgnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nNzAnIGN5PSc5MCcgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48Y2lyY2xlIGN4PScxMTInIGN5PSc5MCcgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48Y2lyY2xlIGN4PScxNTQnIGN5PSc5MCcgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48Y2lyY2xlIGN4PScxOTYnIGN5PSc5MCcgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48Y2lyY2xlIGN4PSc3MCcgY3k9JzEzMicgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48Y2lyY2xlIGN4PScxMTInIGN5PScxMzInIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nMTU0JyBjeT0nMTMyJyByPScxNicgZmlsbD0ncmdiKDcwLDcwLDcwKScvPjxjaXJjbGUgY3g9JzE5NicgY3k9JzEzMicgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48cGF0aCBkPSdNMjQgMjM2SDI1MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nMzAwJyB5PSc0JyB3aWR0aD0nMjY2JyBoZWlnaHQ9JzE3Micgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PSc0MjknIGN5PSc5MCcgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48cGF0aCBkPSdNMzIwIDIzNkg1NDYnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzU5NicgeT0nNCcgd2lkdGg9JzI2NicgaGVpZ2h0PScxNzInIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nNjk0JyBjeT0nOTAnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nNzU2JyBjeT0nOTAnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PHBhdGggZD0nTTYxNiAyMzZIODQyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48L3N2Zz4=",
+     "ratio": 0.2853828306264501,
+     "breite": 52,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4NjIgMjQ2JyB3aWR0aD0nODYyJyBoZWlnaHQ9JzI0NicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyNjYnIGhlaWdodD0nMTcyJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9J3JnYigxMjAsMTIwLDEyMCknIHN0cm9rZS13aWR0aD0nMicvPjxjaXJjbGUgY3g9JzcwJyBjeT0nNDgnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nMTEyJyBjeT0nNDgnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nMTU0JyBjeT0nNDgnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nMTk2JyBjeT0nNDgnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nNzAnIGN5PSc5MCcgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48Y2lyY2xlIGN4PScxMTInIGN5PSc5MCcgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48Y2lyY2xlIGN4PScxNTQnIGN5PSc5MCcgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48Y2lyY2xlIGN4PScxOTYnIGN5PSc5MCcgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48Y2lyY2xlIGN4PSc3MCcgY3k9JzEzMicgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48Y2lyY2xlIGN4PScxMTInIGN5PScxMzInIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nMTU0JyBjeT0nMTMyJyByPScxNicgZmlsbD0ncmdiKDcwLDcwLDcwKScvPjxjaXJjbGUgY3g9JzE5NicgY3k9JzEzMicgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48cGF0aCBkPSdNMjQgMjM2SDI1MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMTM3JyB5PScyMjgnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDM5MmInPkNob3I8L3RleHQ+PHJlY3QgeD0nMzAwJyB5PSc0JyB3aWR0aD0nMjY2JyBoZWlnaHQ9JzE3Micgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdyZ2IoMTIwLDEyMCwxMjApJyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PSc0MjknIGN5PSc5MCcgcj0nMTYnIGZpbGw9J3JnYig3MCw3MCw3MCknLz48cGF0aCBkPSdNMzIwIDIzNkg1NDYnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzQzMycgeT0nMjI4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAzOTJiJz5Tb2xvPC90ZXh0PjxyZWN0IHg9JzU5NicgeT0nNCcgd2lkdGg9JzI2NicgaGVpZ2h0PScxNzInIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0ncmdiKDEyMCwxMjAsMTIwKScgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nNjk0JyBjeT0nOTAnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PGNpcmNsZSBjeD0nNzU2JyBjeT0nOTAnIHI9JzE2JyBmaWxsPSdyZ2IoNzAsNzAsNzApJy8+PHBhdGggZD0nTTYxNiAyMzZIODQyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc3MjknIHk9JzIyOCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMzkyYic+RHVldHQ8L3RleHQ+PC9zdmc+",
+       "bq": {
+        "a": "eigen"
+       }
+      }
+     ]
+    },
+    {
+     "anw": "Schreibe Solo, Duett oder Chor. Singt so. Allein singt nur, wer möchte.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "gruppe"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Liedzeile",
+       "Wer singt?",
+       "Das ist ein"
+      ],
+      [
+       "Auf der Mauer, auf der Lauer",
+       "Mia",
+       "[Solo]"
+      ],
+      [
+       "sitzt ’ne kleine Wanze.",
+       "Ali und Lea",
+       "[Duett]"
+      ],
+      [
+       "Seht euch mal die Wanze an,",
+       "die ganze Klasse",
+       "[Chor]"
+      ],
+      [
+       "wie die Wanze tanzen kann!",
+       "Tom",
+       "[Solo]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "88,48,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
+    },
+    {
+     "titel": "",
+     "text": "Rufen, Reden gegen Lärm und Flüstern strengen die Stimme an. Pausen und weniger sprechen tun ihr gut.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Nora ist heiser. Sie will heute nur noch flüstern. Ist das gut? Begründe und gib ihr zwei Tipps.",
+     "loesung": "Nein, Flüstern strengt die Stimme stark an. Tipps: weniger sprechen, Pausen machen, nicht rufen.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "3",
+     "typ": "aufgabe",
+     "sym": [
+      "denken",
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

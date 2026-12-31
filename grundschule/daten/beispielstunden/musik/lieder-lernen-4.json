@@ -1,0 +1,495 @@
+{
+ "thema": "musik/lieder-lernen",
+ "titel": "Alle schauen auf dich: Wir leiten „Der Mond ist aufgegangen“",
+ "kurz": "Die Kinder geben Anfangston und Einsatz, vereinbaren Zeichen für laut, leise und Schluss und leiten damit die Klasse.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Eine Singgruppe mit Anfangston, Einsatz und vereinbarten Zeichen leiten",
+  "grobMeta": {
+   "th": [
+    "methode",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-6",
+    "t": "mit Hilfe vereinbarter und erfundener Zeichen dirigieren (DB)."
+   }
+  },
+  "kinderziel": "Heute bringe ich eine Gruppe dazu, gemeinsam anzufangen, leise und laut zu singen und gemeinsam aufzuhören.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem gemeinsamen Singen",
+     "mass": "deutlich hörbar",
+     "inhalt": "den Anfangston",
+     "op": "angeben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "nach Vorgabe vom Stabspiel und mit Mitsummen der Gruppe",
+     "erw": "nach einmaligem Hören ohne erneutes Anspielen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Leiten der Gruppe",
+     "mass": "mit Blickkontakt und einer Bewegung von einem Schlag Länge",
+     "inhalt": "den Einsatz",
+     "op": "zeigen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit leisem Vorzählen „1, 2“ vor der Bewegung",
+     "erw": "ohne Vorzählen, mit passendem Tempo in der Bewegung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit vereinbarten und erfundenen Zeichen",
+     "mass": "für alle eindeutig",
+     "inhalt": "Lautstärke und Schluss eines Liedes",
+     "op": "anzeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Zeichen für laut und leise und dem Abschlagen",
+     "erw": "mit einem eigenen Zeichen und einem allmählichen Lauterwerden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach einer Leitungsrunde",
+     "mass": "freundlich und an einem beobachteten Zeichen",
+     "inhalt": "der leitenden Person eine Rückmeldung",
+     "op": "geben"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Gut zu sehen war …“",
+     "erw": "mit einem Vorschlag, welches Zeichen wie geändert werden kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Stumm dirigiert",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Beobachten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Spielt auf dem Stabspiel das g. Stellt sich vor die Klasse und sagt: „Ab jetzt spreche ich nicht mehr.“\nZeigt: Alle summen mit, sobald die Hand sich hebt. Hand klein und tief heißt leise, Arme weit heißt laut, eine kleine Schleife mit Schließen der Hand heißt Schluss.\nWechselt mehrmals und unerwartet.\nFragt dann: „Woher wusstet ihr, was zu tun war?“",
+    "kinder": "Summen nach den Handbewegungen.\nBeschreiben: „Große Arme, lauter“, „Die Hand hat geschlossen, alle waren still.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stabspiel mit dem g"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichen für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die Kinder erleben die Wirkung von Zeichen, ehe sie selbst leiten. Aus ihren Beobachtungen entsteht die Liste dessen, was Leiten braucht."
+   },
+   {
+    "phase": "Ton, Blick, Einsatz",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Schreibt die sechs Zeilen von Strophe 1 an die Tafel und singt „Der Mond ist aufgegangen“ einmal mit allen (G-Dur, ruhig).\nMacht die Schritte langsam vor: alle anschauen, g summen, warten, bis alle mitsummen, „1, 2“ leise zählen, auf „3“ eine Bewegung nach oben mit Einatmen. Auf „4“ beginnt das erste Wort „Der“, denn das Lied hat einen Auftakt.\nZeigt das Abschlagen: kleine Schleife nach oben, Hand schließt, wo sie begonnen hat.\nLässt zu zweit üben: Eins leitet die erste Zeile, das andere singt. Wechsel.",
+    "kinder": "Singen die Strophe.\nSprechen die Schritte mit: „Schauen, summen, atmen, los.“\nZählen „1, 2, 3“ und beginnen auf „4“.\nLeiten im Paar die erste Zeile und schlagen ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Leitungsschritte"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/lieder-lernen",
+      "name": "Liederbuch: „Der Mond ist aufgegangen“ (über „Alle 47 Lieder“)"
+     }
+    ],
+    "kommentar": "Die Schritte in fester Reihenfolge entlasten beim ersten eigenen Leiten. Zu zweit traut sich auch ein zurückhaltendes Kind."
+   },
+   {
+    "phase": "Unser Leitungsplan",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Bildet sechs Gruppen. Verteilt Zeilenstreifen und Zeichenkarten.\nSagt: „Legt das Lied in die richtige Folge und zu jeder Zeile ein Zeichen. Eins leitet, die anderen summen leise. Dann wechselt ihr.“\nFragt an den Tischen: „Sieht man den Unterschied zwischen euren zwei Zeichen?“\nStopp-Zeichen: Arm hoch.",
+    "kinder": "Legen die sechs Zeilen in die richtige Folge und die Zeichen dazu.\nErfinden ein eigenes Zeichen und erklären es.\nLeiten reihum mit Ton, Einsatz und Abschlagen und geben sich Rückmeldung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeilenstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Leitungsschritte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der gelegte Plan trennt das Entscheiden vom Ausführen. Die kleine Gruppe macht sofort hörbar, ob ein Zeichen verstanden wird.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Laut, leise und Schluss aus den Karten wählen, höchstens zwei Wechsel im Lied."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein eigenes Zeichen erfinden und ein allmähliches Lauterwerden über zwei Zeilen leiten."
+     }
+    ],
+    "auftrag": [
+     "12 Minuten",
+     "Legt euren Leitungsplan und probiert ihn aus.",
+     "Gruppen zu vier Kindern, alle leiten einmal",
+     "Leitungsschritte, Stabspiel bei der Lehrkraft",
+     "Fertig, wenn jedes Kind mindestens zwei Zeilen geleitet hat.",
+     "Die Gruppe folgt nur dem, was sie sieht.",
+     "gelegter Leitungsplan"
+    ]
+   },
+   {
+    "phase": "Die Klasse folgt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Wählt nacheinander drei bis vier Kinder, die sich melden. Jedes leitet die Klasse mit dem Plan seiner Gruppe.\nLegt den Plan sichtbar hin, spielt bei Bedarf das g.\nGreift nicht in den Ablauf ein, außer mit dem Stopp-Zeichen.",
+    "kinder": "Leiten: Blick, Ton, Einsatz, Zeichen, Abschlagen.\nSingen genau das, was gezeigt wird, auch wenn es anders gemeint war.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeilenstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Vor der ganzen Klasse zeigt sich, ob die Zeichen auch für Kinder lesbar sind, die sie nicht vereinbart haben."
+   },
+   {
+    "phase": "Reflexion: Was kam an?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt die Leitenden: „Was wolltest du, und was hast du gehört?“\nFragt die Singenden: „An welchem Zeichen hast du es erkannt?“\nZeichnet eine Zielscheibe an die Tafel: „Meine Zeichen wurden verstanden.“\nSchließt mit einer Strophe, ein Kind leitet sie.",
+    "kinder": "Vergleichen Absicht und Ergebnis.\nNennen beobachtete Zeichen und machen Vorschläge.\nSetzen ihren Punkt auf die Zielscheibe und singen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Der Vergleich von Absicht und Klang zeigt, dass Misslingen meist am Zeichen liegt. So bleibt Rückmeldung sachlich."
+   }
+  ],
+  "material": "1 Stabspiel mit dem Ton g\nJe Gruppe (6): 1 Satz Zeilenstreifen, 1 Satz Zeichenkarten, Leitungsschritte\nTafel und Kreide",
+  "notizen": "Plan B\n– Niemand möchte vor die Klasse: zwei Kinder leiten gemeinsam, oder eine Gruppe leitet nur ihre Nachbargruppe.\n– Kein Stabspiel: Das Liederbuch der App spielt den Anfangston, alle summen ihn nach.\n– Zu laut in der Gruppenphase: nur summen.\nErwartete Ergebnisse\n– Pläne mit Wechseln zwischen laut und leise, eigene Zeichen wie Finger an den Lippen oder eine wachsende Kreisbewegung.\nOrganisation\n– Stopp-Zeichen: Arm hoch, alle sind still.\n– Leiten vor der Klasse ist freiwillig. Wer nicht singen möchte, kann auch leiten.\n– Wer die Arme nicht gut bewegen kann, vereinbart Zeichen mit Kopf, Fingern oder Blick.",
+  "sachanalyse": "Anfangston und Einsatz\n– Ohne Vorspiel wird der Anfangston zum Beispiel auf einem Instrument angespielt, angesummt und abgenommen [[mucblbeg 39]]\n– Damit alle gemeinsam beginnen, braucht es den Anfangston und einen klaren Einsatz [[mucblbeg 40]]\n– Bevor zum Einsatz angeleitet wird, soll Blickkontakt hergestellt werden [[mubllelb 15]]\n– Die Auftaktbewegung entspricht der Zählzeit vor dem Einsatz und dauert einen Schlag [[mubllelb 15–16]]\n– Je schneller die Auftaktbewegung, desto höher das Tempo, und je größer, desto lauter [[mubllelb 15–16]]\n– Manche Stücke beginnen mit einem Auftakt, einem unvollständigen Takt am Anfang [[mucauft 1]]\n– Bei schnellem Tempo oder einem Beginn auf einer unvollständigen Zählzeit helfen mehrere vorbereitende Schläge, das Tempo anzuzeigen [[mubllelb 15–16]]\nLeiten und Beenden\n– Dirigieren heißt, mit Gesten das sichere Zusammenspiel zu stützen und etwa Lautstärke und Phrasierung zu vermitteln [[mubllelb 5]]\n– Das Beenden eines Klangs heißt Abschlagen, die Ausholbewegung geht nach oben und endet, wo sie begann [[mubllelb 21]]\n– Piano heißt leise [[mudpiano 1]], forte laut [[mudforte 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Melodie der ersten Strophe und haben Zeichen der Lehrkraft schon befolgt. Selbst vor anderen zu stehen, ist für manche neu. In Kleingruppen planen sie selbstständig und können Rückmeldungen annehmen, wenn die Form vereinbart ist. Wörter wie „prangen“ und „schweiget“ sind manchen fremd.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf Zeichen einer leitenden Person reagieren",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen vorgespielten Ton summend abnehmen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "vor einer kleinen Gruppe handeln und Fehler aushalten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Beobachtung sachlich mitteilen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Leiten heißt nur, mit den Armen im Takt zu wedeln."
+    },
+    {
+     "t": "Wer leise singen lassen will, macht trotzdem große, schnelle Bewegungen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zwei Zeichen und Vorzählen für unsichere Leitende",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Zeichen und allmähliche Übergänge für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Einsatz, Abschlagen, piano und forte beim Tun einführen, „prangen“ (leuchten) und „schweiget“ (ist still) kurz erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Freiwilligkeit beim Leiten vor der Klasse vorab ansagen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Strophe 1 von „Der Mond ist aufgegangen“ mit der Klasse singen, damit die Melodie bekannt ist",
+    "tage": 3
+   },
+   {
+    "t": "Anfangston, Einsatz und Abschlagen zum Lied vor dem Spiegel üben",
+    "tage": 2
+   },
+   {
+    "t": "Zeilenstreifen und Zeichenkarten je sechsmal drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Stabspiel mit dem g bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Leitungsschritte",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Alle anschauen"
+     },
+     {
+      "v": "2. Anfangston g summen"
+     },
+     {
+      "v": "3. Auf „3“ atmen, Einsatz zeigen"
+     },
+     {
+      "v": "4. Mit Zeichen leiten"
+     },
+     {
+      "v": "5. Abschlagen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeilenstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Der Mond ist aufgegangen,"
+     },
+     {
+      "v": "die gold’nen Sternlein prangen"
+     },
+     {
+      "v": "am Himmel hell und klar;"
+     },
+     {
+      "v": "der Wald steht schwarz und schweiget,"
+     },
+     {
+      "v": "und aus den Wiesen steiget"
+     },
+     {
+      "v": "der weiße Nebel wunderbar."
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "laut (forte)",
+      "bild": "zeichen:plus",
+      "n": 2
+     },
+     {
+      "v": "leise (piano)",
+      "bild": "zeichen:leise",
+      "n": 2
+     },
+     {
+      "v": "Schluss",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Unser Zeichen",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zeichen für die Lehrkraft",
+    "art": "text",
+    "text": "Vor dem Start: alle anschauen, g auf dem Stabspiel spielen.\nStumm dirigieren: Hand hebt sich, alle summen den Ton auf „mm“.\nLeise: kleine Bewegung, Hand tief.\nLaut: beide Arme weit.\nSchluss: kleine Schleife nach oben, Hand schließt sich dort, wo sie begonnen hat.\n\nLied: „Der Mond ist aufgegangen“, G-Dur, 4/4-Takt mit Auftakt, Anfangston g.\nEinsatz: „1, 2“ zählen, auf „3“ atmen und Hand heben, auf „4“ beginnt „Der“.\n\nDer Mond ist aufgegangen,\ndie gold’nen Sternlein prangen\nam Himmel hell und klar;\nder Wald steht schwarz und schweiget,\nund aus den Wiesen steiget\nder weiße Nebel wunderbar."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zweite Strophe, neue Stimmung",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Brainstorming"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Singt Strophe 2 vor: „Wie ist die Welt so stille, und in der Dämm’rung Hülle so traulich und so hold, als eine stille Kammer, wo ihr des Tages Jammer verschlafen und vergessen sollt.“\nErklärt kurz: „traulich und hold“ heißt gemütlich und freundlich.\nFragt: „Wie soll das klingen? Welches Zeichen braucht ihr?“\nLässt ein Kind die Idee leiten.",
+   "kinder": "Schlagen Lautstärke und ein Zeichen vor, etwa leise wie beim Einschlafen.\nSingen danach.",
+   "medien": [
+    {
+     "typ": "thema",
+     "ref": "musik/lieder-lernen",
+     "name": "Liederbuch: „Der Mond ist aufgegangen“, Strophe 2"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen ihre Zeichen auf neuen Text und auf den Ausdruck. Sinnvoll, wenn schon drei Kinder geleitet haben."
+  },
+  "dida": {
+   "gegenwart": "Viertklässler geben im Sport, auf dem Pausenhof oder in der Theatergruppe längst Zeichen, auf die andere reagieren. Dass auch ein Lied davon abhängt, erleben sie meist nur aus der Rolle der Folgenden.",
+   "zukunft": "Wer Tempo, Lautstärke und Schluss mit dem Körper zeigen kann, hat eine Grundlage für Ensemblespiel, Kanonleitung und das Lesen von Dirigierzeichen. Auch das Auftreten vor einer Gruppe wird weiter gebraucht.",
+   "exemplar": "„Der Mond ist aufgegangen“ steht für ruhige Lieder mit Auftakt. Wer hier den Einsatz gibt, muss die Zählzeit vor dem ersten Wort treffen. Die sechs kurzen Zeilen bieten klare Stellen, an denen die leitende Person die Lautstärke wechseln kann.",
+   "struktur": "Ton, Blick und Auftaktbewegung bestimmen den Anfang, Größe und Tempo der Bewegung den Klang, das Abschlagen das Ende. Jedes Zeichen wirkt nur, wenn es vor der Stelle kommt, für die es gilt.",
+   "zugang": "Das stumme Dirigieren macht erfahrbar, wie viel eine Hand sagen kann. Daraus entsteht die Frage, wie man selbst so deutlich wird. Eine schon bekannte, ruhige Melodie lässt den Kopf frei für das Leiten.",
+   "reduktion": "Gezeigt werden Einsatz, Lautstärke, eigene Zeichen und Abschlagen an einer Strophe. Die Schlagfigur für den Vierertakt bleibt weg, weil sie beim ersten Leiten den Blick von der Gruppe zieht. Auch ohne sie führen die gezeigten Gesten das Zusammensingen. Die weiteren Strophen mit ihrem religiösen Schluss sind nicht nötig.",
+   "methodik": "Erst folgen, dann zu zweit, dann in der Gruppe, zuletzt vor der Klasse: Die Zahl der Zuschauenden wächst mit der Sicherheit. Zeilenstreifen halten Entscheidungen fest, damit beim Leiten nicht gleichzeitig erfunden werden muss. Die Klasse singt, was sie sieht, so wird das Zeichen selbst geprüft.",
+   "diff": "Alle geben Ton und Einsatz und leiten mindestens zwei Zeilen. Basis: Schrittstreifen, zwei Lautstärken, Vorzählen. Erweitert: eigenes Zeichen, allmählicher Übergang, Leiten vor der Klasse. Entschieden wird beim Paarüben: Beginnt das Partnerkind zu früh oder zu spät, wird zunächst mit Vorzählen weitergeübt.",
+   "schwierig": "Die Gruppe beginnt durcheinander oder schon auf „3“: noch einmal „1, 2, atmen, Der“ sprechen und erst dann singen. Die Zeichen sehen alle gleich aus: groß und klein übertreiben lassen. Ein Kind wird ausgelacht: sofort stoppen und an die vereinbarte Form der Rückmeldung erinnern."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem gemeinsamen Singen deutlich hörbar den Anfangston angeben.",
+   "Die Schülerinnen und Schüler können beim Leiten der Gruppe mit Blickkontakt und einer Bewegung von einem Schlag Länge den Einsatz zeigen.",
+   "Die Schülerinnen und Schüler können mit vereinbarten und erfundenen Zeichen für alle eindeutig Lautstärke und Schluss eines Liedes anzeigen.",
+   "Die Schülerinnen und Schüler können nach einer Leitungsrunde freundlich und an einem beobachteten Zeichen der leitenden Person eine Rückmeldung geben."
+  ]
+ },
+ "blaetter": []
+}

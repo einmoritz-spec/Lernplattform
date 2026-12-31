@@ -1,0 +1,614 @@
+{
+ "thema": "musik/notenwerte",
+ "titel": "Ganze, Halbe, Viertel, Achtel: Immer halb so lang",
+ "kurz": "Vier Gruppen machen Notenlängen mit Stimme und Händen hörbar, finden die Regel der Halbierung und entdecken die Notenwerte in „Bruder Jakob“.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Ganze, halbe, Viertel- und Achtelnoten nach ihrer Länge unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-16",
+    "t": "Achtel-, Viertel-, Halbe-, Ganze Noten, die entsprechenden Pausenwerte sowie punktierte Noten unterscheiden"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie lang die vier Noten klingen und was sie miteinander zu tun haben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zum gemeinsamen Grundschlag",
+     "mass": "in gleichmäßigem Tempo",
+     "inhalt": "einen Notenwert mit Stimme oder Händen",
+     "op": "ausführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Viertelnote oder der halben Note",
+     "erw": "mit der Achtelnote oder der ganzen Note"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Arbeitsblatt",
+     "mass": "in der richtigen Anzahl von Schlägen",
+     "inhalt": "die Länge der vier Notenwerte",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem vorgegebenen Balken der ganzen Note als Maß",
+     "erw": "auch beim Füllen der zweiten Taktzeile in Aufgabe 2"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an vier Notenbildern",
+     "mass": "mit den Wörtern „doppelt“ und „halb“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie sich die Länge von Note zu Note ändert"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die halbe Note klingt halb so lang wie …“",
+     "erw": "auch für eine Note mit zwei Fähnchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen von „Bruder Jakob“",
+     "mass": "mit Hilfe der Rhythmusstreifen",
+     "inhalt": "die passenden Notenwerte den Liedzeilen",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "für die erste und die zweite Zeile",
+     "erw": "für alle vier Zeilen und mit einem neuen Schlusston"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Vier Schläge, zwei Schläge, ein Schlag",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Patscht einen ruhigen Grundschlag auf die Oberschenkel und nickt, bis alle mitmachen.\nSingt auf „nu“ einen Ton über vier Schläge, dann einen über zwei Schläge, dann einen über einen Schlag. Wartet.\nFragt: „Vier, zwei, eins. Wie lang müsste der nächste Ton sein?“\nNennt das Ziel: „Heute finden wir heraus, wie lang vier Noten klingen und was sie miteinander zu tun haben.“",
+    "kinder": "Patschen den Grundschlag mit.\nHören zu und ziehen beim zweiten Durchgang die Hände so lange auseinander, wie der Ton klingt.\nVermuten zum Beispiel: „Einen halben Schlag“, „Noch kürzer“, „Es wird immer die Hälfte.“\nSprechen das Ziel mit eigenen Worten nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stimme und Hände, wenn vorhanden eine Triangel für das Startzeichen"
+     }
+    ],
+    "kommentar": "Die Reihe bricht vor dem halben Schlag ab. So entsteht die Regel als Vermutung der Kinder und muss danach geprüft werden."
+   },
+   {
+    "phase": "Vier Gruppen, ein Grundschlag",
+    "min": 11,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt die vier Notenkarten untereinander und macht zu jeder die Bewegung vor.\nTeilt vier Gruppen ein und lässt sie nacheinander einsetzen: erst Viertel, dann Halbe, Ganze und zuletzt Achtel. Jede Gruppe spielt vier Takte allein mit den Vierteln, danach alle zusammen.\nWechselt die Karten weiter. Ab der zweiten Runde setzen alle vier Gruppen gleichzeitig ein und spielen vier Takte, bis jede Gruppe jede Note hatte.\nZeigt im Rhythmusbaukasten drei Stimmen als Balken: zwei halbe, vier Viertel und viermal zwei Achtel. „Wie viele Töne passen in einen Takt?“",
+    "kinder": "Üben die Bewegung ihrer Karte.\nSetzen auf das Handzeichen ein und hören auf die Viertelgruppe.\nÜbernehmen die nächste Karte und beginnen neu.\nZählen: „Zwei halbe, vier Viertel, acht Achtel. Aber nur eine ganze.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Notenkarten für die Tafel"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/notenwerte",
+      "name": "Rhythmusbaukasten: Ansicht „Balken“, 4/4, drei Stimmen"
+     }
+    ],
+    "kommentar": "Ein Klatscher ist sofort vorbei. Die langen Noten werden deshalb gesungen und mit der Bewegung ausgehalten, damit ihre Länge wirklich zu hören ist.",
+    "auftrag": [
+     "8 Minuten",
+     "Spielt eure Note so, dass sie zum Grundschlag passt.",
+     "In vier Gruppen, gleichzeitig",
+     "Bewegung auf der Karte, Viertelgruppe hält den Schlag",
+     "Fertig, wenn jede Gruppe alle vier Noten gespielt hat.",
+     "Alle landen gemeinsam auf der nächsten Eins.",
+     "Vier Notenwerte übereinander"
+    ],
+    "teile": [
+     {
+      "n": "Viertel",
+      "t": "Patschen und „ta“ sprechen, auf jeden Schlag einmal. Diese Gruppe hält den Grundschlag."
+     },
+     {
+      "n": "Halbe",
+      "t": "„ta-o“ sprechen und die Hände dabei zwei Schläge lang über die Oberschenkel streichen."
+     },
+     {
+      "n": "Ganze",
+      "t": "Einen Ton auf „nu“ vier Schläge lang singen und die Arme dabei langsam öffnen."
+     },
+     {
+      "n": "Achtel",
+      "t": "„ti-ti“ sprechen und klatschen, auf jeden Schlag zweimal."
+     }
+    ]
+   },
+   {
+    "phase": "Längen malen, Takte füllen, Regel finden",
+    "min": 13,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Verteilt das Blatt „Wie lang klingt eine Note?“ und klärt am Balken der ganzen Note: „Ein Schlag hat zwei Felder.“\nSagt: „Fülle den Takt. Dann sprich und klatsche ihn mit deinem Nachbarkind.“\nFragt bei Aufgabe 3 nach: „Was ist an dieser Note neu? Was macht das mit ihrer Länge?“\nHilft bei Unsicherheit mit den Bewegungen aus der Gruppenphase.",
+    "kinder": "Malen vier, zwei und ein Feld an.\nErgänzen die fehlenden Noten und spielen die Takte zu zweit.\nSchreiben: „Hals dazu“, „Kopf ausgefüllt“, „Fähnchen dazu“.\nVergleichen und berichtigen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Blatt hält fest, was eben zu hören war. Der gefüllte Takt wird sofort gesprochen, so bleibt das Schreiben an die Musik gebunden.",
+    "auftrag": [
+     "13 Minuten",
+     "Male die Längen, fülle die Takte und finde die Regel.",
+     "Erst allein, dann mit dem Nachbarkind klatschen",
+     "Balken der ganzen Note, Bewegungen aus der Gruppe",
+     "Fertig, wenn Aufgabe 1 bis 3 gelöst sind.",
+     "Zu zweit: Jeder Takt hat 4 Schläge.",
+     "Blatt „Wie lang klingt eine Note?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und die erste Zeile von Aufgabe 2 bearbeiten. Aufgabe 3 mündlich mit dem Nachbarkind an der Tafel klären."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle Aufgaben bearbeiten. In Aufgabe 4 die Länge der Note mit zwei Fähnchen begründen."
+     }
+    ]
+   },
+   {
+    "phase": "Notensuche in „Bruder Jakob“",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stimmt „Bruder Jakob“ an. Singt es einmal mit allen.\nZeigt die drei Rhythmusstreifen ungeordnet: „Welcher Streifen gehört zu welcher Zeile? Ein Streifen passt zweimal.“\nLässt eine Hälfte singen und die andere den Rhythmus klatschen.\nFragt: „Welche Note fehlt im Lied? Singt das letzte ‚dong‘ noch einmal als ganze Note.“",
+    "kinder": "Singen und patschen den Grundschlag.\nOrdnen zu: Zeile 1 vier Viertel, Zeile 2 und 4 zwei Viertel und eine halbe, Zeile 3 vier Achtel und zwei Viertel.\nSingen und klatschen im Wechsel.\nAntworten: „Die ganze Note.“ Hängen einen Schlusston mit vier Schlägen an.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch: Bruder Jakob"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rhythmusstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösung"
+     }
+    ],
+    "kommentar": "Das bekannte Lied entlastet: Die Kinder können ihre ganze Aufmerksamkeit auf die Längen richten. Der neue Schlusston ergänzt den fehlenden Wert."
+   },
+   {
+    "phase": "Reflexion: Stimmt unsere Vermutung?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erinnert an den Anfang: „Vier, zwei, eins. Wie ging es weiter?“\nLässt den Merksatz an der Tafel ergänzen.\nSingt drei Töne vor: „Zeigt auf die passende Notenkarte.“\nFragt: „Was hat euch geholfen, den langen Ton nicht zu früh loszulassen?“ Schließt mit der Daumenprobe zum Ziel.",
+    "kinder": "Sagen: „Ein halber Schlag, das ist die Achtelnote.“\nErgänzen: „Jede Note klingt halb so lang wie die Note davor.“\nZeigen auf ganze, halbe und Viertelnote.\nNennen zum Beispiel das Patschen oder die Armbewegung. Zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Notenkarten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösung"
+     }
+    ],
+    "kommentar": "Die Vermutung vom Anfang wird eingelöst. Das Hören und Zeigen am Schluss prüft die Länge, nicht nur das Wort."
+   }
+  ],
+  "material": "Stimme, Hände und Oberschenkel, vier Magnete je Kartensatz\nWenn vorhanden: 1 Triangel für das Startzeichen (Ersatz: Handzeichen)\nTafel oder großes Papier für das Tafelbild",
+  "notizen": "Plan B\n– Keine Tafel mit Internet: Die vier Gruppen reichen aus. Statt der Balken im Rhythmusbaukasten die Längen als Striche an die Tafel malen. „Bruder Jakob“ selbst anstimmen.\n– Gruppen geraten auseinander: nur Viertel und Halbe zusammen, dann Viertel und Ganze.\nErwartete Ergebnisse\n– Ganze 4, halbe 2, Viertel 1, Achtel ein halber Schlag. Blatt, Aufgabe 2: halbe Note und Viertelnote, darunter Viertelnote und ganze Note.\nOrganisation\n– Im Rhythmusbaukasten 4/4, einen Takt, „+ Stimme“ zweimal und die Ansicht „Balken“ wählen. Es gehen höchstens drei Stimmen, die ganze Note singt die Klasse dazu.",
+  "sachanalyse": "Länge und Verhältnis\n– Jeder Wert lässt sich in zwei gleich lange kleinere teilen: Eine ganze Note entspricht zwei halben, vier Vierteln oder acht Achteln [[mudomtrh 1]]\n– Der Notenwert ist keine absolute Zeitangabe, die Werte sind gestuft und nur im Verhältnis zueinander festgelegt [[mudomtrh 1]]\n– Die Namen folgen dem Bruchteil, so wie man ein Ganzes in Halbe, Viertel und Achtel zerlegt [[mudomtrh 1]]\n– Welcher Notenwert einen Schlag bekommt, zeigt die untere Zahl der Taktangabe, eine 4 bedeutet: Die Viertel ist der Schlag [[mucomts 1]]\n– Wie lange ein Ton tatsächlich klingt, hängt vom Tempo ab: Bei ♩ = 60 dauert eine Viertel eine Sekunde [[mudomt 1]]\nWas die Form verrät\n– Ein Hals macht aus der ganzen eine halbe Note, das Ausfüllen des Kopfes aus der halben eine Viertelnote [[mudomtrh 1]]\n– Jedes Fähnchen halbiert den Wert noch einmal [[mudomtrh 1]]\nLernen mit Klang\n– Nach einem Forschungsüberblick scheinen Verfahren mit Sprechsilben wie bei Gordon und Kodály in der dritten und vierten Klasse wirksam und angemessen zu sein [[mudgudm 335]]\n– Zählen mit Fußtippen erwies sich in diesem Alter als unwirksam und ablenkend [[mudgudm 335]]\n– Aufgeschrieben wird, was die Kinder vorher musikalisch erfahren haben [[muabrun 83]]",
+  "lernvoraussetzungen": "Die Viertelnote mit „ta“ und zwei Achtel mit „ti-ti“ sind aus der Schuleingangsphase bekannt oder werden beim Vormachen kurz aufgefrischt. „Bruder Jakob“ ist als Lied vertraut. „Doppelt“ und „halb“ sind aus dem Rechnen geläufig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Grundschlag gemeinsam patschen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "die Hälfte von 4 und von 2 bestimmen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "„Bruder Jakob“ singen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe auf ein Zeichen einsetzen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beim Lesen von Noten achten Kinder eher auf die Tonhöhe, die zeitliche Genauigkeit leidet darunter.",
+     "b": [
+      "mudgudm",
+      "335"
+     ]
+    },
+    {
+     "t": "Für diese Stunde eingeplant: Lange Töne könnten zu früh enden, weil nur der Anfang beachtet wird."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Gruppe mit der Viertelnote als sicherer Einstieg für Kinder, die den Grundschlag noch suchen",
+     "art": "diff"
+    },
+    {
+     "t": "Note mit zwei Fähnchen als Übertragung der Regel",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter ganze, halbe, Viertelnote, Achtelnote immer mit Karte und Bewegung verbinden",
+     "art": "sprache"
+    },
+    {
+     "t": "Alle Rhythmen stehen ohne Notenlinien, damit nur die Länge zählt",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Notenkarten und Rhythmusstreifen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blatt „Wie lang klingt eine Note?“ für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Im Rhythmusbaukasten drei Stimmen anlegen und den Ton prüfen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Notenkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "ganze Note",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'><path transform='translate(10 22) scale(1)' d='M6.51 -4.05c0.51 -0.03 2.01 0 2.52 0.03c1.41 0.18 2.64 0.51 3.72 1.08c1.2 0.63 1.95 1.41 2.19 2.31c0.09 0.33 0.09 0.9 0 1.23c-0.24 0.9 -0.99 1.68 -2.19 2.31c-1.08 0.57 -2.28 0.9 -3.75 1.08c-0.66 0.06 -2.31 0.06 -2.97 0c-1.47 -0.18 -2.67 -0.51 -3.75 -1.08c-1.2 -0.63 -1.95 -1.41 -2.19 -2.31c-0.09 -0.33 -0.09 -0.9 0 -1.23c0.24 -0.9 0.99 -1.68 2.19 -2.31c1.2 -0.63 2.61 -0.99 4.23 -1.11zm0.57 0.66c-0.87 -0.15 -1.53 0 -2.04 0.51c-0.15 0.15 -0.24 0.27 -0.33 0.48c-0.24 0.51 -0.36 1.08 -0.33 1.77c0.03 0.69 0.18 1.26 0.42 1.77c0.6 1.17 1.74 1.98 3.18 2.22c1.11 0.21 1.95 -0.15 2.34 -0.99c0.24 -0.51 0.36 -1.08 0.33 -1.8c-0.06 -1.11 -0.45 -2.04 -1.17 -2.76c-0.63 -0.63 -1.47 -1.05 -2.4 -1.2z' fill='black'/></svg>"
+     },
+     {
+      "v": "halbe Note",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'><path transform='translate(12 31) scale(1)' d='M7.44 -4.05c0.06 -0.03 0.27 -0.03 0.48 -0.03c1.05 0 1.71 0.24 2.1 0.81c0.42 0.6 0.45 1.35 0.18 2.4c-0.42 1.59 -1.14 2.73 -2.16 3.39c-1.41 0.93 -3.18 1.44 -5.4 1.53c-1.17 0.03 -1.89 -0.21 -2.28 -0.81c-0.42 -0.6 -0.45 -1.35 -0.18 -2.4c0.42 -1.59 1.14 -2.73 2.16 -3.39c0.63 -0.42 1.23 -0.72 1.98 -0.96c0.9 -0.3 1.65 -0.42 3.12 -0.54zm1.29 0.87c-0.27 -0.09 -0.63 -0.12 -0.9 -0.03c-0.72 0.24 -1.53 0.69 -3.27 1.8c-2.34 1.5 -3.3 2.25 -3.57 2.79c-0.36 0.72 -0.06 1.5 0.66 1.77c0.24 0.12 0.69 0.09 0.99 0c0.84 -0.3 1.92 -0.93 4.14 -2.37c1.62 -1.08 2.37 -1.71 2.61 -2.19c0.36 -0.72 0.06 -1.5 -0.66 -1.77z' fill='black'/><line x1='22.029' y1='29.884' x2='22.029' y2='9.3' stroke='black' stroke-width='0.806'/></svg>"
+     },
+     {
+      "v": "Viertelnote",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'><path transform='translate(12 31) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='21.469' y1='29.884' x2='21.469' y2='9.3' stroke='black' stroke-width='0.806'/></svg>"
+     },
+     {
+      "v": "Achtelnote",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 40'><path transform='translate(10 31) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='19.469' y1='29.884' x2='19.469' y2='9.3' stroke='black' stroke-width='0.806'/><path transform='translate(19.159 9.3) scale(1)' d='M-0.42 3.75l0 -3.75l0.21 0l0.21 0l0 0.18c0 0.3 0.06 0.84 0.12 1.23c0.24 1.53 0.9 3.12 2.13 5.16l0.99 1.59c0.87 1.44 1.38 2.34 1.77 3.09c0.81 1.68 1.2 3.06 1.26 4.53c0.03 1.53 -0.21 3.27 -0.75 5.01c-0.21 0.69 -0.51 1.5 -0.6 1.59c-0.09 0.12 -0.27 0.21 -0.42 0.21c-0.15 0 -0.42 -0.12 -0.51 -0.21c-0.15 -0.18 -0.18 -0.42 -0.09 -0.66c0.15 -0.33 0.45 -1.2 0.57 -1.62c0.42 -1.38 0.6 -2.58 0.6 -3.9c0 -0.66 0 -0.81 -0.06 -1.11c-0.39 -2.07 -1.8 -4.26 -4.59 -7.14l-0.42 -0.45l-0.21 0l-0.21 0l0 -3.75z' fill='black'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rhythmusstreifen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(7.345 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='16.814' y1='30.884' x2='16.814' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(22.345 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='31.814' y1='30.884' x2='31.814' y2='10.3' stroke='black' stroke-width='0.806'/></g><path d='M16.411 10.3L32.217 10.3V13.4L16.411 13.4z' fill='black'/><g><path transform='translate(37.345 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='46.814' y1='30.884' x2='46.814' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(52.345 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='61.814' y1='30.884' x2='61.814' y2='10.3' stroke='black' stroke-width='0.806'/></g><path d='M46.411 10.3L62.217 10.3V13.4L46.411 13.4z' fill='black'/><g><path transform='translate(74.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='83.564' y1='30.884' x2='83.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(104.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='113.564' y1='30.884' x2='113.564' y2='10.3' stroke='black' stroke-width='0.806'/></g></svg>"
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(14.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='23.564' y1='30.884' x2='23.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(44.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='53.564' y1='30.884' x2='53.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(74.095 32) scale(1)' d='M7.44 -4.05c0.06 -0.03 0.27 -0.03 0.48 -0.03c1.05 0 1.71 0.24 2.1 0.81c0.42 0.6 0.45 1.35 0.18 2.4c-0.42 1.59 -1.14 2.73 -2.16 3.39c-1.41 0.93 -3.18 1.44 -5.4 1.53c-1.17 0.03 -1.89 -0.21 -2.28 -0.81c-0.42 -0.6 -0.45 -1.35 -0.18 -2.4c0.42 -1.59 1.14 -2.73 2.16 -3.39c0.63 -0.42 1.23 -0.72 1.98 -0.96c0.9 -0.3 1.65 -0.42 3.12 -0.54zm1.29 0.87c-0.27 -0.09 -0.63 -0.12 -0.9 -0.03c-0.72 0.24 -1.53 0.69 -3.27 1.8c-2.34 1.5 -3.3 2.25 -3.57 2.79c-0.36 0.72 -0.06 1.5 0.66 1.77c0.24 0.12 0.69 0.09 0.99 0c0.84 -0.3 1.92 -0.93 4.14 -2.37c1.62 -1.08 2.37 -1.71 2.61 -2.19c0.36 -0.72 0.06 -1.5 -0.66 -1.77z' fill='black'/><line x1='84.124' y1='30.884' x2='84.124' y2='10.3' stroke='black' stroke-width='0.806'/></g></svg>"
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 4 128 46'><g><path transform='translate(14.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='23.564' y1='30.884' x2='23.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(44.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='53.564' y1='30.884' x2='53.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(74.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='83.564' y1='30.884' x2='83.564' y2='10.3' stroke='black' stroke-width='0.806'/></g><g><path transform='translate(104.095 32) scale(1)' d='M6.09 -4.05c0.36 -0.03 1.2 0 1.53 0.06c1.17 0.24 1.89 0.84 2.16 1.83c0.06 0.18 0.06 0.3 0.06 0.66c0 0.45 0 0.63 -0.15 1.08c-0.66 2.04 -3.06 3.93 -5.52 4.38c-0.54 0.09 -1.44 0.09 -1.83 0.03c-1.23 -0.27 -1.98 -0.87 -2.25 -1.86c-0.06 -0.18 -0.06 -0.3 -0.06 -0.66c0 -0.45 0 -0.63 0.15 -1.08c0.24 -0.78 0.75 -1.53 1.44 -2.22c1.2 -1.2 2.85 -2.01 4.47 -2.22z' fill='black'/><line x1='113.564' y1='30.884' x2='113.564' y2='10.3' stroke='black' stroke-width='0.806'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösung",
+    "art": "text",
+    "text": "Immer halb so lang\n\nganze Note          4 Schläge\nhalbe Note          2 Schläge\nViertelnote          1 Schlag\nAchtelnote          ein halber Schlag\n\nJede Note klingt halb so lang wie die Note davor.\n\nLösung zu „Bruder Jakob“ (jeder Takt hat 4 Schläge)\nBruder Jakob: Streifen C, vier Viertel\nSchläfst du noch: Streifen B, zwei Viertel, eine halbe\nHörst du nicht die Glocken: Streifen A, vier Achtel, zwei Viertel\nDing dang dong: Streifen B, zwei Viertel, eine halbe\nNeuer Schluss: eine ganze Note auf „dong“"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Dieselbe Note, ein anderes Tempo",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Beobachten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Stellt im Rhythmusbaukasten vier Viertel auf Tempo 60. Eine Hälfte patscht mit, die andere singt eine ganze Note.\nVerdoppelt auf Tempo 120 und lässt noch einmal singen: „Was ist anders? Was ist gleich geblieben?“",
+   "kinder": "Singen erst einen langen, dann einen kürzeren Ton.\nStellen fest: „Es geht schneller vorbei. Es sind aber wieder vier Schläge.“",
+   "medien": [
+    {
+     "typ": "thema",
+     "ref": "musik/notenwerte",
+     "name": "Rhythmusbaukasten: vier Viertel, Tempo 60 und 120"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Halbierung sicher sitzt. Die Kinder merken, dass Notenwerte Verhältnisse angeben und keine Sekunden. Ohne Gerät gibt die Lehrkraft beide Tempi durch Patschen vor."
+  },
+  "dida": {
+   "exemplar": "Vier Notenwerte stehen hier für das ganze System: Wer die Schritte von der ganzen Note bis zur Achtelnote kennt, kann die Länge der nächsten Note selbst erschließen. „Bruder Jakob“ eignet sich als Beispiel, weil drei der vier Werte darin vorkommen und jeder Liedabschnitt ohne seine Wiederholung einen vollen Takt füllt.",
+   "gegenwart": "Die Kinder singen Lieder mit langen und kurzen Tönen, ohne über die Längen zu sprechen. Auf Liedblättern stehen verschiedene Notenbilder nebeneinander. Heute bekommen diese Unterschiede einen Namen und einen Grund.",
+   "zukunft": "Auf der Halbierung bauen die Pausenwerte, die punktierten Noten und das Füllen von Takten auf. Wer Längen vergleichen kann, liest später eine Begleitstimme, ohne sie vorher gehört zu haben. Auch beim Rechnen mit Bruchteilen kehrt die Beziehung wieder.",
+   "struktur": "Alle Werte hängen am Grundschlag und aneinander: eine ganze, zwei halbe, vier Viertel, acht Achtel füllen denselben Takt. Jede Veränderung am Notenbild, also Hals, gefüllter Kopf oder Fähnchen, halbiert die Länge. Die Anzahl verdoppelt sich, während die Länge sich halbiert.",
+   "zugang": "Drei gesungene Töne bilden eine Reihe, der das nächste Glied fehlt. Das weckt eine Vermutung, noch bevor ein Zeichen zu sehen ist. Stimme und Arme machen die Dauer erlebbar, der gemeinsame Takt zeigt, dass die Längen ineinander passen.",
+   "reduktion": "Ausgewählt sind vier Werte im Vierteltakt. Pausen, Punkte und andere Schlagwerte bleiben weg. „Die Viertelnote dauert einen Schlag“ gilt nur, wenn die Viertel den Schlag trägt. Das ist in dieser Stunde durchgehend so, und die Regel vom halben Wert stimmt in jedem Takt.",
+   "methodik": "Gehört und gesungen wird vor dem Lesen, weil Aufgeschriebenes dann etwas Bekanntes festhält. Vier Gruppen gleichzeitig zeigen das Verhältnis besser als vier Übungen nacheinander: Man hört, dass zwei halbe genau in eine ganze Note passen. Auf Zählen mit dem Fuß wird verzichtet, Silben und Handbewegungen tragen den Schlag.",
+   "diff": "Alle spielen jeden Wert einmal und malen die vier Längen. Basis bleibt bei Aufgabe 1 und der ersten Taktzeile und klärt die Regel mündlich. Erweitert begründet die Länge der Note mit zwei Fähnchen. Entschieden wird an Aufgabe 1: Wer dort die halbe Note richtig malt, geht ohne Hilfe weiter.",
+   "schwierig": "Die Achtelgruppe wird schneller: Die Viertelgruppe patscht lauter, die Achtel flüstern. Der gesungene Ton endet zu früh: Die Arme dürfen erst beim vierten Schlag ganz offen sein. Ein Kind malt für die Achtelnote ein ganzes Schlagfeld: gemeinsam „ti-ti“ klatschen und fragen, wie viele Töne in einen Schlag passen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zum gemeinsamen Grundschlag in gleichmäßigem Tempo einen Notenwert mit Stimme oder Händen ausführen.",
+   "Die Schülerinnen und Schüler können mit dem Arbeitsblatt in der richtigen Anzahl von Schlägen die Länge der vier Notenwerte darstellen.",
+   "Die Schülerinnen und Schüler können an vier Notenbildern mit den Wörtern „doppelt“ und „halb“ erklären, wie sich die Länge von Note zu Note ändert.",
+   "Die Schülerinnen und Schüler können beim Singen von „Bruder Jakob“ mit Hilfe der Rhythmusstreifen die passenden Notenwerte den Liedzeilen zuordnen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wie lang klingt eine Note?",
+   "von": "ab:musik/notenwerte#k3",
+   "s": {
+    "titel": "Wie lang klingt eine Note?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Die ganze Note klingt 4 Schläge lang. Jede Note darunter klingt halb so lang wie die Note davor. Zwei Achtelnoten haben oft einen Balken.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Male an, wie lange jede Note klingt.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNjAiIHdpZHRoPSIxNzAwIiBoZWlnaHQ9IjYwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjx0ZXh0IHg9IjgyIiB5PSI1IiBmb250LXNpemU9IjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0Pjx0ZXh0IHg9IjEwNiIgeT0iNSIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48dGV4dCB4PSIxMzAiIHk9IjUiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiPjM8L3RleHQ+PHRleHQgeD0iMTU0IiB5PSI1IiBmb250LXNpemU9IjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj40PC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUuMyAxNS41KSBzY2FsZSgwLjQwMykiIGQ9Ik02LjUxIC00LjA1YzAuNTEgLTAuMDMgMi4wMSAwIDIuNTIgMC4wM2MxLjQxIDAuMTggMi42NCAwLjUxIDMuNzIgMS4wOGMxLjIgMC42MyAxLjk1IDEuNDEgMi4xOSAyLjMxYzAuMDkgMC4zMyAwLjA5IDAuOSAwIDEuMjNjLTAuMjQgMC45IC0wLjk5IDEuNjggLTIuMTkgMi4zMWMtMS4wOCAwLjU3IC0yLjI4IDAuOSAtMy43NSAxLjA4Yy0wLjY2IDAuMDYgLTIuMzEgMC4wNiAtMi45NyAwYy0xLjQ3IC0wLjE4IC0yLjY3IC0wLjUxIC0zLjc1IC0xLjA4Yy0xLjIgLTAuNjMgLTEuOTUgLTEuNDEgLTIuMTkgLTIuMzFjLTAuMDkgLTAuMzMgLTAuMDkgLTAuOSAwIC0xLjIzYzAuMjQgLTAuOSAwLjk5IC0xLjY4IDIuMTkgLTIuMzFjMS4yIC0wLjYzIDIuNjEgLTAuOTkgNC4yMyAtMS4xMXptMC41NyAwLjY2Yy0wLjg3IC0wLjE1IC0xLjUzIDAgLTIuMDQgMC41MWMtMC4xNSAwLjE1IC0wLjI0IDAuMjcgLTAuMzMgMC40OGMtMC4yNCAwLjUxIC0wLjM2IDEuMDggLTAuMzMgMS43N2MwLjAzIDAuNjkgMC4xOCAxLjI2IDAuNDIgMS43N2MwLjYgMS4xNyAxLjc0IDEuOTggMy4xOCAyLjIyYzEuMTEgMC4yMSAxLjk1IC0wLjE1IDIuMzQgLTAuOTljMC4yNCAtMC41MSAwLjM2IC0xLjA4IDAuMzMgLTEuOGMtMC4wNiAtMS4xMSAtMC40NSAtMi4wNCAtMS4xNyAtMi43NmMtMC42MyAtMC42MyAtMS40NyAtMS4wNSAtMi40IC0xLjJ6IiBmaWxsPSIjMWExYTFhIi8+PHRleHQgeD0iMjAiIHk9IjE2IiBmb250LXNpemU9IjUuMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5nYW56ZSBOb3RlPC90ZXh0PjxyZWN0IHg9IjcwIiB5PSI4LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0iI2M5Y2VkNiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSI4MiIgeT0iOC41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IiNjOWNlZDYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iOTQiIHk9IjguNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSIjYzljZWQ2IiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjEwNiIgeT0iOC41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IiNjOWNlZDYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTE4IiB5PSI4LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0iI2M5Y2VkNiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxMzAiIHk9IjguNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSIjYzljZWQ2IiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjE0MiIgeT0iOC41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IiNjOWNlZDYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTU0IiB5PSI4LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0iI2M5Y2VkNiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48bGluZSB4MT0iNzAiIHkxPSI4LjUiIHgyPSI3MCIgeTI9IjE4LjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iOTQiIHkxPSI4LjUiIHgyPSI5NCIgeTI9IjE4LjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTE4IiB5MT0iOC41IiB4Mj0iMTE4IiB5Mj0iMTguNSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxNDIiIHkxPSI4LjUiIHgyPSIxNDIiIHkyPSIxOC41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE2NiIgeTE9IjguNSIgeDI9IjE2NiIgeTI9IjE4LjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2IDMxKSBzY2FsZSgwLjQwMykiIGQ9Ik03LjQ0IC00LjA1YzAuMDYgLTAuMDMgMC4yNyAtMC4wMyAwLjQ4IC0wLjAzYzEuMDUgMCAxLjcxIDAuMjQgMi4xIDAuODFjMC40MiAwLjYgMC40NSAxLjM1IDAuMTggMi40Yy0wLjQyIDEuNTkgLTEuMTQgMi43MyAtMi4xNiAzLjM5Yy0xLjQxIDAuOTMgLTMuMTggMS40NCAtNS40IDEuNTNjLTEuMTcgMC4wMyAtMS44OSAtMC4yMSAtMi4yOCAtMC44MWMtMC40MiAtMC42IC0wLjQ1IC0xLjM1IC0wLjE4IC0yLjRjMC40MiAtMS41OSAxLjE0IC0yLjczIDIuMTYgLTMuMzljMC42MyAtMC40MiAxLjIzIC0wLjcyIDEuOTggLTAuOTZjMC45IC0wLjMgMS42NSAtMC40MiAzLjEyIC0wLjU0em0xLjI5IDAuODdjLTAuMjcgLTAuMDkgLTAuNjMgLTAuMTIgLTAuOSAtMC4wM2MtMC43MiAwLjI0IC0xLjUzIDAuNjkgLTMuMjcgMS44Yy0yLjM0IDEuNSAtMy4zIDIuMjUgLTMuNTcgMi43OWMtMC4zNiAwLjcyIC0wLjA2IDEuNSAwLjY2IDEuNzdjMC4yNCAwLjEyIDAuNjkgMC4wOSAwLjk5IDBjMC44NCAtMC4zIDEuOTIgLTAuOTMgNC4xNCAtMi4zN2MxLjYyIC0xLjA4IDIuMzcgLTEuNzEgMi42MSAtMi4xOWMwLjM2IC0wLjcyIDAuMDYgLTEuNSAtMC42NiAtMS43N3oiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTAuMDQ0IiB5MT0iMzAuNTUiIHgyPSIxMC4wNDQiIHkyPSIyMi4yNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzI1Ii8+PHRleHQgeD0iMjAiIHk9IjI5IiBmb250LXNpemU9IjUuMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5oYWxiZSBOb3RlPC90ZXh0PjxyZWN0IHg9IjcwIiB5PSIyMS41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjgyIiB5PSIyMS41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9Ijk0IiB5PSIyMS41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjEwNiIgeT0iMjEuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxMTgiIHk9IjIxLjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTMwIiB5PSIyMS41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjE0MiIgeT0iMjEuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxNTQiIHk9IjIxLjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PGxpbmUgeDE9IjcwIiB5MT0iMjEuNSIgeDI9IjcwIiB5Mj0iMzEuNSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSI5NCIgeTE9IjIxLjUiIHgyPSI5NCIgeTI9IjMxLjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTE4IiB5MT0iMjEuNSIgeDI9IjExOCIgeTI9IjMxLjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTQyIiB5MT0iMjEuNSIgeDI9IjE0MiIgeTI9IjMxLjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTY2IiB5MT0iMjEuNSIgeDI9IjE2NiIgeTI9IjMxLjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2IDQ0KSBzY2FsZSgwLjQwMykiIGQ9Ik02LjA5IC00LjA1YzAuMzYgLTAuMDMgMS4yIDAgMS41MyAwLjA2YzEuMTcgMC4yNCAxLjg5IDAuODQgMi4xNiAxLjgzYzAuMDYgMC4xOCAwLjA2IDAuMyAwLjA2IDAuNjZjMCAwLjQ1IDAgMC42MyAtMC4xNSAxLjA4Yy0wLjY2IDIuMDQgLTMuMDYgMy45MyAtNS41MiA0LjM4Yy0wLjU0IDAuMDkgLTEuNDQgMC4wOSAtMS44MyAwLjAzYy0xLjIzIC0wLjI3IC0xLjk4IC0wLjg3IC0yLjI1IC0xLjg2Yy0wLjA2IC0wLjE4IC0wLjA2IC0wLjMgLTAuMDYgLTAuNjZjMCAtMC40NSAwIC0wLjYzIDAuMTUgLTEuMDhjMC4yNCAtMC43OCAwLjc1IC0xLjUzIDEuNDQgLTIuMjJjMS4yIC0xLjIgMi44NSAtMi4wMSA0LjQ3IC0yLjIyeiIgZmlsbD0iIzFhMWExYSIvPjxsaW5lIHgxPSI5LjgxOCIgeTE9IjQzLjU1IiB4Mj0iOS44MTgiIHkyPSIzNS4yNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzI1Ii8+PHRleHQgeD0iMjAiIHk9IjQyIiBmb250LXNpemU9IjUuMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5WaWVydGVsbm90ZTwvdGV4dD48cmVjdCB4PSI3MCIgeT0iMzQuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSI4MiIgeT0iMzQuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSI5NCIgeT0iMzQuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxMDYiIHk9IjM0LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTE4IiB5PSIzNC41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjEzMCIgeT0iMzQuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxNDIiIHk9IjM0LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTU0IiB5PSIzNC41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxsaW5lIHgxPSI3MCIgeTE9IjM0LjUiIHgyPSI3MCIgeTI9IjQ0LjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iOTQiIHkxPSIzNC41IiB4Mj0iOTQiIHkyPSI0NC41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjExOCIgeTE9IjM0LjUiIHgyPSIxMTgiIHkyPSI0NC41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE0MiIgeTE9IjM0LjUiIHgyPSIxNDIiIHkyPSI0NC41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE2NiIgeTE9IjM0LjUiIHgyPSIxNjYiIHkyPSI0NC41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNiA1Nykgc2NhbGUoMC40MDMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iOS44MTgiIHkxPSI1Ni41NSIgeDI9IjkuODE4IiB5Mj0iNDguMjUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjMyNSIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkuNjkzIDQ4LjI1KSBzY2FsZSgwLjQwMykiIGQ9Ik0tMC40MiAzLjc1bDAgLTMuNzVsMC4yMSAwbDAuMjEgMGwwIDAuMThjMCAwLjMgMC4wNiAwLjg0IDAuMTIgMS4yM2MwLjI0IDEuNTMgMC45IDMuMTIgMi4xMyA1LjE2bDAuOTkgMS41OWMwLjg3IDEuNDQgMS4zOCAyLjM0IDEuNzcgMy4wOWMwLjgxIDEuNjggMS4yIDMuMDYgMS4yNiA0LjUzYzAuMDMgMS41MyAtMC4yMSAzLjI3IC0wLjc1IDUuMDFjLTAuMjEgMC42OSAtMC41MSAxLjUgLTAuNiAxLjU5Yy0wLjA5IDAuMTIgLTAuMjcgMC4yMSAtMC40MiAwLjIxYy0wLjE1IDAgLTAuNDIgLTAuMTIgLTAuNTEgLTAuMjFjLTAuMTUgLTAuMTggLTAuMTggLTAuNDIgLTAuMDkgLTAuNjZjMC4xNSAtMC4zMyAwLjQ1IC0xLjIgMC41NyAtMS42MmMwLjQyIC0xLjM4IDAuNiAtMi41OCAwLjYgLTMuOWMwIC0wLjY2IDAgLTAuODEgLTAuMDYgLTEuMTFjLTAuMzkgLTIuMDcgLTEuOCAtNC4yNiAtNC41OSAtNy4xNGwtMC40MiAtMC40NWwtMC4yMSAwbC0wLjIxIDBsMCAtMy43NXoiIGZpbGw9IiMxYTFhMWEiLz48dGV4dCB4PSIyMCIgeT0iNTUiIGZvbnQtc2l6ZT0iNS4yIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiPkFjaHRlbG5vdGU8L3RleHQ+PHJlY3QgeD0iNzAiIHk9IjQ3LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iODIiIHk9IjQ3LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iOTQiIHk9IjQ3LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTA2IiB5PSI0Ny41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjExOCIgeT0iNDcuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxMzAiIHk9IjQ3LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTQyIiB5PSI0Ny41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjE1NCIgeT0iNDcuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48bGluZSB4MT0iNzAiIHkxPSI0Ny41IiB4Mj0iNzAiIHkyPSI1Ny41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9Ijk0IiB5MT0iNDcuNSIgeDI9Ijk0IiB5Mj0iNTcuNSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxMTgiIHkxPSI0Ny41IiB4Mj0iMTE4IiB5Mj0iNTcuNSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxNDIiIHkxPSI0Ny41IiB4Mj0iMTQyIiB5Mj0iNTcuNSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxNjYiIHkxPSI0Ny41IiB4Mj0iMTY2IiB5Mj0iNTcuNSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjwvc3ZnPg==",
+     "ratio": 0.3529,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNjAiIHdpZHRoPSIxNzAwIiBoZWlnaHQ9IjYwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjx0ZXh0IHg9IjgyIiB5PSI1IiBmb250LXNpemU9IjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj4xPC90ZXh0Pjx0ZXh0IHg9IjEwNiIgeT0iNSIgZm9udC1zaXplPSI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+MjwvdGV4dD48dGV4dCB4PSIxMzAiIHk9IjUiIGZvbnQtc2l6ZT0iNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiPjM8L3RleHQ+PHRleHQgeD0iMTU0IiB5PSI1IiBmb250LXNpemU9IjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj40PC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUuMyAxNS41KSBzY2FsZSgwLjQwMykiIGQ9Ik02LjUxIC00LjA1YzAuNTEgLTAuMDMgMi4wMSAwIDIuNTIgMC4wM2MxLjQxIDAuMTggMi42NCAwLjUxIDMuNzIgMS4wOGMxLjIgMC42MyAxLjk1IDEuNDEgMi4xOSAyLjMxYzAuMDkgMC4zMyAwLjA5IDAuOSAwIDEuMjNjLTAuMjQgMC45IC0wLjk5IDEuNjggLTIuMTkgMi4zMWMtMS4wOCAwLjU3IC0yLjI4IDAuOSAtMy43NSAxLjA4Yy0wLjY2IDAuMDYgLTIuMzEgMC4wNiAtMi45NyAwYy0xLjQ3IC0wLjE4IC0yLjY3IC0wLjUxIC0zLjc1IC0xLjA4Yy0xLjIgLTAuNjMgLTEuOTUgLTEuNDEgLTIuMTkgLTIuMzFjLTAuMDkgLTAuMzMgLTAuMDkgLTAuOSAwIC0xLjIzYzAuMjQgLTAuOSAwLjk5IC0xLjY4IDIuMTkgLTIuMzFjMS4yIC0wLjYzIDIuNjEgLTAuOTkgNC4yMyAtMS4xMXptMC41NyAwLjY2Yy0wLjg3IC0wLjE1IC0xLjUzIDAgLTIuMDQgMC41MWMtMC4xNSAwLjE1IC0wLjI0IDAuMjcgLTAuMzMgMC40OGMtMC4yNCAwLjUxIC0wLjM2IDEuMDggLTAuMzMgMS43N2MwLjAzIDAuNjkgMC4xOCAxLjI2IDAuNDIgMS43N2MwLjYgMS4xNyAxLjc0IDEuOTggMy4xOCAyLjIyYzEuMTEgMC4yMSAxLjk1IC0wLjE1IDIuMzQgLTAuOTljMC4yNCAtMC41MSAwLjM2IC0xLjA4IDAuMzMgLTEuOGMtMC4wNiAtMS4xMSAtMC40NSAtMi4wNCAtMS4xNyAtMi43NmMtMC42MyAtMC42MyAtMS40NyAtMS4wNSAtMi40IC0xLjJ6IiBmaWxsPSIjMWExYTFhIi8+PHRleHQgeD0iMjAiIHk9IjE2IiBmb250LXNpemU9IjUuMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5nYW56ZSBOb3RlPC90ZXh0PjxyZWN0IHg9IjcwIiB5PSI4LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0iI2M5Y2VkNiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSI4MiIgeT0iOC41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IiNjOWNlZDYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iOTQiIHk9IjguNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSIjYzljZWQ2IiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjEwNiIgeT0iOC41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IiNjOWNlZDYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTE4IiB5PSI4LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0iI2M5Y2VkNiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxMzAiIHk9IjguNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSIjYzljZWQ2IiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjE0MiIgeT0iOC41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IiNjOWNlZDYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTU0IiB5PSI4LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0iI2M5Y2VkNiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48bGluZSB4MT0iNzAiIHkxPSI4LjUiIHgyPSI3MCIgeTI9IjE4LjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iOTQiIHkxPSI4LjUiIHgyPSI5NCIgeTI9IjE4LjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iMTE4IiB5MT0iOC41IiB4Mj0iMTE4IiB5Mj0iMTguNSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxNDIiIHkxPSI4LjUiIHgyPSIxNDIiIHkyPSIxOC41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE2NiIgeTE9IjguNSIgeDI9IjE2NiIgeTI9IjE4LjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2IDMxKSBzY2FsZSgwLjQwMykiIGQ9Ik03LjQ0IC00LjA1YzAuMDYgLTAuMDMgMC4yNyAtMC4wMyAwLjQ4IC0wLjAzYzEuMDUgMCAxLjcxIDAuMjQgMi4xIDAuODFjMC40MiAwLjYgMC40NSAxLjM1IDAuMTggMi40Yy0wLjQyIDEuNTkgLTEuMTQgMi43MyAtMi4xNiAzLjM5Yy0xLjQxIDAuOTMgLTMuMTggMS40NCAtNS40IDEuNTNjLTEuMTcgMC4wMyAtMS44OSAtMC4yMSAtMi4yOCAtMC44MWMtMC40MiAtMC42IC0wLjQ1IC0xLjM1IC0wLjE4IC0yLjRjMC40MiAtMS41OSAxLjE0IC0yLjczIDIuMTYgLTMuMzljMC42MyAtMC40MiAxLjIzIC0wLjcyIDEuOTggLTAuOTZjMC45IC0wLjMgMS42NSAtMC40MiAzLjEyIC0wLjU0em0xLjI5IDAuODdjLTAuMjcgLTAuMDkgLTAuNjMgLTAuMTIgLTAuOSAtMC4wM2MtMC43MiAwLjI0IC0xLjUzIDAuNjkgLTMuMjcgMS44Yy0yLjM0IDEuNSAtMy4zIDIuMjUgLTMuNTcgMi43OWMtMC4zNiAwLjcyIC0wLjA2IDEuNSAwLjY2IDEuNzdjMC4yNCAwLjEyIDAuNjkgMC4wOSAwLjk5IDBjMC44NCAtMC4zIDEuOTIgLTAuOTMgNC4xNCAtMi4zN2MxLjYyIC0xLjA4IDIuMzcgLTEuNzEgMi42MSAtMi4xOWMwLjM2IC0wLjcyIDAuMDYgLTEuNSAtMC42NiAtMS43N3oiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTAuMDQ0IiB5MT0iMzAuNTUiIHgyPSIxMC4wNDQiIHkyPSIyMi4yNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzI1Ii8+PHRleHQgeD0iMjAiIHk9IjI5IiBmb250LXNpemU9IjUuMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5oYWxiZSBOb3RlPC90ZXh0PjxyZWN0IHg9IjcwIiB5PSIyMS41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IiNmM2IwYTgiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iODIiIHk9IjIxLjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0iI2YzYjBhOCIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSI5NCIgeT0iMjEuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSIjZjNiMGE4IiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjEwNiIgeT0iMjEuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSIjZjNiMGE4IiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjExOCIgeT0iMjEuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxMzAiIHk9IjIxLjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTQyIiB5PSIyMS41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjE1NCIgeT0iMjEuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48bGluZSB4MT0iNzAiIHkxPSIyMS41IiB4Mj0iNzAiIHkyPSIzMS41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9Ijk0IiB5MT0iMjEuNSIgeDI9Ijk0IiB5Mj0iMzEuNSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxMTgiIHkxPSIyMS41IiB4Mj0iMTE4IiB5Mj0iMzEuNSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxNDIiIHkxPSIyMS41IiB4Mj0iMTQyIiB5Mj0iMzEuNSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxsaW5lIHgxPSIxNjYiIHkxPSIyMS41IiB4Mj0iMTY2IiB5Mj0iMzEuNSIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjAuNiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYgNDQpIHNjYWxlKDAuNDAzKSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjkuODE4IiB5MT0iNDMuNTUiIHgyPSI5LjgxOCIgeTI9IjM1LjI1IiBzdHJva2U9IiMxYTFhMWEiIHN0cm9rZS13aWR0aD0iMC4zMjUiLz48dGV4dCB4PSIyMCIgeT0iNDIiIGZvbnQtc2l6ZT0iNS4yIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiPlZpZXJ0ZWxub3RlPC90ZXh0PjxyZWN0IHg9IjcwIiB5PSIzNC41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IiNmM2IwYTgiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iODIiIHk9IjM0LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0iI2YzYjBhOCIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSI5NCIgeT0iMzQuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxMDYiIHk9IjM0LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTE4IiB5PSIzNC41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjEzMCIgeT0iMzQuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxNDIiIHk9IjM0LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTU0IiB5PSIzNC41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxsaW5lIHgxPSI3MCIgeTE9IjM0LjUiIHgyPSI3MCIgeTI9IjQ0LjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iOTQiIHkxPSIzNC41IiB4Mj0iOTQiIHkyPSI0NC41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjExOCIgeTE9IjM0LjUiIHgyPSIxMTgiIHkyPSI0NC41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE0MiIgeTE9IjM0LjUiIHgyPSIxNDIiIHkyPSI0NC41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE2NiIgeTE9IjM0LjUiIHgyPSIxNjYiIHkyPSI0NC41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNiA1Nykgc2NhbGUoMC40MDMpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iOS44MTgiIHkxPSI1Ni41NSIgeDI9IjkuODE4IiB5Mj0iNDguMjUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjMyNSIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDkuNjkzIDQ4LjI1KSBzY2FsZSgwLjQwMykiIGQ9Ik0tMC40MiAzLjc1bDAgLTMuNzVsMC4yMSAwbDAuMjEgMGwwIDAuMThjMCAwLjMgMC4wNiAwLjg0IDAuMTIgMS4yM2MwLjI0IDEuNTMgMC45IDMuMTIgMi4xMyA1LjE2bDAuOTkgMS41OWMwLjg3IDEuNDQgMS4zOCAyLjM0IDEuNzcgMy4wOWMwLjgxIDEuNjggMS4yIDMuMDYgMS4yNiA0LjUzYzAuMDMgMS41MyAtMC4yMSAzLjI3IC0wLjc1IDUuMDFjLTAuMjEgMC42OSAtMC41MSAxLjUgLTAuNiAxLjU5Yy0wLjA5IDAuMTIgLTAuMjcgMC4yMSAtMC40MiAwLjIxYy0wLjE1IDAgLTAuNDIgLTAuMTIgLTAuNTEgLTAuMjFjLTAuMTUgLTAuMTggLTAuMTggLTAuNDIgLTAuMDkgLTAuNjZjMC4xNSAtMC4zMyAwLjQ1IC0xLjIgMC41NyAtMS42MmMwLjQyIC0xLjM4IDAuNiAtMi41OCAwLjYgLTMuOWMwIC0wLjY2IDAgLTAuODEgLTAuMDYgLTEuMTFjLTAuMzkgLTIuMDcgLTEuOCAtNC4yNiAtNC41OSAtNy4xNGwtMC40MiAtMC40NWwtMC4yMSAwbC0wLjIxIDBsMCAtMy43NXoiIGZpbGw9IiMxYTFhMWEiLz48dGV4dCB4PSIyMCIgeT0iNTUiIGZvbnQtc2l6ZT0iNS4yIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiPkFjaHRlbG5vdGU8L3RleHQ+PHJlY3QgeD0iNzAiIHk9IjQ3LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0iI2YzYjBhOCIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSI4MiIgeT0iNDcuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSI5NCIgeT0iNDcuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxMDYiIHk9IjQ3LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTE4IiB5PSI0Ny41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxyZWN0IHg9IjEzMCIgeT0iNDcuNSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEwIiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjAuMjUiLz48cmVjdCB4PSIxNDIiIHk9IjQ3LjUiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMCIgZmlsbD0id2hpdGUiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIwLjI1Ii8+PHJlY3QgeD0iMTU0IiB5PSI0Ny41IiB3aWR0aD0iMTIiIGhlaWdodD0iMTAiIGZpbGw9IndoaXRlIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMC4yNSIvPjxsaW5lIHgxPSI3MCIgeTE9IjQ3LjUiIHgyPSI3MCIgeTI9IjU3LjUiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIwLjYiLz48bGluZSB4MT0iOTQiIHkxPSI0Ny41IiB4Mj0iOTQiIHkyPSI1Ny41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjExOCIgeTE9IjQ3LjUiIHgyPSIxMTgiIHkyPSI1Ny41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE0MiIgeTE9IjQ3LjUiIHgyPSIxNDIiIHkyPSI1Ny41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PGxpbmUgeDE9IjE2NiIgeTE9IjQ3LjUiIHgyPSIxNjYiIHkyPSI1Ny41IiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMC42Ii8+PC9zdmc+"
+      }
+     ]
+    },
+    {
+     "anw": "Ein Takt hat 4 Schläge. Zeichne in jeden Kasten eine Note.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "luecke",
+     "takt": 4,
+     "takte": 2,
+     "n": 2,
+     "vorrat": "alle",
+     "pause": false,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "v",
+       "aa",
+       "h",
+       "h",
+       "v",
+       "v"
+      ],
+      [
+       "aa",
+       "v",
+       "h",
+       "g"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      [
+       2,
+       4
+      ],
+      [
+       1,
+       3
+      ]
+     ]
+    },
+    {
+     "anw": "Was ändert sich von Note zu Note? Schreibe auf die Linien.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgMjYiIHdpZHRoPSIxNzAwIiBoZWlnaHQ9IjI2MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMgMTUpIHNjYWxlKDAuNDg0KSIgZD0iTTYuNTEgLTQuMDVjMC41MSAtMC4wMyAyLjAxIDAgMi41MiAwLjAzYzEuNDEgMC4xOCAyLjY0IDAuNTEgMy43MiAxLjA4YzEuMiAwLjYzIDEuOTUgMS40MSAyLjE5IDIuMzFjMC4wOSAwLjMzIDAuMDkgMC45IDAgMS4yM2MtMC4yNCAwLjkgLTAuOTkgMS42OCAtMi4xOSAyLjMxYy0xLjA4IDAuNTcgLTIuMjggMC45IC0zLjc1IDEuMDhjLTAuNjYgMC4wNiAtMi4zMSAwLjA2IC0yLjk3IDBjLTEuNDcgLTAuMTggLTIuNjcgLTAuNTEgLTMuNzUgLTEuMDhjLTEuMiAtMC42MyAtMS45NSAtMS40MSAtMi4xOSAtMi4zMWMtMC4wOSAtMC4zMyAtMC4wOSAtMC45IDAgLTEuMjNjMC4yNCAtMC45IDAuOTkgLTEuNjggMi4xOSAtMi4zMWMxLjIgLTAuNjMgMi42MSAtMC45OSA0LjIzIC0xLjExem0wLjU3IDAuNjZjLTAuODcgLTAuMTUgLTEuNTMgMCAtMi4wNCAwLjUxYy0wLjE1IDAuMTUgLTAuMjQgMC4yNyAtMC4zMyAwLjQ4Yy0wLjI0IDAuNTEgLTAuMzYgMS4wOCAtMC4zMyAxLjc3YzAuMDMgMC42OSAwLjE4IDEuMjYgMC40MiAxLjc3YzAuNiAxLjE3IDEuNzQgMS45OCAzLjE4IDIuMjJjMS4xMSAwLjIxIDEuOTUgLTAuMTUgMi4zNCAtMC45OWMwLjI0IC0wLjUxIDAuMzYgLTEuMDggMC4zMyAtMS44Yy0wLjA2IC0xLjExIC0wLjQ1IC0yLjA0IC0xLjE3IC0yLjc2Yy0wLjYzIC0wLjYzIC0xLjQ3IC0xLjA1IC0yLjQgLTEuMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTciIHkxPSI5IiB4Mj0iNDUiIHkyPSI5IiBzdHJva2U9IiM0NDQiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHBhdGggZD0iTTQ3IDlsLTMuNCAtMS43djMuNHoiIGZpbGw9IiM0NDQiLz48bGluZSB4MT0iMTIiIHkxPSIyNSIgeDI9IjUwIiB5Mj0iMjUiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NC41IDE1KSBzY2FsZSgwLjQ4NCkiIGQ9Ik03LjQ0IC00LjA1YzAuMDYgLTAuMDMgMC4yNyAtMC4wMyAwLjQ4IC0wLjAzYzEuMDUgMCAxLjcxIDAuMjQgMi4xIDAuODFjMC40MiAwLjYgMC40NSAxLjM1IDAuMTggMi40Yy0wLjQyIDEuNTkgLTEuMTQgMi43MyAtMi4xNiAzLjM5Yy0xLjQxIDAuOTMgLTMuMTggMS40NCAtNS40IDEuNTNjLTEuMTcgMC4wMyAtMS44OSAtMC4yMSAtMi4yOCAtMC44MWMtMC40MiAtMC42IC0wLjQ1IC0xLjM1IC0wLjE4IC0yLjRjMC40MiAtMS41OSAxLjE0IC0yLjczIDIuMTYgLTMuMzljMC42MyAtMC40MiAxLjIzIC0wLjcyIDEuOTggLTAuOTZjMC45IC0wLjMgMS42NSAtMC40MiAzLjEyIC0wLjU0em0xLjI5IDAuODdjLTAuMjcgLTAuMDkgLTAuNjMgLTAuMTIgLTAuOSAtMC4wM2MtMC43MiAwLjI0IC0xLjUzIDAuNjkgLTMuMjcgMS44Yy0yLjM0IDEuNSAtMy4zIDIuMjUgLTMuNTcgMi43OWMtMC4zNiAwLjcyIC0wLjA2IDEuNSAwLjY2IDEuNzdjMC4yNCAwLjEyIDAuNjkgMC4wOSAwLjk5IDBjMC44NCAtMC4zIDEuOTIgLTAuOTMgNC4xNCAtMi4zN2MxLjYyIC0xLjA4IDIuMzcgLTEuNzEgMi42MSAtMi4xOWMwLjM2IC0wLjcyIDAuMDYgLTEuNSAtMC42NiAtMS43N3oiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iNTkuMzUzIiB5MT0iMTQuNDYiIHgyPSI1OS4zNTMiIHkyPSI0LjUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM5Ii8+PGxpbmUgeDE9IjY4LjUiIHkxPSI5IiB4Mj0iOTYuNSIgeTI9IjkiIHN0cm9rZT0iIzQ0NCIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48cGF0aCBkPSJNOTguNSA5bC0zLjQgLTEuN3YzLjR6IiBmaWxsPSIjNDQ0Ii8+PGxpbmUgeDE9IjYzLjUiIHkxPSIyNSIgeDI9IjEwMS41IiB5Mj0iMjUiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDYgMTUpIHNjYWxlKDAuNDg0KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjExMC41ODIiIHkxPSIxNC40NiIgeDI9IjExMC41ODIiIHkyPSI0LjUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM5Ii8+PGxpbmUgeDE9IjEyMCIgeTE9IjkiIHgyPSIxNDgiIHkyPSI5IiBzdHJva2U9IiM0NDQiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHBhdGggZD0iTTE1MCA5bC0zLjQgLTEuN3YzLjR6IiBmaWxsPSIjNDQ0Ii8+PGxpbmUgeDE9IjExNSIgeTE9IjI1IiB4Mj0iMTUzIiB5Mj0iMjUiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTcuNSAxNSkgc2NhbGUoMC40ODQpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTYyLjA4MiIgeTE9IjE0LjQ2IiB4Mj0iMTYyLjA4MiIgeTI9IjQuNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzkiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjEuOTMyIDQuNSkgc2NhbGUoMC40ODQpIiBkPSJNLTAuNDIgMy43NWwwIC0zLjc1bDAuMjEgMGwwLjIxIDBsMCAwLjE4YzAgMC4zIDAuMDYgMC44NCAwLjEyIDEuMjNjMC4yNCAxLjUzIDAuOSAzLjEyIDIuMTMgNS4xNmwwLjk5IDEuNTljMC44NyAxLjQ0IDEuMzggMi4zNCAxLjc3IDMuMDljMC44MSAxLjY4IDEuMiAzLjA2IDEuMjYgNC41M2MwLjAzIDEuNTMgLTAuMjEgMy4yNyAtMC43NSA1LjAxYy0wLjIxIDAuNjkgLTAuNTEgMS41IC0wLjYgMS41OWMtMC4wOSAwLjEyIC0wLjI3IDAuMjEgLTAuNDIgMC4yMWMtMC4xNSAwIC0wLjQyIC0wLjEyIC0wLjUxIC0wLjIxYy0wLjE1IC0wLjE4IC0wLjE4IC0wLjQyIC0wLjA5IC0wLjY2YzAuMTUgLTAuMzMgMC40NSAtMS4yIDAuNTcgLTEuNjJjMC40MiAtMS4zOCAwLjYgLTIuNTggMC42IC0zLjljMCAtMC42NiAwIC0wLjgxIC0wLjA2IC0xLjExYy0wLjM5IC0yLjA3IC0xLjggLTQuMjYgLTQuNTkgLTcuMTRsLTAuNDIgLTAuNDVsLTAuMjEgMGwtMC4yMSAwbDAgLTMuNzV6IiBmaWxsPSIjMWExYTFhIi8+PC9zdmc+",
+     "ratio": 0.1529,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgMjYiIHdpZHRoPSIxNzAwIiBoZWlnaHQ9IjI2MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMgMTUpIHNjYWxlKDAuNDg0KSIgZD0iTTYuNTEgLTQuMDVjMC41MSAtMC4wMyAyLjAxIDAgMi41MiAwLjAzYzEuNDEgMC4xOCAyLjY0IDAuNTEgMy43MiAxLjA4YzEuMiAwLjYzIDEuOTUgMS40MSAyLjE5IDIuMzFjMC4wOSAwLjMzIDAuMDkgMC45IDAgMS4yM2MtMC4yNCAwLjkgLTAuOTkgMS42OCAtMi4xOSAyLjMxYy0xLjA4IDAuNTcgLTIuMjggMC45IC0zLjc1IDEuMDhjLTAuNjYgMC4wNiAtMi4zMSAwLjA2IC0yLjk3IDBjLTEuNDcgLTAuMTggLTIuNjcgLTAuNTEgLTMuNzUgLTEuMDhjLTEuMiAtMC42MyAtMS45NSAtMS40MSAtMi4xOSAtMi4zMWMtMC4wOSAtMC4zMyAtMC4wOSAtMC45IDAgLTEuMjNjMC4yNCAtMC45IDAuOTkgLTEuNjggMi4xOSAtMi4zMWMxLjIgLTAuNjMgMi42MSAtMC45OSA0LjIzIC0xLjExem0wLjU3IDAuNjZjLTAuODcgLTAuMTUgLTEuNTMgMCAtMi4wNCAwLjUxYy0wLjE1IDAuMTUgLTAuMjQgMC4yNyAtMC4zMyAwLjQ4Yy0wLjI0IDAuNTEgLTAuMzYgMS4wOCAtMC4zMyAxLjc3YzAuMDMgMC42OSAwLjE4IDEuMjYgMC40MiAxLjc3YzAuNiAxLjE3IDEuNzQgMS45OCAzLjE4IDIuMjJjMS4xMSAwLjIxIDEuOTUgLTAuMTUgMi4zNCAtMC45OWMwLjI0IC0wLjUxIDAuMzYgLTEuMDggMC4zMyAtMS44Yy0wLjA2IC0xLjExIC0wLjQ1IC0yLjA0IC0xLjE3IC0yLjc2Yy0wLjYzIC0wLjYzIC0xLjQ3IC0xLjA1IC0yLjQgLTEuMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTciIHkxPSI5IiB4Mj0iNDUiIHkyPSI5IiBzdHJva2U9IiM0NDQiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHBhdGggZD0iTTQ3IDlsLTMuNCAtMS43djMuNHoiIGZpbGw9IiM0NDQiLz48bGluZSB4MT0iMTIiIHkxPSIyNSIgeDI9IjUwIiB5Mj0iMjUiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSIzMSIgeT0iMjMuMiIgZm9udC1zaXplPSI0LjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNkMjJmMjciPkhhbHMgZGF6dTwvdGV4dD48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NC41IDE1KSBzY2FsZSgwLjQ4NCkiIGQ9Ik03LjQ0IC00LjA1YzAuMDYgLTAuMDMgMC4yNyAtMC4wMyAwLjQ4IC0wLjAzYzEuMDUgMCAxLjcxIDAuMjQgMi4xIDAuODFjMC40MiAwLjYgMC40NSAxLjM1IDAuMTggMi40Yy0wLjQyIDEuNTkgLTEuMTQgMi43MyAtMi4xNiAzLjM5Yy0xLjQxIDAuOTMgLTMuMTggMS40NCAtNS40IDEuNTNjLTEuMTcgMC4wMyAtMS44OSAtMC4yMSAtMi4yOCAtMC44MWMtMC40MiAtMC42IC0wLjQ1IC0xLjM1IC0wLjE4IC0yLjRjMC40MiAtMS41OSAxLjE0IC0yLjczIDIuMTYgLTMuMzljMC42MyAtMC40MiAxLjIzIC0wLjcyIDEuOTggLTAuOTZjMC45IC0wLjMgMS42NSAtMC40MiAzLjEyIC0wLjU0em0xLjI5IDAuODdjLTAuMjcgLTAuMDkgLTAuNjMgLTAuMTIgLTAuOSAtMC4wM2MtMC43MiAwLjI0IC0xLjUzIDAuNjkgLTMuMjcgMS44Yy0yLjM0IDEuNSAtMy4zIDIuMjUgLTMuNTcgMi43OWMtMC4zNiAwLjcyIC0wLjA2IDEuNSAwLjY2IDEuNzdjMC4yNCAwLjEyIDAuNjkgMC4wOSAwLjk5IDBjMC44NCAtMC4zIDEuOTIgLTAuOTMgNC4xNCAtMi4zN2MxLjYyIC0xLjA4IDIuMzcgLTEuNzEgMi42MSAtMi4xOWMwLjM2IC0wLjcyIDAuMDYgLTEuNSAtMC42NiAtMS43N3oiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iNTkuMzUzIiB5MT0iMTQuNDYiIHgyPSI1OS4zNTMiIHkyPSI0LjUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM5Ii8+PGxpbmUgeDE9IjY4LjUiIHkxPSI5IiB4Mj0iOTYuNSIgeTI9IjkiIHN0cm9rZT0iIzQ0NCIgc3Ryb2tlLXdpZHRoPSIwLjQiLz48cGF0aCBkPSJNOTguNSA5bC0zLjQgLTEuN3YzLjR6IiBmaWxsPSIjNDQ0Ii8+PGxpbmUgeDE9IjYzLjUiIHkxPSIyNSIgeDI9IjEwMS41IiB5Mj0iMjUiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSI4Mi41IiB5PSIyMy4yIiBmb250LXNpemU9IjQuNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2QyMmYyNyI+S29wZiBhdXNnZWbDvGxsdDwvdGV4dD48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDYgMTUpIHNjYWxlKDAuNDg0KSIgZD0iTTYuMDkgLTQuMDVjMC4zNiAtMC4wMyAxLjIgMCAxLjUzIDAuMDZjMS4xNyAwLjI0IDEuODkgMC44NCAyLjE2IDEuODNjMC4wNiAwLjE4IDAuMDYgMC4zIDAuMDYgMC42NmMwIDAuNDUgMCAwLjYzIC0wLjE1IDEuMDhjLTAuNjYgMi4wNCAtMy4wNiAzLjkzIC01LjUyIDQuMzhjLTAuNTQgMC4wOSAtMS40NCAwLjA5IC0xLjgzIDAuMDNjLTEuMjMgLTAuMjcgLTEuOTggLTAuODcgLTIuMjUgLTEuODZjLTAuMDYgLTAuMTggLTAuMDYgLTAuMyAtMC4wNiAtMC42NmMwIC0wLjQ1IDAgLTAuNjMgMC4xNSAtMS4wOGMwLjI0IC0wLjc4IDAuNzUgLTEuNTMgMS40NCAtMi4yMmMxLjIgLTEuMiAyLjg1IC0yLjAxIDQuNDcgLTIuMjJ6IiBmaWxsPSIjMWExYTFhIi8+PGxpbmUgeDE9IjExMC41ODIiIHkxPSIxNC40NiIgeDI9IjExMC41ODIiIHkyPSI0LjUiIHN0cm9rZT0iIzFhMWExYSIgc3Ryb2tlLXdpZHRoPSIwLjM5Ii8+PGxpbmUgeDE9IjEyMCIgeTE9IjkiIHgyPSIxNDgiIHkyPSI5IiBzdHJva2U9IiM0NDQiIHN0cm9rZS13aWR0aD0iMC40Ii8+PHBhdGggZD0iTTE1MCA5bC0zLjQgLTEuN3YzLjR6IiBmaWxsPSIjNDQ0Ii8+PGxpbmUgeDE9IjExNSIgeTE9IjI1IiB4Mj0iMTUzIiB5Mj0iMjUiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIwLjMiLz48dGV4dCB4PSIxMzQiIHk9IjIzLjIiIGZvbnQtc2l6ZT0iNC42IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZDIyZjI3Ij5Gw6RobmNoZW4gZGF6dTwvdGV4dD48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNTcuNSAxNSkgc2NhbGUoMC40ODQpIiBkPSJNNi4wOSAtNC4wNWMwLjM2IC0wLjAzIDEuMiAwIDEuNTMgMC4wNmMxLjE3IDAuMjQgMS44OSAwLjg0IDIuMTYgMS44M2MwLjA2IDAuMTggMC4wNiAwLjMgMC4wNiAwLjY2YzAgMC40NSAwIDAuNjMgLTAuMTUgMS4wOGMtMC42NiAyLjA0IC0zLjA2IDMuOTMgLTUuNTIgNC4zOGMtMC41NCAwLjA5IC0xLjQ0IDAuMDkgLTEuODMgMC4wM2MtMS4yMyAtMC4yNyAtMS45OCAtMC44NyAtMi4yNSAtMS44NmMtMC4wNiAtMC4xOCAtMC4wNiAtMC4zIC0wLjA2IC0wLjY2YzAgLTAuNDUgMCAtMC42MyAwLjE1IC0xLjA4YzAuMjQgLTAuNzggMC43NSAtMS41MyAxLjQ0IC0yLjIyYzEuMiAtMS4yIDIuODUgLTIuMDEgNC40NyAtMi4yMnoiIGZpbGw9IiMxYTFhMWEiLz48bGluZSB4MT0iMTYyLjA4MiIgeTE9IjE0LjQ2IiB4Mj0iMTYyLjA4MiIgeTI9IjQuNSIgc3Ryb2tlPSIjMWExYTFhIiBzdHJva2Utd2lkdGg9IjAuMzkiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNjEuOTMyIDQuNSkgc2NhbGUoMC40ODQpIiBkPSJNLTAuNDIgMy43NWwwIC0zLjc1bDAuMjEgMGwwLjIxIDBsMCAwLjE4YzAgMC4zIDAuMDYgMC44NCAwLjEyIDEuMjNjMC4yNCAxLjUzIDAuOSAzLjEyIDIuMTMgNS4xNmwwLjk5IDEuNTljMC44NyAxLjQ0IDEuMzggMi4zNCAxLjc3IDMuMDljMC44MSAxLjY4IDEuMiAzLjA2IDEuMjYgNC41M2MwLjAzIDEuNTMgLTAuMjEgMy4yNyAtMC43NSA1LjAxYy0wLjIxIDAuNjkgLTAuNTEgMS41IC0wLjYgMS41OWMtMC4wOSAwLjEyIC0wLjI3IDAuMjEgLTAuNDIgMC4yMWMtMC4xNSAwIC0wLjQyIC0wLjEyIC0wLjUxIC0wLjIxYy0wLjE1IC0wLjE4IC0wLjE4IC0wLjQyIC0wLjA5IC0wLjY2YzAuMTUgLTAuMzMgMC40NSAtMS4yIDAuNTcgLTEuNjJjMC40MiAtMS4zOCAwLjYgLTIuNTggMC42IC0zLjljMCAtMC42NiAwIC0wLjgxIC0wLjA2IC0xLjExYy0wLjM5IC0yLjA3IC0xLjggLTQuMjYgLTQuNTkgLTcuMTRsLTAuNDIgLTAuNDVsLTAuMjEgMGwtMC4yMSAwbDAgLTMuNzV6IiBmaWxsPSIjMWExYTFhIi8+PC9zdmc+"
+      }
+     ]
+    },
+    {
+     "anw": "Eine Note hat zwei Fähnchen. Wie lang klingt sie? Begründe.",
+     "loesung": "Halb so lang wie eine Achtelnote. Jede Änderung halbiert die Note, auch das zweite Fähnchen.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

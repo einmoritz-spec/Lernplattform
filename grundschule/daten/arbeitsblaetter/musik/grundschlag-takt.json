@@ -1,0 +1,595 @@
+{
+ "thema": "musik/grundschlag-takt",
+ "blaetter": [
+  {
+   "id": "k1",
+   "klasse": "1",
+   "name": "Entchen: Der Schlag bleibt gleich",
+   "kurz": "Lehrkraft singt mit allen „Alle meine Entchen“ und klopft gleichmäßig dazu: Schlag und Silben unterscheiden.",
+   "s": {
+    "titel": "Schlag und Silben",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** Buntstifte. Singt „Alle meine Entchen“.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Die Füße gehen. Male bei jedem Schritt einen Kreis an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMzE4JyB3aWR0aD0nODk2JyBoZWlnaHQ9JzMxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+QWwtbGU8L3RleHQ+PGNpcmNsZSBjeD0nMTExJyBjeT0nNTInIHI9JzM2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nMjI4JyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0OCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSczMzUnIHk9JzEzNicgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgPm1laS1uZTwvdGV4dD48Y2lyY2xlIGN4PSczMzUnIGN5PSc1Micgcj0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc0NTInIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzU1OScgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+RW50LTwvdGV4dD48Y2lyY2xlIGN4PSc1NTknIGN5PSc1Micgcj0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc2NzYnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9Jzc4MycgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+Y2hlbjwvdGV4dD48Y2lyY2xlIGN4PSc3ODMnIGN5PSc1Micgcj0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc0JyB5PScxNjYnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMjk4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+c2Nod2ltLW1lbjwvdGV4dD48Y2lyY2xlIGN4PScxMTEnIGN5PScyMTQnIHI9JzM2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nMjI4JyB5PScxNjYnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzMzNScgeT0nMjk4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+YXVmIGRlbTwvdGV4dD48Y2lyY2xlIGN4PSczMzUnIGN5PScyMTQnIHI9JzM2JyBmaWxsPSd3aGl0ZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nNDUyJyB5PScxNjYnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzU1OScgeT0nMjk4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+U2VlPC90ZXh0PjxjaXJjbGUgY3g9JzU1OScgY3k9JzIxNCcgcj0nMzYnIGZpbGw9J3doaXRlJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc2NzYnIHk9JzE2Nicgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDgnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PGNpcmNsZSBjeD0nNzgzJyBjeT0nMjE0JyByPSczNicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjwvc3ZnPg==",
+     "ratio": 0.3549107142857143,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMzE4JyB3aWR0aD0nODk2JyBoZWlnaHQ9JzMxOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+QWwtbGU8L3RleHQ+PGNpcmNsZSBjeD0nMTExJyBjeT0nNTInIHI9JzM2JyBmaWxsPScjZmZkNTRmJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PScyMjgnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzMzNScgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+bWVpLW5lPC90ZXh0PjxjaXJjbGUgY3g9JzMzNScgY3k9JzUyJyByPSczNicgZmlsbD0nI2ZmZDU0Zicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nNDUyJyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0OCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc1NTknIHk9JzEzNicgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgPkVudC08L3RleHQ+PGNpcmNsZSBjeD0nNTU5JyBjeT0nNTInIHI9JzM2JyBmaWxsPScjZmZkNTRmJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48cmVjdCB4PSc2NzYnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9Jzc4MycgeT0nMTM2JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+Y2hlbjwvdGV4dD48Y2lyY2xlIGN4PSc3ODMnIGN5PSc1Micgcj0nMzYnIGZpbGw9JyNmZmQ1NGYnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzQnIHk9JzE2Nicgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDgnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMTExJyB5PScyOTgnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5zY2h3aW0tbWVuPC90ZXh0PjxjaXJjbGUgY3g9JzExMScgY3k9JzIxNCcgcj0nMzYnIGZpbGw9JyNmZmQ1NGYnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzIyOCcgeT0nMTY2JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0OCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSczMzUnIHk9JzI5OCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgPmF1ZiBkZW08L3RleHQ+PGNpcmNsZSBjeD0nMzM1JyBjeT0nMjE0JyByPSczNicgZmlsbD0nI2ZmZDU0Zicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0Jy8+PHJlY3QgeD0nNDUyJyB5PScxNjYnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQ4JyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzU1OScgeT0nMjk4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+U2VlPC90ZXh0PjxjaXJjbGUgY3g9JzU1OScgY3k9JzIxNCcgcj0nMzYnIGZpbGw9JyNmZmQ1NGYnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxyZWN0IHg9JzY3NicgeT0nMTY2JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0OCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48Y2lyY2xlIGN4PSc3ODMnIGN5PScyMTQnIHI9JzM2JyBmaWxsPScjZmZkNTRmJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48L3N2Zz4="
+      }
+     ]
+    },
+    {
+     "anw": "Male für jede Silbe einen Punkt. Ohne Silbe bleibt es leer.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMzAyJyB3aWR0aD0nODk2JyBoZWlnaHQ9JzMwMicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMTI4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+QWwtbGU8L3RleHQ+PHJlY3QgeD0nMjI4JyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0MCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSczMzUnIHk9JzEyOCcgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgPm1laS1uZTwvdGV4dD48cmVjdCB4PSc0NTInIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzU1OScgeT0nMTI4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+RW50LTwvdGV4dD48cmVjdCB4PSc2NzYnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9Jzc4MycgeT0nMTI4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+Y2hlbjwvdGV4dD48cmVjdCB4PSc0JyB5PScxNTgnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMjgyJyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+c2Nod2ltLW1lbjwvdGV4dD48cmVjdCB4PScyMjgnIHk9JzE1OCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMzM1JyB5PScyODInIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5hdWYgZGVtPC90ZXh0PjxyZWN0IHg9JzQ1MicgeT0nMTU4JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzE0MCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInLz48dGV4dCB4PSc1NTknIHk9JzI4MicgZm9udC1zaXplPSczNicgdGV4dC1hbmNob3I9J21pZGRsZScgPlNlZTwvdGV4dD48cmVjdCB4PSc2NzYnIHk9JzE1OCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PC9zdmc+",
+     "ratio": 0.33705357142857145,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMzAyJyB3aWR0aD0nODk2JyBoZWlnaHQ9JzMwMicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzExMScgeT0nMTI4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+QWwtbGU8L3RleHQ+PGNpcmNsZSBjeD0nNzYuMCcgY3k9JzUwJyByPScyMicgZmlsbD0nI2MwMzkyYicgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PScxNDYuMCcgY3k9JzUwJyByPScyMicgZmlsbD0nI2MwMzkyYicgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScyMjgnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzMzNScgeT0nMTI4JyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+bWVpLW5lPC90ZXh0PjxjaXJjbGUgY3g9JzMwMC4wJyBjeT0nNTAnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzM3MC4wJyBjeT0nNTAnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzQ1MicgeT0nNCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nNTU5JyB5PScxMjgnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5FbnQtPC90ZXh0PjxjaXJjbGUgY3g9JzU1OS4wJyBjeT0nNTAnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzY3NicgeT0nNCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nNzgzJyB5PScxMjgnIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5jaGVuPC90ZXh0PjxjaXJjbGUgY3g9Jzc4My4wJyBjeT0nNTAnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzQnIHk9JzE1OCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMTExJyB5PScyODInIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5zY2h3aW0tbWVuPC90ZXh0PjxjaXJjbGUgY3g9Jzc2LjAnIGN5PScyMDQnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzE0Ni4wJyBjeT0nMjA0JyByPScyMicgZmlsbD0nI2MwMzkyYicgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PScyMjgnIHk9JzE1OCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PHRleHQgeD0nMzM1JyB5PScyODInIGZvbnQtc2l6ZT0nMzYnIHRleHQtYW5jaG9yPSdtaWRkbGUnID5hdWYgZGVtPC90ZXh0PjxjaXJjbGUgY3g9JzMwMC4wJyBjeT0nMjA0JyByPScyMicgZmlsbD0nI2MwMzkyYicgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PSczNzAuMCcgY3k9JzIwNCcgcj0nMjInIGZpbGw9JyNjMDM5MmInIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nNDUyJyB5PScxNTgnIHdpZHRoPScyMTQnIGhlaWdodD0nMTQwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicvPjx0ZXh0IHg9JzU1OScgeT0nMjgyJyBmb250LXNpemU9JzM2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyA+U2VlPC90ZXh0PjxjaXJjbGUgY3g9JzU1OS4wJyBjeT0nMjA0JyByPScyMicgZmlsbD0nI2MwMzkyYicgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzAnLz48cmVjdCB4PSc2NzYnIHk9JzE1OCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxNDAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJy8+PC9zdmc+"
+      }
+     ]
+    },
+    {
+     "anw": "Male in jedes Kästchen 1, 2 oder keinen Punkt. Klatsche deine Punkte. Dein Partner klopft den Schlag.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "malen",
+      "partner"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMTI4JyB3aWR0aD0nODk2JyBoZWlnaHQ9JzEyOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTIwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA3Jy8+PHJlY3QgeD0nMjI4JyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzEyMCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzkgNycvPjxyZWN0IHg9JzQ1MicgeT0nNCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxMjAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDcnLz48cmVjdCB4PSc2NzYnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTIwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA3Jy8+PC9zdmc+",
+     "ratio": 0.14285714285714285,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "Zum Beispiel: 1, 2, 0, 2 Punkte.",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTYgMTI4JyB3aWR0aD0nODk2JyBoZWlnaHQ9JzEyOCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxyZWN0IHg9JzQnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTIwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA3Jy8+PGNpcmNsZSBjeD0nMTExLjAnIGN5PSc2NCcgcj0nMjInIGZpbGw9JyNjMDM5MmInIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPScwJy8+PHJlY3QgeD0nMjI4JyB5PSc0JyB3aWR0aD0nMjE0JyBoZWlnaHQ9JzEyMCcgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjNzc3JyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1kYXNoYXJyYXk9JzkgNycvPjxjaXJjbGUgY3g9JzMwMC4wJyBjeT0nNjQnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzM3MC4wJyBjeT0nNjQnIHI9JzIyJyBmaWxsPScjYzAzOTJiJyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMCcvPjxyZWN0IHg9JzQ1MicgeT0nNCcgd2lkdGg9JzIxNCcgaGVpZ2h0PScxMjAnIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzc3Nycgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtZGFzaGFycmF5PSc5IDcnLz48cmVjdCB4PSc2NzYnIHk9JzQnIHdpZHRoPScyMTQnIGhlaWdodD0nMTIwJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM3NzcnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWRhc2hhcnJheT0nOSA3Jy8+PGNpcmNsZSBjeD0nNzQ4LjAnIGN5PSc2NCcgcj0nMjInIGZpbGw9JyNjMDM5MmInIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nODE4LjAnIGN5PSc2NCcgcj0nMjInIGZpbGw9JyNjMDM5MmInIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPScwJy8+PC9zdmc+"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "klasse": "2",
+   "name": "Zweier oder Dreier? Die starke Eins",
+   "kurz": "Lehrkraft singt „Kuckuck, Kuckuck“, „Hänsel und Gretel“, „Grün, grün, grün“ und klopft nur auf jede Eins laut, sonst leise.",
+   "s": {
+    "titel": "Zweier oder Dreier?",
+    "groesse": 16,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Jeder Punkt ist ein Schlag. Die **Eins** ist stark. Mit ihr beginnt ein Takt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Patsche bei großen Punkten, klatsche bei kleinen. Setze vor jeden großen Punkt einen Strich. Wie viele Schläge hat ein Takt?",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTk2JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE5NicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzIwJyB5PSc1OScgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmb250LXdlaWdodD0iYm9sZCI+QTwvdGV4dD48bGluZSB4MT0nNjAnIHkxPSc4JyB4Mj0nNjAnIHkyPSc4OCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc5MS4wJyBjeT0nNDgnIHI9JzIzJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nMTUzLjAnIGN5PSc0OCcgcj0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48bGluZSB4MT0nMTg0JyB5MT0nOCcgeDI9JzE4NCcgeTI9Jzg4JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzIxNS4wJyBjeT0nNDgnIHI9JzIzJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nMjc3LjAnIGN5PSc0OCcgcj0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PSczMzkuMCcgY3k9JzQ4JyByPScyMycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzQwMS4wJyBjeT0nNDgnIHI9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nNDYzLjAnIGN5PSc0OCcgcj0nMjMnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PSc1MjUuMCcgY3k9JzQ4JyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxsaW5lIHgxPSc1NTYnIHkxPSc4JyB4Mj0nNTU2JyB5Mj0nODgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nOCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nNjkwJyB5PSc1OScgZm9udC1zaXplPSczMicgdGV4dC1hbmNob3I9J3N0YXJ0JyA+U2NobMOkZ2U6PC90ZXh0PjxsaW5lIHgxPSc4MjAnIHkxPSc3MicgeDI9Jzg5MCcgeTI9JzcyJyBzdHJva2U9JyM1NTUnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nMjAnIHk9JzE1OScgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmb250LXdlaWdodD0iYm9sZCI+QjwvdGV4dD48bGluZSB4MT0nNjAnIHkxPScxMDgnIHgyPSc2MCcgeTI9JzE4OCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc5MS4wJyBjeT0nMTQ4JyByPScyMycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzE1My4wJyBjeT0nMTQ4JyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzIxNS4wJyBjeT0nMTQ4JyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzI3Ny4wJyBjeT0nMTQ4JyByPScyMycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzMzOS4wJyBjeT0nMTQ4JyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzQwMS4wJyBjeT0nMTQ4JyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzQ2My4wJyBjeT0nMTQ4JyByPScyMycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzUyNS4wJyBjeT0nMTQ4JyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzU4Ny4wJyBjeT0nMTQ4JyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxsaW5lIHgxPSc2MTgnIHkxPScxMDgnIHgyPSc2MTgnIHkyPScxODgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nOCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nNjkwJyB5PScxNTknIGZvbnQtc2l6ZT0nMzInIHRleHQtYW5jaG9yPSdzdGFydCcgPlNjaGzDpGdlOjwvdGV4dD48bGluZSB4MT0nODIwJyB5MT0nMTcyJyB4Mj0nODkwJyB5Mj0nMTcyJyBzdHJva2U9JyM1NTUnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PC9zdmc+",
+     "ratio": 0.21777777777777776,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTk2JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzE5NicgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzIwJyB5PSc1OScgZm9udC1zaXplPSczNCcgdGV4dC1hbmNob3I9J3N0YXJ0JyBmb250LXdlaWdodD0iYm9sZCI+QTwvdGV4dD48bGluZSB4MT0nNjAnIHkxPSc4JyB4Mj0nNjAnIHkyPSc4OCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc5MS4wJyBjeT0nNDgnIHI9JzIzJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nMTUzLjAnIGN5PSc0OCcgcj0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48bGluZSB4MT0nMTg0JyB5MT0nOCcgeDI9JzE4NCcgeTI9Jzg4JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzIxNS4wJyBjeT0nNDgnIHI9JzIzJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nMjc3LjAnIGN5PSc0OCcgcj0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48bGluZSB4MT0nMzA4JyB5MT0nOCcgeDI9JzMwOCcgeTI9Jzg4JyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nMzM5LjAnIGN5PSc0OCcgcj0nMjMnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PSc0MDEuMCcgY3k9JzQ4JyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxsaW5lIHgxPSc0MzInIHkxPSc4JyB4Mj0nNDMyJyB5Mj0nODgnIHN0cm9rZT0nI2MwMzkyYicgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSc0NjMuMCcgY3k9JzQ4JyByPScyMycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzUyNS4wJyBjeT0nNDgnIHI9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGxpbmUgeDE9JzU1NicgeTE9JzgnIHgyPSc1NTYnIHkyPSc4OCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc4JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PSc2OTAnIHk9JzU5JyBmb250LXNpemU9JzMyJyB0ZXh0LWFuY2hvcj0nc3RhcnQnID5TY2hsw6RnZTo8L3RleHQ+PGxpbmUgeDE9JzgyMCcgeTE9JzcyJyB4Mj0nODkwJyB5Mj0nNzInIHN0cm9rZT0nIzU1NScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48dGV4dCB4PSc4NTUnIHk9JzYyJyBmb250LXNpemU9JzQwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSIjYzAzOTJiIj4yPC90ZXh0Pjx0ZXh0IHg9JzIwJyB5PScxNTknIGZvbnQtc2l6ZT0nMzQnIHRleHQtYW5jaG9yPSdzdGFydCcgZm9udC13ZWlnaHQ9ImJvbGQiPkI8L3RleHQ+PGxpbmUgeDE9JzYwJyB5MT0nMTA4JyB4Mj0nNjAnIHkyPScxODgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nOTEuMCcgY3k9JzE0OCcgcj0nMjMnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PScxNTMuMCcgY3k9JzE0OCcgcj0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PScyMTUuMCcgY3k9JzE0OCcgcj0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48bGluZSB4MT0nMjQ2JyB5MT0nMTA4JyB4Mj0nMjQ2JyB5Mj0nMTg4JyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nMjc3LjAnIGN5PScxNDgnIHI9JzIzJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nMzM5LjAnIGN5PScxNDgnIHI9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nNDAxLjAnIGN5PScxNDgnIHI9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGxpbmUgeDE9JzQzMicgeTE9JzEwOCcgeDI9JzQzMicgeTI9JzE4OCcgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzQ2My4wJyBjeT0nMTQ4JyByPScyMycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzUyNS4wJyBjeT0nMTQ4JyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzU4Ny4wJyBjeT0nMTQ4JyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxsaW5lIHgxPSc2MTgnIHkxPScxMDgnIHgyPSc2MTgnIHkyPScxODgnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nOCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nNjkwJyB5PScxNTknIGZvbnQtc2l6ZT0nMzInIHRleHQtYW5jaG9yPSdzdGFydCcgPlNjaGzDpGdlOjwvdGV4dD48bGluZSB4MT0nODIwJyB5MT0nMTcyJyB4Mj0nODkwJyB5Mj0nMTcyJyBzdHJva2U9JyM1NTUnIHN0cm9rZS13aWR0aD0nMicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PHRleHQgeD0nODU1JyB5PScxNjInIGZvbnQtc2l6ZT0nNDAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9IiNjMDM5MmIiPjM8L3RleHQ+PC9zdmc+"
+      }
+     ]
+    },
+    {
+     "anw": "Zählt von einem lauten Klopfen bis vor das nächste. Zweiertakt oder Dreiertakt? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Lied",
+       "Zweiertakt",
+       "Dreiertakt"
+      ],
+      [
+       "Kuckuck, Kuckuck",
+       "",
+       "[X]"
+      ],
+      [
+       "Hänsel und Gretel",
+       "[X]",
+       ""
+      ],
+      [
+       "Grün, grün, grün",
+       "[X]",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "80,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Diese Reihe ist ein Dreiertakt. Ein Takt ist falsch. Kreise ihn ein. Was fehlt?",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTI0JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzEyNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxsaW5lIHgxPSc0MCcgeTE9JzIyJyB4Mj0nNDAnIHkyPScxMDInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nNzQuMCcgY3k9JzYyJyByPScyMycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzE0Mi4wJyBjeT0nNjInIHI9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nMjEwLjAnIGN5PSc2Micgcj0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48bGluZSB4MT0nMjQ0JyB5MT0nMjInIHgyPScyNDQnIHkyPScxMDInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nMjc4LjAnIGN5PSc2Micgcj0nMjMnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PSczNDYuMCcgY3k9JzYyJyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzQxNC4wJyBjeT0nNjInIHI9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGxpbmUgeDE9JzQ0OCcgeTE9JzIyJyB4Mj0nNDQ4JyB5Mj0nMTAyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzQ4Mi4wJyBjeT0nNjInIHI9JzIzJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nNTUwLjAnIGN5PSc2Micgcj0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48bGluZSB4MT0nNTg0JyB5MT0nMjInIHgyPSc1ODQnIHkyPScxMDInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nNjE4LjAnIGN5PSc2Micgcj0nMjMnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PSc2ODYuMCcgY3k9JzYyJyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9Jzc1NC4wJyBjeT0nNjInIHI9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGxpbmUgeDE9Jzc4OCcgeTE9JzIyJyB4Mj0nNzg4JyB5Mj0nMTAyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjwvc3ZnPg==",
+     "ratio": 0.13777777777777778,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA5MDAgMTI0JyB3aWR0aD0nOTAwJyBoZWlnaHQ9JzEyNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxsaW5lIHgxPSc0MCcgeTE9JzIyJyB4Mj0nNDAnIHkyPScxMDInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nNzQuMCcgY3k9JzYyJyByPScyMycgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzE0Mi4wJyBjeT0nNjInIHI9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nMjEwLjAnIGN5PSc2Micgcj0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48bGluZSB4MT0nMjQ0JyB5MT0nMjInIHgyPScyNDQnIHkyPScxMDInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nMjc4LjAnIGN5PSc2Micgcj0nMjMnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PSczNDYuMCcgY3k9JzYyJyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9JzQxNC4wJyBjeT0nNjInIHI9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGxpbmUgeDE9JzQ0OCcgeTE9JzIyJyB4Mj0nNDQ4JyB5Mj0nMTAyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzQ4Mi4wJyBjeT0nNjInIHI9JzIzJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGNpcmNsZSBjeD0nNTUwLjAnIGN5PSc2Micgcj0nMTEnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48ZWxsaXBzZSBjeD0nNTE2LjAnIGN5PSc2Micgcng9Jzc0LjAnIHJ5PSc1MicgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nNTg0JyB5MT0nMjInIHgyPSc1ODQnIHkyPScxMDInIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nNjE4LjAnIGN5PSc2Micgcj0nMjMnIGZpbGw9J2JsYWNrJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzAnLz48Y2lyY2xlIGN4PSc2ODYuMCcgY3k9JzYyJyByPScxMScgZmlsbD0nYmxhY2snIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMCcvPjxjaXJjbGUgY3g9Jzc1NC4wJyBjeT0nNjInIHI9JzExJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScwJy8+PGxpbmUgeDE9Jzc4OCcgeTE9JzIyJyB4Mj0nNzg4JyB5Mj0nMTAyJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjwvc3ZnPg=="
+      }
+     ]
+    },
+    {
+     "anw": "",
+     "loesung": "Im dritten Takt fehlt ein kleiner Punkt.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "klasse": "3",
+   "name": "Taktstriche setzen im 2/4, 3/4 und 4/4",
+   "kurz": "Schläge zählen, Taktstriche setzen und zwei eigene Takte mit Haupt- und Nebenschwerpunkt erfinden und klatschen.",
+   "s": {
+    "titel": "Wie viele Schläge hat der Takt?",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Die **obere Zahl** sagt, wie viele Schläge ein Takt hat.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "lesen",
+     "takt": 4,
+     "takte": 1,
+     "n": 1,
+     "vorrat": "vier",
+     "pause": false,
+     "silben": true,
+     "sicht": "noten",
+     "items": [
+      [
+       "v",
+       "aa",
+       "h"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      []
+     ]
+    },
+    {
+     "text": "ta: 1 Schlag. ti ti: zusammen 1 Schlag. ta-o: 2 Schläge.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Setze die Taktstriche. Nach 2 Schlägen kommt ein Strich.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "striche",
+     "takt": 2,
+     "takte": 4,
+     "n": 1,
+     "vorrat": "vier",
+     "pause": false,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "v",
+       "v",
+       "aa",
+       "v",
+       "v",
+       "aa",
+       "h"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      []
+     ]
+    },
+    {
+     "anw": "Jetzt ändert sich die obere Zahl. Setze die Taktstriche.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "striche",
+     "takt": 3,
+     "takte": 4,
+     "n": 1,
+     "vorrat": "vier",
+     "pause": false,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "h",
+       "v",
+       "v",
+       "aa",
+       "v",
+       "v",
+       "h",
+       "aa",
+       "v",
+       "v"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      []
+     ]
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "striche",
+     "takt": 4,
+     "takte": 3,
+     "n": 1,
+     "vorrat": "vier",
+     "pause": false,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      [
+       "v",
+       "v",
+       "h",
+       "aa",
+       "v",
+       "aa",
+       "v",
+       "h",
+       "aa",
+       "v"
+      ]
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      []
+     ]
+    },
+    {
+     "anw": "Schreibe zwei eigene Takte im 4/4-Takt. Male unter jede Eins einen großen Punkt. Male unter jede Drei einen kleinen. Klatsche: groß am lautesten, klein etwas leiser, sonst leise.",
+     "loesung": "Zum Beispiel: ta ta ta-o, dann ti ti ta ta ta. Große Punkte unter Schlag 1, kleine unter Schlag 3.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "",
+     "sym": [],
+     "modus": "erfinden",
+     "takt": 4,
+     "takte": 2,
+     "n": 1,
+     "vorrat": "vier",
+     "pause": false,
+     "silben": false,
+     "sicht": "noten",
+     "items": [
+      []
+     ],
+     "typ": "rhythmuszeile",
+     "weg": [
+      []
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "klasse": "4",
+   "name": "Auftakt: Beginnt das Lied auf der Eins?",
+   "kurz": "Lehrkraft singt Entchen, Männlein, Hänsel, Tannenbaum, Kuckuck, Kommt ein Vogel und klopft nur jede Eins. Auftakt finden.",
+   "s": {
+    "titel": "Mit oder ohne Auftakt?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Volltakt und Auftakt",
+     "text": "**Volltaktig:** Das Lied beginnt auf der Eins.\n**Auftakt:** Vor der ersten Eins erklingt schon etwas. Dieser erste Takt ist nicht voll.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "text": "**Du brauchst:** die Stimme deiner Lehrkraft. Sie klopft bei jeder Eins.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Singt leise mit. Welche Silbe fällt auf das erste Klopfen? Hat das Lied einen Auftakt? Die erste Zeile zeigt, wie es geht.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Lied",
+       "So beginnt es",
+       "Silbe auf der ersten Eins",
+       "Auftakt? ja oder nein"
+      ],
+      [
+       "Alle meine Entchen",
+       "Al-le mei-ne Ent-chen",
+       "Al",
+       "nein"
+      ],
+      [
+       "Ein Männlein steht im Walde",
+       "Ein Männ-lein steht",
+       "[Männ]",
+       "[ja]"
+      ],
+      [
+       "Hänsel und Gretel",
+       "Hän-sel und Gre-tel",
+       "[Hän]",
+       "[nein]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "56,58,36,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Untersuche neue Lieder.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Lied",
+       "So beginnt es",
+       "Silbe auf der ersten Eins",
+       "Auftakt? ja oder nein"
+      ],
+      [
+       "O Tannenbaum",
+       "O Tan-nen-baum",
+       "[Tan]",
+       "[ja]"
+      ],
+      [
+       "Kuckuck, Kuckuck",
+       "Ku-ckuck, Ku-ckuck",
+       "[Ku]",
+       "[nein]"
+      ],
+      [
+       "Kommt ein Vogel geflogen",
+       "Kommt ein Vo-gel",
+       "[Vo]",
+       "[ja]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "56,58,36,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben sagt: „Der erste Ton ist immer die Eins.“ Hat er recht? Begründe mit einem Lied.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "anw": "",
+     "loesung": "Nein. Bei „O Tannenbaum“ kommt „O“ vor der Eins. Die Eins ist erst „Tan“.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

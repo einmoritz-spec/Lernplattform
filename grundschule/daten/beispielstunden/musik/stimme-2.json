@@ -1,0 +1,443 @@
+{
+ "thema": "musik/stimme",
+ "titel": "Die Eule wird wach: Wir erfinden eine Einsinggeschichte",
+ "kurz": "Die Kinder lockern sich, atmen und summen in einer Geschichte, erfinden in Gruppen eigene Einsingschritte und leiten sie vor einem Lied an.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Stimme mit Körper, Atem und Summen locker auf das Singen vorbereiten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-mu-6",
+    "t": "locker, physiologisch richtig und in altersgerechtem Stimmumfang singen,"
+   }
+  },
+  "kinderziel": "Heute wecke ich meine Stimme auf, bevor ich singe.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Einsinggeschichte",
+     "mass": "locker und ohne hochgezogene Schultern",
+     "inhalt": "eine aufrechte Haltung zum Singen",
+     "op": "einnehmen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bild vom Faden am Hinterkopf",
+     "erw": "mit einem Tipp an das Partnerkind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Hand auf dem Bauch",
+     "mass": "ruhig und gleichmäßig",
+     "inhalt": "auf „sch“ und „fff“",
+     "op": "ausatmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "so lange, wie die Hand eine kurze Linie in die Luft zieht",
+     "erw": "mit gleich bleibender Lautstärke, bis die Hand eine lange Linie gezogen hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe mit vier Schrittkarten",
+     "mass": "in der Folge Körper, Atem, Summen, Singen",
+     "inhalt": "eine kurze Einsinggeschichte",
+     "op": "erfinden"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Übungsideen auf den Karten",
+     "erw": "mit einer eigenen Übung und einem eigenen Geschichtensatz je Karte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Lied „Summ, summ, summ“",
+     "mass": "summend und gemeinsam",
+     "inhalt": "den Anfangston",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach zweimaligem Vorsummen",
+     "erw": "nach einmaligem Anspielen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Eule wacht auf",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Singt ohne Ansage die erste Zeile von „Summ, summ, summ“ mit krummem Rücken und gleich danach aufgerichtet. Fragt: „Was war anders?“\nErzählt die Eulengeschichte von der Textkarte und macht jede Bewegung mit: ausschütteln, Schultern und Kiefer hängen lassen, aufrichten wie am Faden, „sch“ als Wind, „mmm“ als Eulenschnurren, „huhu“ von tief nach höher.",
+    "kinder": "Stehen auf, hören und machen mit.\nSagen zum Vergleich zum Beispiel: „Jetzt bist du gerade“, „Das klingt freier“.\nSchütteln sich aus, atmen mit „sch“, summen und rufen weich „huhu“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eulengeschichte"
+     },
+     {
+      "typ": "frei",
+      "name": "Lied „Summ, summ, summ“ in der App unter Musik, Lieder"
+     }
+    ],
+    "kommentar": "Die Geschichte gibt jeder Übung einen Sinn und eine feste Stelle. Sie geht vom Körper über den Atem zum Ton und vom kleinen zum größeren Tonraum."
+   },
+   {
+    "phase": "Atem und Summen spüren",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sagt: „Eine Hand auf den Bauch. Atmet ein und lasst die Luft lange auf fff wieder hinaus.“\nZieht dazu selbst mit der Hand eine lange Linie in die Luft und lässt die Paare abwechselnd führen.\nMacht vor: Lippen locker schließen, „mmm“ summen, mit einem Finger sanft an die Lippen tippen.\nFragt: „Was bewegt sich? Was kitzelt?“",
+    "kinder": "Ein Kind zieht die Linie, das andere atmet auf „fff“, dann Tausch.\nSchauen beim Partnerkind, ob die Schultern unten bleiben, und geben, wenn sie mögen, einen Tipp.\nSummen und fühlen an den Lippen.\nSagen: „Mein Bauch wird flach“, „Es kitzelt an den Lippen“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten für die Tafel"
+     }
+    ],
+    "kommentar": "Die Linie in der Luft macht den langen Atem sichtbar. Beim Partnerkind sieht man Haltung und Schultern leichter als bei sich selbst.",
+    "auftrag": [
+     "6 Minuten",
+     "Atmet lang auf fff und summt.",
+     "Zu zweit, abwechselnd",
+     "Hand auf dem Bauch",
+     "Fertig, wenn jedes Kind zweimal geführt hat.",
+     "Daumen: Sind die Schultern unten geblieben?",
+     "Atemlinie und Summen"
+    ]
+   },
+   {
+    "phase": "Unsere Einsinggeschichte",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Gibt jeder Vierergruppe vier Schrittkarten: Körper, Atem, Summen, Singen.\nSagt: „Sucht euch eine Figur. Zu jeder Karte ein Satz und eine Übung. Erst Körper, zuletzt Singen.“\nMacht ein Beispiel vor: „Der Bäcker knetet. Wir schütteln die Arme.“\nHört bei jeder Gruppe kurz zu und fragt: „Geht es vom Leichten zum Schweren?“",
+    "kinder": "Wählen eine Figur, zum Beispiel Katze, Lokführerin oder Riese.\nLegen die Karten in die Reihenfolge.\nJedes Kind übernimmt eine Karte, erfindet Satz und Übung und probt sie leise mit der Gruppe.\nSpielen die ganze Geschichte einmal durch.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schrittkarten je Gruppe"
+     }
+    ],
+    "kommentar": "Beim Erfinden müssen die Kinder entscheiden, was eine Übung für die Stimme tut. Die feste Folge stützt, der Inhalt bleibt frei.",
+    "auftrag": [
+     "12 Minuten",
+     "Erfindet eine Einsinggeschichte in vier Schritten.",
+     "In der Vierergruppe, jedes Kind eine Karte",
+     "Übungsideen auf den Karten, Tafelkarten",
+     "Fertig, wenn ihr alle vier Schritte einmal ohne Stopp schafft.",
+     "Lehrkraft hört kurz zu",
+     "Einsinggeschichte aus vier Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Übung von der Karte nehmen und dazu einen Satz mit der Figur sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine eigene Übung erfinden und beim Summen oder Singen den Ton auch nach oben und unten gleiten lassen."
+     }
+    ]
+   },
+   {
+    "phase": "Wir leiten an und singen",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bittet zwei Gruppen, ihre Geschichte anzuleiten, die anderen Gruppen kommen an einem anderen Tag dran.\nSpielt oder summt den Anfangston von „Summ, summ, summ“ (Knopf Anfangston, c), wartet, bis alle summen.\nZählt „eins, zwei, drei, vier“ und singt mit allen die erste Strophe zweimal.",
+    "kinder": "Zwei Gruppen leiten an, alle machen mit.\nSummen den Anfangston, hören aufeinander und singen dann die erste Strophe.\nSingen beim zweiten Mal leiser.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lied „Summ, summ, summ“ in der App, F-Dur, 4/4"
+     }
+    ],
+    "kommentar": "Die eigene Geschichte wird sofort gebraucht: Sie bereitet ein wirkliches Lied vor. Der gesummte Anfangston verbindet Einsingen und Singen."
+   },
+   {
+    "phase": "Reflexion: Wach oder noch müde?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Übung hat deiner Stimme geholfen?“\nZeigt die vier Tafelkarten: „Warum kommt Singen zuletzt?“\nLässt mit einem Gesicht zeigen: „So wach fühlt sich meine Stimme an.“\nSummt zum Schluss gemeinsam den Anfangston und lässt ihn leise ausklingen.",
+    "kinder": "Nennen eine Übung und machen sie vor.\nSagen zum Beispiel: „Erst muss der Körper locker sein.“\nZeigen ein Gesicht.\nSummen und werden still.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten für die Tafel"
+     }
+    ],
+    "kommentar": "Der Rückblick ordnet das Erlebte in vier Schritte, die vor jedem Singen wiederholt werden können."
+   }
+  ],
+  "material": "Stimmen der Kinder, keine Instrumente\n1 Gerät mit der App und Lautsprecher (ohne Gerät: Anfangston selbst summen)\nFreier Platz im Halbkreis, 6 Gruppentische",
+  "notizen": "Plan B\n– Wenig Zeit: Nur eine Gruppe leitet an.\n– Gruppen stocken: Sie spielen die Eulengeschichte mit neuer Figur nach.\n– Ohne Gerät: Lied selbst anstimmen, in bequemer Höhe.\nErwartetes Ergebnis\n– Sechs Geschichten mit vier Schritten, eine Liedstrophe mit gemeinsamem Anfang.\nOrganisation\n– Stopp-Zeichen: erhobene flache Hand.\n– Niemand atmet übertrieben oder hält die Luft an, wem schwindlig wird, der setzt sich.\n– Geprobt wird leise, damit niemand gegen die anderen ansingen muss.\n– Niemand muss allein vorsingen.",
+  "sachanalyse": "Einsingen aufbauen\n– Beim Einsingen bereiten Übungen die Stimme auf das Singen vor [[mubst20]]\n– Ein Einsingen im Chor lässt sich aus Körperübungen zu Lockerung, Haltung und Atmung und aus Singübungen bauen [[mubst27]]\n– Man geht dabei vom Leichten zum Schweren und vom geringen zum größeren Tonumfang [[mubst27]]\nHaltung\n– Angestrebt wird eine aufgerichtete, gestreckte Haltung, die Schultern bleiben unten [[mubst27]]\n– Ausschütteln lockert, dabei lässt man Kopf, Schultern und Kiefer bewusst hängen [[mubst27]]\n– Beim Aufrichten hilft die Vorstellung einer am Hinterkopf aufgehängten Marionette [[mubst27]]\nAtem\n– Vor allem Zwerchfell und Zwischenrippenmuskeln erzeugen die Atembewegungen [[mubst2]]\n– Beim Einatmen weitet sich der Brustkorb und Luft strömt ein, beim Ausatmen zieht sich die Lunge wieder zusammen [[mubst2]]\n– Der Ton entsteht beim Ausatmen [[mubst24]]\n– Stimmbildung schult die Stimme, damit man sie schonend und zweckmäßig gebraucht [[mubst21]]\nTon finden\n– Die singende Gruppe nimmt den Anfangston zum Beispiel summend auf [[muawege 9]]\n– Für das Singen im Grundschulalter wird F-Dur als günstige Tonart empfohlen [[muawege 9]]",
+  "lernvoraussetzungen": "Die Kinder können Bewegungen nachmachen, zu zweit nach zwei Schritten arbeiten und kurze Wörter lesen. Ein Lied mit wenigen Zeilen lernen sie durch Hören.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bewegungen nach Vorbild ausführen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "einem Partnerkind zuschauen und eine Rückmeldung geben",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in einer Gruppe Karten ordnen und Rollen verteilen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Tief einatmen heißt, die Schultern hochzuziehen."
+    },
+    {
+     "t": "Zum Singen muss man sich nicht vorbereiten."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Übungsideen auf den Schrittkarten für Gruppen, denen nichts einfällt"
+    },
+    {
+     "art": "diff",
+     "t": "Eigene Übungen und Gleittöne für sichere Kinder"
+    },
+    {
+     "art": "sprache",
+     "t": "Körper, Atem, Summen, Singen immer mit der passenden Bewegung sagen"
+    },
+    {
+     "art": "orga",
+     "t": "Schrittkarten je Gruppe in einen Umschlag legen"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in der Einsinggeschichte locker und ohne hochgezogene Schultern eine aufrechte Haltung zum Singen einnehmen.",
+   "Die Schülerinnen und Schüler können mit der Hand auf dem Bauch ruhig und gleichmäßig auf „sch“ und „fff“ ausatmen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit vier Schrittkarten in der Folge Körper, Atem, Summen, Singen eine kurze Einsinggeschichte erfinden.",
+   "Die Schülerinnen und Schüler können vor dem Lied „Summ, summ, summ“ summend und gemeinsam den Anfangston übernehmen."
+  ],
+  "vorher": [
+   {
+    "t": "Schrittkarten drucken, schneiden und je Gruppe bündeln",
+    "tage": 1
+   },
+   {
+    "t": "Eulengeschichte einmal laut mit allen Bewegungen lesen",
+    "tage": 1
+   },
+   {
+    "t": "„Summ, summ, summ“ in der App anhören",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Eulengeschichte",
+    "art": "text",
+    "text": "Die Eule hat den ganzen Tag geschlafen. Es wird Abend.\nSie schüttelt ihre Flügel aus. (Arme und Beine ausschütteln)\nIhr Kopf, die Schultern und der Schnabel hängen ganz schwer. (Kopf, Schultern und Kiefer hängen lassen)\nDann zieht sie ein Faden am Hinterkopf nach oben. (langsam aufrichten)\nDer Wind weht durch den Baum. (Hand auf den Bauch, lang „sch“)\nDie Eule schnurrt vor Freude. („mmm“ summen)\nSie ruft in den Wald, erst tief, dann ein bisschen höher. („huhu“, weich, nicht laut)"
+   },
+   {
+    "id": "k2",
+    "name": "Schrittkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Körper",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "2 Atem",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "3 Summen",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "4 Singen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Schrittkarten je Gruppe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Körper: ausschütteln, strecken, wie am Faden stehen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "2 Atem: lang auf „sch“ oder „fff“ ausatmen",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "3 Summen: „mmm“ weich und leise",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "4 Singen: „huhu“ erst tief, dann höher",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der summende Aufzug",
+   "min": 4,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Hebt und senkt die flache Hand wie einen Aufzug: „Summt. Geht die Hand hoch, geht euer Ton hoch.“\nBleibt bei bequemen Tönen.",
+   "kinder": "Summen und folgen der Hand mit der Stimme.\nEin Kind, das möchte, führt den Aufzug.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "nur die Stimme"
+    }
+   ],
+   "kommentar": "Das Folgen der Hand verbindet Summen mit hoch und tief und übt das Reagieren auf ein Zeichen. Lohnt sich, wenn das Lied früh sicher klingt."
+  },
+  "dida": {
+   "exemplar": "Die Folge Körper, Atem, Summen, Singen steht für jede Vorbereitung auf das Singen, ob in der Klasse, im Chor oder vor einer Aufführung. An einer erfundenen Geschichte erfahren die Kinder, dass jede Übung eine Aufgabe hat.",
+   "gegenwart": "Zweitklässler singen im Morgenkreis oft sofort los, noch vom Sitzen zusammengesunken oder vom Hof außer Atem. Vom Sport kennen sie, dass man sich vorher warm macht. Daran lässt sich anknüpfen.",
+   "zukunft": "Haltung und ruhiger Atem werden beim Singen längerer Zeilen, beim Kanon und beim Vortragen gebraucht. Wer eine Gruppe anleitet, übt das Zeigen von Anfang und Ende, das beim Dirigieren später wichtig wird.",
+   "struktur": "Die Haltung schafft Platz für den Atem, der Atem trägt den Ton, und erst ein gefundener Anfangston macht aus vielen Stimmen ein gemeinsames Lied. Die vier Schritte bauen darum aufeinander auf und gehen vom Leichten zum Schweren.",
+   "zugang": "Eine Eule, die erst wach werden muss, erklärt ohne Fachwörter, warum man nicht gleich lossingt. Der Vergleich der krumm und aufrecht gesungenen Zeile am Anfang macht die Frage hörbar.",
+   "reduktion": "Zwerchfell und Kehlkopf werden nicht benannt, die Kinder legen nur die Hand auf den Bauch. Dass der Bauch beim Einatmen weit wird, ist eine vereinfachte Sicht auf die Atmung und reicht hier zum Spüren. Vokalübungen und Tonumfang bleiben auf ein weiches Gleiten beschränkt.",
+   "methodik": "Erst erleben alle eine fertige Geschichte, dann untersuchen sie zu zweit Atem und Summen, dann bauen sie selbst. Ein Blatt fehlt bewusst, weil man Haltung und Atem nicht am Tisch übt. Die Karten halten die Reihenfolge fest und bleiben für spätere Stunden verwendbar.",
+   "diff": "Alle machen die Übungen und übernehmen eine Schrittkarte. Basis: die Übung der Karte mit einem eigenen Satz. Erweitert: eigene Übung und Gleittöne. Entschieden wird nach drei Minuten Gruppenarbeit: Wo noch nichts klingt, zeigt die Lehrkraft auf die Übungsidee der Karte.",
+   "schwierig": "Manche Kinder ziehen beim Einatmen die Schultern hoch: Hände kurz auf die Schultern legen lassen. Das „sch“ wird zum Wettkampf: die Linie in der Luft langsam vorzeichnen. Das „huhu“ wird laut: leiser vorsingen und das Stopp-Zeichen nutzen."
+  }
+ },
+ "blaetter": []
+}

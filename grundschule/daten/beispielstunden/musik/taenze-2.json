@@ -1,0 +1,490 @@
+{
+ "thema": "musik/taenze",
+ "titel": "Grün, grün, grün: Tauscht die Plätze im Takt!",
+ "kurz": "Die Kinder lesen einen Tanzplan mit Platzwechsel, legen ihren eigenen Plan und lassen ihn von einem anderen Paar tanzen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einfache Tanzschritte und Bewegungen nach einem Plan zu einem Paartanz kombinieren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-2",
+    "t": "einfache Tanzschritte imitieren, kombinieren, improvisieren"
+   }
+  },
+  "kinderziel": "Heute tausche ich im Takt den Platz und lege einen Tanzplan, den andere lesen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit zu „Grün, grün, grün“",
+     "mass": "in acht Schritten ohne Zusammenstoß",
+     "inhalt": "den Platzwechsel",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit lautem Mitzählen und zwei Punkten am Boden",
+     "erw": "und am Ende genau auf der Liedzeile stehen bleiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Karten an der Tafel",
+     "mass": "Teil für Teil",
+     "inhalt": "einen Tanzplan in Bewegung",
+     "op": "umsetzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Zählkind, das die Teile ansagt",
+     "erw": "ohne Ansage und mit Blick auf den Plan"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Bewegungskarten",
+     "mass": "so deutlich, dass ein anderes Paar ihn tanzen kann,",
+     "inhalt": "einen eigenen Tanzplan",
+     "op": "legen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit derselben Karte zweimal je Teil",
+     "erw": "mit vier verschiedenen Karten und einer eigenen Bewegung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Tanzen des fremden Plans",
+     "mass": "freundlich und genau",
+     "inhalt": "eine Stelle des Plans",
+     "op": "benennen",
+     "nach": ""
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Gut ging …“",
+     "erw": "mit einem Vorschlag zum Verbessern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei wollen tauschen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt zwei Kinder einander gegenüber: „Ihr sollt die Plätze tauschen, während das Lied eine Zeile singt.“\nSpielt „Grün, grün, grün“ aus dem Liederbuch und lässt das Paar es probieren.\nFragt: „Was war schwierig?“\nLässt alle eine Zeile auf den Knien mitpatschen und bis 8 zählen.",
+    "kinder": "Probieren den Tausch, stoßen fast zusammen oder sind zu früh da.\nSagen: „Wir wussten nicht, wo wir vorbeigehen“, „Das Lied war noch nicht fertig.“\nPatschen und zählen von 1 bis 8.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Grün, grün, grün“"
+     }
+    ],
+    "kommentar": "Das Problem zeigt, wozu man Weg und Zeit verabreden muss. Das Zählen auf den Knien macht die Länge einer Liedzeile spürbar."
+   },
+   {
+    "phase": "Der Platzwechsel",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt die Paare in zwei Reihen gegenüber, zwei große Schritte Abstand, 1 m zum Nachbarpaar.\nMacht mit einem Kind vor: „Jeder geht einen kleinen Bogen nach links. Die rechten Schultern kommen aneinander vorbei. Schritt 7 und 8: umdrehen.“\nZählt langsam zum Üben, dann mit Lied: Zeile 2 und Zeile 4 wird getauscht, in Zeile 1 und 3 wird geklatscht.",
+    "kinder": "Gehen sechs Schritte auf den Platz des Gegenübers und drehen sich auf 7 und 8 um.\nÜben erst mit Zählen, dann mit dem Lied.\nMerken: Nach Zeile 4 steht jeder wieder am eigenen Platz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zwei Punkte je Paar aus Kreppband am Boden"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App"
+     }
+    ],
+    "kommentar": "Der Wechsel wird zuerst allein geübt, weil er die einzige Stelle mit Zusammenstoßgefahr ist. Danach bleibt der Kopf frei für den Plan."
+   },
+   {
+    "phase": "Den Tanzplan lesen und tanzen",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Hängt den Plan auf: Teil 1 „patsch, klatsch, patsch, klatsch“ (zweimal), Teil 2 Plätze tauschen, Teil 3 „4-mal in die Partnerhände“ (zweimal), Teil 4 zurücktauschen.\nFragt: „Was tut ihr bei Teil 3?“\nStartet das Lied, zeigt mit dem Finger auf den laufenden Teil, spielt es ein zweites Mal ohne zu zeigen.",
+    "kinder": "Lesen den Plan Teil für Teil vor.\nAntworten: „Zweimal viermal in die Hände.“\nTanzen mit Blick auf den Plan, danach ohne Zeigehilfe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tanzplan für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lied und Zählweise"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App"
+     }
+    ],
+    "kommentar": "Vier Teile, vier Liedzeilen: Die Ordnung an der Tafel entspricht der Ordnung im Ohr. Beim zweiten Durchgang müssen die Kinder selbst lesen.",
+    "auftrag": [
+     "10 Minuten",
+     "Tanzt Teil für Teil nach dem Plan.",
+     "Zu zweit",
+     "Plan an der Tafel, Zählkind",
+     "Fertig, wenn ihr am Ende auf eurem Platz steht.",
+     "Steht jeder wieder am eigenen Platz?",
+     "Tanzplan an der Tafel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit Zählkind, beim Tausch laut mitzählen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Mitsingen und den Plan ohne Zeigehilfe lesen."
+     },
+     {
+      "n": "Zählkind",
+      "t": "Wer nicht tanzen kann, klopft leise den Grundschlag und sagt „Teil eins“ bis „Teil vier“ an."
+     }
+    ]
+   },
+   {
+    "phase": "Unser eigener Tanzplan",
+    "min": 12,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar die Bewegungskarten: „Teil 1 und Teil 3 sind eure. Legt je zwei Karten. Teil 2 und 4 bleiben Tauschen.“\nGeht herum und fragt: „Wie viele Schläge dauert eine Karte?“\nNach 6 Minuten: Zwei Paare treffen sich, jedes tanzt den Plan des anderen und sagt eine Sache dazu.\nSpielt das Lied für alle zweimal: Erst tanzt ein Paar jeder Vierergruppe den fremden Plan und das andere schaut zu, dann umgekehrt.",
+    "kinder": "Legen Teil 1 und Teil 3 auf den Papierstreifen mit vier Feldern. In Feld 2 und 4 steht schon „tauschen“.\nProbieren leise und ändern, wenn etwas zu schnell ist.\nTanzen den fremden Plan nur nach den Karten.\nSagen: „Gut ging das Winken. Beim Stampfen wusste ich nicht, wann wir anfangen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bewegungskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lied und Zählweise"
+     }
+    ],
+    "kommentar": "Erst wenn ein fremdes Paar den Plan tanzt, zeigt sich, ob er vollständig ist. Die festen Tauschteile sichern den Ablauf.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt Teil 1 und Teil 3, probiert und tauscht den Plan.",
+     "Erst zu zweit, dann zu viert",
+     "Bewegungskarten und Plan an der Tafel",
+     "Fertig, wenn ein anderes Paar euren Plan getanzt hat.",
+     "Das andere Paar sagt, was gut ging",
+     "Eigener Tanzplan aus Karten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "In jedem Teil zweimal dieselbe Karte legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vier verschiedene Karten legen und eine davon durch eine eigene Bewegung ersetzen, die vier Schläge dauert."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was muss im Plan stehen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt ein Paar den fremden Plan vortanzen.\nFragt: „Woher wussten die beiden, was sie tun sollen?“\nFragt: „Wie habt ihr beim Tauschen das Zusammenstoßen verhindert?“\nHält an der Tafel fest: Teile in Reihenfolge, Bewegung, wie oft, Weg beim Tauschen.",
+    "kinder": "Schauen zu und vergleichen Tanz und Karten.\nAntworten: „Die Karten liegen von links nach rechts.“\nSagen: „Rechte Schulter an rechte Schulter.“\nNennen, was ein Plan braucht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bewegungskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die vier Merkmale machen aus der Erfahrung eine Regel, die für jeden Tanzplan gilt."
+   }
+  ],
+  "material": "Freigeräumter Raum oder Turnhalle\nGerät mit Lautsprecher für das Liederbuch der App\nKreppband (1 Punkt je Kind, so hat jedes Paar zwei Plätze)\nTanzplan für die Tafel (1 Satz), Bewegungskarten je Paar 1 Satz (8 Karten), dazu je Paar ein Papierstreifen mit den Feldern 1 bis 4, in Feld 2 und 4 steht „tauschen“",
+  "notizen": "Plan B\n– Ohne Gerät: selbst singen oder „1 bis 8“ je Teil zählen und mit den Fingern zeigen, welcher Teil läuft.\n– Wenig Platz: halbe Klasse tanzt, die andere singt und zählt, dann Wechsel.\nErwartetes Ergebnis\n– Je Paar ein Plan mit vier Teilen; am Ende stehen beide wieder auf ihrem Platz.\nSicherheit\n– Nur gehen, nicht rennen. Zwischen den Paaren 1 m Abstand. Zwölf Paare nebeneinander brauchen etwa 13 m, sonst zwei Gassen zu sechs Paaren bilden.\nOrganisation\n– Stopp-Zeichen: ein lauter Trommelschlag oder Klatscher, alle bleiben stehen.\n– Paare frei bilden; bei ungerader Zahl tanzt eine Dreiergruppe, das dritte Kind ist Zählkind und wechselt.",
+  "sachanalyse": "Aufstellung zu zweit\n– Paartanz ist möglich, indem sich je zwei frei im Raum verteilen [[mubtavk 34–35]]\n– Paare müssen beim Tanzen nicht aus Junge und Mädchen bestehen, außer bei Aufführungen [[muawege 9]]\n– Für die Gasse bilden Menschen ein Spalier mit einem Durchgang [[mubtagas]]\nPläne und Regeln\n– Zu einem Tanz gehören Regeln, nach denen die Bewegungen zur Musik ablaufen [[mubtatanz]]\n– Vormachen oder Zeichnungen helfen, einen Ablauf zu verdeutlichen [[muawege 9]]\nSchritte und Hände\n– Für Kinder werden schwierige Rundtanzfassungen durch einfachere Formen ersetzt, zum Beispiel durch Gehschritte oder die Zweihandfassung [[mubtavk 4]]\n– Bei der Zweihandfassung stehen sich zwei gegenüber und halten sich locker an beiden Händen [[mubtavk 34–35]]\nSicher tanzen\n– Auf genügend Platz und sicheren Boden ist beim Anleiten zu achten [[mubtavk 4–5]]",
+  "lernvoraussetzungen": "Die Kinder können im Gleichschritt mit einem Lied gehen und kurze Muster nachklatschen. Sie lesen kurze Wortgruppen auf Karten. Mit einem Partner zu üben ist vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zu einem Lied gleichmäßig bis 8 zählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Kartentexte lesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "mit einem anderen Kind absprechen, wer was tut",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche meinen, der Platzwechsel sei fertig, sobald sie drüben sind, und drehen sich nicht um."
+    },
+    {
+     "t": "Eine Karte wird nur einmal geklatscht, obwohl der Teil noch weiterläuft."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bodenpunkte und Zählkind für unsichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Vier verschiedene Karten und eigene Bewegung für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter tauschen, Teil, Plan am Tanzen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartensätze je Paar vorher in Umschläge sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bewegungskarten je Paar drucken, schneiden und in Umschläge legen",
+    "tage": 2
+   },
+   {
+    "t": "Tanzplan für die Tafel drucken",
+    "tage": 1
+   },
+   {
+    "t": "Für jedes Paar zwei Punkte mit Kreppband kleben, zwei große Schritte auseinander",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tanzplan für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1: patsch, klatsch, patsch, klatsch (2-mal)",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "2: Plätze tauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "3: in die Partnerhände (2-mal 4)",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "4: zurücktauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bewegungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "patsch, klatsch, patsch, klatsch",
+      "r": "",
+      "bild": "zeichen:klatschen",
+      "n": 2
+     },
+     {
+      "v": "stampf, stampf, klatsch, halt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 8v26l-10 8v8h32v-8H34V8z'/><path d='M8 58h10M28 58h10M48 58h8'/></svg>",
+      "n": 2
+     },
+     {
+      "v": "4-mal in die Partnerhände",
+      "r": "",
+      "bild": "zeichen:zuzweit",
+      "n": 2
+     },
+     {
+      "v": "4-mal winken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 56V44L12 32q3-5 8 0l4 4V14q3-4 6 0v16V10q3-4 6 0v20V13q3-4 6 0v19V20q3-4 6 0v24q-2 10-10 12z'/><path d='M8 12q-3 5 0 10M56 8q4 5 2 11'/></svg>",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lied und Zählweise",
+    "art": "text",
+    "text": "„Grün, grün, grün“, Zweiertakt, 4 Liedzeilen. Jede Zeile sind 4 Takte, also 8 Schläge. Ein Schritt oder Klatscher je Schlag.\nTeil 1: Grün, grün, grün sind alle meine Kleider,\nTeil 2: grün, grün, grün ist alles, was ich hab.\nTeil 3: Darum lieb ich alles, was so grün ist,\nTeil 4: weil mein Schatz ein Jägermeister ist.\n\nEine Bewegungskarte dauert 4 Schläge. Ein Teil braucht 2 Karten.\nstampf, stampf, klatsch, halt: auf „halt“ still stehen.\nPlatzwechsel: 6 Schritte hinüber, 2 Schritte umdrehen. Beide weichen nach links aus, die rechten Schultern kommen aneinander vorbei.\npatsch: mit beiden Händen auf die Oberschenkel. In die Partnerhände: beide Handflächen gegen die Handflächen des Gegenübers."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Plan für eine neue Strophe",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Präsentation"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Lässt zwei Paare zur Strophe „Rot, rot, rot“ ihre Teile 1 und 3 zu einem gemeinsamen Plan mischen: je Paar ein Teil.",
+   "kinder": "Verbinden beide Pläne, tanzen als zwei Paare nebeneinander und singen „Rot, rot, rot sind alle meine Kleider“.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Bewegungskarten"
+    },
+    {
+     "typ": "frei",
+     "name": "Liederbuch der App, Strophentext darunter"
+    }
+   ],
+   "kommentar": "Die Kinder einigen sich und prüfen, ob der gemeinsame Plan noch zu allen vier Zeilen passt. Lohnt sich, wenn die Vierergruppen früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Der Tanz mit vier Teilen steht für jeden Tanz, der sich aus gleich langen Abschnitten zusammensetzt. Wer hier liest, dass eine Zeile acht Schläge hat und zwei Karten braucht, kann auch andere Tanzpläne lesen und bauen.",
+   "gegenwart": "Klatschspiele zu zweit kennen Zweitklässler vom Pausenhof, und Bauanleitungen oder Spielregeln in Schritten begegnen ihnen täglich. Hier wird eine solche Anleitung mit dem eigenen Körper ausgeführt.",
+   "zukunft": "Auf dem Lesen eines Plans baut später das Aufschreiben eigener Choreografien und Raumwege auf. Der Platzwechsel ist eine Grundfigur, die in Gassen- und Paartänzen wiederkehrt.",
+   "struktur": "Liedzeile, Zahl der Schläge und Bewegung hängen fest zusammen: acht Schläge sind eine Zeile und zwei Karten. Beim Tausch bestimmen Weg und Drehung, ob das Paar zum nächsten Teil bereit steht.",
+   "zugang": "Zwei Kinder sollen im Lied die Plätze tauschen und merken, dass Wollen nicht reicht. Daraus entsteht die Frage nach Weg und Zeit, die alle mit den Füßen beantworten können.",
+   "reduktion": "Es gibt nur Gehen und Klatschgesten, Teil 2 und 4 sind vorgegeben. Fassungen und Tanzschritte wie Hopser bleiben weg. Das Lied dient als Zeitmaß, sein Text wird nicht besprochen.",
+   "methodik": "Der Platzwechsel wird vor dem Plan geübt, weil er Raum und Aufmerksamkeit braucht. Erst dann lesen alle denselben Plan, bevor sie selbst legen. Karten statt Schreiben erlauben, Fehler durch Umlegen zu beheben, und das fremde Paar ersetzt die Kontrolle durch die Lehrkraft.",
+   "diff": "Alle tanzen den Platzwechsel und legen einen Plan. Basis: Zählkind, Bodenpunkte, je Teil zweimal dieselbe Karte. Erweitert: vier verschiedene Karten, eine eigene Bewegung, ohne Zeigehilfe lesen. Entschieden wird im dritten Schritt: Wer beim zweiten Durchgang noch auf andere schaut, bleibt bei der Basisfassung.",
+   "schwierig": "Paare prallen in der Mitte zusammen: anhalten, den Bogen nach links ohne Musik gehen. Die Bewegung ist vor der Zeile zu Ende: beide Karten des Teils zählen lassen. Zwei streiten über Karten: jedes Kind füllt einen der beiden Teile."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können zu zweit zu „Grün, grün, grün“ in acht Schritten ohne Zusammenstoß den Platzwechsel ausführen.",
+   "Die Schülerinnen und Schüler können anhand der Karten an der Tafel Teil für Teil einen Tanzplan in Bewegung umsetzen.",
+   "Die Schülerinnen und Schüler können mit den Bewegungskarten so deutlich, dass ein anderes Paar ihn tanzen kann, einen eigenen Tanzplan legen.",
+   "Die Schülerinnen und Schüler können nach dem Tanzen des fremden Plans freundlich und genau eine Stelle des Plans benennen."
+  ]
+ },
+ "blaetter": []
+}

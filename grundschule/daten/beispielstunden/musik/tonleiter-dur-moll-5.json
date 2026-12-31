@@ -1,0 +1,548 @@
+{
+ "thema": "musik/tonleiter-dur-moll",
+ "quellenThemen": [
+  "musik/musik-bewegung",
+  "musik/bausteine"
+ ],
+ "titel": "Hänschen klein steigt die Tontreppe hinauf",
+ "kurz": "Die Kinder singen fünf Töne an einer Treppe am eigenen Körper, lösen Hörrätsel und finden im Lied die Stelle, an der es hinaufgeht.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Steigende und fallende Töne beim Singen und Hören durch Bewegungen darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-1",
+    "t": "die musikalischen Gestaltungselemente Lautstärke, Tempo und Tonhöhe durch entsprechende Bewegungen darstellen"
+   }
+  },
+  "kinderziel": "Heute höre und zeige ich, ob Töne hinaufgehen oder hinunter.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den fünf Stufen am Körper",
+     "mass": "Ton für Ton",
+     "inhalt": "eine steigende und eine fallende Tonreihe",
+     "op": "singen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "gemeinsam mit der Klasse und mit Blick auf die Körperkarten",
+     "erw": "mit geschlossenen Augen, hinauf und hinunter ohne Pause"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach zweimaligem Hören",
+     "mass": "in mindestens drei von vier Rätseln",
+     "inhalt": "die Richtung einer Tonreihe",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Spielfigur auf der Treppe und dem Handzeichen der Lehrkraft",
+     "erw": "ohne Handzeichen, dazu mit einer Reihe, die unterwegs umkehrt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen von „Hänschen klein“",
+     "mass": "mit einer passenden Bewegung",
+     "inhalt": "die steigende Stelle",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "in der Treppengruppe neben einem sicheren Kind",
+     "erw": "dazu eine zweite Stelle, an der das Lied ein kleines Stück steigt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Büchertreppe",
+     "mass": "mit den Wörtern hinauf und hinunter",
+     "inhalt": "den Weg der Töne",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Wortkarte und dem Finger an der Treppe",
+     "erw": "in einem ganzen Satz mit Anfang und Ende des Weges"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo steht Hänschen jetzt?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hat aus Büchern eine Treppe mit fünf Stufen gebaut. Stellt eine Spielfigur davor: „Das ist Hänschen.“\nLässt Hänschen Stufe für Stufe hinaufsteigen und singt zu jeder Stufe einen Ton auf „la“: f, g, a, b, c. Danach geht es hinunter: c, b, a, g, f.\nHält ein Tuch vor die Treppe und singt nur den Weg hinauf: „Wo steht Hänschen jetzt? Woher wisst ihr das?“ Spielt dasselbe mit dem Weg hinunter, dazu beginnt Hänschen oben.\nSagt das Ziel: „Heute werden wir selbst zur Treppe.“",
+    "kinder": "Schauen und hören zu.\nZeigen beim zweiten Mal mit dem Finger in der Luft mit.\nVermuten hinter dem Tuch: „Er ist oben!“, „Die Töne sind hochgegangen.“\nSchauen nach, ob es stimmt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "15 gleich dicke Bücher, 1 Spielfigur, 1 Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Töne und Rätsel für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Das Tuch nimmt den Augen die Treppe weg. Wer jetzt noch weiß, wo Hänschen steht, hat es gehört."
+   },
+   {
+    "phase": "Die Treppe an mir",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt alle aufstehen und hängt die fünf Körperkarten auf: Knie, Bauch, Schultern, Kopf, Arme hoch.\nSingt die fünf Töne auf die Zahlen eins bis fünf und zeigt jede Stufe. Die Klasse wiederholt.\nFührt die beiden Rufe ein. Hinauf: „In die wei-te Welt!“ Hinunter: „Häns-chen, komm zu-rück!“ Jede Silbe bekommt eine Stufe.\nTeilt den Kreis: Die eine Hälfte ruft hinauf, die andere antwortet hinunter. Dann wird getauscht.",
+    "kinder": "Singen „eins, zwei, drei, vier, fünf“ und legen die Hände an die passende Stelle.\nSingen abwärts „fünf, vier, drei, zwei, eins“.\nSingen die beiden Rufe mit den Bewegungen, erst alle, dann im Wechsel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Körperkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Töne und Rätsel für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Stimme und Hände steigen gleichzeitig. Jede Silbe hat genau eine Stufe, so rutscht die Stimme nicht einfach nach oben, sondern geht Ton für Ton."
+   },
+   {
+    "phase": "Hörrätsel: hinauf oder hinunter?",
+    "min": 11,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt Blatt und Spielfiguren. Singt langsam einmal hinauf und einmal hinunter, alle gehen auf der großen Treppe mit.\nHält das Blatt hoch und zeigt auf die kleinen Bilder: „Lest sie wie ein Buch von links. Welches geht hinauf?“\nSingt die vier Rätsel auf „la“, jedes zweimal, und nennt vorher die Nummer. Wartet, bis alle eingekreist haben.\nLöst nach jedem Rätsel auf: Alle singen es mit den Körperstufen nach.",
+    "kinder": "Ziehen mit der Figur bei jedem Ton eine Stufe weiter.\nHören zu und kreisen das passende Bild ein.\nSingen das Rätsel nach und prüfen: „Meine Hände gehen hinunter, also stimmt mein Bild.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Spielfigur, ersatzweise ein Knopf oder Radiergummi"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Töne und Rätsel für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Beim Nachsingen kontrolliert der eigene Körper das Ergebnis. Eine Ansage der Lehrkraft, wer recht hat, ist nicht nötig.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beim zweiten Singen steigt oder sinkt die Hand der Lehrkraft mit. Die Figur darf auf der großen Treppe mitgehen, dann wird eingekreist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schon nach dem ersten Hören mit geschlossenen Augen entscheiden. Zum Schluss Zusatzrätsel 5 hören und die höchste Stufe auf der großen Treppe zeigen."
+     }
+    ],
+    "auftrag": [
+     "11 Minuten",
+     "Höre genau. Kreise ein, wohin die Töne gehen.",
+     "Jedes Kind für sich, beim Nachsingen alle zusammen",
+     "Figur auf der Treppe, Hand der Lehrkraft beim zweiten Mal",
+     "Fertig, wenn bei allen vier Rätseln ein Bild eingekreist ist.",
+     "Mit den Körperstufen nachsingen und vergleichen",
+     "Arbeitsblatt „Die Tontreppe“"
+    ]
+   },
+   {
+    "phase": "Wo steigt unser Lied?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Singt mit allen die Strophe von „Hänschen klein“, das Liederbuch spielt mit.\nSagt: „In diesem Lied steckt unsere Treppe. Wo?“ Lässt die Strophe langsam noch einmal singen. Wer die Stelle hört, streckt die Arme hoch.\nSingt nur diese Stelle: „in die weite Welt“. Alle zeigen die fünf Stufen. Beim Wort „hinein“ bleiben die Arme oben.\nBildet zwei Gruppen: Die Singgruppe singt, die Treppengruppe zeigt die Stelle. Nach der Strophe wird getauscht.",
+    "kinder": "Singen die Strophe im Stehen.\nSuchen beim Singen und rufen: „Bei der weiten Welt!“\nZeigen fünf Stufen hinauf und bleiben bei „hinein“ oben.\nSingen oder zeigen in ihrer Gruppe und tauschen.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Hänschen klein“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Körperkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Töne und Rätsel für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Die Treppe war bisher eine Übung. Jetzt steckt sie in einem richtigen Lied, und der Text passt dazu: Hänschen geht in die Welt hinaus, die Töne gehen hinauf.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "In der Treppengruppe neben einem sicheren Kind stehen und die Körperkarten an der Tafel mitlesen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine zweite Stelle suchen, an der das Lied ein kleines Stück steigt, zum Beispiel „weinet sehr“."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unser Treppenstück",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Leitet das Treppenstück: die Strophe mit der Treppe bei „in die weite Welt“, dann zweimal der Ruf „Hänschen, komm zurück!“\nStellt die Büchertreppe wieder in die Mitte: „Erzählt Hänschen, was die Töne gemacht haben.“ Legt die Wortkarten dazu.\nSingt zum Schluss zwei Wege hinter dem Tuch: erst hinunter, dann hinauf. Alle zeigen mit dem Daumen, wohin es ging.\nFragt: „Woran hast du es heute gemerkt: am Hören, an der Figur oder an deinen Händen?“",
+    "kinder": "Singen und zeigen das ganze Stück.\nSagen: „Bei der weiten Welt gehen die Töne hinauf.“, „Beim Ruf gehen sie hinunter.“\nZeigen den Daumen nach unten und danach nach oben.\nNennen, was ihnen geholfen hat.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Hänschen klein“"
+     },
+     {
+      "typ": "frei",
+      "name": "Büchertreppe, Spielfigur, Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Töne und Rätsel für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Das Rätsel hinter dem Tuch kehrt wieder. Die Kinder merken selbst, dass sie jetzt schneller und sicherer antworten als am Anfang."
+   }
+  ],
+  "material": "Lehrkraft: 15 gleich dicke Bücher für die Treppe (1, 2, 3, 4 und 5 übereinander), 1 Spielfigur, 1 Tuch, Magnete, Gerät mit Lautsprecher für das Liederbuch\nJe Kind: 1 Spielfigur, ersatzweise Knopf oder Radiergummi, 1 Buntstift\nWenn vorhanden: Klavier oder Stabspiel für den Anfangston, sonst die Stimme",
+  "notizen": "Plan B\n– Kein Gerät: Das Lied mit der Stimme anstimmen. Der erste Ton ist c, der höchste Ton der Treppe.\n– f bis c liegt zu hoch: Alles gemeinsam einen Ton tiefer singen. Im Liederbuch dazu bei „Tonart“ zweimal auf Minus tippen.\n– Zeit knapp: Nur Rätsel 1 und 2 auf dem Blatt lösen, den Gruppentausch beim Lied weglassen.\nErwartete Ergebnisse\n– Rätsel 1 hinauf, 2 hinunter, 3 hinunter, 4 hinauf. Zusatzrätsel 5 kehrt auf Stufe 3 um.\n– Im Lied steigen fünf Töne bei „in die weite Welt“, bei „hinein“ bleibt der Ton gleich. Ein kleines Stück steigt es bei „weinet sehr“ und bei „Hänschen mehr“.\nOrganisation\n– Niemand singt allein vor. Wer nicht singen mag, zeigt die Stufen mit.\n– Hinauf und hinunter gleich laut singen, sonst hören die Kinder auf die Lautstärke.\n– „Hänschen klein“ in den Tagen davor singen, nötig ist nur die Strophe aus den Noten im Liederbuch.",
+  "sachanalyse": "Töne in Stufen\n– Die Töne einer Tonleiter zählt man nach ihrer Stufe [[mudomtdur 1]]\n– Geht eine Melodie zum benachbarten Ton der Tonleiter, ist das ein Tonschritt [[mudomtspk 1]]\n– Erklingt derselbe Ton mehrmals nacheinander, ist das eine Tonwiederholung [[mudomtspk 1]]\n– Wird mindestens ein Ton übersprungen, ist das ein Tonsprung [[mudomtspk 1]]\n– Schritte kommen in Melodien der westlichen Musik häufiger vor als Sprünge [[mudomtspk 1]]\n– Anfang und Ende einer Tonleiter sind Töne desselben Namens im Abstand einer Oktave [[mudomtdur 1]] [[muddwgrun 1]]\n– Fünf Töne, die nebeneinanderliegen wie c–d–e–f–g, bilden eine pentachordische Reihe [[mudmlpent 1]]\nStufen zeigen und singen\n– In einer Untersuchung zeigten 64 Erwachsene Töne mit der Hand an: höhere weiter oben im Raum, tiefere weiter unten [[mubekues 1]]\n– Die Solmisation ordnet jeder Stufe eine Silbe zu, das stützt das Singen vom Blatt [[mudlexsol 1]]",
+  "lernvoraussetzungen": "Die Zahlen bis 5 sind sicher, „Hänschen klein“ ist aus den Tagen davor bekannt. Lesen und Schreiben sind nicht nötig, Einkreisen gelingt. Noten kommen nicht vor.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen vorgesungenen Ton nachsingen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "vorwärts und rückwärts bis 5 zählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "still zuhören, bis das Rätsel zu Ende ist",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Für diese Stunde eingeplant: Hoch und laut könnten verwechselt werden. Darum klingen alle Wege gleich laut."
+    },
+    {
+     "t": "Für diese Stunde eingeplant: Die kleinen Treppenbilder könnten von rechts gelesen werden. Darum wird die Leserichtung vorher gezeigt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Handzeichen beim zweiten Singen für Kinder, die noch unsicher hören",
+     "art": "diff"
+    },
+    {
+     "t": "Zusatzrätsel mit Umkehr für Kinder, die sofort entscheiden",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter hinauf und hinunter immer mit Bewegung sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Büchertreppe vor der Stunde aufbauen und mit dem Tuch zudecken",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "„Hänschen klein“ mit der Klasse singen, bis die Strophe sitzt",
+    "tage": 3
+   },
+   {
+    "t": "Körperkarten und Wortkarten drucken und schneiden, Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Büchertreppe aufbauen und die fünf Töne f, g, a, b, c mit den beiden Rufen selbst singen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Körperkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='15' r='6'/><path d='M32 21v20M32 41l-7 19M32 41l7 19'/><path d='M32 25L18 39L27 52M32 25L46 39L37 52'/></svg>"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='15' r='6'/><path d='M32 21v20M32 41l-7 19M32 41l7 19'/><path d='M32 25L20 31L29 35M32 25L44 31L35 35'/></svg>"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='15' r='6'/><path d='M32 21v20M32 41l-7 19M32 41l7 19'/><path d='M32 25L18 30L26 23M32 25L46 30L38 23'/></svg>"
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='15' r='6'/><path d='M32 21v20M32 41l-7 19M32 41l7 19'/><path d='M32 25L18 18L28 8M32 25L46 18L36 8'/></svg>"
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='15' r='6'/><path d='M32 21v20M32 41l-7 19M32 41l7 19'/><path d='M32 25L18 4M32 25L46 4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "hinauf",
+      "r": "",
+      "bild": "zeichen:oben"
+     },
+     {
+      "v": "hinunter",
+      "r": "",
+      "bild": "zeichen:unten"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Töne und Rätsel für die Lehrkraft",
+    "art": "text",
+    "text": "Die fünf Stufen, passend zum Liederbuch (F-Dur)\n1 Knie: f     2 Bauch: g     3 Schultern: a     4 Kopf: b     5 Arme hoch: c\n(b liegt einen Halbton über a.)\n\nRuf hinauf, 4 Viertel und 1 ganze Note\nIn  die  wei-  te  |  Welt!\nf    g    a    b   |   c\n\nRuf hinunter (für diese Stunde erfunden), 4 Viertel und 1 ganze Note\nHäns-  chen,  komm  zu-  |  rück!\nc    b    a    g   |   f\n\nHörrätsel auf „la“, jedes zweimal, alle gleich laut\n1:  f  g  a  b  c   (hinauf)\n2:  c  b  a  g  f   (hinunter)\n3:  c  b  a  g  f   (hinunter)\n4:  f  g  a  b  c   (hinauf)\nZusatz 5:  f  g  a  g  f   (hinauf bis Stufe 3 und zurück)\n\nStrophe\nHänschen klein geht allein\nin die weite Welt hinein.\nStock und Hut steht ihm gut,\nist gar wohlgemut.\nAber Mutter weinet sehr,\nhat ja nun kein Hänschen mehr.\nDa besinnt sich das Kind,\nläuft nach Haus geschwind."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ich führe deine Stimme",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Macht es mit einem Kind vor: „Du ziehst die Figur, ich singe auf ‚la‘, wo sie steht. Bleibt sie stehen, bleibt auch mein Ton.“\nGibt den Ton f an und lässt alle Paare gleichzeitig leise spielen. Nach zwei Minuten wird getauscht.",
+   "kinder": "Ein Kind zieht die Figur auf der großen Treppe Stufe für Stufe, das andere singt mit.\nWer nicht allein singen mag, zieht die Figur oder singt zusammen mit dem Partnerkind.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Spielfigur"
+    }
+   ],
+   "kommentar": "Die Richtung dreht sich um: Bisher folgte die Figur dem Ton, jetzt folgt der Ton der Figur. Lohnt sich, wenn die Rätsel schnell gelöst waren. Für das Ziel der Stunde ist sie nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Die Zeile „in die weite Welt“ steht für viele Melodien, die Stufe für Stufe steigen. Fünf Töne auf fünf Silben zeigen das so knapp, dass ein Kind der ersten Klasse den ganzen Weg im Kopf behalten kann.",
+   "gegenwart": "„Hänschen klein“ singt die Klasse schon, und Treppen gehen die Kinder jeden Tag. Im Lied macht ihre Stimme den Weg nach oben längst mit. Neu ist, dass sie auf ihn achten und ihn anderen zeigen.",
+   "zukunft": "Wer hört, dass Töne steigen oder fallen, kann später fragen, ob sie zum Nachbarn gehen oder einen Ton auslassen. In Klasse 3 bekommen die Stufen Tonnamen und Plätze auf Notenlinien. Die Tonleiter ist dann eine Treppe, die über die fünf Stufen hinausgeht.",
+   "struktur": "Jede Stufe ist ein eigener Ton. Der nächste liegt darüber oder darunter, und aus der Reihenfolge entsteht eine Richtung. Ein einzelner Ton geht nirgendwohin, erst im Vergleich mit dem vorigen wird aus ihm ein Schritt hinauf oder hinunter.",
+   "zugang": "Hänschen verschwindet hinter dem Tuch, und nur die Töne verraten, wo er steht. Das macht neugierig und verlangt weder Lesen noch Fachwörter. Danach spürt jedes Kind die Treppe an sich selbst, vom Knie bis zu den gestreckten Armen.",
+   "reduktion": "Ausgewählt sind fünf Töne, die nacheinander steigen oder fallen. Dass nicht alle Stufen gleich hoch sind, bleibt unerwähnt, denn für die Richtung spielt es keine Rolle. Tonnamen, Noten und die Wörter Tonleiter und Tonschritt kommen erst später. Die Sprünge im Lied singen die Kinder mit, besprochen werden sie nicht.",
+   "methodik": "Erst sehen und hören alle dasselbe, dann zeigen sie es am Körper, dann entscheiden sie allein, zuletzt suchen sie im Lied. Sofort mit dem Lied zu beginnen läge nahe, doch dort steht die Treppe zwischen Sprüngen und Wiederholungen. Eine Linie zeichnen zu lassen würde die einzelnen Stufen verwischen, darum steht die Figur immer auf genau einem Ton.",
+   "diff": "Alle singen beide Rufe, lösen vier Rätsel und zeigen die Stelle im Lied. Basis nutzt beim Rätsel die Figur und das Handzeichen. Erweitert hört ohne Hilfe, bekommt ein Rätsel mit Umkehr und sucht eine zweite Stelle im Lied. Entschieden wird bei Rätsel 1: Wer erst beim Nachbarkind schaut, erhält beim zweiten Singen das Handzeichen.",
+   "schwierig": "Die Hände steigen, aber die Stimme bleibt auf einem Ton: nur Stufe 1 und Stufe 5 im Wechsel singen, dann die Stufen dazwischen füllen. Ein Kind hält hohe Töne für laute: den Weg hinauf noch einmal ganz leise singen. Kinder strecken die Arme schon bei „Hänschen klein“: die Zeile „in die weite Welt“ einzeln vorsingen und die Silben an den Fingern abzählen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den fünf Stufen am Körper Ton für Ton eine steigende und eine fallende Tonreihe singen.",
+   "Die Schülerinnen und Schüler können nach zweimaligem Hören in mindestens drei von vier Rätseln die Richtung einer Tonreihe bestimmen.",
+   "Die Schülerinnen und Schüler können beim Singen von „Hänschen klein“ mit einer passenden Bewegung die steigende Stelle zeigen.",
+   "Die Schülerinnen und Schüler können an der Büchertreppe mit den Wörtern hinauf und hinunter den Weg der Töne beschreiben."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Die Tontreppe: hinauf oder hinunter?",
+   "s": {
+    "titel": "Die Tontreppe",
+    "groesse": 18,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "anw": "Höre zu. Gehe mit der Figur mit.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTAgMzEwJyB3aWR0aD0nODkwJyBoZWlnaHQ9JzMxMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00zMCAzMDBWMjU0aDkyVjIwOGg5MlYxNjJoOTJWMTE2aDkyVjcwaDkyVjExNmg5MlYxNjJoOTJWMjA4aDkyVjI1NGg5MlYzMDBaJyBmaWxsPScjZjFmMWYxJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48dGV4dCB4PSc3Ni4wJyB5PScyODcnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyM1NTUnPjE8L3RleHQ+PHRleHQgeD0nMTY4LjAnIHk9JzI0MScgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzU1NSc+MjwvdGV4dD48dGV4dCB4PScyNjAuMCcgeT0nMTk1JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjNTU1Jz4zPC90ZXh0Pjx0ZXh0IHg9JzM1Mi4wJyB5PScxNDknIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyM1NTUnPjQ8L3RleHQ+PHRleHQgeD0nNDQ0LjAnIHk9JzEwMycgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzU1NSc+NTwvdGV4dD48dGV4dCB4PSc1MzYuMCcgeT0nMTQ5JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjNTU1Jz40PC90ZXh0Pjx0ZXh0IHg9JzYyOC4wJyB5PScxOTUnIGZvbnQtc2l6ZT0nMjgnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyM1NTUnPjM8L3RleHQ+PHRleHQgeD0nNzIwLjAnIHk9JzI0MScgZm9udC1zaXplPScyOCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzU1NSc+MjwvdGV4dD48dGV4dCB4PSc4MTIuMCcgeT0nMjg3JyBmb250LXNpemU9JzI4JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjNTU1Jz4xPC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.3483,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     }
+    },
+    {
+     "anw": "Wohin gehen die Töne? Kreise ein.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTAgNTMwJyB3aWR0aD0nODkwJyBoZWlnaHQ9JzUzMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzUwJyB5PSc4MCcgZm9udC1zaXplPSc0NCcgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjE8L3RleHQ+PHJlY3QgeD0nMTIwJyB5PScxMCcgd2lkdGg9JzMyMCcgaGVpZ2h0PScxMTInIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTE0MCAxMTRWOTdoNTZWODBoNTZWNjNoNTZWNDZoNTZWMjloNTZWMTE0WicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PScxNjguMCcgY3k9JzkwJyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMjI0LjAnIGN5PSc3Mycgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzI4MC4wJyBjeT0nNTYnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczMzYuMCcgY3k9JzM5JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzkyLjAnIGN5PScyMicgcj0nNi41JyBmaWxsPSdibGFjaycvPjxyZWN0IHg9JzQ5MCcgeT0nMTAnIHdpZHRoPSczMjAnIGhlaWdodD0nMTEyJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM5OTknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J001MTAgMTE0VjI5aDU2VjQ2aDU2VjYzaDU2VjgwaDU2Vjk3aDU2VjExNFonIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PGNpcmNsZSBjeD0nNTM4LjAnIGN5PScyMicgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzU5NC4wJyBjeT0nMzknIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2NTAuMCcgY3k9JzU2JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNzA2LjAnIGN5PSc3Mycgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9Jzc2Mi4wJyBjeT0nOTAnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48dGV4dCB4PSc1MCcgeT0nMjEyJyBmb250LXNpemU9JzQ0JyBmb250LXdlaWdodD0nYm9sZCcgdGV4dC1hbmNob3I9J21pZGRsZSc+MjwvdGV4dD48cmVjdCB4PScxMjAnIHk9JzE0Micgd2lkdGg9JzMyMCcgaGVpZ2h0PScxMTInIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTE0MCAyNDZWMjI5aDU2VjIxMmg1NlYxOTVoNTZWMTc4aDU2VjE2MWg1NlYyNDZaJyBmaWxsPScjZGRkJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzE2OC4wJyBjeT0nMjIyJyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMjI0LjAnIGN5PScyMDUnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyODAuMCcgY3k9JzE4OCcgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzMzNi4wJyBjeT0nMTcxJyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzkyLjAnIGN5PScxNTQnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48cmVjdCB4PSc0OTAnIHk9JzE0Micgd2lkdGg9JzMyMCcgaGVpZ2h0PScxMTInIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTUxMCAyNDZWMTYxaDU2VjE3OGg1NlYxOTVoNTZWMjEyaDU2VjIyOWg1NlYyNDZaJyBmaWxsPScjZGRkJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzUzOC4wJyBjeT0nMTU0JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNTk0LjAnIGN5PScxNzEnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2NTAuMCcgY3k9JzE4OCcgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzcwNi4wJyBjeT0nMjA1JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNzYyLjAnIGN5PScyMjInIHI9JzYuNScgZmlsbD0nYmxhY2snLz48dGV4dCB4PSc1MCcgeT0nMzQ0JyBmb250LXNpemU9JzQ0JyBmb250LXdlaWdodD0nYm9sZCcgdGV4dC1hbmNob3I9J21pZGRsZSc+MzwvdGV4dD48cmVjdCB4PScxMjAnIHk9JzI3NCcgd2lkdGg9JzMyMCcgaGVpZ2h0PScxMTInIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTE0MCAzNzhWMzYxaDU2VjM0NGg1NlYzMjdoNTZWMzEwaDU2VjI5M2g1NlYzNzhaJyBmaWxsPScjZGRkJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzE2OC4wJyBjeT0nMzU0JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMjI0LjAnIGN5PSczMzcnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyODAuMCcgY3k9JzMyMCcgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzMzNi4wJyBjeT0nMzAzJyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzkyLjAnIGN5PScyODYnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48cmVjdCB4PSc0OTAnIHk9JzI3NCcgd2lkdGg9JzMyMCcgaGVpZ2h0PScxMTInIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTUxMCAzNzhWMjkzaDU2VjMxMGg1NlYzMjdoNTZWMzQ0aDU2VjM2MWg1NlYzNzhaJyBmaWxsPScjZGRkJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzUzOC4wJyBjeT0nMjg2JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNTk0LjAnIGN5PSczMDMnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2NTAuMCcgY3k9JzMyMCcgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzcwNi4wJyBjeT0nMzM3JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNzYyLjAnIGN5PSczNTQnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48dGV4dCB4PSc1MCcgeT0nNDc2JyBmb250LXNpemU9JzQ0JyBmb250LXdlaWdodD0nYm9sZCcgdGV4dC1hbmNob3I9J21pZGRsZSc+NDwvdGV4dD48cmVjdCB4PScxMjAnIHk9JzQwNicgd2lkdGg9JzMyMCcgaGVpZ2h0PScxMTInIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTE0MCA1MTBWNDkzaDU2VjQ3Nmg1NlY0NTloNTZWNDQyaDU2VjQyNWg1NlY1MTBaJyBmaWxsPScjZGRkJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzE2OC4wJyBjeT0nNDg2JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMjI0LjAnIGN5PSc0NjknIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyODAuMCcgY3k9JzQ1Micgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzMzNi4wJyBjeT0nNDM1JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzkyLjAnIGN5PSc0MTgnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48cmVjdCB4PSc0OTAnIHk9JzQwNicgd2lkdGg9JzMyMCcgaGVpZ2h0PScxMTInIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTUxMCA1MTBWNDI1aDU2VjQ0Mmg1NlY0NTloNTZWNDc2aDU2VjQ5M2g1NlY1MTBaJyBmaWxsPScjZGRkJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzUzOC4wJyBjeT0nNDE4JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNTk0LjAnIGN5PSc0MzUnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc2NTAuMCcgY3k9JzQ1Micgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzcwNi4wJyBjeT0nNDY5JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNzYyLjAnIGN5PSc0ODYnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48L3N2Zz4=",
+     "ratio": 0.5955,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4OTAgNTMwJyB3aWR0aD0nODkwJyBoZWlnaHQ9JzUzMCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjx0ZXh0IHg9JzUwJyB5PSc4MCcgZm9udC1zaXplPSc0NCcgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjE8L3RleHQ+PHJlY3QgeD0nMTIwJyB5PScxMCcgd2lkdGg9JzMyMCcgaGVpZ2h0PScxMTInIHJ4PScxMicgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLXdpZHRoPScyJy8+PHJlY3QgeD0nMTE0JyB5PSc1JyB3aWR0aD0nMzMyJyBoZWlnaHQ9JzEyMicgcng9JzE4JyBmaWxsPSdub25lJyBzdHJva2U9JyNkMjJmMjcnIHN0cm9rZS13aWR0aD0nNicvPjxwYXRoIGQ9J00xNDAgMTE0Vjk3aDU2VjgwaDU2VjYzaDU2VjQ2aDU2VjI5aDU2VjExNFonIGZpbGw9JyNkZGQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMi41JyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PGNpcmNsZSBjeD0nMTY4LjAnIGN5PSc5MCcgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzIyNC4wJyBjeT0nNzMnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PScyODAuMCcgY3k9JzU2JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzM2LjAnIGN5PSczOScgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzM5Mi4wJyBjeT0nMjInIHI9JzYuNScgZmlsbD0nYmxhY2snLz48cmVjdCB4PSc0OTAnIHk9JzEwJyB3aWR0aD0nMzIwJyBoZWlnaHQ9JzExMicgcng9JzEyJyBmaWxsPSd3aGl0ZScgc3Ryb2tlPScjOTk5JyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNNTEwIDExNFYyOWg1NlY0Nmg1NlY2M2g1NlY4MGg1NlY5N2g1NlYxMTRaJyBmaWxsPScjZGRkJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzIuNScgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzUzOC4wJyBjeT0nMjInIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc1OTQuMCcgY3k9JzM5JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNjUwLjAnIGN5PSc1Nicgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzcwNi4wJyBjeT0nNzMnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3NjIuMCcgY3k9JzkwJyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nNTAnIHk9JzIxMicgZm9udC1zaXplPSc0NCcgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjI8L3RleHQ+PHJlY3QgeD0nMTIwJyB5PScxNDInIHdpZHRoPSczMjAnIGhlaWdodD0nMTEyJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM5OTknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00xNDAgMjQ2VjIyOWg1NlYyMTJoNTZWMTk1aDU2VjE3OGg1NlYxNjFoNTZWMjQ2WicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PScxNjguMCcgY3k9JzIyMicgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzIyNC4wJyBjeT0nMjA1JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMjgwLjAnIGN5PScxODgnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczMzYuMCcgY3k9JzE3MScgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzM5Mi4wJyBjeT0nMTU0JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nNDkwJyB5PScxNDInIHdpZHRoPSczMjAnIGhlaWdodD0nMTEyJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM5OTknIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzQ4NCcgeT0nMTM3JyB3aWR0aD0nMzMyJyBoZWlnaHQ9JzEyMicgcng9JzE4JyBmaWxsPSdub25lJyBzdHJva2U9JyNkMjJmMjcnIHN0cm9rZS13aWR0aD0nNicvPjxwYXRoIGQ9J001MTAgMjQ2VjE2MWg1NlYxNzhoNTZWMTk1aDU2VjIxMmg1NlYyMjloNTZWMjQ2WicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PSc1MzguMCcgY3k9JzE1NCcgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzU5NC4wJyBjeT0nMTcxJyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNjUwLjAnIGN5PScxODgnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3MDYuMCcgY3k9JzIwNScgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9Jzc2Mi4wJyBjeT0nMjIyJyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nNTAnIHk9JzM0NCcgZm9udC1zaXplPSc0NCcgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjM8L3RleHQ+PHJlY3QgeD0nMTIwJyB5PScyNzQnIHdpZHRoPSczMjAnIGhlaWdodD0nMTEyJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM5OTknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00xNDAgMzc4VjM2MWg1NlYzNDRoNTZWMzI3aDU2VjMxMGg1NlYyOTNoNTZWMzc4WicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PScxNjguMCcgY3k9JzM1NCcgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzIyNC4wJyBjeT0nMzM3JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMjgwLjAnIGN5PSczMjAnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczMzYuMCcgY3k9JzMwMycgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzM5Mi4wJyBjeT0nMjg2JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nNDkwJyB5PScyNzQnIHdpZHRoPSczMjAnIGhlaWdodD0nMTEyJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM5OTknIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzQ4NCcgeT0nMjY5JyB3aWR0aD0nMzMyJyBoZWlnaHQ9JzEyMicgcng9JzE4JyBmaWxsPSdub25lJyBzdHJva2U9JyNkMjJmMjcnIHN0cm9rZS13aWR0aD0nNicvPjxwYXRoIGQ9J001MTAgMzc4VjI5M2g1NlYzMTBoNTZWMzI3aDU2VjM0NGg1NlYzNjFoNTZWMzc4WicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PSc1MzguMCcgY3k9JzI4Nicgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzU5NC4wJyBjeT0nMzAzJyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNjUwLjAnIGN5PSczMjAnIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3MDYuMCcgY3k9JzMzNycgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9Jzc2Mi4wJyBjeT0nMzU0JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PHRleHQgeD0nNTAnIHk9JzQ3NicgZm9udC1zaXplPSc0NCcgZm9udC13ZWlnaHQ9J2JvbGQnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjQ8L3RleHQ+PHJlY3QgeD0nMTIwJyB5PSc0MDYnIHdpZHRoPSczMjAnIGhlaWdodD0nMTEyJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM5OTknIHN0cm9rZS13aWR0aD0nMicvPjxyZWN0IHg9JzExNCcgeT0nNDAxJyB3aWR0aD0nMzMyJyBoZWlnaHQ9JzEyMicgcng9JzE4JyBmaWxsPSdub25lJyBzdHJva2U9JyNkMjJmMjcnIHN0cm9rZS13aWR0aD0nNicvPjxwYXRoIGQ9J00xNDAgNTEwVjQ5M2g1NlY0NzZoNTZWNDU5aDU2VjQ0Mmg1NlY0MjVoNTZWNTEwWicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PScxNjguMCcgY3k9JzQ4Nicgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzIyNC4wJyBjeT0nNDY5JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMjgwLjAnIGN5PSc0NTInIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczMzYuMCcgY3k9JzQzNScgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzM5Mi4wJyBjeT0nNDE4JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PHJlY3QgeD0nNDkwJyB5PSc0MDYnIHdpZHRoPSczMjAnIGhlaWdodD0nMTEyJyByeD0nMTInIGZpbGw9J3doaXRlJyBzdHJva2U9JyM5OTknIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J001MTAgNTEwVjQyNWg1NlY0NDJoNTZWNDU5aDU2VjQ3Nmg1NlY0OTNoNTZWNTEwWicgZmlsbD0nI2RkZCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnLz48Y2lyY2xlIGN4PSc1MzguMCcgY3k9JzQxOCcgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9JzU5NC4wJyBjeT0nNDM1JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nNjUwLjAnIGN5PSc0NTInIHI9JzYuNScgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSc3MDYuMCcgY3k9JzQ2OScgcj0nNi41JyBmaWxsPSdibGFjaycvPjxjaXJjbGUgY3g9Jzc2Mi4wJyBjeT0nNDg2JyByPSc2LjUnIGZpbGw9J2JsYWNrJy8+PC9zdmc+"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

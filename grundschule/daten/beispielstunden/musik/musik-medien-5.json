@@ -1,0 +1,529 @@
+{
+ "thema": "musik/musik-medien",
+ "titel": "Klipp, klapp! Kommt das Pferd näher oder läuft es weg?",
+ "kurz": "Ganz ohne Bild hören die Kinder, wie ein Pferd kommt und wegläuft. Mit Stimme, Händen und Hufeisenkarten führen sie eigene Ritte im Ohrenkino auf.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "musik/genau-hoeren",
+  "musik/klanggeschichten"
+ ],
+ "plan": {
+  "grobziel": "Mit Stimme und Händen Hufschläge imitieren, dabei allmählich lauter und leiser werden und so Nähe und Ferne hörbar machen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-5",
+    "t": "mit ihrer Stimme Stimmungen und Schallereignisse imitieren"
+   }
+  },
+  "kinderziel": "Heute lasse ich mit Stimme und Händen ein Pferd kommen und wieder weglaufen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören ohne Hinschauen",
+     "mass": "mit einem Armzeichen",
+     "inhalt": "das Näherkommen und Weglaufen eines Pferdes",
+     "op": "anzeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Zeichen: Hand am Ohr oder Arm weit weg",
+     "erw": "mit fließender Armbewegung, die jede Veränderung mitmacht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim gemeinsamen Sprechen und Patschen von „klipp, klapp“",
+     "mass": "ohne plötzlichen Sprung und im gleichen Tempo",
+     "inhalt": "das Lauterwerden und Leiserwerden",
+     "op": "gestalten"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Weg zur Mitte als Hilfe für die Lautstärke",
+     "erw": "im Stehen, nur nach dem Finger auf den Hufeisenkarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Hufeisenkarten in der Gruppe",
+     "mass": "in einer gut hörbaren Reihenfolge",
+     "inhalt": "einen Ritt",
+     "op": "legen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Karten, vom kleinen zum großen Hufeisen oder umgekehrt",
+     "erw": "mit fünf bis sieben Karten und einer stillen Wiese"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Ohrenkino",
+     "mass": "mit den Wörtern „lauter“ und „leiser“",
+     "inhalt": "den gehörten Ritt",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Pferd kommt …“ oder „Das Pferd läuft …“",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das unsichtbare Pferd",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Heute gibt es Kino ohne Bild. Macht die Augen zu oder schaut auf den Boden.“\nKlopft hinter den Kindern mit zwei leeren Bechern im Wechsel auf einen Tisch, gleichmäßig wie Hufe: erst ganz leise, dann immer lauter, dann wieder leiser, bis nichts mehr zu hören ist.\nFragt: „Wer war das? Was hat es gemacht?“ Zeigt erst dann das Bild vom Pferd und danach die Becher: „So machen es Geräuschemacher beim Film.“\nWiederholt den Ritt: „Zeigt mit dem Arm, wo das Pferd ist.“\nNennt das Ziel: „Heute macht ihr selbst so ein Ohrenkino.“",
+    "kinder": "Lauschen, ohne hinzuschauen.\nSagen zum Beispiel: „Ein Pferd“, „Es ist gekommen“, „Dann war es weg.“\nStaunen über die Becher.\nHalten die Hand ans Ohr, wenn das Pferd nah ist, und strecken den Arm aus, wenn es weit weg ist.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bild vom Pferd"
+     },
+     {
+      "typ": "frei",
+      "name": "2 leere Joghurtbecher und ein Tisch hinter den Kindern"
+     }
+    ],
+    "kommentar": "Weil es nichts zu sehen gibt, muss die Lautstärke die Geschichte erzählen. Die Becher zeigen, dass ein Geräusch auch von etwas ganz anderem kommen kann. Das macht Mut, gleich selbst eines zu erfinden."
+   },
+   {
+    "phase": "Das Lied vom Reiter",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Singt „Hoppe, hoppe Reiter“ vor, dann Zeile für Zeile zum Nachsingen. Patscht dazu abwechselnd mit beiden Händen.\nSagt: „Das ist ein altes Quatschlied. Nach ‚Sumpf‘ ist es kurz still, dann kommt der Plumps.“\nFragt: „Am Anfang ist der Reiter weit weg. Beim Plumps ist er direkt vor uns. Wie klingt dann unser Lied?“\nZeigt beim Singen mit beiden Händen, wie laut es wird: eng zusammen heißt leise, weit auseinander heißt laut.\nErinnert: „Laut singen heißt nicht schreien. Und lauter heißt nicht schneller.“",
+    "kinder": "Singen jede Zeile nach, dann das ganze Lied, und patschen dazu.\nSchlagen vor: „Erst leise und dann immer lauter.“\nSingen das Lied zweimal so. Beim Plumps lassen sie sich nach vorn fallen und fangen sich mit den Händen auf den Knien ab.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Hoppe, hoppe Reiter“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Liedtext für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Das Lied läuft auf den Plumps zu. Darum lässt es sich gut von leise nach laut singen, und die kurze Stille davor macht den Schluss spannend."
+   },
+   {
+    "phase": "Wir sind die Pferde",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     1
+    ],
+    "lehrer": "Heftet drei Hufeisenkarten an und lässt sie benennen: kleines Hufeisen „weit weg“, mittleres „näher“, großes „ganz nah“.\nStellt die halbe Klasse an die Wand: „Sprecht ‚klipp, klapp‘ und patscht dazu, bei jedem Schritt eine Silbe. Geht acht Schritte zur Mitte. Mit jedem Schritt wird es ein bisschen lauter.“ Danach umdrehen, acht Schritte zurück und dabei leiser werden.\nTauscht die Hälften.\nLegt zuletzt den Finger auf die Karten: „Auf jeder Karte klingt es viermal: klipp, klapp, klipp, klapp.“",
+    "kinder": "Eine Hälfte geht, spricht und patscht, die andere hört zu und zeigt mit dem Arm mit.\nHalten das gleiche Tempo und ändern nur die Lautstärke.\nFolgen dem Finger auf den Karten: klein leise, groß laut, jede Karte vier Schläge.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Hufeisenkarten für die Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "freie Fläche für acht Schritte"
+     }
+    ],
+    "kommentar": "Der Weg macht aus laut und leise eine Bewegung ohne Sprung. Erst wenn der Körper das kennt, steht das Hufeisen auf der Karte für etwas."
+   },
+   {
+    "phase": "Unser Ritt",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     3,
+     2
+    ],
+    "lehrer": "Gibt jeder Vierergruppe Hufeisenkarten und zwei Becher und macht einen Auftrag vor: „Legt eine Reihe. Ein Kind fährt mit dem Finger, ein Kind klopft mit den Bechern, zwei sprechen und patschen ‚klipp, klapp‘.“\nLässt nach jedem Durchgang die Aufgaben im Kreis weiterwandern.\nGeht herum und fragt: „Kommt euer Pferd oder läuft es weg? Woran hören wir das?“\nErinnert mit der Hand am Ohr an die leisen Stellen.",
+    "kinder": "Legen ihre Karten von links nach rechts und einigen sich auf einen Ritt.\nSpielen nach dem Finger, auf jeder Karte vier Schläge. Verschieben Karten, wenn der Ritt noch nicht gut klingt.\nÜben viermal, sodass jedes Kind einmal den Finger führt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Hufeisenkarten für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 leere Joghurtbecher"
+     }
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Drei Karten legen: klein, mittel, groß oder umgekehrt. Die Lehrkraft spricht beim ersten Mal mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fünf bis sieben Karten legen: Das Pferd kommt und läuft wieder fort. Auf der Wiesenkarte frisst es, dann ist es vier Schläge lang still."
+     }
+    ],
+    "auftrag": [
+     "7 Minuten",
+     "Legt einen Ritt und spielt ihn nach dem Finger.",
+     "Zu viert, die Aufgaben wandern weiter",
+     "Auftragskarten mit Bildzeichen, Lehrkraft",
+     "Fertig, wenn jedes Kind einmal mit dem Finger geführt hat.",
+     "Kontrolle: Alle spielen gleichzeitig leise und laut.",
+     "Hufeisenkarten auf dem Tisch"
+    ],
+    "kommentar": "Die Karten lassen sich verschieben, bis der Klang stimmt. So probieren die Kinder, ohne etwas aufschreiben zu müssen."
+   },
+   {
+    "phase": "Vorstellung im Ohrenkino",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Bittet das Publikum: „Augen zu oder auf den Boden schauen. Nur der Arm darf mitgehen.“\nLässt die Gruppen nacheinander an einem Tisch hinter dem Publikum spielen. Drei Karten klingen zweimal, längere Ritte einmal.\nFragt nach jedem Ritt ein Kind: „Was hat das Pferd gemacht? Woran hast du es gehört?“\nHält danach die Hufeisenkarten der Gruppe hoch.",
+    "kinder": "Spielen ihren Ritt gemeinsam nach dem Finger.\nZeigen im Publikum mit dem Arm mit.\nSagen: „Es kam näher, weil es lauter wurde“, „In der Mitte war es still, da hat es gefressen.“\nVergleichen mit den Karten. Die nächste Gruppe steht schon leise auf.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Hufeisenkarten für die Gruppen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tisch und Platz hinter dem Publikum, 2 Becher"
+     }
+    ],
+    "kommentar": "Das Publikum prüft nur mit den Ohren. Die Gruppe erfährt dadurch, ob ihr Ritt wirklich zu hören war."
+   },
+   {
+    "phase": "Reflexion: Was erzählt laut und leise?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Legt das kleine und das große Hufeisen in die Mitte: „Was erzählt das kleine Hufeisen? Was erzählt das große?“\nFragt: „Was hast du schon gehört, bevor du es gesehen hast?“\nLässt den Daumen zeigen: „Ich kann ein Pferd kommen und weglaufen lassen.“\nSingt mit allen noch einmal das Lied vom Reiter. Danach reitet er mit „klipp, klapp“ davon, bis nichts mehr zu hören ist.",
+    "kinder": "Sagen: „Klein heißt leise und weit weg“, „Groß heißt laut und nah.“\nErzählen zum Beispiel vom Müllauto, vom Flugzeug oder von Schritten auf der Treppe.\nZeigen den Daumen, singen und werden beim „klipp, klapp“ immer leiser.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Hufeisenkarten für die Tafel"
+     },
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Hoppe, hoppe Reiter“"
+     }
+    ],
+    "kommentar": "Eigene Beispiele lösen das Gelernte vom Pferd. Der leise Abgang führt in die Ruhe."
+   }
+  ],
+  "material": "Freie Fläche für acht Schritte, ein Tisch und Platz hinter dem Publikum\nJe Vierergruppe: 1 Satz Hufeisenkarten, 1 Satz Auftragskarten, 2 leere Joghurtbecher\nLehrkraft: 2 leere Joghurtbecher, Tafel oder Boden für die großen Hufeisenkarten",
+  "notizen": "Beteiligung\n– Niemand spielt oder singt allein. Wer nicht vorführen möchte, führt mit dem Finger, hält die Karten oder bleibt im Publikum.\n– Wer die Augen nicht schließen mag, schaut auf den Boden.\n– Es wird nichts aufgenommen. Die Stunde geht ganz ohne Gerät, deshalb ist auch keine Einwilligung nötig.\nPlan B\n– Keine Becher: mit den Händen auf die Oberschenkel patschen oder mit den Fingerknöcheln auf den Tisch klopfen.\n– Wenig Platz: am Platz auf der Stelle gehen und dabei lauter und leiser werden.\n– Zeit knapp: Drei Gruppen führen vor, die anderen in den nächsten Tagen zur Begrüßung.\nErwartetes Ergebnis\n– Klein, mittel, groß heißt „kommt näher“, groß, mittel, klein heißt „läuft weg“. Eine Wiese in der Mitte heißt vier stille Schläge.\nTöne für die Lehrkraft\n– Das Lied steht in der App in D-Dur, Anfangston a'. Tiefster Ton d', höchster Ton h'. Nach „Sumpf“ sind drei Schläge still.\nSicherheit\n– Beim Gehen Augen auf und Abstand halten. Die Becher nicht direkt an einem Ohr klopfen.",
+  "sachanalyse": "Hören, ohne zu sehen\n– Geräusche erzählen mit: Hört man eine Tür quietschen, weiß man, dass jemand hereinkommt, auch ohne die Person zu sehen [[mudtonf 1]]\n– Beim Film erzeugt ein Geräuschemacher künstlich Geräusche, die zur Handlung passen [[mudtonf 1]]\n– Ein Geräusch muss nicht vom echten Vorbild stammen. Hufschlag lässt sich zum Beispiel mit Kokosnussschalen nachahmen [[mucaxdg 17]]\n– Ein Hörspiel bringt eine Geschichte nur mit Klang auf die Bühne, mit verschiedenen Stimmen, Geräuschen und Musik [[mudlsahs 3]]\n– Neben den Klängen gehört auch die Stille zu den Mitteln, mit denen gestaltet wird [[mudtonf 1]]\nNah und fern\n– Schallwellen breiten sich in der Luft mit mehr als 300 Metern in der Sekunde aus [[mudtonf 1]]\n– Schwankt beim Aufnehmen mit dem Smartphone der Abstand zur sprechenden Person, ändert sich die Lautstärke stark [[mudtenac 5]]\n– Mit zwei Ohren lässt sich die Richtung eines Geräuschs erkennen, weil es das eine Ohr etwas früher erreicht [[muaubah 6]]\nLauter, leiser und aufgeschrieben\n– Klänge können allmählich lauter oder leiser werden, zum Beispiel wenn jemand vorbeigeht [[mudgoll 8]]\n– Schon in Klasse 1 und 2 können Kinder eigene Zeichen für Klänge erfinden und aus Karten ein Stück legen [[muaschil 51]]\n– Die Reihenfolge solcher Karten lässt sich beim Erproben leicht ändern [[muaschil 51]]",
+  "lernvoraussetzungen": "Die Kinder singen kurze Lieder nach, patschen gleichmäßig mit und kennen die Wörter laut und leise. Lesen und Schreiben sind nicht nötig, die Karten zeigen nur Hufeisen und Bildzeichen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "laut und leise unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "auf ein Zeichen gemeinsam beginnen und aufhören",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in einer Vierergruppe abwechseln",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Erwartete Schwierigkeit: Beim Lauterwerden wird das Pferd auch schneller."
+    },
+    {
+     "t": "Erwartete Schwierigkeit: Die Lautstärke springt von leise zu laut, statt langsam zu wachsen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Karten in klarer Reihe und Mitsprechen der Lehrkraft für Kinder, die Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Hin- und Rückweg mit stiller Wiese für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "„lauter“ und „leiser“ immer zusammen mit dem Handzeichen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Mit leisem Patschen beginnen und zwischen den Durchgängen Ruhe lassen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "14 leere Joghurtbecher sammeln: 2 für jede der sechs Gruppen und 2 für die Lehrkraft",
+    "tage": 7
+   },
+   {
+    "t": "Hufeisenkarten und Auftragskarten drucken und schneiden, je Gruppe in einen Umschlag legen",
+    "tage": 1
+   },
+   {
+    "t": "Den Ritt mit den Bechern üben: Sind die leisesten Schläge im Sitzkreis noch gerade zu hören?",
+    "tage": 1
+   },
+   {
+    "t": "Freie Fläche für acht Schritte räumen, Becher auf einen Tisch hinter dem Sitzkreis stellen und zudecken",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bild vom Pferd",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Pferd",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/pferd.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Liedtext für die Lehrkraft",
+    "art": "text",
+    "text": "Hoppe, hoppe Reiter\nText und Melodie: Volksweise\n\nweit weg, leise:\nHoppe, hoppe Reiter,\nwenn er fällt, dann schreit er,\n\nnäher, etwas lauter:\nfällt er in den Graben,\nfressen ihn die Raben,\n\nganz nah, laut:\nfällt er in den Sumpf,\n(drei Schläge still)\nmacht der Reiter Plumps!"
+   },
+   {
+    "id": "k3",
+    "name": "Hufeisenkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "weit weg",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g transform='translate(32 32) scale(0.3) translate(-32 -32)'><path d='M20 56C4 34 10 9 32 9S60 34 44 56' fill='none' stroke='black' stroke-width='11'/></g></svg>"
+     },
+     {
+      "v": "näher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g transform='translate(32 32) scale(0.6) translate(-32 -32)'><path d='M20 56C4 34 10 9 32 9S60 34 44 56' fill='none' stroke='black' stroke-width='11'/></g></svg>"
+     },
+     {
+      "v": "ganz nah",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g transform='translate(32 32) scale(1) translate(-32 -32)'><path d='M20 56C4 34 10 9 32 9S60 34 44 56' fill='none' stroke='black' stroke-width='11'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Hufeisenkarten für die Gruppen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g transform='translate(32 32) scale(0.3) translate(-32 -32)'><path d='M20 56C4 34 10 9 32 9S60 34 44 56' fill='none' stroke='black' stroke-width='11'/></g></svg>",
+      "n": 2
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g transform='translate(32 32) scale(0.6) translate(-32 -32)'><path d='M20 56C4 34 10 9 32 9S60 34 44 56' fill='none' stroke='black' stroke-width='11'/></g></svg>",
+      "n": 2
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g transform='translate(32 32) scale(1) translate(-32 -32)'><path d='M20 56C4 34 10 9 32 9S60 34 44 56' fill='none' stroke='black' stroke-width='11'/></g></svg>",
+      "n": 2
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 54h52M14 54q0-14-6-22M22 54q2-18-1-32M32 54V16M42 54q-2-18 1-32M50 54q0-14 6-22'/></svg>",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Legen",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "2 Spielen",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "3 Tauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Pferde unterwegs",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Teilt die Klasse in zwei Hälften links und rechts und führt jede mit einer Hand. Hand hoch heißt nah und laut, Hand tief heißt weit weg und leise.\nLässt ein Pferd lauter werden, während das andere leiser wird.\nFragt eine kleine Hörgruppe in der Mitte: „Welches Pferd kommt? Welches läuft weg?“",
+   "kinder": "Schauen auf ihre Hand und spielen „klipp, klapp“ danach.\nDie Hörgruppe zeigt mit jedem Arm ein Pferd mit und erklärt, was sie gehört hat.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Ritte früh gelungen sind. Zwei gegenläufige Bewegungen verlangen genaues Hören und verbinden Lautstärke mit Richtung."
+  },
+  "dida": {
+   "exemplar": "Das Pferd steht für alles, was man hört, bevor man es sieht: Schritte, ein Zug, ein Umzug mit Musik. Hufschläge eignen sich gut, weil sie immer gleich weitergehen. So bleibt nur die Lautstärke als Nachricht übrig.",
+   "gegenwart": "Kinder können am Klang hören, dass jemand die Treppe heraufkommt oder das Müllauto um die Ecke biegt. Auch in Hörgeschichten folgen sie Figuren, die sie nicht sehen. Meist geschieht das nebenbei, heute achten sie genau darauf.",
+   "zukunft": "Wer Nähe und Ferne hörbar machen kann, hat ein Mittel für Klanggeschichten, Hörspiele und vertonte Bilder. Später wird beim Aufnehmen wichtig, wie weit jemand vom Gerät entfernt ist. Auch die Zeichen für lauter und leiser knüpfen an die Hufeisenkarten an.",
+   "struktur": "Drei Dinge gehören zusammen: der Weg des Pferdes, die Lautstärke und die Größe des Hufeisens. Kommt das Pferd näher, wächst der Klang und das Hufeisen wird größer. Das Tempo bleibt dabei gleich. Aus der Reihenfolge der Karten entsteht eine kleine Geschichte, und die Stille auf der Wiese ist ein Teil davon.",
+   "zugang": "Das Kino ohne Bild macht neugierig, und die Auflösung mit den Bechern überrascht. Der Arm antwortet, bevor ein Kind Worte finden muss. Danach geht der ganze Körper den Weg des Pferdes, erst dann kommen die Karten.",
+   "reduktion": "Ausgewählt ist nur der Zusammenhang von Nähe und Lautstärke. Warum Schall mit der Entfernung schwächer wird, bleibt offen, ebenso Geräte und Fachwörter für die Lautstärke. Dass auch ein fernes Geräusch laut sein kann, etwa ein Donner, wird nur aufgegriffen, wenn ein Kind es sagt. Für dasselbe Pferd, das gleich kräftig auftritt, stimmt die Regel.",
+   "methodik": "Hören, gehen, legen, aufführen: Jede Stufe nimmt eine Stütze weg. Ein Arbeitsblatt würde die Kinder vom Klingen abhalten, die Karten bleiben dagegen in Bewegung. Eine fertige Aufnahme von Hufschlägen läge nahe, doch mit Bechern und Stimme merken die Kinder, dass sie das Geräusch selbst machen können.",
+   "diff": "Alle legen und spielen einen Ritt. Basis hat drei Hufeisen in einer Richtung, Erweitert baut Hin- und Rückweg mit stiller Wiese. Entschieden wird bei den acht Schritten: Gruppen, bei denen die Lautstärke gleichmäßig wächst, bekommen gleich alle sieben Karten.",
+   "schwierig": "Das Pferd wird beim Lauterwerden schneller: anhalten, vier Schläge vorsprechen und im gleichen Schlag neu beginnen. Aus laut wird Schreien: nur die Hände lauter werden lassen und „klipp, klapp“ flüstern. Die Lautstärke springt: noch einmal acht Schritte gehen und nach jedem Schritt nur ein wenig zugeben."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören ohne Hinschauen mit einem Armzeichen das Näherkommen und Weglaufen eines Pferdes anzeigen.",
+   "Die Schülerinnen und Schüler können beim gemeinsamen Sprechen und Patschen von „klipp, klapp“ ohne plötzlichen Sprung und im gleichen Tempo das Lauterwerden und Leiserwerden gestalten.",
+   "Die Schülerinnen und Schüler können mit Hufeisenkarten in der Gruppe in einer gut hörbaren Reihenfolge einen Ritt legen.",
+   "Die Schülerinnen und Schüler können nach dem Ohrenkino mit den Wörtern „lauter“ und „leiser“ den gehörten Ritt beschreiben."
+  ]
+ },
+ "blaetter": []
+}

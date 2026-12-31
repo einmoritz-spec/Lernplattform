@@ -1,0 +1,462 @@
+{
+ "thema": "musik/sprechverse-rap",
+ "titel": "Der Sprechzug: leise, laut, langsam, schnell",
+ "kurz": "Ein Zugvers wird zum Sprechstück: Vier Gruppen wählen für ihre Station Lautstärke und Tempo mit Zeichenkarten.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Sprechstück vom Zug mit drei Stufen der Lautstärke und des Tempos gemeinsam gestalten und vortragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "eine Dreistufigkeit in Dynamik (leise – mittel – laut) und Tempo (langsam – mittel – schnell) beim Musizieren anwenden"
+   }
+  },
+  "kinderziel": "Heute lasse ich mit meiner Stimme einen Zug fahren: leise, laut, langsam und schnell.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören von zwei Fassungen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "Unterschiede in Lautstärke und Tempo",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „leise“, „laut“, „langsam“, „schnell“",
+     "erw": "mit einem Grund, warum es zum Zug passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Chor",
+     "mass": "zum gepatschten Schlag deutlich und ohne Schreien",
+     "inhalt": "den Zugvers",
+     "op": "sprechen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Strophe der eigenen Gruppe",
+     "erw": "mit allen vier Strophen auswendig"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe mit Zeichenkarten",
+     "mass": "passend zum Inhalt der Strophe",
+     "inhalt": "Lautstärke und Tempo",
+     "op": "festlegen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Auswahl aus zwei vorgelegten Karten",
+     "erw": "mit einem Wechsel innerhalb der Strophe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Aufführung der ganzen Fahrt",
+     "mass": "nach den gewählten Karten",
+     "inhalt": "die eigene Strophe",
+     "op": "vortragen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "im Gruppenchor",
+     "erw": "mit einem Körperklang zur Fahrt und dem Einsatzzeichen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Zweimal derselbe Satz",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spricht die erste Strophe ganz eintönig und gleich schnell. Wartet.\nSpricht sie noch einmal: fängt leise und langsam an und wird dann lauter und schneller.\nFragt: „Was war beim zweiten Mal anders? Woran hast du den Zug gehört?“\nHeftet die sechs Zeichenkarten an die Tafel und spricht zu jeder ein Wort in dieser Art.",
+    "kinder": "Hören zu und machen leise Zuggeräusche mit den Händen.\nAntworten: „Es wurde lauter.“, „Es ging schneller, wie ein Zug.“\nZeigen auf die passende Karte und sprechen „schu“ in dieser Art nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten für Lautstärke und Tempo"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vorlesetext der Zugfahrt"
+     }
+    ],
+    "kommentar": "Der Gegensatz macht beide Merkmale hörbar, bevor die Wörter dafür gebraucht werden. Erst danach bekommen sie ein Zeichen."
+   },
+   {
+    "phase": "Der Zug lernt sprechen",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Patscht vier Schläge je Zeile und spricht jede Strophe einmal vor. Die Klasse spricht Zeile für Zeile nach.\nHält die Karte „leise“, „mittel“ oder „laut“ hoch und lässt die erste Strophe so sprechen. Ebenso „langsam“, „mittelschnell“, „schnell“.\nVereinbart: Offene Hand heißt Stopp. „Laut“ ist kräftig, aber nie geschrien.",
+    "kinder": "Sprechen Zeile für Zeile nach und patschen.\nPassen Stimme und Tempo an die hochgehaltene Karte an.\nStoppen bei der offenen Hand.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Strophenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten für Lautstärke und Tempo"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vorlesetext der Zugfahrt"
+     }
+    ],
+    "kommentar": "Alle erproben die Stufen gemeinsam, bevor jede Gruppe selbst entscheidet. So weiß jedes Kind, wie sich die Karten anhören."
+   },
+   {
+    "phase": "Jede Gruppe gestaltet eine Station",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet vier Gruppen und gibt jeder eine Strophenkarte und sechs Zeichenkarten.\nSagt: „Sucht zu eurer Strophe eine Karte für die Lautstärke und eine für das Tempo. Legt sie darunter. Übt dreimal mit Flüsterstimme und einmal richtig.“\nLiest jeder Gruppe die Strophe vor.\nFragt: „Warum passt das zu eurer Station?“",
+    "kinder": "Lesen oder hören die Strophe und sprechen sie mehrmals.\nProbieren zwei Karten aus und entscheiden.\nSagen zum Beispiel: „Im Tunnel hallt es, wir sind laut.“\nÜben den gemeinsamen Anfang: Ein Kind zählt „eins, zwei, drei, vier“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Strophenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten für Lautstärke und Tempo"
+     }
+    ],
+    "kommentar": "Die Wahl zwingt dazu, den Inhalt der Strophe mit dem Klang zu verbinden. Die Flüsterprobe hält den Raum arbeitsfähig.",
+    "auftrag": [
+     "12 Minuten",
+     "Gebt eurer Strophe eine Lautstärke und ein Tempo.",
+     "In vier Gruppen",
+     "Strophenkarte, Zeichenkarten, Lehrkraft liest vor",
+     "Fertig, wenn zwei Karten liegen und alle zusammen sprechen.",
+     "Probevortrag am Tisch, die Lehrkraft hört zu",
+     "Station der Zugfahrt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe wählt je Merkmal zwischen zwei Karten, die die Lehrkraft vorlegt, und spricht die Strophe im Chor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe wechselt mitten in der Strophe, zum Beispiel erst leise, dann laut, und ergänzt einen Körperklang, etwa Hände reiben."
+     }
+    ]
+   },
+   {
+    "phase": "Die ganze Fahrt",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Stellt die Gruppen in der Reihenfolge 1 bis 4 auf und legt die Strophenkarten mit den Zeichen vor die Gruppen.\nSagt: „Ich hebe die Hand, ihr zählt still bis vier, dann fahrt ihr los.“\nLässt die Fahrt zweimal aufführen.\nFragt nach dem ersten Mal: „Bei welcher Station habt ihr die Karte am deutlichsten gehört?“",
+    "kinder": "Sprechen ihre Strophe und hören den anderen zu.\nNennen eine Station: „Bei Station 4 war es wirklich leise.“\nFahren ein zweites Mal ohne Unterbrechung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Strophenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten für Lautstärke und Tempo"
+     }
+    ],
+    "kommentar": "Die zweite Aufführung gibt Gelegenheit, die Rückmeldung gleich umzusetzen. Die Reihenfolge der Stationen trägt das Stück ohne Dirigat."
+   },
+   {
+    "phase": "Reflexion: Wie ist unser Zug gefahren?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Was passiert mit einem Stück, wenn alles gleich laut und gleich schnell ist?“\nSagt: „Zeig mit dem Daumen: Konnte man bei unserer Gruppe hören, was wir gewählt haben?“\nLässt drei Kinder ein Beispiel aus dem Alltag nennen, wo man leise oder schnell spricht.\nSpricht zum Schluss mit allen leise die Bahnhofsstrophe.",
+    "kinder": "Antworten: „Dann ist es langweilig.“, „Man merkt den Tunnel nicht.“\nZeigen mit dem Daumen.\nNennen: Flüstern in der Bücherei, schnell rufen auf dem Hof.\nSprechen die letzte Strophe leise und langsam.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vorlesetext der Zugfahrt"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem eintönigen Anfang macht klar, was die Gestaltung bewirkt. Das leise Ende beruhigt die Klasse vor dem Wechsel."
+   }
+  ],
+  "material": "Vier Strophenkarten (mittel) und 1 Satz Strophenkarten für die Tafel\n4 Sätze Zeichenkarten (je 6) und 1 Satz für die Tafel, Magnete\nKeine Instrumente nötig",
+  "notizen": "Plan B\n– Lärm zu groß: Gruppen proben nacheinander auf dem Flur vor der Tür oder nur mit Flüsterstimme.\n– Zeit knapp: nur einmal aufführen.\nOrganisation\n– Stopp-Zeichen: offene Hand. Laut heißt kräftig, nie schreien.\n– Wer nicht vortragen will, hält die Zeichenkarte hoch.\nErwartete Ergebnisse\n– Abfahrt: langsam, anfangs leise. Freie Fahrt: schnell. Tunnel: laut. Bahnhof: langsam und leise. Andere Wahlen gelten, wenn die Gruppe sie begründet.",
+  "sachanalyse": "Sprechen als Musik\n– Sprechgesang ist rhythmisches Sprechen, das dem Tonfall der Sprache folgt und dem Gesang nahesteht [[mubsrsg]]\n– Sprechen mehrere gemeinsam denselben Text, entsteht ein Sprechchor [[mubsrchor]]\n– Der Rhythmus ergibt sich aus der Betonung von Zählzeiten, aus den Tonlängen und aus dem Tempo [[mucrhyth]]\nSprechrhythmus im Deutschen\n– Deutsch ist eine akzentzählende Sprache: Der Rhythmus richtet sich nach den betonten Silben [[mubsrrhyt]]\n– Je mehr unbetonte Silben aufeinander folgen, desto eher werden sie verkürzt und abgeschliffen [[mubsrtakt]]\n– Ein Zungenbrecher ist meist eine Wort- oder Satzfolge, die wegen sehr ähnlicher Wörter vor allem bei schnellem Aufsagen schwer auszusprechen ist [[mubsrzung]]\nGestalten mit Kindern\n– Kinder gestalten kurze Sprechstücke gemeinsam, mit deutlicher Aussprache und ohne die Stimme anzustrengen [[mudflpm 14]]\n– Beim Arrangieren helfen eindeutige Zeichen für Beginn und Ende [[muawege 9]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Zeilen nachsprechen, lesen einfache Sätze mit Hilfe und arbeiten in Gruppen nach einem Auftrag. Zugfahren kennen sie aus Erzählungen, Bildern oder eigenem Erleben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "zu einem gepatschten Schlag nachsprechen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "leise, laut, langsam und schnell als Wörter verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "sich in einer Gruppe auf eine Wahl einigen",
+     "kb": "selbst",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Schnell und laut werden für dasselbe gehalten."
+    },
+    {
+     "t": "Beim leisen Sprechen wird zugleich langsamer gesprochen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgelegte Kartenauswahl und Vorlesen für Kinder mit wenig Leseerfahrung",
+     "art": "diff"
+    },
+    {
+     "t": "Wechsel innerhalb der Strophe und Körperklang für sichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die vier Wörter leise, laut, langsam, schnell mit Zeichen sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppen vorher festlegen und Karten bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Strophenkarten und Zeichenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Die vier Strophen selbst zum Patschen laut sprechen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Strophenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "1 Abfahrt\nKoffer rein und Türen zu,\nunser Zug fährt: schu, schu, schu.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Freie Fahrt\nSchneller, schneller durch das Feld,\nschneller saust kein Zug der Welt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Tunnel\nDurch den Tunnel, tief und lang,\ndrinnen hallt der Räderklang.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Bahnhof\nLangsam rollt der Zug, und nun\ndarf die Lok im Bahnhof ruhn.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='6' fill='black'/></svg>"
+     },
+     {
+      "v": "mittel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='14' fill='black'/></svg>"
+     },
+     {
+      "v": "laut",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26' fill='black'/></svg>"
+     },
+     {
+      "v": "langsam",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M25 18l14 14-14 14'/></svg>"
+     },
+     {
+      "v": "mittelschnell",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M16 18l14 14-14 14'/><path d='M34 18l14 14-14 14'/></svg>"
+     },
+     {
+      "v": "schnell",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 18l14 14-14 14'/><path d='M25 18l14 14-14 14'/><path d='M42 18l14 14-14 14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Vorlesetext der Zugfahrt",
+    "art": "text",
+    "text": "Vier Schläge je Zeile. Die großgeschriebenen Silben liegen auf dem Schlag.\n\n1 Abfahrt\nKOFfer REIN und TÜren ZU,\nUNser ZUG fährt: SCHU, schu, SCHU.\n\n2 Freie Fahrt\nSCHNELler, SCHNELler DURCH das FELD,\nSCHNELler SAUST kein ZUG der WELT.\n\n3 Tunnel\nDURCH den TUNnel, TIEF und LANG,\nDRINnen HALLT der RÄderKLANG.\n\n4 Bahnhof\nLANGsam ROLLT der ZUG, und NUN\nDARF die LOK im BAHNhof RUHN."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der verdrehte Zug",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt tauschen wir: Ein Kind hält zwei Karten hoch, alle sprechen die Abfahrt genau so.“\nFragt: „Passt das noch zur Abfahrt?“",
+   "kinder": "Sprechen die Strophe in der gezeigten Art, etwa laut und schnell.\nVergleichen und sagen, welche Wahl besser passt.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Zeichenkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Aufführung früh fertig ist. Unpassende Wahlen zeigen, dass Lautstärke und Tempo die Bedeutung eines Textes verändern."
+  },
+  "dida": {
+   "gegenwart": "Kinder wechseln ständig die Stimme: flüstern beim Vorlesen, rufen beim Fangen, erzählen Zuggeräusche nach. In dieser Stunde wird aus diesem Verhalten eine Entscheidung, die man planen und zeigen kann.",
+   "zukunft": "Die drei Stufen werden später mit Fachzeichen für Dynamik und Tempo benannt. Auch beim Vorlesen und beim Spielen auf Instrumenten greifen die Kinder auf die Frage zurück, wie laut und wie schnell etwas sein soll.",
+   "struktur": "Lautstärke und Tempo sind zwei voneinander unabhängige Merkmale: Leise kann schnell sein, laut kann langsam sein. Der gleichmäßige Schlag bleibt die Ordnung, auch wenn er bei „schnell“ rascher läuft. Die Wahl hängt vom Inhalt der Strophe ab.",
+   "exemplar": "Die Zugfahrt steht für jedes Sprechstück, in dem der Klang erzählt: Gewitter, Schnecke oder Markt. Wer an ihr gelernt hat, Lautstärke und Tempo bewusst zu wählen, kann das auf Lieder und Gedichte übertragen.",
+   "zugang": "Zweimal derselbe Text, einmal eintönig und einmal lebendig, weckt die Frage, was den Unterschied macht. Die Geschichte vom Zug gibt jeder Stufe einen Grund.",
+   "reduktion": "Ausgewählt sind je drei Stufen. Übergänge wie allmähliches Lauterwerden kommen nur für schnelle Gruppen vor, Fachzeichen und italienische Wörter bleiben weg. Die Stufen sind relativ gemeint, das genügt fürs Musizieren in Klasse 2.",
+   "methodik": "Alle vier Strophen werden erst im Chor gesprochen, damit jede Gruppe das ganze Stück kennt. Die Karten liegen sichtbar unter der Strophe und ersetzen eine lange Erklärung. Instrumente wären reizvoll, lenken aber von der Stimme ab, um die es geht.",
+   "diff": "Alle sprechen den Zugvers und gestalten eine Station. Basis: zwei vorgelegte Karten je Merkmal, Vorlesen durch die Lehrkraft. Erweitert: Wechsel innerhalb der Strophe und Körperklang. Entschieden wird beim Chorsprechen: Wer die Zeilen noch nicht hält, bekommt die Basis.",
+   "schwierig": "Gruppen rufen beim „laut“: an die Vereinbarung erinnern und mit kräftiger Stimme vormachen. Schnell wird undeutlich: langsamer beginnen und jedes Wort mit dem Mund deutlich formen. Uneinigkeit über die Karten: beide Wahlen ausprobieren und dann abstimmen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören von zwei Fassungen mit eigenen Worten Unterschiede in Lautstärke und Tempo beschreiben.",
+   "Die Schülerinnen und Schüler können im Chor zum gepatschten Schlag deutlich und ohne Schreien den Zugvers sprechen.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit Zeichenkarten passend zum Inhalt der Strophe Lautstärke und Tempo festlegen.",
+   "Die Schülerinnen und Schüler können bei der Aufführung der ganzen Fahrt nach den gewählten Karten die eigene Strophe vortragen."
+  ]
+ },
+ "blaetter": []
+}

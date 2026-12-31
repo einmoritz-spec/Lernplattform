@@ -1,0 +1,581 @@
+{
+ "thema": "musik/komponisten",
+ "titel": "Eine Melodie, zwei Texte: Wie unsere Hymne entstand",
+ "kurz": "Die Kinder singen einen neuen Text auf eine alte Melodie und klären mit Jahreszahlen, wer Musik und Text der Nationalhymne schrieb.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Nationalhymne als Teil des musikalischen Kulturguts beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-mu-19",
+    "t": "Kinder- und Volkslieder als Teil des musikalischen Kulturguts erkennen, z. B. das Rennsteiglied, die Nationalhymne (BNE) (BO) (DB)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wer die Musik und wer den Text unserer Hymne geschrieben hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am gesungenen Beispiel",
+     "mass": "mit den Wörtern „Melodie“ und „Text“",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "was sich an einem Lied ändern kann und was gleich bleibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Gleich ist …, neu ist …“",
+     "erw": "mit einem eigenen neuen Textanfang auf dieselbe Melodie"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mithilfe des Textes",
+     "mass": "richtig",
+     "inhalt": "Komponist, Textdichter und Jahr den beiden Liedern",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit markierten Namen im Text",
+     "erw": "ohne Hilfe und mit Kontrolle am Zeitstrahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Jahreszahlen vom Zeitstrahl",
+     "mass": "rechnerisch richtig",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "dass Haydn und Hoffmann nicht zusammengearbeitet haben können"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Zahlen 1809 und 1841 und einem Satzanfang",
+     "erw": "mit beiden Zeitabständen und dem Zweck der ersten Fassung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand von drei Zeitkarten",
+     "mass": "mit der passenden Jahreszahl",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "welche Strophe die Nationalhymne ist und seit wann das festgelegt ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten von 1952 und 1991 in der Hand",
+     "erw": "mit dem Abstand zum Jahr 1841"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Alte Melodie, neuer Text",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt mit der Klasse die erste Strophe von „Summ, summ, summ“ aus dem Liederbuch der App.\nSingt dann zur selben Melodie den neuen Text von der Karte vor, danach alle zusammen.\nFragt: „Was ist gleich geblieben? Was ist neu?“\nZeigt im Liederbuch die Zeile unter dem Titel: „Den Text von ‚Summ, summ, summ‘ schrieb Hoffmann von Fallersleben. Von ihm stammt auch der Text, aus dem unsere Nationalhymne kommt. Hat er auch die Musik geschrieben?“",
+    "kinder": "Singen das bekannte Lied.\nHören den neuen Text und singen mit.\nAntworten: „Gleich ist die Melodie, neu ist der Text.“\nVermuten und stimmen mit Handzeichen ab: ja oder nein.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Summ, summ, summ“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Neuer Text zum Mitsingen"
+     }
+    ],
+    "kommentar": "Das Umtexten ist genau der Vorgang, der hinter der Hymne steckt. Wer es selbst gesungen hat, kann Melodie und Text danach auch bei Haydn trennen."
+   },
+   {
+    "phase": "Erarbeitung: Wer schrieb was?",
+    "min": 15,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Liest den Text auf dem Blatt vor und klärt „vertont“: Musik zu einem Gedicht schreiben.\nSagt: „Löst Aufgabe 1 und 2 allein und vergleicht. Bei Aufgabe 3 antwortet ihr Ben mit Jahreszahlen.“\nFragt am Tisch: „Lebte Haydn 1841 noch? Woran siehst du das?“\nLässt zwei Antworten an Ben vorlesen und löst die Frage vom Einstieg auf.\nSingt mit allen beim Wechsel in den Kinositz noch einmal den neuen Text vom Anfang.",
+    "kinder": "Lesen mit.\nFüllen die Tabelle aus, zeichnen M, H und T ein und rechnen: 44 Jahre und 32 Jahre.\nZeigen am Zeitstrahl: „Er starb 1809, der Text kam 1841.“\nLesen vor: „Haydn hat den Text nie gelesen.“\nSingen und gehen im Grundschlag zum neuen Platz.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unsere Hymne: Wer schrieb die Musik, wer den Text?"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Hilfe für Aufgabe 3"
+     }
+    ],
+    "kommentar": "Der Zeitstrahl macht aus einer Meinung einen Beweis: Zwischen Haydns Tod und dem Text liegen 32 Jahre.",
+    "auftrag": [
+     "12 Minuten",
+     "Fülle die Tabelle aus, zeichne ein, rechne und antworte Ben.",
+     "Allein, nach Aufgabe 2 mit dem Nachbarkind vergleichen",
+     "Text auf dem Blatt, Hilfekarte",
+     "Fertig, wenn die Antwort an Ben mindestens eine Jahreszahl enthält.",
+     "Mit dem Nachbarkind, Aufgabe 2 an der Tafel",
+     "Blatt „Unsere Hymne: Wer schrieb was?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Im Text sind die drei Namen Haydn, Haschka und Hoffmann von Fallersleben markiert. Für Aufgabe 3 liegt die Hilfekarte bereit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich in Aufgabe 3 erklären, für wen Haydns Melodie zuerst gedacht war."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Welche Strophe ist die Hymne?",
+    "min": 12,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Das Lied der Deutschen hat mehrere Strophen. Zur Nationalhymne gehört nur die dritte. Sie beginnt mit ‚Einigkeit und Recht und Freiheit‘.“\nSpielt die Melodie an, wenn eine eigene Aufnahme der Hymne vorhanden ist: nur die dritte Strophe oder eine Fassung ohne Gesang. Sonst summt sie den Anfang. Wer mag, summt beim zweiten Mal mit.\nGibt jedem Paar die drei Zeitkarten und stellt die Fragen von der Fragenkarte.\nHängt die großen Jahreszahlen an die Tafel und ergänzt mit der Klasse das Tafelbild.",
+    "kinder": "Sprechen die Anfangsworte nach.\nHören zu und zeigen mit der Hand, ob die Melodie steigt oder fällt. Wer mag, summt mit.\nÜberlegen kurz allein, suchen dann zu zweit die passende Karte und halten sie hoch.\nÜbernehmen den Merksatz auf die Rückseite des Blatts.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeitkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fragen und Lösungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "wenn vorhanden: eigene Aufnahme der Hymne, nur dritte Strophe oder ohne Gesang"
+     }
+    ],
+    "kommentar": "Drei Jahreszahlen reichen, um zu zeigen, dass die Hymne vereinbart wurde und nicht von selbst entstand. Die Karten in der Hand beteiligen alle Paare zugleich.",
+    "auftrag": [
+     "6 Minuten",
+     "Sucht zu jeder Frage die Karte mit der Antwort.",
+     "Erst allein, dann zu zweit",
+     "Zeitkarten",
+     "Fertig, wenn alle drei Fragen beantwortet sind.",
+     "Karten gleichzeitig hochhalten",
+     "Fragen zur dritten Strophe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zuerst nur die Karten 1952 und 1991 vergleichen: Welche spricht von Veranstaltungen, welche von der Festlegung?"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ausrechnen, wie viele Jahre nach 1841 die Karten 1922 und 1991 liegen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Drei Namen, ein Lied",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3,
+     4
+    ],
+    "lehrer": "Zeigt auf das Kinderziel: „Wer schrieb die Musik, wer den Text?“\nNennt Aussagen, die Klasse zeigt den Daumen: „Haydn schrieb die Melodie.“ „Hoffmann und Haydn trafen sich dafür.“ „Die dritte Strophe ist die Hymne.“\nFragt: „Welche Jahreszahl hat dich überzeugt?“\nSingt zum Abschluss noch einmal den neuen Text zu „Summ, summ, summ“.",
+    "kinder": "Antworten: „Die Musik Haydn, den Text Hoffmann von Fallersleben.“\nZeigen Daumen hoch, runter, hoch und begründen die zweite Antwort.\nNennen zum Beispiel 1809 oder 1841.\nSingen mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Neuer Text zum Mitsingen"
+     }
+    ],
+    "kommentar": "Die falsche Aussage in der Mitte zeigt, ob die Zeitfolge sitzt. Das Lied vom Anfang erinnert daran, wie eine Melodie einen neuen Text bekommt."
+   }
+  ],
+  "material": "Je Kind: Blatt „Unsere Hymne: Wer schrieb die Musik, wer den Text?“, Stift, Lineal\nJe Paar: ein Satz Zeitkarten\nLehrkraft: Tafel, Liederbuch der App an der Tafel oder als Ausdruck\nWenn vorhanden: eigene Aufnahme der Hymne, nur dritte Strophe oder ohne Gesang",
+  "notizen": "Plan B\n– Ohne Aufnahme: Den Anfang der Melodie summen oder auf einem Instrument spielen. Die Stunde gelingt auch ganz ohne Hymnenklang.\n– Ohne digitale Tafel: „Summ, summ, summ“ auswendig singen, die Angabe zum Textdichter vorlesen.\nErwartete Ergebnisse\n– 1841 minus 1797 sind 44 Jahre, 1841 minus 1809 sind 32 Jahre.\n– Zusatz: 1922 liegt 81 Jahre, 1991 liegt 150 Jahre nach 1841.\nUmgang mit dem Thema\n– Gehört oder gesungen wird nur die dritte Strophe. Text und Noten der Hymne sind nicht Teil des Materials.\n– Fragt ein Kind nach der ersten Strophe: „Sie gehört nicht zur Hymne. Von 1933 bis 1945 sollte nur sie gesungen werden und gleich im Anschluss ein Lied der Nationalsozialisten.“\n– Niemand muss mitsingen oder aufstehen. Kinder mit anderen Hymnen dürfen davon erzählen.",
+  "sachanalyse": "Melodie und Text\n– Die Melodie stammt von Joseph Haydn: 1796/97 vertonte er zu Ehren von Kaiser Franz II. ein Gedicht von Leopold Haschka, „Gott erhalte Franz, den Kaiser“ [[mublwhym 32]]\n– Zum ersten Mal erklang diese Hymne am 12. Februar 1797, dem Geburtstag des Kaisers, im Wiener Burgtheater [[mudndhay 1]]\n– Haydn starb am 31. Mai 1809 in Wien [[mudndhay 1]]\n– Den Text „Das Lied der Deutschen“ schrieb August Heinrich Hoffmann von Fallersleben 1841 auf Helgoland [[mublwhym 32]]\n– Am 5. Oktober 1841 wurde das Lied in Hamburg zum ersten Mal öffentlich gesungen [[mublwhym 33]]\n– Bei Musik mit Text kommt zum Komponisten der Textdichter hinzu [[mudtextd 1]]\nVom Lied zur Nationalhymne\n– Reichspräsident Friedrich Ebert bestimmte das Deutschlandlied am 11. August 1922 zur Hymne der Weimarer Republik [[mud1922 1]]\n– Von 1933 bis 1945 sollte nur die erste Strophe gesungen werden, an sie schloss sich das nationalsozialistische „Horst-Wessel-Lied“ an [[mublwhym 33]]\n– 1952 bat Bundeskanzler Adenauer den Bundespräsidenten Heuss, das Lied anzuerkennen, bei staatlichen Veranstaltungen sollte die dritte Strophe gesungen werden. Heuss stimmte am 2. Mai zu [[mudhym52 1]]\n– Die DDR hatte eine eigene Hymne, „Auferstanden aus Ruinen“ [[mublwhym 33]]\n– 1991 legten Bundespräsident von Weizsäcker und Bundeskanzler Kohl in einem Briefwechsel fest, dass die dritte Strophe die Nationalhymne ist [[mublwhym 34]]\n– Die dritte Strophe beginnt mit den Worten „Einigkeit und Recht und Freiheit“ [[mudpoetz 1]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sachtexte selbstständig und rechnen mit vierstelligen Jahreszahlen. Ein Zeitstrahl ist bekannt. Das Lied „Summ, summ, summ“ können viele auswendig, sonst wird es kurz vorgesungen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Jahreszahlen am Zeitstrahl eintragen und voneinander abziehen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "eine bekannte Melodie in der Gruppe mitsingen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Strophe und Lied unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Mögliche Schwierigkeit: Komponist und Textdichter werden vertauscht, weil beide „das Lied geschrieben“ haben."
+    },
+    {
+     "t": "Mögliche Schwierigkeit: Das ganze Lied wird für die Hymne gehalten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Markierte Namen und Hilfekarte für Aufgabe 3",
+     "art": "diff"
+    },
+    {
+     "t": "Rechnen mit weiteren Jahreszahlen und Zweck der ersten Fassung",
+     "art": "diff"
+    },
+    {
+     "t": "vertonen, Textdichter und Strophe vorab klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Hymne ohne Aufforderung zum Mitsingen oder Aufstehen behandeln",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Zeitkarten drucken und schneiden, je Paar ein Satz",
+    "tage": 1
+   },
+   {
+    "t": "Auf den Blättern für Basis die drei Namen im Text markieren",
+    "tage": 1
+   },
+   {
+    "t": "Neuen Text einmal zur Melodie von „Summ, summ, summ“ probesingen",
+    "tage": 1
+   },
+   {
+    "t": "Wenn eine eigene Aufnahme genutzt wird: vorher ganz anhören und prüfen, dass nur die dritte Strophe oder keine Stimme zu hören ist",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Neuer Text zum Mitsingen",
+    "art": "text",
+    "text": "Melodie: „Summ, summ, summ“\n\nKommt, kommt, kommt,\nkommt und singt mit uns.\nHeute dichten wir die Zeilen,\nwollen sie mit allen teilen.\nKommt, kommt, kommt,\nkommt und singt mit uns."
+   },
+   {
+    "id": "k2",
+    "name": "Zeitkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 13,
+    "liste": [
+     {
+      "v": "1922\nDas Deutschlandlied wird zur Hymne der Weimarer Republik bestimmt."
+     },
+     {
+      "v": "1952\nBei staatlichen Veranstaltungen soll die dritte Strophe gesungen werden."
+     },
+     {
+      "v": "1991\nEs wird festgelegt: Die dritte Strophe ist die Nationalhymne."
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fragen und Lösungen",
+    "art": "text",
+    "text": "1. Wann wurde das Lied zum ersten Mal zur Hymne bestimmt?   1922, durch Reichspräsident Friedrich Ebert\n2. Seit wann soll bei staatlichen Veranstaltungen die dritte Strophe gesungen werden?   1952, Adenauer bat darum, Heuss stimmte zu\n3. Wann wurde festgelegt, dass die dritte Strophe die Nationalhymne ist?   1991, durch von Weizsäcker und Kohl\n\nErweitert\n1922 minus 1841 = 81 Jahre\n1991 minus 1841 = 150 Jahre"
+   },
+   {
+    "id": "k4",
+    "name": "Hilfe für Aufgabe 3",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Haydn starb im Jahr …\nDen Text gab es erst im Jahr …\nDarum können die beiden nicht …"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Nationalhymne\n\nMusik:   Joseph Haydn, 1797 zum ersten Mal zu hören\nText:   Hoffmann von Fallersleben, 1841\n\n1922   Hymne der Weimarer Republik\n1952   dritte Strophe bei staatlichen Veranstaltungen\n1991   festgelegt: Die dritte Strophe ist die Nationalhymne.\n\nMerksatz\nHaydn schrieb die Melodie, Hoffmann später den Text.\nUnsere Nationalhymne ist nur die dritte Strophe."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wir werden Textdichter",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt: „Dichtet die beiden mittleren Zeilen von ‚Summ, summ, summ‘ neu. Jede Zeile hat acht Silben. Klatscht sie mit.“\nLässt zwei Paare vorsingen und fragt: „Wer ist hier Textdichter? Wer hat die Melodie erfunden?“",
+   "kinder": "Schreiben zwei Zeilen und klatschen die Silben.\nSingen vor. Antworten: „Wir haben den Text gedichtet, die Melodie gab es schon.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft oder Zettel"
+    },
+    {
+     "typ": "kl",
+     "ref": "begruessung/liederbuch",
+     "name": "Liederbuch der App: „Summ, summ, summ“"
+    }
+   ],
+   "kommentar": "Die Kinder übernehmen selbst die Rolle des Textdichters. Lohnt sich, wenn das Blatt früh fertig ist, und zeigt, ob Melodie und Text sicher getrennt werden."
+  },
+  "dida": {
+   "exemplar": "Die Hymne steht für viele Lieder, bei denen eine vorhandene Melodie einen neuen Text bekommt. Sie zeigt zugleich, dass ein Lied durch eine Entscheidung zum Zeichen für einen Staat werden kann.",
+   "gegenwart": "Viertklässler hören die Hymne bei Sportübertragungen oder Feiern. Manche kennen den Klang, aber nicht die Menschen dahinter. In der Klasse gibt es oft mehrere Herkunftsländer und damit mehrere Hymnen, auch davon darf erzählt werden.",
+   "zukunft": "Später werden die Zeit der Weimarer Republik, der Nationalsozialismus und die deutsche Teilung im Geschichtsunterricht behandelt. Die Kinder bringen dann schon mit, dass die Hymne eine Geschichte hat und nur die dritte Strophe gilt.",
+   "struktur": "Zwei Bestandteile, Melodie und Text, haben je einen eigenen Urheber und eine eigene Zeit. Die Reihenfolge 1797, 1809, 1841 schließt eine Zusammenarbeit aus. Davon getrennt ist die dritte Frage, wer wann bestimmt hat, was als Hymne gilt.",
+   "zugang": "Die Klasse singt selbst einen neuen Text auf eine vertraute Melodie. So wird das Prinzip im Mund und im Ohr klar. Bens Behauptung klingt zunächst glaubhaft und fordert den Beweis am Zeitstrahl heraus.",
+   "reduktion": "Von der Geschichte bleiben drei Jahre: 1922, 1952 und 1991. Die Zeit von 1933 bis 1945 und die Hymne der DDR stehen in der Sachanalyse und werden auf Nachfrage kurz und sachlich beantwortet. Text und Noten der Hymne werden nicht ausgeteilt, nur die Anfangsworte der dritten Strophe werden genannt.",
+   "methodik": "Zuerst wird gesungen, dann gelesen, weil die Trennung von Melodie und Text so nicht erklärt werden muss. Das Blatt klärt die Urheber, erst danach kommen die Entscheidungen über die Strophe. Umgekehrt würden sich zu viele Jahreszahlen mischen.",
+   "diff": "Alle füllen die Tabelle aus und beantworten Bens Satz. Basis arbeitet mit markierten Namen und Hilfekarte. Erweitert erklärt den ersten Zweck der Melodie und rechnet bis 1991. Entschieden wird nach Aufgabe 2: Wer den Zeitstrahl richtig hat, geht ohne Hilfekarte weiter.",
+   "schwierig": "Wer Komponist und Textdichter vertauscht, summt kurz die Melodie und spricht dann nur den Text. Hält ein Kind alle Strophen für die Hymne, hilft die Karte von 1991. Kommen abwertende Bemerkungen über andere Länder, wird ruhig nachgefragt und klargestellt: Jede Hymne verdient Respekt."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am gesungenen Beispiel mit den Wörtern „Melodie“ und „Text“ beschreiben, was sich an einem Lied ändern kann und was gleich bleibt.",
+   "Die Schülerinnen und Schüler können mithilfe des Textes richtig Komponist, Textdichter und Jahr den beiden Liedern zuordnen.",
+   "Die Schülerinnen und Schüler können mit Jahreszahlen vom Zeitstrahl rechnerisch richtig begründen, dass Haydn und Hoffmann nicht zusammengearbeitet haben können.",
+   "Die Schülerinnen und Schüler können anhand von drei Zeitkarten mit der passenden Jahreszahl erklären, welche Strophe die Nationalhymne ist und seit wann das festgelegt ist."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Hymne: Wer schrieb die Musik, wer den Text?",
+   "s": {
+    "titel": "Unsere Hymne: Wer schrieb was?",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "**1797** erklang in Wien ein Lied für Kaiser Franz: „Gott erhalte Franz, den Kaiser“. Joseph Haydn hatte dafür ein Gedicht von Leopold Haschka vertont.\n**1809** starb Haydn.\n**1841** schrieb Hoffmann von Fallersleben auf der Insel Helgoland einen neuen Text: „Das Lied der Deutschen“. Man singt ihn zu Haydns Melodie.\nHeute ist die dritte Strophe dieses Liedes unsere **Nationalhymne**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Fülle die Tabelle aus.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Kaiserlied",
+       "Lied der Deutschen"
+      ],
+      [
+       "Jahr",
+       "[1797]",
+       "[1841]"
+      ],
+      [
+       "Textdichter",
+       "[Leopold Haschka]",
+       "[Hoffmann von Fallersleben]"
+      ],
+      [
+       "Komponist",
+       "[Joseph Haydn]",
+       "[Joseph Haydn]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "kh": 7,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "48,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Zeichne drei Pfeile an den Zeitstrahl: **M** für die Melodie, **H** für Haydns Tod, **T** für den neuen Text. Rechne danach.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzcwIDI0NScgd2lkdGg9JzE3NzAnIGhlaWdodD0nMjQ1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PGxpbmUgeDE9JzMwJyB5MT0nMTUwJyB4Mj0nMTc0NScgeTI9JzE1MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzE3NDUnIHkxPScxNTAnIHgyPScxNzIwJyB5Mj0nMTM2JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48bGluZSB4MT0nMTc0NScgeTE9JzE1MCcgeDI9JzE3MjAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxsaW5lIHgxPSc2MCcgeTE9JzEyMCcgeDI9JzYwJyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nODcuNScgeTE9JzEzNicgeDI9Jzg3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMTUnIHkxPScxMzYnIHgyPScxMTUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDIuNScgeTE9JzEzNicgeDI9JzE0Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTcwJyB5MT0nMTM2JyB4Mj0nMTcwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTk3LjUnIHkxPScxMzYnIHgyPScxOTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzIyNScgeTE9JzEzNicgeDI9JzIyNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzI1Mi41JyB5MT0nMTM2JyB4Mj0nMjUyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScyODAnIHkxPScxMzYnIHgyPScyODAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSczMDcuNScgeTE9JzEzNicgeDI9JzMwNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMzM1JyB5MT0nMTIwJyB4Mj0nMzM1JyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nMzYyLjUnIHkxPScxMzYnIHgyPSczNjIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzM5MCcgeTE9JzEzNicgeDI9JzM5MCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzQxNy41JyB5MT0nMTM2JyB4Mj0nNDE3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc0NDUnIHkxPScxMzYnIHgyPSc0NDUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc0NzIuNScgeTE9JzEzNicgeDI9JzQ3Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTAwJyB5MT0nMTM2JyB4Mj0nNTAwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTI3LjUnIHkxPScxMzYnIHgyPSc1MjcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzU1NScgeTE9JzEzNicgeDI9JzU1NScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzU4Mi41JyB5MT0nMTM2JyB4Mj0nNTgyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc2MTAnIHkxPScxMjAnIHgyPSc2MTAnIHkyPScxODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicvPjxsaW5lIHgxPSc2MzcuNScgeTE9JzEzNicgeDI9JzYzNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNjY1JyB5MT0nMTM2JyB4Mj0nNjY1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNjkyLjUnIHkxPScxMzYnIHgyPSc2OTIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzcyMCcgeTE9JzEzNicgeDI9JzcyMCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9Jzc0Ny41JyB5MT0nMTM2JyB4Mj0nNzQ3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc3NzUnIHkxPScxMzYnIHgyPSc3NzUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc4MDIuNScgeTE9JzEzNicgeDI9JzgwMi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nODMwJyB5MT0nMTM2JyB4Mj0nODMwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nODU3LjUnIHkxPScxMzYnIHgyPSc4NTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9Jzg4NScgeTE9JzEyMCcgeDI9Jzg4NScgeTI9JzE4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzkxMi41JyB5MT0nMTM2JyB4Mj0nOTEyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc5NDAnIHkxPScxMzYnIHgyPSc5NDAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc5NjcuNScgeTE9JzEzNicgeDI9Jzk2Ny41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nOTk1JyB5MT0nMTM2JyB4Mj0nOTk1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTAyMi41JyB5MT0nMTM2JyB4Mj0nMTAyMi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTA1MCcgeTE9JzEzNicgeDI9JzEwNTAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMDc3LjUnIHkxPScxMzYnIHgyPScxMDc3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMTA1JyB5MT0nMTM2JyB4Mj0nMTEwNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzExMzIuNScgeTE9JzEzNicgeDI9JzExMzIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzExNjAnIHkxPScxMjAnIHgyPScxMTYwJyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nMTE4Ny41JyB5MT0nMTM2JyB4Mj0nMTE4Ny41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTIxNScgeTE9JzEzNicgeDI9JzEyMTUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMjQyLjUnIHkxPScxMzYnIHgyPScxMjQyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMjcwJyB5MT0nMTM2JyB4Mj0nMTI3MCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzEyOTcuNScgeTE9JzEzNicgeDI9JzEyOTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzEzMjUnIHkxPScxMzYnIHgyPScxMzI1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTM1Mi41JyB5MT0nMTM2JyB4Mj0nMTM1Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTM4MCcgeTE9JzEzNicgeDI9JzEzODAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDA3LjUnIHkxPScxMzYnIHgyPScxNDA3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDM1JyB5MT0nMTIwJyB4Mj0nMTQzNScgeTI9JzE4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzE0NjIuNScgeTE9JzEzNicgeDI9JzE0NjIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE0OTAnIHkxPScxMzYnIHgyPScxNDkwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTUxNy41JyB5MT0nMTM2JyB4Mj0nMTUxNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTU0NScgeTE9JzEzNicgeDI9JzE1NDUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNTcyLjUnIHkxPScxMzYnIHgyPScxNTcyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNjAwJyB5MT0nMTM2JyB4Mj0nMTYwMCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE2MjcuNScgeTE9JzEzNicgeDI9JzE2MjcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE2NTUnIHkxPScxMzYnIHgyPScxNjU1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTY4Mi41JyB5MT0nMTM2JyB4Mj0nMTY4Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTcxMCcgeTE9JzEyMCcgeDI9JzE3MTAnIHkyPScxODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicvPjx0ZXh0IHg9JzYwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTc5MDwvdGV4dD48dGV4dCB4PSczMzUnIHk9JzIyOCcgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4xODAwPC90ZXh0Pjx0ZXh0IHg9JzYxMCcgeT0nMjI4JyBmb250LXNpemU9JzQ0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE4MTA8L3RleHQ+PHRleHQgeD0nODg1JyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTgyMDwvdGV4dD48dGV4dCB4PScxMTYwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTgzMDwvdGV4dD48dGV4dCB4PScxNDM1JyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTg0MDwvdGV4dD48dGV4dCB4PScxNzEwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTg1MDwvdGV4dD48L3N2Zz4=",
+     "ratio": 0.1384,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "bq": {
+      "a": "eigen"
+     },
+     "bilder": [
+      {
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzcwIDI0NScgd2lkdGg9JzE3NzAnIGhlaWdodD0nMjQ1JyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PGxpbmUgeDE9JzMwJyB5MT0nMTUwJyB4Mj0nMTc0NScgeTI9JzE1MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzE3NDUnIHkxPScxNTAnIHgyPScxNzIwJyB5Mj0nMTM2JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzQnLz48bGluZSB4MT0nMTc0NScgeTE9JzE1MCcgeDI9JzE3MjAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNCcvPjxsaW5lIHgxPSc2MCcgeTE9JzEyMCcgeDI9JzYwJyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nODcuNScgeTE9JzEzNicgeDI9Jzg3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMTUnIHkxPScxMzYnIHgyPScxMTUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDIuNScgeTE9JzEzNicgeDI9JzE0Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTcwJyB5MT0nMTM2JyB4Mj0nMTcwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTk3LjUnIHkxPScxMzYnIHgyPScxOTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzIyNScgeTE9JzEzNicgeDI9JzIyNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzI1Mi41JyB5MT0nMTM2JyB4Mj0nMjUyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScyODAnIHkxPScxMzYnIHgyPScyODAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSczMDcuNScgeTE9JzEzNicgeDI9JzMwNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMzM1JyB5MT0nMTIwJyB4Mj0nMzM1JyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nMzYyLjUnIHkxPScxMzYnIHgyPSczNjIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzM5MCcgeTE9JzEzNicgeDI9JzM5MCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzQxNy41JyB5MT0nMTM2JyB4Mj0nNDE3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc0NDUnIHkxPScxMzYnIHgyPSc0NDUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc0NzIuNScgeTE9JzEzNicgeDI9JzQ3Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTAwJyB5MT0nMTM2JyB4Mj0nNTAwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNTI3LjUnIHkxPScxMzYnIHgyPSc1MjcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzU1NScgeTE9JzEzNicgeDI9JzU1NScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzU4Mi41JyB5MT0nMTM2JyB4Mj0nNTgyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc2MTAnIHkxPScxMjAnIHgyPSc2MTAnIHkyPScxODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicvPjxsaW5lIHgxPSc2MzcuNScgeTE9JzEzNicgeDI9JzYzNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNjY1JyB5MT0nMTM2JyB4Mj0nNjY1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nNjkyLjUnIHkxPScxMzYnIHgyPSc2OTIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzcyMCcgeTE9JzEzNicgeDI9JzcyMCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9Jzc0Ny41JyB5MT0nMTM2JyB4Mj0nNzQ3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc3NzUnIHkxPScxMzYnIHgyPSc3NzUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc4MDIuNScgeTE9JzEzNicgeDI9JzgwMi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nODMwJyB5MT0nMTM2JyB4Mj0nODMwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nODU3LjUnIHkxPScxMzYnIHgyPSc4NTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9Jzg4NScgeTE9JzEyMCcgeDI9Jzg4NScgeTI9JzE4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzkxMi41JyB5MT0nMTM2JyB4Mj0nOTEyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc5NDAnIHkxPScxMzYnIHgyPSc5NDAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPSc5NjcuNScgeTE9JzEzNicgeDI9Jzk2Ny41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nOTk1JyB5MT0nMTM2JyB4Mj0nOTk1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTAyMi41JyB5MT0nMTM2JyB4Mj0nMTAyMi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTA1MCcgeTE9JzEzNicgeDI9JzEwNTAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMDc3LjUnIHkxPScxMzYnIHgyPScxMDc3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMTA1JyB5MT0nMTM2JyB4Mj0nMTEwNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzExMzIuNScgeTE9JzEzNicgeDI9JzExMzIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzExNjAnIHkxPScxMjAnIHgyPScxMTYwJyB5Mj0nMTgwJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzYnLz48bGluZSB4MT0nMTE4Ny41JyB5MT0nMTM2JyB4Mj0nMTE4Ny41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTIxNScgeTE9JzEzNicgeDI9JzEyMTUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMjQyLjUnIHkxPScxMzYnIHgyPScxMjQyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxMjcwJyB5MT0nMTM2JyB4Mj0nMTI3MCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzEyOTcuNScgeTE9JzEzNicgeDI9JzEyOTcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzEzMjUnIHkxPScxMzYnIHgyPScxMzI1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTM1Mi41JyB5MT0nMTM2JyB4Mj0nMTM1Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTM4MCcgeTE9JzEzNicgeDI9JzEzODAnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDA3LjUnIHkxPScxMzYnIHgyPScxNDA3LjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNDM1JyB5MT0nMTIwJyB4Mj0nMTQzNScgeTI9JzE4MCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc2Jy8+PGxpbmUgeDE9JzE0NjIuNScgeTE9JzEzNicgeDI9JzE0NjIuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE0OTAnIHkxPScxMzYnIHgyPScxNDkwJyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTUxNy41JyB5MT0nMTM2JyB4Mj0nMTUxNy41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTU0NScgeTE9JzEzNicgeDI9JzE1NDUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNTcyLjUnIHkxPScxMzYnIHgyPScxNTcyLjUnIHkyPScxNjQnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMycvPjxsaW5lIHgxPScxNjAwJyB5MT0nMTM2JyB4Mj0nMTYwMCcgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE2MjcuNScgeTE9JzEzNicgeDI9JzE2MjcuNScgeTI9JzE2NCcgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSczJy8+PGxpbmUgeDE9JzE2NTUnIHkxPScxMzYnIHgyPScxNjU1JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTY4Mi41JyB5MT0nMTM2JyB4Mj0nMTY4Mi41JyB5Mj0nMTY0JyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnLz48bGluZSB4MT0nMTcxMCcgeTE9JzEyMCcgeDI9JzE3MTAnIHkyPScxODAnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nNicvPjx0ZXh0IHg9JzYwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTc5MDwvdGV4dD48dGV4dCB4PSczMzUnIHk9JzIyOCcgZm9udC1zaXplPSc0NCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIGZvbnQtd2VpZ2h0PSdib2xkJz4xODAwPC90ZXh0Pjx0ZXh0IHg9JzYxMCcgeT0nMjI4JyBmb250LXNpemU9JzQ0JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgZm9udC13ZWlnaHQ9J2JvbGQnPjE4MTA8L3RleHQ+PHRleHQgeD0nODg1JyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTgyMDwvdGV4dD48dGV4dCB4PScxMTYwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTgzMDwvdGV4dD48dGV4dCB4PScxNDM1JyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTg0MDwvdGV4dD48dGV4dCB4PScxNzEwJyB5PScyMjgnIGZvbnQtc2l6ZT0nNDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBmb250LXdlaWdodD0nYm9sZCc+MTg1MDwvdGV4dD48bGluZSB4MT0nMjUyLjUnIHkxPSc3MCcgeDI9JzI1Mi41JyB5Mj0nMTQ4JyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzcnLz48dGV4dCB4PScyNTIuNScgeT0nNTYnIGZvbnQtc2l6ZT0nNjAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyBmb250LXdlaWdodD0nYm9sZCc+TTwvdGV4dD48bGluZSB4MT0nNTgyLjUnIHkxPSc3MCcgeDI9JzU4Mi41JyB5Mj0nMTQ4JyBzdHJva2U9J3JnYigyMTAsNDcsMzkpJyBzdHJva2Utd2lkdGg9JzcnLz48dGV4dCB4PSc1ODIuNScgeT0nNTYnIGZvbnQtc2l6ZT0nNjAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyBmb250LXdlaWdodD0nYm9sZCc+SDwvdGV4dD48bGluZSB4MT0nMTQ2Mi41JyB5MT0nNzAnIHgyPScxNDYyLjUnIHkyPScxNDgnIHN0cm9rZT0ncmdiKDIxMCw0NywzOSknIHN0cm9rZS13aWR0aD0nNycvPjx0ZXh0IHg9JzE0NjIuNScgeT0nNTYnIGZvbnQtc2l6ZT0nNjAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J3JnYigyMTAsNDcsMzkpJyBmb250LXdlaWdodD0nYm9sZCc+VDwvdGV4dD48L3N2Zz4=",
+       "ratio": 0.1384
+      }
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Wie viele Jahre liegen zwischen der Melodie und dem neuen Text?",
+       "[44 Jahre]"
+      ],
+      [
+       "Wie viele Jahre war Haydn 1841 schon tot?",
+       "[32 Jahre]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "kh": 8,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "140,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ben sagt: „Haydn und Hoffmann haben unsere Hymne zusammen geschrieben.“ Antworte ihm und begründe mit Jahreszahlen.",
+     "loesung": "Das kann nicht sein. Haydn starb 1809. Den Text schrieb Hoffmann erst 1841, also 32 Jahre später. Haydn hat ihn nie gelesen. Seine Melodie war für ein anderes Lied.",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ],
+   "von": "ab:musik/komponisten#k4"
+  }
+ ]
+}

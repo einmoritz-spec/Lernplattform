@@ -1,0 +1,689 @@
+{
+ "thema": "musik/instrumente-bauen",
+ "titel": "Leise in der Hand, laut auf der Box: unsere Gummigitarren",
+ "kurz": "Die Kinder bauen Gummigitarren, trennen laut von hoch, entdecken die Box als Resonanzkörper und spielen ein eigenes Zupfstück.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Auf einem selbst gebauten Zupfinstrument ein eigenes Stück mit hohen und tiefen, lauten und leisen Tönen gestalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-8",
+    "t": "auf Instrumenten improvisieren (BO),"
+   }
+  },
+  "kinderziel": "Heute baue ich eine Gummigitarre, finde heraus, was sie laut macht, und spiele mit meiner Gruppe ein eigenes Stück.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus einer Box und zwei verschieden großen Gummiringen",
+     "mass": "mit frei schwingenden Saiten",
+     "inhalt": "eine Gummigitarre",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer stabilen Box und vorbereiteten Ringen",
+     "erw": "und mit einem Stift als Steg einen Ring zusätzlich spannen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der eigenen Gitarre",
+     "mass": "durch Ausprobieren und Vergleichen",
+     "inhalt": "die Unterschiede zwischen lauter und höher",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Lauter wird es, wenn …“ und „Höher klingt …“",
+     "erw": "und vorher eine begründete Vermutung zum Steg äußern und prüfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Vergleich eines Rings zwischen den Fingern und über der Box",
+     "mass": "mit dem Wort Resonanzkörper",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum der Ton über der Box lauter ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und den Satz „Die Box schwingt mit“",
+     "erw": "und zusätzlich begründen, warum Gitarren einen hohlen Körper haben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe nach einem eigenen Zupfplan",
+     "mass": "im gemeinsamen Grundschlag",
+     "inhalt": "ein Stück aus acht Schlägen",
+     "op": "spielen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "zunächst mit den ersten vier Schlägen und höchstens einem Wechsel zwischen hoch und tief",
+     "erw": "mit Pausen, laut und leise und einem Einsatzzeichen, das ein Kind selbst gibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Fast nichts und plötzlich laut",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Spannt ohne ein Wort einen Ring zwischen Daumen und Zeigefinger und zupft. Alle müssen ganz still sein.\nSpannt denselben Ring über die offene Box und zupft gleich stark.\nWiederholt beides und fragt: „Was habt ihr gehört? Woran könnte das liegen?“\nHält die Vermutungen an der Tafel fest.\nSagt: „Heute baut ihr Gitarren und spielt darauf ein Stück.“",
+    "kinder": "Lauschen mit geschlossenen Augen.\nSagen: „Mit der Box ist es lauter.“\nVermuten: „Die Box ist wie ein Lautsprecher“, „Da drin ist Platz.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Gummiring, 1 offene Kunststoffbox"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Gegensatz bei gleicher Kraft stellt die Vorstellung in Frage, dass lauter nur mit mehr Kraft geht. Die Vermutungen bleiben stehen und werden am Ende geprüft."
+   },
+   {
+    "phase": "Ich baue meine Gummigitarre",
+    "min": 16,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die Baukarten: Ring auswählen, mit dem Partnerkind spannen, Gesicht weg, zupfen.\nVerteilt Boxen und je einen großen und einen kleineren gleich dicken Ring.\nPrüft, ob beide Ringe fest sitzen und frei schwingen.\nWer fertig ist, klebt die Box bunt, ohne die Ringe zu verdecken.",
+    "kinder": "Spannen zu zweit: eines hält die Box, eines zieht den Ring darüber.\nZupfen beide Ringe und hören.\nSchieben bei Bedarf den Stift als Steg bereit.\nSchmücken die Seiten der Box.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 stabile Kunststoffbox ohne Deckel, 1 großer und 1 kleinerer Gummiring, 1 Stift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Baukarten Gummigitarre"
+     },
+     {
+      "typ": "thema",
+      "ref": "musik/instrumente-bauen?abschnitt=versuche",
+      "name": "Bauanleitungen der Themenseite"
+     }
+    ],
+    "kommentar": "Zwei Ringe gleicher Dicke sorgen dafür, dass der Unterschied vom Spannen kommt. Das Spannen zu zweit verhindert, dass Ringe wegschnellen.",
+    "auftrag": [
+     "13 Minuten",
+     "Spanne zwei Ringe über deine Box.",
+     "Zu zweit, jedes für die eigene Gitarre",
+     "Baukarten",
+     "Fertig, wenn beide Ringe klingen.",
+     "Partnerkind zupft und hört",
+     "Gummigitarre"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt eine Box mit glattem Rand und zwei Ringe, die schon passend ausgesucht sind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählt die Ringe selbst aus und probiert, wo der Steg den höchsten Ton gibt."
+     }
+    ]
+   },
+   {
+    "phase": "Klangforscher: lauter oder höher?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Versuch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die Forscherkarten aus und erklärt die Reihenfolge: erst vermuten, dann probieren, dann sagen.\nVereinbart das Stopp-Zeichen und die Flüsterlautstärke beim Forschen.\nGeht von Gruppe zu Gruppe und fragt: „Was hast du verändert? Was ist gleich geblieben?“",
+    "kinder": "Zupfen schwach und stark und schauen dem Ring zu.\nVergleichen den großen und den kleinen Ring.\nSchieben den Stift unter einen Ring.\nLassen einen Ring zwischen den Fingern und über der Box klingen.\nSagen: „Stark zupfen ist lauter, aber nicht höher.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gummigitarren, je Kind 1 loser Ring für den Fingervergleich"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Forscherkarten"
+     }
+    ],
+    "kommentar": "Jede Karte ändert nur eine Sache, so lassen sich laut und hoch auseinanderhalten. In der Gruppe prüfen mehrere Ohren dasselbe.",
+    "auftrag": [
+     "11 Minuten",
+     "Vermutet, probiert und sagt, was ihr hört.",
+     "In der Vierergruppe, eine Karte nach der anderen",
+     "Forscherkarten",
+     "Fertig, wenn vier Karten erledigt sind.",
+     "Jede Gruppe nennt einen Satz",
+     "Forscherkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zupft, schaut und sagt den Satz mit den Satzanfängen der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest die Karten vor, hält die Vermutung fest und begründet mit „Die Box schwingt mit“."
+     }
+    ]
+   },
+   {
+    "phase": "Zupf-Echo und freies Spiel",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Vormachen"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Spricht und zupft vier Schläge: „tief, tief, hoch, Pause“. Die Klasse antwortet gleich.\nWeitere Muster: „hoch, hoch, tief, tief“ und „tief, hoch, tief, Pause“, erst leise, dann laut.\nZählt „eins, zwei, drei, vier“ in Gehtempo und hebt die Arme zum Stopp.\nLässt Paare eine freie Frage-und-Antwort spielen.",
+    "kinder": "Hören, sprechen mit und zupfen das Muster nach.\nSpielen zu zweit: eines erfindet vier Schläge, das andere antwortet.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gummigitarren"
+     }
+    ],
+    "kommentar": "Das gemeinsame Zählen legt den Grundschlag für das Gruppenstück. Im freien Antworten probieren die Kinder eigene Muster aus, ohne sie gleich aufschreiben zu müssen."
+   },
+   {
+    "phase": "Unser Zupfstück: planen und üben",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Teilt die Blätter aus und spielt an der Tafel ein Beispiel für vier Schläge vor.\nGibt jeder Gruppe einen Platz mit Abstand.\nGeht herum und lässt spielen: „Wer gibt das Zeichen zum Anfangen?“\nErinnert an leise Übung und an das Stopp-Zeichen.",
+    "kinder": "Füllen zuerst den Ankreuzteil aus.\nPlanen gemeinsam acht Schläge und laut oder leise.\nÜben mit Zählen, erst langsam.\nWählen ein Kind, das den Einsatz gibt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Zupfstück"
+     },
+     {
+      "typ": "frei",
+      "name": "Gummigitarren"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der Plan mit acht Feldern macht das Erfundene wiederholbar. So wird aus Probieren ein Stück, das alle in der Gruppe gleich spielen.",
+    "auftrag": [
+     "15 Minuten",
+     "Plant acht Schläge und übt sie zusammen.",
+     "In der Vierergruppe",
+     "Blatt, Muster vom Zupf-Echo",
+     "Fertig, wenn das Stück zweimal gleich klingt.",
+     "Gruppe spielt es der Nachbargruppe leise vor",
+     "Zupfplan auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielt in der Gruppe mit, plant die Schläge 1 bis 4 mit höchstens einem Wechsel und wiederholt sie bei 5 bis 8."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant alle acht Schläge mit Pausen und gibt selbst den Einsatz."
+     }
+    ]
+   },
+   {
+    "phase": "Konzert der Zupfgruppen",
+    "min": 16,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erklärt den Höreauftrag: „Zeigt nach jedem Stück mit den Händen: Wo war es laut? Wo hoch?“\nLässt die Gruppen nacheinander spielen. Wer nicht vorne spielen will, darf am Platz mitzählen.\nSorgt nach jedem Stück für zwei Rückmeldungen: „Mir hat gefallen …“, „Ich habe gehört …“.",
+    "kinder": "Spielen ihr Stück mit Einsatz und Schluss.\nHören zu und zeigen, wo es laut und hoch war.\nGeben Rückmeldung mit dem Satzanfang.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gummigitarren"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Zupfstück"
+     }
+    ],
+    "kommentar": "Ein fester Höreauftrag lässt auch die Zuhörenden arbeiten. Die Rückmeldung nennt Hörbares statt nur „schön“."
+   },
+   {
+    "phase": "Reflexion: Warum ist die Box lauter?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt die Vermutungen vom Anfang und spannt den Ring noch einmal zwischen die Finger, dann über die Box.\nFragt: „Was schwingt jetzt alles?“\nErgänzt im Tafelbild: Die Box schwingt mit. Sie ist ein Resonanzkörper.\nLässt ins Blatt die letzte Aufgabe schreiben oder mündlich sagen.",
+    "kinder": "Antworten: „Das Gummi und die Box.“\nVergleichen mit ihrer Vermutung.\nSchreiben oder sagen: „Die Box schwingt mit, darum ist es lauter.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Zupfstück"
+     }
+    ],
+    "kommentar": "Die Erklärung kommt, nachdem alle das Phänomen selbst gehört haben. So hat das Fachwort etwas, das es benennt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Mitschwingen mit der Tischplatte",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Zupft erst in der Luft. Stellt dann die Gitarre fest auf den Tisch und legt ein Ohr nah an die Platte. Was ändert sich?“",
+   "kinder": "Zupfen mit und ohne Tischkontakt, legen das Ohr behutsam an die Platte und vergleichen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Gummigitarren, Tische"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Konzert früh endet. Die Kinder übertragen das Mitschwingen auf einen zweiten Gegenstand."
+  },
+  "material": "Je Kind (24 Kinder): 1 stabile Kunststoffbox ohne Deckel (zum Beispiel leere Eisdose), 2 gleich dicke Gummiringe in zwei Größen, 1 loser Ring, 1 dicker Stift als Steg, buntes Klebeband\nZusammen 72 Gummiringe und etwa 20 als Ersatz, bei einer Latexallergie alle latexfrei\nLehrkraft: 1 Box, 1 Ring, je Kind 1 Bleistift\nJe Gruppe: Forscherkarten, Arbeitsblatt für jedes Kind",
+  "notizen": "Plan B\n– Zu wenige Boxen: Zwei Kinder teilen sich eine Gitarre, eines zupft hoch, eines tief.\n– Keine Ringe: Lineal über die Tischkante, langes und kurzes Ende schnipsen.\nOrganisation und Lautstärke\n– Stopp-Zeichen: beide Arme hoch, Hände flach auf die Ringe, dann ist es still.\n– Geübt wird leise, beim Vorspielen spielt nur eine Gruppe.\nSicherheit\n– Gummiringe nie auf andere richten und nicht fest um Finger wickeln. Beim Spannen und Steg Unterschieben das Gesicht nicht über die Box halten. Rissige Ringe und Boxen mit scharfen Rändern aussortieren.\n– Latexallergie vorher klären, dann bekommt die ganze Klasse latexfreie Ringe.\nErwartetes Ergebnis\n– Stärker zupfen: lauter. Kleinerer oder straffer Ring und Steg: höher. Box: lauter.",
+  "sachanalyse": "Zupfen und Tonhöhe\n– Gummigitarren sind Saitenklinger, bei ihnen schwingen gespannte Saiten [[muahs 1]]\n– Wie hoch ein Gummiband klingt, hängt von seiner Länge und Spannung ab [[boeschl18 126]] [[muaprim 38]]\n– Ein kleinerer Ring oder ein mit einem Steg straffer gespanntes Gummi klingt höher [[kintsch 11]]\n– Stärkeres Zupfen macht den Ton lauter, aber nicht höher [[boeschl18 126]] [[kintsch 11–12]]\n– Klingt eine Saite aus, wird der Ton leiser, aber nicht tiefer [[kintsch 12]]\nResonanz\n– Ein Resonanzkörper verstärkt durch Mitschwingen die Töne und macht den Klang voller [[kintsch 26]]\n– Überträgt eine Saite ihre Schwingung auf eine Tischplatte, schwingt diese mit und der Ton ist lauter [[boeschl18 127]]\nWas Kinder mitbringen\n– Kinder denken, lauter gehe nur mit mehr Kraft. Bei der Trommel stimmt das, die Verstärkung durch Resonanz erkennen sie aber meist nicht [[boeschl18 133–134]]",
+  "lernvoraussetzungen": "Laut und leise, hoch und tief werden beim Hören unterschieden. Gruppen arbeiten mit kurzen schriftlichen Karten. Das Zählen bis acht im gleichmäßigen Schlag ist aus Klatschspielen bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Forschungsaufträge lesen und befolgen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe auf ein gemeinsames Einzählen achten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "laut und leise, hoch und tief benennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Lauter geht nur, wenn man kräftiger zupft.",
+     "b": [
+      "boeschl18",
+      "133–134"
+     ]
+    },
+    {
+     "t": "Ein lauterer Ton ist auch ein höherer Ton."
+    },
+    {
+     "t": "Die Box ist nur der Halter für die Ringe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorsortierte Ringe und ein Zupfplan über vier Schläge für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Steg-Vermutung und Tischversuch für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter schwingen, mitschwingen, Resonanzkörper an der Tafel sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Boxen über die Eltern sammeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern um leere stabile Kunststoffboxen ohne Deckel bitten",
+    "tage": 14
+   },
+   {
+    "t": "Eine Gitarre bauen und prüfen, welche Ringgrößen über die Box passen und hörbar verschieden klingen",
+    "tage": 3
+   },
+   {
+    "t": "Forscherkarten und Baukarten drucken, Ringe auf Risse prüfen, Latexallergien klären",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Baukarten Gummigitarre",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Nimm eine Box und zwei gleich dicke Ringe.",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "2. Spannt zu zweit. Haltet das Gesicht weg.",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "3. Zupfe beide Ringe. Schwingen sie frei?",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "4. Schmücke die Seiten der Box.",
+      "r": "",
+      "bild": "zeichen:malen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Zwischen den Fingern:   leise\nÜber der Box:              lauter\nUnsere Vermutungen: …\n\nStärker zupfen:           lauter\nKleiner oder straffer:    höher\nDie Box schwingt mit.\nSie ist ein Resonanzkörper."
+   },
+   {
+    "id": "k3",
+    "name": "Forscherkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Zupfe schwach, dann stark. Was ändert sich? Was nicht?",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Vergleiche den großen und den kleinen Ring. Welcher klingt höher?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Schiebe den Stift unter einen Ring. Vermute zuerst, dann zupfe.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Ring zwischen zwei Fingern, dann über der Box. Zupfe gleich stark.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "gegenwart": "Gummiringe und Dosen liegen in vielen Haushalten herum, und Gitarren sehen Drittklässler in Bands, bei Verwandten oder in Videos. Warum ein kleines Gummi über einer Box so viel lauter klingt als in der Hand, haben die meisten nie untersucht.",
+   "zukunft": "Resonanzkörper begegnen wieder bei Gitarre, Geige und Trommel. Das Trennen von Lautstärke und Tonhöhe ist die Grundlage, um Dynamik und Melodie beim Musizieren bewusst zu gestalten und später in Zeichen festzuhalten.",
+   "struktur": "Drei Größen hängen an verschiedenen Ursachen: Die Zupfstärke bestimmt die Lautstärke, die Spannung und Länge des Rings die Tonhöhe, die Box verstärkt durch Mitschwingen. Nur wenn man je eine Sache ändert, lassen sie sich auseinanderhalten.",
+   "exemplar": "Die Gummigitarre zeigt, wie Saiteninstrumente arbeiten: eine gespannte Saite, die angeregt wird, und ein Körper, der mitschwingt. Was hier mit zwei Ringen gelingt, erklärt auch, warum Gitarren einen hohlen Körper haben.",
+   "zugang": "Der Einstieg setzt bei gleicher Kraft zwei verschieden laute Töne nebeneinander. Das irritiert und führt zur Frage. Beantwortet wird sie mit den Händen am eigenen Instrument, nicht durch Erzählen.",
+   "reduktion": "Weggelassen werden Frequenz, Hertz und die Dicke der Saite, weil sie hier nicht sauber untersucht werden können. Von Resonanz wird nur gesagt, dass die Box mitschwingt und den Ton verstärkt. Gespielt wird mit zwei Tonhöhen, nicht mit Tonnamen.",
+   "methodik": "Zuerst bauen, dann forschen, dann gestalten: Erst wer die Stellschrauben kennt, kann sie im eigenen Stück absichtlich nutzen. Das Zupf-Echo liegt dazwischen, damit der Grundschlag steht, bevor die Gruppen selbst planen. Die Erklärung mit Fachwort kommt erst in der Reflexion.",
+   "diff": "Alle bauen, forschen und spielen mit. Basis nutzt vorsortierte Ringe, Satzanfänge und vier Schläge, Erweitert plant acht Schläge mit Pausen, gibt den Einsatz und erklärt das Mitschwingen. Die Lehrkraft entscheidet beim Zupf-Echo, wer noch eine Runde mitsprechen muss, bevor er allein antwortet.",
+   "schwierig": "Ringe schnappen weg oder reißen: immer zu zweit spannen und Ersatz bereithalten. Alle zupfen gleichzeitig: Stopp-Zeichen, dann Gruppen in die Ecken verteilen. Kinder sagen „höher“, wenn sie lauter meinen: denselben Ring schwach und stark zupfen und dazu mit der Hand auf gleicher Höhe zeigen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können aus einer Box und zwei verschieden großen Gummiringen mit frei schwingenden Saiten eine Gummigitarre bauen.",
+   "Die Schülerinnen und Schüler können an der eigenen Gitarre durch Ausprobieren und Vergleichen die Unterschiede zwischen lauter und höher beschreiben.",
+   "Die Schülerinnen und Schüler können am Vergleich eines Rings zwischen den Fingern und über der Box mit dem Wort Resonanzkörper erklären, warum der Ton über der Box lauter ist.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe nach einem eigenen Zupfplan im gemeinsamen Grundschlag ein Stück aus acht Schlägen spielen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Zupfstück",
+   "s": {
+    "titel": "Unser Zupfstück",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** deine Gummigitarre mit zwei Ringen und einen Bleistift.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Zupfe beide Ringe. Kreuze an, was du hörst.",
+     "text": "Die zwei Ringe klingen\n+ verschieden hoch\n- gleich hoch\nWenn ich stärker zupfe, wird der Ton\n+ lauter\n- höher",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 20,
+     "typ": "auswahl",
+     "niveau": 1
+    },
+    {
+     "anw": "Plant euer Stück mit 8 Schlägen. Kreuzt bei hoch oder tief an. Kein Kreuz heißt Pause.",
+     "loesung": "Eigene Lösung. In jeder Spalte steht höchstens ein Kreuz.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Schlag",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7",
+       "8"
+      ],
+      [
+       "hoch",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "tief",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 9,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "28,0,0,0,0,0,0,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wie laut spielt ihr? Schreibt „laut“ oder „leise“ in jedes Feld.",
+     "loesung": "Eigene Lösung.",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Schläge 1 bis 4",
+       "Schläge 5 bis 8"
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Spanne einen Ring zwischen zwei Finger und zupfe. Vergleiche mit dem Ring auf der Box. Erkläre den Unterschied.",
+     "loesung": "Über der Box ist der Ton lauter. Die Box schwingt mit. Sie ist ein Resonanzkörper.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ]
+  }
+ ]
+}

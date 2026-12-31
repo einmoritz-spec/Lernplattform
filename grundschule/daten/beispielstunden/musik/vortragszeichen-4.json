@@ -1,0 +1,661 @@
+{
+ "thema": "musik/vortragszeichen",
+ "titel": "Kuckuck gegen Esel: Eine Strophe, zwei Fassungen",
+ "kurz": "Gruppen wählen für eine Strophe Lautstärke, Tempo und Artikulation, begründen sie aus dem Text und singen zwei Fassungen im Vergleich.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Ein Lied mit Zeichen für Dynamik, Tempo und Artikulation gestalten und vortragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-mu-7",
+    "t": "die gebräuchlichen Symbole und Begriffe für Dynamik, Tempo und Artikulation beim Musizieren anwenden."
+   }
+  },
+  "kinderziel": "Heute entscheide ich mit meiner Gruppe, wie unsere Strophe klingt, und kann sagen, warum.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Vorsingen",
+     "mass": "nach Lautstärke, Tempo und Artikulation getrennt",
+     "inhalt": "die Wirkung einer unpassenden Fassung",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern an der Tafel",
+     "erw": "mit einem Vorschlag für eine passendere Fassung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "mit einem Wort aus dem Liedtext",
+     "inhalt": "die Auswahl der Vortragszeichen",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir singen …, weil im Text … steht.“",
+     "erw": "auch für einen Wechsel innerhalb der Strophe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Plakat",
+     "mass": "an der richtigen Textstelle",
+     "inhalt": "mindestens drei Vortragszeichen",
+     "op": "eintragen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Aufkleben der Zeichenkarten",
+     "erw": "durch eigenes Schreiben von mindestens fünf Zeichen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem eigenen Plakat",
+     "mass": "deutlich hörbar",
+     "inhalt": "die gestaltete Strophe",
+     "op": "singen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Kind, das auf die Zeichen zeigt",
+     "erw": "mit einem dirigierenden Kind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Konzert",
+     "mass": "mit Fachwörtern",
+     "inhalt": "zwei Fassungen derselben Strophe",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "an einem gehörten Unterschied",
+     "erw": "an zwei Unterschieden und ihrer Wirkung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: So klingt doch kein Streit!",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Kündigt an: „Ich singe euch von einem großen Streit.“ Singt die erste Strophe von „Der Kuckuck und der Esel“ sehr leise, langsam und gebunden.\nWartet auf Reaktionen und fragt: „Was passt nicht?“\nSchreibt drei Überschriften an: Lautstärke, Tempo, Artikulation. Ordnet die Antworten ein.\nNennt das Ziel: „Ihr bestimmt heute selbst, wie eine Strophe klingt. Eure Gründe findet ihr im Text.“",
+    "kinder": "Hören zu und wundern sich.\nAntworten zum Beispiel: „Bei einem Streit ist man laut“, „Das klang wie ein Schlaflied“, „Es war viel zu langsam.“\nOrdnen jeden Vorschlag einer Überschrift zu.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Der Kuckuck und der Esel“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die unpassende Fassung reizt zum Widerspruch. Aus dem Widerspruch entstehen die drei Bereiche, mit denen die Gruppen später arbeiten."
+   },
+   {
+    "phase": "Das Lied kennenlernen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Textarbeit"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Singt jede Strophe zeilenweise vor, zunächst ohne besondere Gestaltung.\nKlärt: „hub an“ heißt „fing an“, „fiel ein“ heißt hier „sang mit“.\nFragt zu jeder Strophe: „Was geschieht hier?“\nSingt alle drei Strophen einmal mit der Klasse durch.",
+    "kinder": "Singen Zeile für Zeile nach.\nErzählen: „Zuerst streiten sie, dann schreit der Kuckuck, dann singen beide.“\nSuchen ein Wort, das ihnen den Klang verrät, etwa „Streit“, „schrei’n“ oder „lieblich“.",
+    "medien": [
+     {
+      "typ": "kl",
+      "ref": "begruessung/liederbuch",
+      "name": "Liederbuch der App: „Der Kuckuck und der Esel“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Liedtext für alle"
+     }
+    ],
+    "kommentar": "Erst wenn Melodie und Text sitzen, ist der Kopf frei für das Gestalten. Die Suche nach klingenden Wörtern bereitet die Begründungen vor."
+   },
+   {
+    "phase": "Der Zeichenvorrat",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält nacheinander die Zeichenkarten hoch: „Unter welche Überschrift gehört sie?“\nZeigt jeweils eine Karte je Bereich und singt mit der Klasse die Zeile „Der Kuckuck und der Esel“ in dieser Mischung, zum Beispiel f, schnell und staccato.\nLässt ein Kind aus jedem Bereich eine Karte ziehen: „Geht diese Mischung auch? Probiert es.“",
+    "kinder": "Nennen Bedeutung und Bereich, heften die Karte unter die Überschrift.\nSingen die Zeile in verschiedenen Mischungen.\nMerken, dass sich zum Beispiel leise und schnell verbinden lassen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Zeichen aus den früheren Stunden werden wiederholt und zum ersten Mal kombiniert. So sind die drei Bereiche als unabhängige Regler erfahrbar."
+   },
+   {
+    "phase": "Werkstatt: Unsere Fassung entsteht",
+    "min": 25,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Teilt sechs Gruppen ein. Je zwei Gruppen bekommen dieselbe Strophe und erfahren das voneinander.\nErklärt das Plakat: Textstreifen mit viel Abstand untereinander kleben, die Zeichen darüber setzen.\nFordert nach acht Minuten: „Jetzt steht jede Gruppe auf und singt ihre Strophe einmal.“\nFragt nach: „Welches Wort im Text hat euch darauf gebracht?“",
+    "kinder": "Lesen ihre Strophe und unterstreichen Wörter, die etwas über den Klang verraten.\nLegen Zeichen, singen, hören und legen um.\nEinigen sich, kleben oder schreiben die Zeichen auf und schreiben einen Begründungssatz unter die Strophe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Strophenstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfänge für die Begründung"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A3-Blatt, Klebestift, dicker Stift"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Legen, Singen und Umlegen wechseln sich ab, bis die Fassung klingt. Der Begründungssatz verhindert, dass Zeichen nur zum Schmuck gesetzt werden.",
+    "auftrag": [
+     "22 Minuten",
+     "Wählt Zeichen für eure Strophe, singt sie, verbessert sie und begründet eure Wahl.",
+     "In der Gruppe zu viert mit Aufgaben: Textfinder, Zeichenmeister, Dirigent, Zeitwächter",
+     "Zeichenvorrat an der Tafel, Rückseite der Karten, Satzanfänge",
+     "Fertig, wenn aus jedem Bereich ein Zeichen auf dem Plakat steht und der Begründungssatz geschrieben ist.",
+     "Die Strophe einmal genau nach dem Plakat singen",
+     "Plakat „Unsere Fassung“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt drei Karten, aus jedem Bereich eine. Sie gelten für die ganze Strophe und werden oben aufgeklebt. Der Satzanfang hilft beim Begründen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt mindestens fünf Zeichen selbst über die Zeilen. Mindestens einmal ändert sich etwas innerhalb der Strophe."
+     }
+    ]
+   },
+   {
+    "phase": "Generalprobe mit einer Partnergruppe",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Gruppentausch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt je zwei Gruppen mit verschiedenen Strophen zusammen und verteilt sie auf Klassenraum und Flur.\nSagt den Ablauf an: „Eine Gruppe singt, die andere liest das Plakat mit. Dann ein Lob und ein Tipp. Danach wechselt ihr.“\nGeht von Paar zu Paar und hört auf den gemeinsamen Beginn: „Wer zählt vor?“",
+    "kinder": "Singen im Stehen nach ihrem Plakat. Ein Kind zeigt mit oder dirigiert.\nDie andere Gruppe prüft, ob jedes Zeichen zu hören war.\nÜben die Stelle, zu der sie einen Tipp bekommen haben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakate der Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Ablauf der Generalprobe"
+     }
+    ],
+    "kommentar": "Die Partnergruppe hört, was auf dem Plakat steht, aber noch nicht klingt. Aufstehen und Wechsel des Ortes bringen nach der Tischarbeit neue Kraft.",
+    "auftrag": [
+     "13 Minuten",
+     "Singt euch gegenseitig vor und prüft, ob jedes Zeichen zu hören ist.",
+     "Zwei Gruppen mit verschiedenen Strophen",
+     "Plakat und Ablaufkarte",
+     "Fertig, wenn beide Gruppen gesungen und eine Stelle verbessert haben.",
+     "Die andere Gruppe liest auf dem Plakat mit.",
+     "Generalprobe eurer Strophe"
+    ]
+   },
+   {
+    "phase": "Konzert: Zwei Fassungen im Vergleich",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Lässt die beiden Gruppen mit derselben Strophe direkt nacheinander singen, beginnend mit Strophe 1.\nGibt den Hörauftrag: „Was war in beiden Fassungen gleich, was war verschieden?“\nHängt danach beide Plakate nebeneinander und lässt die Begründungssätze vorlesen.\nStellt klar: „Beide Fassungen können passen. Es zählt, ob der Grund im Text steht.“",
+    "kinder": "Singen ihre Strophe nach dem Plakat.\nDie Zuhörenden nennen Unterschiede mit Fachwörtern, zum Beispiel: „Die erste Gruppe war staccato, die zweite wurde am Ende langsamer.“\nLesen ihren Begründungssatz vor und hören die andere Begründung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakate der Gruppen, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Zwei Lösungen für denselben Text machen hörbar, dass Zeichen eine Deutung sind. Das Vergleichen braucht die Fachwörter wirklich."
+   },
+   {
+    "phase": "Reflexion: Was die Zeichen verändern",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Zielscheibe",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Fragt: „Text und Töne waren für beide Gruppen gleich. Was hat den Unterschied gemacht?“\nBittet, die Fassung vom Stundenbeginn umzuschreiben: „Welche drei Zeichen gebt ihr mir für den Streit?“ Singt die erste Strophe danach.\nLässt je Gruppe ein Kind an der Zielscheibe zwei Punkte setzen: „Unsere Zeichen waren zu hören“ und „Wir konnten sie begründen“.\nBlickt mit den Kindern auf das Ziel zurück.",
+    "kinder": "Antworten: „Wie laut, wie schnell und wie gebunden gesungen wurde.“\nEinigen sich auf drei Zeichen und begründen sie mit dem Wort „Streit“.\nBeraten kurz in der Gruppe, setzen ihre zwei Punkte und nennen eine Stelle, die gut gelungen ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe mit zwei Feldern an der Tafel, Kreide"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Klasse verbessert die Fassung vom Anfang und zeigt damit, was sie jetzt kann. Die Zielscheibe trennt das Singen vom Begründen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das ganze Lied als Klassenfassung",
+   "min": 8,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren",
+    "Präsentation"
+   ],
+   "tz": [
+    4,
+    5
+   ],
+   "lehrer": "Lässt für jede Strophe eine der beiden Fassungen wählen: „Welche drei Plakate ergeben zusammen eine gute Geschichte?“\nEin Kind zeigt auf den Plakaten mit, die Lehrkraft zählt vor jeder Strophe ein.\nFragt danach: „Wo war der größte Unterschied zwischen zwei Strophen?“",
+   "kinder": "Wählen drei Plakate und begründen die Folge.\nSingen das ganze Lied nach diesen Plakaten.\nNennen die Stelle und das Zeichen dazu.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Plakate der Gruppen"
+    },
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Liedtext für alle"
+    }
+   ],
+   "kommentar": "Aus einzelnen Strophen wird ein Lied mit einem Spannungsbogen. Das lohnt sich, wenn das Konzert konzentriert verlief. Die Ziele sind auch ohne diese Runde erreicht."
+  },
+  "material": "Je Gruppe (6 Gruppen): 1 weißes A3-Blatt, 1 Klebestift, 1 dicker Stift\nLehrkraft: Magnete, Kreide, Tafelgerät oder die eigene Stimme für das Lied (abspielen mit Temporegler: Fach Musik, Lieder)\nPlatz zum Proben im Klassenraum und im Flur",
+  "notizen": "Plan B\n– Ohne Tafelgerät: Die Lehrkraft singt vor. Es wird keine Aufnahme gebraucht.\n– Mag die Lehrkraft nicht vorsingen: Lied in der App mit langsamem Tempo abspielen und den Text leise dazu sprechen.\n– Flur nicht frei: Die Gruppen proben nacheinander leise im Raum.\n– Zeit knapp: Im Konzert nur Strophe 1 und 3 vergleichen, Strophe 2 später.\nErwartete Ergebnisse\n– Strophe 1: oft f und staccato wegen „großen Streit“, bei „Maienzeit“ auch leiser und legato.\n– Strophe 2: crescendo oder f wegen „schrei’n“, schneller wegen „kann es besser“.\n– Strophe 3: p und legato wegen „schön und lieblich“, crescendo bei „von fern und nah“. Auch eine laute Fassung ist möglich, wenn „i-a“ als Witz begründet wird.\nOrganisation\n– Einteilung vorher festlegen: Gruppen 1 und 2 Strophe 1, Gruppen 3 und 4 Strophe 2, Gruppen 5 und 6 Strophe 3.\n– Generalprobe: 1 mit 3, 2 mit 5, 4 mit 6.\n– Laut heißt kräftig gesungen und nicht geschrien.",
+  "sachanalyse": "Was die Zeichen regeln\n– Noten halten Tonhöhe und Tondauer fest. Weitere Zeichen und Wörter sagen, wie das Notierte vorzutragen ist [[mudomt]]\n– Diese Angaben betreffen die Dynamik, das Tempo und die Artikulation [[mudomt]]\n– Angaben zur Lautstärke stehen abgekürzt über oder unter der Notenzeile [[mudomt]]\n– Tempowörter stehen meist am Beginn eines Stücks oder Abschnitts [[mudomt]]\n– Nach einer Änderung verlangt a tempo wieder das ursprüngliche Tempo [[mudomt]]\n– Bogen und Punkt zeigen, ob Töne gebunden oder deutlich getrennt klingen [[mudaml 4]]\nZeichen lassen Spielraum\n– Wie laut eine Angabe ausgeführt wird, hängt auch davon ab, wo sie im Verhältnis zu den Angaben davor steht [[mudkosta 91]]\n– Beethovens Metronomzahlen für seine ersten acht Sinfonien sind bis heute umstritten, weil viele Musiker sie für zu schnell halten [[mudbeet]]\nWörter mit Bedeutung\n– Allegro bedeutet im Italienischen munter, heiter oder lustig [[mudall]]\n– Adagio bedeutet gemächlich [[mudadag]]\n– Andante bedeutet gehend [[mudand]]",
+  "lernvoraussetzungen": "Gebraucht werden die Zeichen für leise, laut, lauter und leiser werden, die Tempowörter sowie legato und staccato. Sie werden zu Beginn kurz wiederholt. Das Lied wird in der Stunde gelernt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zeichen für Lautstärke, Tempo und Artikulation wiedererkennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Liedzeile nachsingen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "sich in einer Gruppe einigen und Aufgaben übernehmen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Geplante Schwierigkeit: Die Gruppe könnte viele Zeichen setzen, die beim Singen nicht zu hören sind."
+    },
+    {
+     "t": "Geplante Schwierigkeit: Statt mit dem Text könnte nur mit „Das klingt schön“ begründet werden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Karten für die ganze Strophe und ein Satzanfang",
+     "art": "diff"
+    },
+    {
+     "t": "Mindestens fünf Zeichen mit einem Wechsel innerhalb der Strophe",
+     "art": "diff"
+    },
+    {
+     "t": "Alte Wendungen wie „hub an“ und „fiel ein“ vor dem Gestalten klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Je zwei Gruppen erhalten dieselbe Strophe, damit der Vergleich möglich wird",
+     "art": "methode"
+    },
+    {
+     "t": "Probenorte und Partnergruppen vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Strophenstreifen, Zeichenkarten und Satzanfänge drucken und schneiden, die Streifen nach Strophen ordnen",
+    "tage": 1
+   },
+   {
+    "t": "Gruppen, Partnergruppen und Probenorte festlegen",
+    "tage": 1
+   },
+   {
+    "t": "Die erste Strophe sehr leise, langsam und gebunden singen üben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Strophenstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Der Kuckuck und der Esel,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die hatten großen Streit,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wer wohl am besten sänge, (2 ×)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "zur schönen Maienzeit. (2 ×)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Kuckuck sprach: „Das kann ich!“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Und hub gleich an zu schrei’n.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich aber kann es besser! (2 ×)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fiel gleich der Esel ein. (2 ×)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das klang so schön und lieblich,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "So schön von fern und nah;",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sie sangen alle beide (2 ×)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kuckuck, Kuckuck, i-a! (2 ×)",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "p",
+      "r": "leise",
+      "bild": ""
+     },
+     {
+      "v": "mf",
+      "r": "mittellaut",
+      "bild": ""
+     },
+     {
+      "v": "f",
+      "r": "laut",
+      "bild": ""
+     },
+     {
+      "v": "",
+      "r": "lauter werden",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M59 18L5 32L59 46'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "leiser werden",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 18L59 32L5 46'/></svg>"
+     },
+     {
+      "v": "langsam",
+      "r": "Tempo",
+      "bild": ""
+     },
+     {
+      "v": "schnell",
+      "r": "Tempo",
+      "bild": ""
+     },
+     {
+      "v": "accel.",
+      "r": "schneller werden",
+      "bild": ""
+     },
+     {
+      "v": "rit.",
+      "r": "langsamer werden",
+      "bild": ""
+     },
+     {
+      "v": "legato",
+      "r": "gebunden",
+      "bild": ""
+     },
+     {
+      "v": "staccato",
+      "r": "kurz, getrennt",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie soll das Lied klingen?\n\nLautstärke          Tempo          Artikulation\n(Unter jede Überschrift die passenden Zeichenkarten heften)\n\nWir singen …, weil im Text … steht.\n\nGleiche Töne, gleicher Text und doch ein anderer Klang:\nDie Zeichen sagen, wie wir singen."
+   },
+   {
+    "id": "k4",
+    "name": "Satzanfänge für die Begründung",
+    "art": "text",
+    "text": "Wir singen leise, weil im Text … steht.\nWir singen laut, weil im Text … steht.\nWir singen schnell, weil …\nWir singen langsam, weil …\nWir binden die Töne, weil …\nWir trennen die Töne, weil …",
+    "stufe": "basis"
+   },
+   {
+    "id": "k5",
+    "name": "Liedtext für alle",
+    "art": "text",
+    "text": "Der Kuckuck und der Esel\n\n1. Der Kuckuck und der Esel,\ndie hatten großen Streit,\nwer wohl am besten sänge, (2 ×)\nzur schönen Maienzeit. (2 ×)\n\n2. Der Kuckuck sprach: „Das kann ich!“\nUnd hub gleich an zu schrei’n.\nIch aber kann es besser! (2 ×)\nFiel gleich der Esel ein. (2 ×)\n\n3. Das klang so schön und lieblich,\nSo schön von fern und nah;\nSie sangen alle beide (2 ×)\nKuckuck, Kuckuck, i-a! (2 ×)\n\nText: August Heinrich Hoffmann von Fallersleben (1835)\nMelodie: Carl Friedrich Zelter (1810)"
+   },
+   {
+    "id": "k6",
+    "name": "Ablauf der Generalprobe",
+    "art": "text",
+    "text": "Generalprobe\n\n1. Gruppe A singt. Gruppe B liest auf dem Plakat mit.\n2. Gruppe B sagt ein Lob: „Gut zu hören war …“\n3. Gruppe B gibt einen Tipp: „Noch deutlicher könnte … sein.“\n4. Gruppe A übt diese Stelle.\n5. Jetzt wechselt ihr."
+   }
+  ],
+  "dida": {
+   "gegenwart": "Kinder hören Lieder in verschiedenen Fassungen und haben dazu eine Meinung. Beim eigenen Singen folgen sie meist der Lehrkraft oder der Aufnahme. In dieser Stunde treffen sie die Entscheidungen selbst und müssen sie vor einer zweiten Gruppe mit demselben Text vertreten.",
+   "zukunft": "Wer eine Strophe gestaltet hat, kann später Fassungen von Musikstücken vergleichen und über ihre Wirkung sprechen. Das Begründen am Text hilft auch beim Vortragen von Gedichten. Für Auftritte des Klassenchores steht den Kindern ein gemeinsamer Wortschatz zur Verfügung.",
+   "struktur": "Melodie und Text sind vorgegeben, der Vortrag ist frei. Lautstärke, Tempo und Artikulation lassen sich unabhängig voneinander einstellen und wirken doch zusammen. Der Text liefert den Grund für die Wahl. So entsteht eine Kette: Wort im Text, gewünschte Wirkung, Zeichen, Klang.",
+   "exemplar": "„Der Kuckuck und der Esel“ steht für Lieder, die eine Geschichte erzählen. Jede Strophe hat mit „Streit“, „schrei’n“ und „lieblich“ ein Wort, an dem sich der Klang festmachen lässt. Was hier gelingt, lässt sich auf jedes Lied mit wechselnder Stimmung übertragen.",
+   "zugang": "Ein geflüsterter Streit ist komisch und fordert Verbesserungen heraus. Der Wettstreit der beiden Tiere setzt sich in den Gruppen fort, denn zwei Gruppen haben dieselbe Strophe. Jede will wissen, was die andere daraus gemacht hat.",
+   "reduktion": "Zur Wahl stehen elf Zeichenkarten, die in früheren Stunden vorkamen oder sofort erklärt werden. Auf Noten wird verzichtet, die Zeichen stehen direkt über dem Text. Das ist eine Vereinfachung, denn sonst gehören sie an die Notenzeile. Ihre Bedeutung bleibt dabei dieselbe. Akzente und plötzliche Wechsel wie sforzato bleiben weg.",
+   "methodik": "Sechs Gruppen an drei Strophen ergeben drei echte Vergleiche. Hätte jede Gruppe ein eigenes Lied, ließe sich nur das Lied und nicht die Wirkung der Zeichen vergleichen. Die Generalprobe liegt vor dem Konzert, weil eine Rückmeldung dort noch etwas ändern kann. Das Plakat dient als Noten und als Beleg für die Begründung.",
+   "diff": "Alle gestalten, begründen und singen eine Strophe. Basis klebt drei Karten auf, die für die ganze Strophe gelten, und nutzt die Satzanfänge. Erweitert schreibt mindestens fünf Zeichen selbst und baut einen Wechsel ein. Nach acht Minuten hört die Lehrkraft jede Gruppe: Klingen die ersten Zeichen, darf ein Wechsel dazukommen.",
+   "schwierig": "Das Plakat ist voll, der Klang bleibt gleich: Die Gruppe wählt die drei wichtigsten Zeichen und übertreibt sie. Eine Gruppe begründet nur mit dem Geschmack: Die Lehrkraft lässt das Wort im Text zeigen, das dazu passt. Einzelne Kinder möchten nicht singen: Sie dirigieren, zeigen auf dem Plakat mit oder sprechen eine Zeile."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können nach dem Vorsingen nach Lautstärke, Tempo und Artikulation getrennt die Wirkung einer unpassenden Fassung beschreiben.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit einem Wort aus dem Liedtext die Auswahl der Vortragszeichen begründen.",
+   "Die Schülerinnen und Schüler können auf dem Plakat an der richtigen Textstelle mindestens drei Vortragszeichen eintragen.",
+   "Die Schülerinnen und Schüler können nach dem eigenen Plakat deutlich hörbar die gestaltete Strophe singen.",
+   "Die Schülerinnen und Schüler können beim Konzert mit Fachwörtern zwei Fassungen derselben Strophe vergleichen."
+  ]
+ },
+ "blaetter": []
+}

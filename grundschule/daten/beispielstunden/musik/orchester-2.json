@@ -1,0 +1,499 @@
+{
+ "thema": "musik/orchester",
+ "titel": "Groß brummt, klein piepst? Wir bauen ein Flaschenorchester",
+ "kurz": "Die Kinder stimmen Flaschen mit Wasser, ordnen sie von tief nach hoch und übertragen die Regel auf Orchesterinstrumente.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Den Zusammenhang von Länge und Tonhöhe hörend untersuchen und beim Musizieren nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-13",
+    "t": "musikalische Gestaltungselemente unterscheiden und benennen (DS),"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, warum manche Instrumente tief und andere hoch klingen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Singen von „Alle meine Entchen“",
+     "mass": "mit der Hand in der passenden Höhe",
+     "inhalt": "steigende und gleich bleibende Töne",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "neben einem Kind, das mitzeigt",
+     "erw": "und ohne Vorbild auch den Abstieg am Ende zeigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit gleichen Glasflaschen und Wasser",
+     "mass": "durch mehrfaches Anblasen und Vergleichen",
+     "inhalt": "die Flaschen vom tiefsten zum höchsten Ton",
+     "op": "ordnen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Flaschen",
+     "erw": "mit fünf Flaschen und gleich großen Abständen nach Gehör"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Flaschenversuch",
+     "mass": "mit dem Wort „länger“ oder „kürzer“",
+     "inhalt": "den Zusammenhang von Länge und Tonhöhe",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Viel Luft klingt …“",
+     "erw": "und auf Saite und Posaunenrohr übertragen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit verabredeter Reihenfolge und Einsätzen",
+     "inhalt": "ein kurzes Flaschenstück",
+     "op": "gestalten"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vier Tönen auf der Karte",
+     "erw": "mit selbst erfundener Reihenfolge und Wiederholung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Entchen steigen hoch",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Singen und Musizieren",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Singt „Alle meine Entchen“ und lässt die Hand mit der Melodie steigen und sinken.\nSagt: „Singt mit und zeigt mit der Hand, wo der Ton ist.“\nSingt dann einen tiefen und einen hohen Ton und fragt: „Welches Instrument im Orchester brummt wohl tief, und warum?“\nSammelt die Vermutungen an der Tafel.",
+    "kinder": "Singen oder summen und zeigen mit der Hand.\nVermuten: „Das große, weil es dick ist.“ „Weil mehr Platz drin ist.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "App Musik, Lieder anhören und mitsingen: „Alle meine Entchen“"
+     }
+    ],
+    "kommentar": "Die Handbewegung macht hoch und tief sichtbar und trennt die Tonhöhe von der Lautstärke. Die Vermutungen geben dem Versuch eine Frage."
+   },
+   {
+    "phase": "Flaschen stimmen",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht vor, wie man quer über den Flaschenrand bläst.\nSagt: „Füllt verschieden viel Wasser ein. Stellt die Flaschen von tief nach hoch.“\nSagt dazu: „Wo wenig Wasser ist, ist die Luft in der Flasche länger. Wo viel Wasser ist, ist sie kürzer.“\nFragt an den Tischen: „Wo ist mehr Luft? Wie klingt diese Flasche?“\nErinnert: Nicht an die Flasche klopfen, nur blasen.",
+    "kinder": "Füllen, blasen, hören und rücken die Flaschen um.\nVergleichen: „Die mit viel Wasser klingt höher.“\nWischen den Rand ab, bevor ein anderes Kind bläst.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 4 gleiche Glasflaschen, 1 Krug Wasser, 1 Trichter, 2 Tücher"
+     }
+    ],
+    "kommentar": "Gleiche Flaschen halten alles bis auf die Luftmenge gleich. So kann nur sie den Unterschied erklären.",
+    "auftrag": [
+     "13 Minuten",
+     "Stimmt die Flaschen und stellt sie von tief nach hoch.",
+     "Vierergruppe: füllen, blasen, hören, ordnen",
+     "Vormachen, Lehrkraft",
+     "Fertig, wenn alle Flaschen verschieden klingen.",
+     "Ein Kind spielt die Reihe der Nachbargruppe vor.",
+     "Flaschenreihe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Drei Flaschen: leer, halb, fast voll."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fünf Flaschen mit hörbar gleichen Schritten."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Flaschenstück",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt die Stückkarte aus und sagt: „Jedes Kind bekommt eine Flasche. Spielt die Reihe auf der Karte, dann erfindet eine eigene.“\nGruppen mit drei Flaschen spielen 1, 2, 3, 2, 1, das vierte Kind gibt die Einsätze. Gruppen mit fünf Flaschen nehmen für Reihe A vier davon.\nZählt ruhig vor und gibt Einsätze.",
+    "kinder": "Üben die Reihe 1, 2, 3, 4, 3, 2, 1 oder mit drei Flaschen 1, 2, 3, 2, 1.\nErfinden eine zweite Reihe und spielen sie zweimal.\nEin Kind, das nicht blasen möchte, zeigt die Einsätze.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stückkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "die gestimmten Flaschen"
+     }
+    ],
+    "kommentar": "Die Ordnung aus dem Versuch wird zur Spielanleitung. Jedes Kind muss seinen Platz in der Reihe hören."
+   },
+   {
+    "phase": "Regel sichern und übertragen",
+    "min": 8,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hält an der Tafel fest, was die Kinder gehört haben: „viel Luft, längere Luft, tiefer Ton“ und „wenig Luft, kürzere Luft, hoher Ton“.\nLiest die Aufträge vor.\nZeigt für die Posaune zwei ineinandergesteckte Papprollen und zieht sie länger und kürzer.",
+    "kinder": "Kreuzen an, tragen die tieferen Instrumente ein und begründen.\nVergleichen zu zweit.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "2 ineinander steckbare Papprollen"
+     }
+    ],
+    "kommentar": "Die Regel aus den Flaschen wird auf Instrumente angewendet, die nicht im Raum sind.",
+    "auftrag": [
+     "8 Minuten",
+     "Wende die Regel auf Orchesterinstrumente an.",
+     "Allein, dann zu zweit",
+     "Flaschenreihe auf dem Tisch",
+     "Fertig, wenn alle drei Aufgaben bearbeitet sind.",
+     "Partnerkontrolle",
+     "Blatt „Lang klingt tief“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Konzert der Flaschen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Bittet zwei bis drei Gruppen, ihr Stück zu spielen.\nFragt: „Welche Flasche wäre im Orchester eine Tuba? Warum?“\nVergleicht mit den Vermutungen vom Anfang.",
+    "kinder": "Spielen oder hören zu.\nSagen: „Die leere, weil da die Luft am längsten ist.“\nÜberdenken ihre Vermutung: „Es kommt darauf an, wie lang das ist, was schwingt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Flaschenreihen"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Vermutungen"
+     }
+    ],
+    "kommentar": "Die Rückkehr zur Vermutung zeigt den Lernweg. Vorspielen ist freiwillig."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): 4 bis 5 gleiche Glasflaschen, 1 Krug Wasser, 1 Trichter, 2 Tücher\nJe Kind: 1 Blatt, Stift\n2 Papprollen, Lautsprecher für die App",
+  "notizen": "Plan B\n– Keine Glasflaschen: ein Lineal verschieden weit über die Tischkante halten und anzupfen.\n– Flaschen klingen nicht: die Lehrkraft spielt eine Reihe vor, die Kinder ordnen nach Gehör.\nErwartete Ergebnisse\n– Viel Wasser, wenig Luft: hoher Ton. Wenig Wasser, viel Luft: tiefer Ton.\nSicherheit\n– Flaschen stehen auf dem Tisch, niemand läuft damit. Scherben räumt nur die Lehrkraft weg. Wasser sofort wischen.\nOrganisation\n– Rand vor dem Tauschen abwischen. Niemand muss blasen oder vorspielen.",
+  "sachanalyse": "Warum ein Ton höher oder tiefer wird\n– Wird bei Blasinstrumenten das schwingende Rohr länger, klingt es tiefer [[muawid 95]]\n– Bei den Holzbläsern wird das Rohr mit Tonlöchern verkürzt [[muawid 107]]\n– Bei der Posaune lässt sich ein U-förmiges Rohr verschieben und so die Tonhöhe verändern [[muapos 1]]\nSaiten\n– Je kürzer das schwingende Stück der Saite, desto höher der Ton [[muasaite 52]]\n– Stärker gespannt klingt eine Saite höher, mit mehr Masse tiefer [[muawid 111]]\nGroße Instrumente\n– Der Kontrabass ist das größte und am tiefsten gestimmte Streichinstrument [[muakb 1]]\n– Die Bratsche ist etwas größer als die Geige und tiefer gestimmt [[muabrat 1]]\n– Die Tuba ist das tiefste Blechblasinstrument [[muatuba 1]]\n– Das Rohr einer Trompete in C ist 1,20 Meter lang, das einer Tuba in B 5,60 Meter [[muawid 89]]",
+  "lernvoraussetzungen": "Die Kinder kennen hohe und tiefe Töne aus Liedern. Sie können in Vierergruppen mit Wasser arbeiten und kurze Sätze schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in der Gruppe Aufgaben abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Wasser vorsichtig umfüllen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Begründungen schreiben",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Laute Töne sind hohe Töne."
+    },
+    {
+     "t": "Ein volles Gefäß klingt immer tiefer."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Flaschen und Satzanfang für Kinder, die mehr Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Fünf Flaschen mit gleichen Schritten für sichere Hörer",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter hoch, tief, laut, leise mit Gesten trennen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wasser und Flaschen vorher auf Tabletts stellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Singen von „Alle meine Entchen“ mit der Hand in der passenden Höhe steigende und gleich bleibende Töne zeigen.",
+   "Die Schülerinnen und Schüler können mit gleichen Glasflaschen und Wasser durch mehrfaches Anblasen und Vergleichen die Flaschen vom tiefsten zum höchsten Ton ordnen.",
+   "Die Schülerinnen und Schüler können am Flaschenversuch mit dem Wort „länger“ oder „kürzer“ den Zusammenhang von Länge und Tonhöhe erklären.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit verabredeter Reihenfolge und Einsätzen ein kurzes Flaschenstück gestalten."
+  ],
+  "vorher": [
+   {
+    "t": "Den Flaschenversuch mit genau diesen Flaschen ausprobieren",
+    "tage": 3
+   },
+   {
+    "t": "Gleiche Glasflaschen sammeln und spülen",
+    "tage": 2
+   },
+   {
+    "t": "Stückkarten drucken, Trichter und Tücher bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Papprollen suchen, die ineinanderpassen",
+    "tage": 2
+   },
+   {
+    "t": "Tabletts mit Wasser füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stückkarte",
+    "art": "text",
+    "text": "Unser Flaschenstück\nFlasche 1 ist die tiefste, Flasche 4 die höchste.\n\nReihe A:  1  2  3  4  3  2  1\nMit drei Flaschen:  1  2  3  2  1\n\nUnsere Reihe B:  __  __  __  __  __  __\n\nSo spielen wir: A, B, A"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Höher oder tiefer?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Ein Kind dreht sich um. Das andere bläst zwei Flaschen. War die zweite höher oder tiefer?“",
+   "kinder": "Raten abwechselnd nur mit den Ohren und prüfen durch Hinschauen: „Da war mehr Wasser drin, also höher.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die gestimmten Flaschen"
+    }
+   ],
+   "kommentar": "Die Regel wird vom Hören rückwärts auf die Flasche angewendet. Lohnt sich, wenn Gruppen früh fertig sind. Für das Ziel ist es nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Die Flasche steht für alle Instrumente, bei denen die Größe des schwingenden Teils die Tonhöhe bestimmt. Was an der Luftsäule zu hören ist, kehrt bei Posaune, Flöte und Saite wieder.",
+   "gegenwart": "Die Kinder hören täglich hohe und tiefe Klänge, etwa Stimmen von Kindern und Erwachsenen oder große und kleine Glocken. Beim Füllen einer Trinkflasche verändert sich der Klang, ohne dass sie darauf achten.",
+   "zukunft": "Tonhöhe ist die Grundlage für Melodien, Notenschrift und das Stimmen von Instrumenten. In Klasse 4 kommen Klangfarbe und Lautstärke dazu, wenn es um den Platz der Gruppen auf der Bühne geht.",
+   "struktur": "Je länger das schwingende Stück oder die schwingende Luft, desto tiefer der Ton. Bei der Flasche verkürzt Wasser die Luft, beim Holzbläser tun es geöffnete Löcher, beim Streicher der Finger auf der Saite.",
+   "zugang": "Vom gesungenen Lied mit Handzeichen geht es zum Gegenstand, den man selbst verändern kann. Die Frage, warum manche Instrumente brummen, lässt sich mit Krug und Flaschen prüfen.",
+   "reduktion": "Betrachtet wird nur die Länge des schwingenden Teils beim Anblasen. Spannung und Masse der Saite sowie die Lippenspannung bleiben weg. Angeklopft verhält sich die Flasche anders als angeblasen, deshalb wird nur geblasen.",
+   "methodik": "Erst singen, dann untersuchen, dann musizieren, zuletzt schreiben. Das Flaschenstück zwingt dazu, die Ordnung wirklich zu hören. Ein Vorführversuch allein würde den Kindern das Vergleichen abnehmen.",
+   "diff": "Alle stimmen Flaschen, spielen das Stück und begründen. Basis: drei Flaschen und Satzanfang. Erweitert: fünf Flaschen und eigene Reihe mit Wiederholung. Entschieden wird am Tisch danach, wie sicher eine Gruppe höher und tiefer trennt.",
+   "schwierig": "Die Flasche gibt keinen Ton: flacher blasen, Unterlippe an den Rand. Kinder klopfen an die Flasche und hören das Gegenteil: auf das Blasen zurückführen und sagen, dass heute nur das Blasen verglichen wird. Laut und hoch werden verwechselt: denselben Ton laut und leise spielen lassen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Lang klingt tief, kurz klingt hoch",
+   "s": {
+    "titel": "Lang klingt tief",
+    "groesse": 15,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Du brauchst:** zwei gleiche leere Glasflaschen und Wasser. Wischt den Rand vor dem Tauschen ab.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Fülle eine Flasche halb mit Wasser. Blase über beide Flaschen. Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Welche Flasche klingt höher?\n- die leere\n+ die mit Wasser",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl"
+    },
+    {
+     "text": "**Merke:** Langes schwingendes Stück (Luft oder Saite): tiefer Ton. Kurzes Stück: höherer Ton.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Welches Instrument klingt tiefer? Schreibe den Namen auf.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Diese zwei",
+       "Tiefer klingt"
+      ],
+      [
+       "Geige und der viel größere Kontrabass",
+       "[Kontrabass]"
+      ],
+      [
+       "Geige und die etwas größere Bratsche",
+       "[Bratsche]"
+      ],
+      [
+       "Trompete (Rohr 1,20 m) und Tuba (Rohr 5,60 m)",
+       "[Tuba]"
+      ],
+      [
+       "Querflöte und die kleine Piccoloflöte",
+       "[Querflöte]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "112,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ali zieht das Rohr seiner Posaune länger. Lea macht das schwingende Stück ihrer Saite kürzer. Was passiert mit jedem Ton? Begründe.",
+     "loesung": "Alis Ton wird tiefer, weil das Rohr länger ist. Leas Ton wird höher, weil das schwingende Stück kürzer ist.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben"
+     ]
+    }
+   ],
+   "von": "ab:musik/orchester#k3"
+  }
+ ]
+}

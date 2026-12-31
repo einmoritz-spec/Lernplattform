@@ -1,0 +1,539 @@
+{
+ "thema": "musik/musik-bewegung",
+ "titel": "Warum gerade so? Wir bewegen eine Melodie und begründen es",
+ "kurz": "Die Kinder hören die Melodie des Mühlenliedes ohne Gesang, gestalten in Gruppen Bewegungen zu drei Teilen und begründen sie allein mit dem Klang.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Teile einer Melodie in Bewegungen differenziert darstellen und die Entscheidungen begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-1",
+    "t": "musikalische Gestaltungselemente durch entsprechende Bewegungen differenziert darstellen und ihre Entscheidungen begründen (DS)."
+   }
+  },
+  "kinderziel": "Ich finde zu jedem Teil der Melodie eine passende Bewegung und begründe sie mit dem, was ich höre.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören der Melodie ohne Gesang",
+     "mass": "anhand von Tonhöhe und Pausen",
+     "inhalt": "ihre drei Teile",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Hand, die höher oder tiefer zeigt",
+     "erw": "mit eigenen Stichwörtern zu Lautstärke und Fluss der Melodie"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "mit mindestens einem Gestaltungsmittel",
+     "inhalt": "eine Bewegungsfolge zu drei Teilen der Melodie",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Geste je Teil am Platz",
+     "erw": "mit Raumweg, Aufstellung und einer abgewandelten Wiederholung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Bewegungsplan",
+     "mass": "allein vom Klang her",
+     "inhalt": "die gewählten Bewegungen",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das passt, weil man hört …“",
+     "erw": "mit dem Vergleich zu einer verworfenen Möglichkeit"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach der Vorführung einer Partnergruppe",
+     "mass": "freundlich und mit einem Vorschlag",
+     "inhalt": "eine Rückmeldung zur Wirkung",
+     "op": "geben"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mir hat gefallen, dass …“",
+     "erw": "mit einer Begründung aus dem Klang"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Passt das?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Singen und Musizieren"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Spielt die Melodie von „Es klappert die Mühle“ aus dem Liederbuch der App, ohne dass jemand singt, und stampft ohne Kommentar bei jedem kurzen Ruf am Ende wild. Sonst steht die Lehrkraft still.\nFragt: „Passt das? Was würdet ihr anders machen und warum?“\nSpielt die Melodie noch einmal, die Kinder summen mit.\nNennt das Ziel und die Regel für heute: „Ihr entscheidet selbst, welche Bewegung passt. Euer Grund nennt etwas, das man auch ohne Worte hört. Wir spielen nicht den Text nach.“",
+    "kinder": "Urteilen: „Stampfen passt nicht, die Rufe sind kurz und leicht.“ Oder: „Doch, die Rufe sind deutlich abgesetzt.“\nSummen mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App (Musik, Lieder): „Es klappert die Mühle am rauschenden Bach“, F-Dur, 6/8-Takt"
+     },
+     {
+      "typ": "frei",
+      "name": "Lautsprecher"
+     }
+    ],
+    "kommentar": "Ein strittiges Beispiel verlangt sofort ein Urteil mit Grund. So wird klar, dass es um Entscheidungen geht und nicht um die eine richtige Bewegung."
+   },
+   {
+    "phase": "Drei Teile hören",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt die Melodie dreimal. 1. Mal: „Die Hand zeigt, ob die Töne höher oder tiefer werden.“ 2. Mal: „Wo sind Pausen?“ 3. Mal: „Wo beginnt etwas Neues?“\nSchreibt A, B, C an die Tafel: A sind die Zeilen 1 und 2, B die Zeilen 3 und 4, C ist „Klipp klapp, klipp klapp, klipp klapp“.\nVerteilt den Bewegungsplan für Aufgabe 1.",
+    "kinder": "Zeigen mit der Hand den Verlauf.\nStellen fest: „Bei Er mahlet geht es hoch“, „am Ende sind Pausen zwischen den Rufen“.\nSchreiben Stichwörter in die erste Tabelle.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Bewegungsplan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Mehrfaches Hören mit je einem Auftrag lenkt auf ein Merkmal nach dem anderen. Die Stichwörter liefern später die Gründe.",
+    "auftrag": [
+     "9 Minuten",
+     "Höre die drei Teile und notiere, wie sie klingen.",
+     "Allein, dann gemeinsam vergleichen",
+     "Hand als Melodiezeiger, Tafelbild",
+     "Fertig, wenn zu A, B und C ein Stichwort steht.",
+     "Sammeln an der Tafel",
+     "Tabelle „So klingt er“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Melodie nur mit der Hand verfolgen und ein Wort je Teil notieren."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Fluss und Lautstärke beschreiben und eine Vermutung zur passenden Bewegung notieren."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Bewegungen entstehen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet sechs Gruppen mit Platz zum Stehen.\nSagt: „Plant zu A, B und C eine Bewegung. Nutzt mindestens ein Mittel von der Tafel. Probiert zuerst, schreibt dann. Euer Grund kommt aus dem Klang, nicht aus dem Text.“\nSpielt nach fünf und nach zehn Minuten die Melodie für alle, jedes Mal zweimal. Dazwischen summen die Gruppen selbst.\nFragt an den Gruppen: „Was hört man da? Sieht man das bei euch?“",
+    "kinder": "Verteilen Rollen: Summen, Zeit im Blick, Schreiben, Ausprobieren.\nProbieren Gesten, Wege und Aufstellungen.\nProben zur Melodie und ändern, was nicht passt.\nTragen Bewegung und Grund in den Plan ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Bewegungsplan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Liederbuch der App: „Es klappert die Mühle“"
+     }
+    ],
+    "kommentar": "Die Reihenfolge erst probieren, dann schreiben, hält die Arbeit beim Bewegen. Der Plan zwingt zu jedem Teil zu einem Grund.",
+    "auftrag": [
+     "14 Minuten",
+     "Erfindet und begründet drei Bewegungen.",
+     "In der Gruppe mit vier bis fünf Kindern",
+     "Tafelbild mit Gestaltungsmitteln, Plan mit „weil“",
+     "Fertig, wenn alle drei Teile zweimal durchgeprobt sind.",
+     "Probelauf zur Melodie",
+     "Bewegungsplan und Gruppengestaltung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Je Teil eine Geste am Platz, Begründung mit dem vorgegebenen Satzanfang. Wer nicht mittanzt, leitet die Probe und gibt den Einsatz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Einen Raumweg und eine Aufstellung nutzen, eine Geste aus A in C abgewandelt wiederaufnehmen."
+     }
+    ]
+   },
+   {
+    "phase": "Vorführen und antworten",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt je zwei Gruppen als Partner gegenüber.\nSpielt die Melodie: Aus jedem Paar führt eine Gruppe vor, die andere schaut und hört. Dann wird getauscht.\nLässt Aufgabe 3 schreiben und danach mündlich austauschen.\nErinnert: „Erst sagen, was gelingt, dann ein Vorschlag mit Grund.“",
+    "kinder": "Führen vor. Drei Gruppen zeigen dabei gleichzeitig.\nSchauen der Partnergruppe zu.\nSchreiben eine Rückmeldung und sagen sie: „Mir hat gefallen, dass ihr in den Pausen stillsteht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Unser Bewegungsplan"
+     }
+    ],
+    "kommentar": "Alle Gruppen kommen dran, ohne dass jemand vor der ganzen Klasse stehen muss. Das Schreiben vor dem Sprechen verlangt ein eigenes Urteil.",
+    "auftrag": [
+     "7 Minuten",
+     "Führt vor und gebt eurer Partnergruppe eine Rückmeldung.",
+     "Zwei Gruppen als Partner",
+     "Satzanfang „Mir hat gefallen, dass …“",
+     "Fertig, wenn beide Gruppen eine Rückmeldung haben.",
+     "Die Partnergruppe sagt, ob sie den Vorschlag versteht.",
+     "Vorführung mit Rückmeldung"
+    ]
+   },
+   {
+    "phase": "Reflexion: Nur eine richtige Lösung?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt zwei Gruppen nur ihren Teil C zeigen, die sich unterscheiden.\nFragt: „Beide Male Teil C. Welche Gründe tragen? Muss eine falsch sein?“\nErzählt: „In einer Untersuchung zeigten Erwachsene höhere Töne mit der Hand weiter oben. Aber nicht alle machten alles gleich.“\nBlitzlicht: „Eine Entscheidung von heute, die ich begründen kann.“",
+    "kinder": "Vergleichen: „Die einen klatschen und halten dann still, die anderen frieren ein. Beide zeigen die Pause.“\nSchließen: „Es gibt mehrere passende Bewegungen, wenn man sie begründen kann.“\nBeziehen sich auf Teil B: „Unsere Arme gingen auch nach oben.“\nSagen je einen Satz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Vergleich zweier Lösungen zum selben Teil zeigt, dass ein Urteil an Gründen hängt. Der Hinweis auf die Untersuchung stützt, ohne eine Regel daraus zu machen."
+   }
+  ],
+  "material": "Je Kind: das Blatt „Unser Bewegungsplan“, Stift, feste Unterlage\nLehrkraft: Gerät mit der App und Lautsprecher\nBewegungsraum oder leergeräumter Klassenraum",
+  "notizen": "Plan B\n– Ohne Gerät: Die Lehrkraft singt die Melodie auf „la“ in ruhigem Tempo, die Klasse summt mit.\n– Zeit knapp: Aufgabe 3 nur mündlich.\n– Gruppen zu laut: Proben mit Summen oder stumm.\nErwartetes Ergebnis\n– A fließend und wiederkehrend, B höher, C kurze Rufe mit Pausen. Sehr verschiedene Bewegungen, die sich am Klang begründen lassen.\nSicherheit\n– Freier Boden, Stifte und Unterlagen an den Rand, Abstand zwischen den Gruppen.\nOrganisation\n– Stopp: Lehrkraft hebt die Hand, Musik aus.\n– Wer nicht vortanzen mag oder kann, leitet ein, summt oder schreibt und gibt Rückmeldung.",
+  "sachanalyse": "Klang und Bewegung\n– In einer Untersuchung mit 64 Erwachsenen wurden höhere Töne mit der Hand weiter oben gezeigt, tiefere weiter unten [[mubekues]]\n– Die Verbindung von Tonhöhe und Höhe war am deutlichsten, sie galt aber nicht für alle gleich [[mubekues]]\n– Änderten sich mehrere Eigenschaften zugleich, beeinflussten sie sich gegenseitig [[mubekues]]\n– Die Rhythmik rät davon ab, Musik nach festen Regeln in Bewegung zu übersetzen [[mubeweis]]\nMittel der Gestaltung\n– Abwandlung einer Geste, Weg durch den Raum, Wiederaufnahme eines Motivs und Aufstellungen dienen zum Gestalten [[mubeweis]]\n– Frei und gebunden schließen sich nicht aus: Im gemeinsamen Takt bleibt Platz für unterschiedliche Bewegungen [[mubestup]]\nWarum Musik bewegt\n– Den angenehm erlebten Drang, sich zu einem Rhythmus zu bewegen, nennt die Forschung Groove [[mubestup]]\n– Ganz gesichert ist die Erklärung dafür nicht: In einem Versuch mit Erwachsenen änderte die wahrgenommene Kompliziertheit von Schlagzeugmustern nichts am Bewegungsdrang [[mubesenn]]",
+  "lernvoraussetzungen": "Die Kinder können in Gruppen planen, Stichwörter notieren und eine Meinung mit „weil“ begründen. Tonhöhe und Lautstärke sind als Wörter geläufig, Notenkenntnisse sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "höher und tiefer beim Hören unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen verteilen und einhalten",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Rückmeldung sachlich formulieren",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Es gibt für jede Musik genau eine richtige Bewegung."
+    },
+    {
+     "t": "Die Bewegung richtet sich nur nach dem Text und nicht nach dem Klang."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge für Begründung und Rückmeldung",
+     "art": "diff"
+    },
+    {
+     "t": "Abgewandelte Wiederaufnahme und Vergleich für starke Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Höher, tiefer, Pause, fließend als Wörter an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Eine Rolle ohne Tanzen in jeder Gruppe anbieten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören der Melodie ohne Gesang anhand von Tonhöhe und Pausen ihre drei Teile unterscheiden.",
+   "Die Schülerinnen und Schüler können in der Gruppe mit mindestens einem Gestaltungsmittel eine Bewegungsfolge zu drei Teilen der Melodie gestalten.",
+   "Die Schülerinnen und Schüler können mit dem Bewegungsplan allein vom Klang her die gewählten Bewegungen begründen.",
+   "Die Schülerinnen und Schüler können nach der Vorführung einer Partnergruppe freundlich und mit einem Vorschlag eine Rückmeldung zur Wirkung geben."
+  ],
+  "vorher": [
+   {
+    "t": "Melodie in der App anhören und die drei Teile mitverfolgen",
+    "tage": 2
+   },
+   {
+    "t": "Bewegungsraum buchen oder Möbel an den Rand stellen",
+    "tage": 1
+   },
+   {
+    "t": "Bewegungsplan für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Tafelbild vorbereiten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Die Melodie von „Es klappert die Mühle“\nA   Es klappert …   Bei Tag …\nB   Er mahlet …   und haben …\nC   Klipp klapp, klipp klapp, klipp klapp!\n\nMittel der Gestaltung\nGeste abwandeln\nWeg durch den Raum\nBewegung wiederholen\nAufstellung zu zweit, zu viert, als Gruppe\n\nDer Grund kommt aus dem Klang, nicht aus dem Text.\nDas passt, weil man hört …\nMir hat gefallen, dass …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Anderes Tempo, gleiche Folge?",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Stellt das Tempo im Liederbuch auf 75 Prozent und spielt die Melodie: „Passt eure Folge noch? Was müsst ihr ändern?“",
+   "kinder": "Führen ihre Folge im langsameren Tempo aus und sagen, welche Bewegung schwieriger wird, zum Beispiel: „Unsere Drehung ist jetzt zu früh zu Ende.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Liederbuch der App, Regler Tempo"
+    }
+   ],
+   "kommentar": "Die Gruppen prüfen, ob sie der Musik folgen oder nur einen gemerkten Ablauf abspulen. Lohnt sich, wenn die Vorführungen zügig liefen."
+  },
+  "dida": {
+   "exemplar": "Eine kurze Melodie mit deutlich verschiedenen Teilen steht für jede Musik, die man ohne erklärende Worte in Bewegung deutet. Die Kinder üben, ein Urteil am Gehörten festzumachen und andere Lösungen gelten zu lassen.",
+   "gegenwart": "Viele Viertklässler ahmen Tanzbewegungen aus Videos nach, meist als fertige Folge. Hier erfinden sie selbst und müssen sagen, was die Bewegung mit dem Klang zu tun hat.",
+   "zukunft": "Wer Teile unterscheidet und Entscheidungen begründet, kann später Formen wie Liedform oder Rondo hören und Choreografien planen. Die Rückmeldung nach Kriterien wird bei jeder Gruppenarbeit gebraucht.",
+   "struktur": "Die Melodie gliedert die Zeit in Teile, die sich in Tonhöhe, Fluss und Pausen unterscheiden. Die Bewegung kann diese Unterschiede durch Höhe, Weg, Aufstellung oder Stillstand sichtbar machen. Passend ist, was eine nachvollziehbare Beziehung zum Klang hat.",
+   "zugang": "Die offensichtlich überzogene Vorführung am Anfang reizt zum Widerspruch. Aus dem Widerspruch entsteht die Frage, woran man erkennt, ob eine Bewegung passt. Weil niemand singt, kann die Antwort nur aus dem Klang kommen.",
+   "reduktion": "Ausgewählt ist die Melodie einer Strophe in drei Teilen. Der Liedtext, der Begriff Form und das Zählen im Sechsachteltakt bleiben weg. Die Gliederung in A, B und C fasst je zwei Zeilen zusammen, obwohl sich diese im Einzelnen leicht unterscheiden, was für die Gestaltung genügt.",
+   "methodik": "Zuerst hören mit einzelnen Aufträgen, dann probieren, dann festhalten. So stehen beim Gestalten schon Gründe bereit. Sechs Gruppen führen paarweise vor statt nacheinander, damit die Zeit für eine echte Rückmeldung reicht.",
+   "diff": "Alle hören, gestalten und begründen. Basis arbeitet mit einer Geste je Teil am Platz und Satzanfängen. Erweitert nutzt Raumweg und Aufstellung, wandelt eine Geste ab und vergleicht mit einer verworfenen Idee. Die Lehrkraft gibt die Zusatzaufgabe, wenn eine Gruppe ihre drei Teile sicher zeigt.",
+   "schwierig": "Eine Gruppe spielt nur den Text nach, etwa das Mahlen: fragen, wie sich B anders anhört als A. Die Folge reißt ab, weil die Melodie kurz ist: sie zweimal spielen. Ein Kind will nicht tanzen: Es leitet die Probe, summt oder gibt Rückmeldung."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "klasse": "4",
+   "name": "Unser Bewegungsplan",
+   "kurz": "Drei Liedteile hören, Bewegungen planen und begründen, der Partnergruppe antworten.",
+   "s": {
+    "titel": "Unser Bewegungsplan",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Höre „Es klappert die Mühle“. Wie klingt jeder Teil? Notiere Stichwörter.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Teil",
+       "So klingt er"
+      ],
+      [
+       "A: Es klappert … / Bei Tag …",
+       "[Zum Beispiel: mittlere Höhe, fließend, zweimal gleich, am Ende „klipp klapp“]"
+      ],
+      [
+       "B: Er mahlet … / und haben …",
+       "[Zum Beispiel: beginnt höher, keine „klipp klapp“-Rufe]"
+      ],
+      [
+       "C: Klipp klapp …",
+       "[Zum Beispiel: kurze Rufe mit Pausen, es geht abwärts]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 2,
+     "kopf": true,
+     "zh": 10,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "62,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Plant zu jedem Teil eine Bewegung. Nutzt einen Raumweg, eine Wiederholung oder eine Aufstellung. Begründet.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "gruppe",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Teil",
+       "Unsere Bewegung",
+       "…, weil …"
+      ],
+      [
+       "A",
+       "[Zum Beispiel: im Kreis gehen]",
+       "[weil die Melodie fließt und nicht stockt]"
+      ],
+      [
+       "B",
+       "[Zum Beispiel: Arme nach oben]",
+       "[weil die Töne höher liegen]"
+      ],
+      [
+       "C",
+       "[Zum Beispiel: bei jedem Ruf klatschen, in der Pause einfrieren]",
+       "[weil nach jedem Ruf Stille ist]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 15,
+     "kh": 0,
+     "align": "links",
+     "breiten": "eigen",
+     "spB": "16,0,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schau der Partnergruppe zu. Welche Begründung überzeugt dich? Was würdest du ändern und warum?",
+     "loesung": "Zum Beispiel: Bei C überzeugt das Einfrieren, weil man die Pause sieht. Bei B würde ich höher zeigen, weil die Melodie dort steigt.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "partner"
+     ]
+    }
+   ]
+  }
+ ]
+}

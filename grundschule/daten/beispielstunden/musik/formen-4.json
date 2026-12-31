@@ -1,0 +1,635 @@
+{
+ "thema": "musik/formen",
+ "titel": "A kommt zurück! Wir bauen ein eigenes Rondo",
+ "kurz": "Die Kinder hören ein Körper-Rondo, schreiben seinen Bau auf und planen, proben und beurteilen eigene Rondos mit Schlussteil.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ein Rondo mit wiederkehrendem Hauptteil, eigenen Zwischenteilen und Schlussteil planen und aufführen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-mu-24",
+    "t": "Form: Strophe, Kehrreim, Refrain, Chorus, Vor-, Zwischen-, Nachspiel, Prechorus, Bridge, Teiligkeit (AB, ABA, Rondo)"
+   }
+  },
+  "kinderziel": "Heute baue ich mit meiner Gruppe ein Rondo und führe es auf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Hören eines Körper-Rondos",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die Teile mit Buchstaben",
+     "op": "notieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Zuordnung Klang und Buchstabe an der Tafel",
+     "erw": "ohne Zuordnung und mit Begründung, welcher Teil der Hauptteil ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "mit einem gleich bleibenden Hauptteil und verschiedenen Zwischenteilen",
+     "inhalt": "ein eigenes Rondo",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit je einem Muster aus den Vorratskarten",
+     "erw": "mit selbst erfundenen Mustern von acht Schlägen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor der Klasse",
+     "mass": "in gleichmäßigem Tempo und ohne Lücken zwischen den Teilen",
+     "inhalt": "das geplante Rondo",
+     "op": "aufführen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zu zweit mit leisem Mitzählen",
+     "erw": "als Spielleitung, die Einsätze und Schluss anzeigt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den gehörten Aufführungen",
+     "mass": "mit dem Merkmal der Wiederkehr des Hauptteils",
+     "inhalt": "die Form als Rondo",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen und Zeigen auf die A-Stellen",
+     "erw": "indem sie ein Gegenbeispiel wie A B C D begründet ablehnen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer kommt immer zurück?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Spielt ohne Ankündigung: klatschen, patschen, klatschen, stampfen, klatschen, auf den Tisch klopfen, klatschen, je vier Schläge.\nFragt: „Was fiel euch auf?“\nSpielt noch einmal und lässt beim wiederkehrenden Teil mitmachen.\nNennt das Ziel: „Am Ende führt ihr selbst so ein Stück auf.“",
+    "kinder": "Hören genau zu.\nSagen: „Das Klatschen kommt immer wieder.“\nKlatschen beim zweiten Mal den Hauptteil mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Körperinstrumente und ein Tisch"
+     }
+    ],
+    "kommentar": "Alle erleben die Form, bevor sie benannt wird. Das Mitklatschen beim Hauptteil verlangt, seine Rückkehr vorauszuhören."
+   },
+   {
+    "phase": "Aufschreiben und prüfen",
+    "min": 8,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus, spielt das Körper-Rondo noch zweimal.\nFragt nach Aufgabe 2: „Warum ist A B C D E kein Rondo?“\nHält fest: „Im Rondo kommt der Hauptteil A immer wieder, dazwischen stehen Zwischenteile.“\nSagt: „Am Ende darf ein Schlussteil folgen, er heißt Coda.“",
+    "kinder": "Tragen A B A C A D A ein und kreuzen an.\nBegründen: „Da kommt nichts zurück.“\nZeigen im eigenen Ergebnis alle A.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das gehörte Beispiel wird zur Regel, an der die Gruppen gleich ihr eigenes Stück messen können.",
+    "auftrag": [
+     "8 Minuten",
+     "Höre, schreibe die Buchstaben auf und kreuze an.",
+     "Jedes Kind für sich, dann Klasse",
+     "Zuordnung Klang und Buchstabe",
+     "Fertig, wenn die Tabelle und die Kreuze stehen.",
+     "Gemeinsam an der Tafel prüfen",
+     "Aufgaben 1 und 2 auf dem Blatt"
+    ]
+   },
+   {
+    "phase": "Werkstatt: Unser Rondo",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Singen und Musizieren",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Übt mit allen den Hauptteil A (Karte „Hauptteil“) zweimal.\nGibt jeder Gruppe Vorratskarten: „A spielen alle vier. B und C spielt je ein Kind, wer mag auch zu zweit. Danach ein Schluss.“\nRät: „Erst leise proben, dann die Tabelle füllen.“\nGeht herum, zählt bei Bedarf mit und fragt: „Woran hört man, dass B anders ist als A?“",
+    "kinder": "Wählen oder erfinden Muster, proben A B A C A und den Schluss.\nTragen in die Tabelle ein, wer was spielt.\nVerteilen die Rollen: Wer B oder C nicht allein spielen will, spielt zu zweit. Die anderen führen A an und spielen die Coda.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hauptteil und Vorratskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Der feste Hauptteil gibt Halt, in den Zwischenteilen wird entschieden. Die Tabelle dient als Spielplan beim Proben.",
+    "auftrag": [
+     "14 Minuten",
+     "Plant, probt und schreibt euer Rondo auf.",
+     "Gruppe zu 4",
+     "Vorratskarten, Lehrkraft",
+     "Fertig, wenn A B A C A und Schluss ohne Pause klappen.",
+     "Probe vor der Nachbargruppe",
+     "Spielplan auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt für B und C je eine Vorratskarte zweimal hintereinander und zählt leise bis vier."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet eigene Zwischenteile über acht Schläge, ändert Klang oder Lautstärke deutlich und übernimmt die Spielleitung."
+     }
+    ]
+   },
+   {
+    "phase": "Aufführung mit Hörauftrag",
+    "min": 9,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Singen und Musizieren",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt nacheinander drei bis vier Gruppen spielen, die übrigen folgen in der nächsten Stunde.\nHörauftrag: „Zeigt bei jedem A auf euren Kopf und zählt, wie oft A kommt.“\nFragt nach jeder Gruppe: „War es ein Rondo? Woran habt ihr B und C unterschieden?“\nKeine Gruppe muss vorführen, sie darf auch nur den Spielplan zeigen.",
+    "kinder": "Spielen ihr Rondo.\nZuhörende zeigen bei A und zählen dreimal A.\nUrteilen: „Ja, A kam dreimal wieder, C war leiser.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Hörauftrag macht aus dem Zuhören eine Prüfung der Form und gibt jeder Gruppe eine sachliche Rückmeldung."
+   },
+   {
+    "phase": "Reflexion: Was hält das Rondo zusammen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was wäre passiert, wenn ihr A jedes Mal verändert hättet?“ und „Was macht die Zwischenteile spannend?“\nLässt zum Schluss alle den Klassen-Hauptteil und eine gemeinsame Coda spielen.\nSmileys: „Unser Übergang von A zu B klappte.“",
+    "kinder": "Antworten: „Dann erkennt man A nicht.“ „Sie klingen anders.“\nSpielen Hauptteil und Coda.\nSchätzen sich mit Smileys ein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hauptteil und Vorratskarten"
+     }
+    ],
+    "kommentar": "Die Gedankenprobe mit dem veränderten A führt zum Kern zurück: Wiedererkennen braucht Gleichheit, Spannung braucht Gegensatz."
+   }
+  ],
+  "material": "Je Gruppe: 1 Tisch, 1 Satz Vorratskarten, 1 Satz Rollenkarten\nKörperinstrumente, auf Wunsch vorhandene Klasseninstrumente\nJe Kind: 1 Blatt\nMöglichst ein zweiter Raum oder Flur zum Proben",
+  "notizen": "Plan B\n– Zu laut beim Proben: nur mit zwei Fingern in die Handfläche spielen, erst bei der Aufführung laut.\n– Zeit knapp: Schlussteil weglassen, nur A B A C A.\nErwartete Ergebnisse\n– Körper-Rondo: A B A C A D A. Angekreuzt: A B A C A und A C A B A.\n– Jede Gruppe hat einen Spielplan, A bleibt gleich, B und C klingen anders.\nOrganisation\n– Niemand muss allein spielen. Zu zweit, im Hauptteil oder als Zählhilfe mitzumachen zählt.\nSicherheit\n– Stampfen im Stehen mit Abstand zu Stühlen.",
+  "sachanalyse": "Bau des Rondos\n– Im Rondo kehrt ein Hauptteil, A oder Refrain genannt, im Verlauf des Stückes immer wieder [[muarondo 1]]\n– Die Episoden dazwischen heben sich in der Tonart und meist auch im Thema vom Hauptteil ab [[muarondo 1]]\n– Häufig ist die fünfteilige Folge ABACA [[muarondo 1]]\n– Oft folgt ein Schlussteil, eine Einleitung ist dagegen nicht üblich [[muarondo 1]]\nNamen und Geschichte\n– Im französischen Rondeau des 17. und 18. Jahrhunderts heißen die Zwischenteile Couplets [[muazumb 1]]\n– Als Satz einer Sonate oder Sinfonie steht das Rondo oft am Schluss [[muadrondo 1]]\n– Einen angehängten Schlussteil nennt man auch Coda [[muadcoda 1]]\n– Ein Ritornell ist ein Teil eines Musikstücks, der meist mehrfach wiederkehrt [[muadrito 1]]\nSelbst bauen\n– Eine Unterrichtsidee für die Grundschule: Alle spielen den Refrain, dazwischen spielt reihum ein Kind ein Solo aus einem Vorrat gelernter rhythmisch-melodischer Muster [[muabrun 84]]",
+  "lernvoraussetzungen": "Die Kinder können einen gleichmäßigen Puls mit Körperinstrumenten halten, kennen Buchstaben für Liedteile oder lernen sie am Beispiel und arbeiten in Gruppen selbstständig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "vier Schläge gleichmäßig zählen und spielen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "gleiche und verschiedene Teile hören",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "sich in der Gruppe auf Rollen einigen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Rondo ist jedes Stück, in dem sich irgendetwas wiederholt."
+    },
+    {
+     "t": "Der Hauptteil darf jedes Mal ein bisschen anders sein, weil man ihn ja kennt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorratskarten und Spiel zu zweit für Kinder, die Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Eigene Muster und Spielleitung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Hauptteil, Zwischenteil und Coda an der Tafel festhalten",
+     "art": "sprache"
+    },
+    {
+     "t": "Probeorte festlegen und ein Leisezeichen vereinbaren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Körper-Rondo und Hauptteil selbst einmal mit gleichmäßigem Tempo üben",
+    "tage": 1
+   },
+   {
+    "t": "Vorrats- und Rollenkarten je Gruppe schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zweiten Probeort klären",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Das Rondo\n\nA    B    A    C    A    Coda\n\nA = Hauptteil, kommt immer wieder\nB, C = Zwischenteile, klingen anders\nCoda = Schlussteil\n\nKörper-Rondo: klatschen A, patschen B, stampfen C, klopfen D"
+   },
+   {
+    "id": "k2",
+    "name": "Hauptteil und Vorratskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Hauptteil A (alle):\nklatsch, klatsch, patsch, patsch\nklatsch, klatsch, klatsch, Pause",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Muster 1:\nstampf, Pause, stampf, Pause",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Muster 2:\nschnips, schnips, schnips, Pause",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Muster 3:\nklopf, klopf-klopf, klopf, Pause",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Muster 4:\nreib, reib, reib, Pause\n(Handflächen reiben)",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Coda (Schluss):\nstampf, stampf, klatsch, Pause",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Zwischenteil B",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "Zwischenteil C",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Spielleitung",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Schluss",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das große Klassenrondo",
+   "min": 7,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Singen und Musizieren"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Alle spielen A. Dazwischen spielt jede Gruppe ihren Teil B. Wer leitet A an? Danach kommt die Coda.“\nFragt: „Wie viele Zwischenteile hatte unser Stück, wie oft kam A?“",
+   "kinder": "Spielen A, Gruppe 1, A, Gruppe 2 und so weiter, nach der letzten Gruppe noch einmal A und dann die Coda. Zählen: A kommt einmal öfter vor als die Zwischenteile.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Hauptteil und Vorratskarten"
+    }
+   ],
+   "kommentar": "Aus den Gruppenstücken wird ein langes Rondo, in dem die Wiederkehr besonders deutlich wird. Lohnt sich, wenn die Gruppen sicher sind. Ohne sie ist das Ziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Das Körper-Rondo steht für Stücke, in denen ein bekannter Teil Ordnung gibt und wechselnde Teile für Abwechslung sorgen. An ihm lässt sich das Zusammenspiel von Wiederholung und Gegensatz hören, spielen und beurteilen, ohne Noten lesen zu müssen.",
+   "gegenwart": "Kinder dieser Klasse kennen Spiele und Lieder, bei denen alle einen Ruf wiederholen und einzelne dazwischen etwas Eigenes tun. Beim Proben erleben sie, was Bands und Tanzgruppen auch regeln müssen: Wer beginnt, wann kommen alle, wie endet es.",
+   "zukunft": "Wer ein Rondo plant, kann später bei Rondos, die oft am Schluss einer Sonate oder Sinfonie stehen, auf die Wiederkehr achten und Formen wie Verse und Chorus vergleichen. Das Planen mit Spielplan und Probe wird bei eigenen Klanggestaltungen und Tänzen gebraucht.",
+   "struktur": "Der Hauptteil muss gleich bleiben, damit man ihn wiedererkennt. Die Zwischenteile müssen sich abheben, damit seine Rückkehr auffällt. Je ähnlicher B und C dem Teil A sind, desto schwerer ist die Form zu hören. Der Schlussteil zeigt das Ende an.",
+   "zugang": "Ohne Erklärung klingt zuerst ein Stück, bei dem ein Teil hartnäckig zurückkommt. Die Frage danach lässt sich hören und mitklatschen. Die eigene Gruppe setzt die Regel dann um und merkt beim Vorführen, ob die anderen sie wiedererkennen.",
+   "reduktion": "Das Rondo wird auf Hauptteil, zwei Zwischenteile und Schluss aus Körperklängen begrenzt. Tonarten, die bei Instrumentalrondos die Episoden mit abheben, bleiben weg. Der Gegensatz entsteht hier durch Klang und Rhythmus, die Form bleibt dabei dieselbe.",
+   "methodik": "Hören und Aufschreiben stehen vor dem Erfinden, damit die Gruppen eine prüfbare Regel haben. Ein gemeinsamer Hauptteil spart Zeit und macht alle Stücke vergleichbar. Instrumente sind möglich, aber nicht nötig, so bleibt die Probe überschaubar.",
+   "diff": "Alle notieren, spielen den Hauptteil und prüfen die Form. Basis: Vorratskarten, Zwischenteil zu zweit, Mitzählen. Erweitert: eigene Muster, deutlicher Gegensatz, Spielleitung, Begründung am Gegenbeispiel. Die Lehrkraft entscheidet bei der ersten Probe: Zerfällt der Puls, gibt sie eine Karte.",
+   "schwierig": "Das Tempo wird immer schneller: die Spielleitung klopft vier Schläge vor. Zwischen den Teilen entstehen Lücken: nur die Übergänge A zu B üben. Die Zwischenteile klingen wie A: fragen, welcher Klang noch nicht vorkam, und eine andere Vorratskarte wählen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Hören eines Körper-Rondos in der richtigen Reihenfolge die Teile mit Buchstaben notieren.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit einem gleich bleibenden Hauptteil und verschiedenen Zwischenteilen ein eigenes Rondo planen.",
+   "Die Schülerinnen und Schüler können vor der Klasse in gleichmäßigem Tempo und ohne Lücken zwischen den Teilen das geplante Rondo aufführen.",
+   "Die Schülerinnen und Schüler können an den gehörten Aufführungen mit dem Merkmal der Wiederkehr des Hauptteils die Form als Rondo beurteilen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Das Rondo: hören und selbst planen",
+   "s": {
+    "titel": "Das Rondo",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "Rondo",
+     "text": "Ein Hauptteil A kommt immer wieder. Dazwischen stehen Zwischenteile. Sie klingen anders als A. Am Ende darf ein Schluss folgen. Er heißt Coda.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Höre das Körper-Rondo. Schreibe die Buchstaben auf. klatschen = A, patschen = B, stampfen = C, auf den Tisch klopfen = D",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "hoeren",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6",
+       "7"
+      ],
+      [
+       "A",
+       "[B]",
+       "[A]",
+       "[C]",
+       "[A]",
+       "[D]",
+       "[A]"
+      ]
+     ],
+     "zl": 2,
+     "sp": 7,
+     "kopf": true,
+     "zh": 11,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Welche Reihen sind ein Rondo? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "ankreuzen"
+     ]
+    },
+    {
+     "anw": "",
+     "text": "Das ist ein Rondo:\n+ A B A C A\n- A B C D E\n- A A B B\n+ A C A B A",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 25,
+     "typ": "auswahl"
+    },
+    {
+     "text": "Warum ist A B C D E kein Rondo?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "",
+     "loesung": "Kein Teil kommt wieder. Es fehlt der Hauptteil, der immer zurückkehrt.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Plant zu viert ein eigenes Rondo. A spielen alle. Jeden Zwischenteil spielt ein Kind oder ein Paar. Führt es vor.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "gruppe",
+      "schreiben"
+     ]
+    },
+    {
+     "zellen": [
+      [
+       "Buchstabe",
+       "Wer spielt?",
+       "Was wird gespielt?"
+      ],
+      [
+       "A",
+       "alle",
+       "[Zum Beispiel: klatschen, klatschen, patschen]"
+      ],
+      [
+       "[B]",
+       "[Ali]",
+       "[stampfen]"
+      ],
+      [
+       "[A]",
+       "[alle]",
+       "[wie oben]"
+      ],
+      [
+       "[C]",
+       "[Lea]",
+       "[schnipsen]"
+      ],
+      [
+       "[A]",
+       "[alle]",
+       "[wie oben]"
+      ],
+      [
+       "Schluss",
+       "[alle]",
+       "[einmal stampfen]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9.5,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "eigen",
+     "spB": "28,35,0",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ],
+   "von": "ab:musik/formen#k4"
+  }
+ ]
+}
