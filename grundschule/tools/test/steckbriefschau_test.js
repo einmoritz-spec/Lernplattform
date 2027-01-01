@@ -33,9 +33,10 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
   const krabbelt = async () => {
     const p = await seite(true, "insekten-bienen");
     const aus = await p.evaluate(async () => { const aus = [], el = document.querySelector(".artenbrowser"), d = await Artenbrowser.laden(el.dataset.werk, el.dataset.thema), w = ms => new Promise(r => setTimeout(r, ms));
-      for (const a of d.arten) { document.querySelector(".artv-zu")?.click(); el._oeffne(a.id); const v = document.querySelector(".artv"), t = v.querySelector(".artv-text"), f = v.querySelector("figure"); if (!v.querySelector("figure img") && !a.nurFibel) aus.push("ohne Bild " + a.name);
+      for (const a of d.arten) { document.querySelector(".artv-zu")?.click(); if (!el._oeffne(a.id)) continue; const v = document.querySelector(".artv"), t = v.querySelector(".artv-text"), f = v.querySelector("figure"); if (!v.querySelector("figure img") && !a.nurFibel) aus.push("ohne Bild " + a.name);
         for (let n = 0; n < a.bilder.length; n++) { if (n) v.querySelectorAll(".artv-daumen button")[n].click(); const i = v.querySelector("figure img"), g = v.querySelector("figure"); await i.decode().catch(() => aus.push("Bild " + a.name)); if (i.offsetHeight > g.offsetHeight + 1 || i.offsetWidth > g.offsetWidth + 1) aus.push("ragt heraus " + a.name + n); }
         if (t.scrollWidth > t.clientWidth + 1) aus.push("zu breit " + a.name); if (a.kasten2 && !t.querySelector(".k-" + a.kasten2)) aus.push("Warnung fehlt " + a.name); }
+      if (document.querySelector(".artenbrowser").dataset.werk === "kda+tpf" && d.arten.find(a => a.id === "kda-tagpfauenauge").bilder.filter(b => !b.src.includes("insekten-bienen")).length !== 2) aus.push("Bild doppelt");
       const doppelt = d.arten.map(a => a.latein).filter((l, i, x) => l && x.indexOf(l) !== i); if (doppelt.length) aus.push("doppelt " + doppelt);
       return d.arten.filter(a => a.id.startsWith("kda-")).length === 82 ? aus : ["nicht 82 Arten"]; });
     pruefe("Was krabbelt: alle Arten und Bilder in der großen Ansicht " + aus.join(", "), !aus.length);
@@ -56,7 +57,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
   const mit = async () => {
     const p = await seite(true);
     const aus = await p.evaluate(async () => { const aus = [], el = document.querySelector(".artenbrowser"), d = await Artenbrowser.laden(el.dataset.werk, el.dataset.thema);
-      for (const a of d.arten) { document.querySelector(".artv-zu")?.click(); el._oeffne(a.id); const v = document.querySelector(".artv"), i = v.querySelector("figure img"), f = v.querySelector("figure"), t = v.querySelector(".artv-text");
+      for (const a of d.arten) { document.querySelector(".artv-zu")?.click(); if (!el._oeffne(a.id)) continue; const v = document.querySelector(".artv"), i = v.querySelector("figure img"), f = v.querySelector("figure"), t = v.querySelector(".artv-text");
         if (i) { await i.decode().catch(() => aus.push("Bild " + a.name)); if (i.offsetHeight > f.offsetHeight + 1 || i.offsetWidth > f.offsetWidth + 1) aus.push("ragt heraus " + a.name); } else if (!a.fibel) aus.push("ohne Bild " + a.name);
         if (t.scrollWidth > t.clientWidth + 1) aus.push("zu breit " + a.name); }
       return d.arten.length > 80 ? aus : ["zu wenige Arten"]; });

@@ -391,6 +391,30 @@
     }
   },
   {
+    "id": "tpf",
+    "kurz": "Tier- und Pflanzenführer",
+    "titel": "Tier- und Pflanzenführer. Kindernaturführer",
+    "autoren": "van Saan, Anita; Haag, Holger; Oftring, Bärbel",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2022",
+    "isbn": "978-3-440-50638-7",
+    "fach": "sachunterricht",
+    "seiten": 259,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "buecher/van-saan-et-al-2022-tier-und-pflanzenfuehrer.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "van Saan, A.",
+        "Haag, H.",
+        "Oftring, B."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
     "id": "gaf",
     "kurz": "Gartenfibel",
     "titel": "Entdecke den Garten – Die kleine Gartenfibel",

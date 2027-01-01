@@ -96,6 +96,11 @@ AB.quelle({ id: "kda", cover: "Was krabbelt denn da?", fach: "sachunterricht", f
   text: "Kindernaturführer mit 82 Insekten, Spinnen, Asseln und Tausendfüßern. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
   steckbriefe: ["Was krabbelt denn da?"] });
 
+AB.quelle({ id: "tpf", cover: "Tier- und Pflanzenführer", fach: "sachunterricht", farbe: "#c8763a", kurz: "Tier- und Pflanzenführer", titel: "Tier- und Pflanzenführer",
+  autoren: "Anita van Saan, Holger Haag, Bärbel Oftring", verlag: "Kosmos", jahr: "2022",
+  text: "Kindernaturführer mit 211 Tieren, Pflanzen und Pilzen aus Stadt, Wiese, Wald und Gewässer. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Tier- und Pflanzenführer"] });
+
 AB.quelle({ id: "kintsch", cover: "Schall – was ist das?", fach: "sachunterricht", farbe: "#3b6ea8", kurz: "KiNT-Box „Schall – was ist das?“", titel: "Die KiNT-Boxen, Paket 3: Schall – was ist das?",
   autoren: "Angela Jonen, Inka Nachtigäller, Stefanie Baumann, Kornelia Möller", verlag: "Spectra-Verlag", jahr: "2008",
   text: "Klassenkiste zum Thema Schall. Aus den Sachinformationen stammen die Bausteine unter Sachunterricht → Schall und Hören.",
