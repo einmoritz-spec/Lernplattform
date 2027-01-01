@@ -9,9 +9,9 @@ window.Artenbrowser = (() => {
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss");
 const LR = { T: ["Teich", "teich"], S: ["See", "see"], B: ["Bach", "bach"], F: ["Fluss", "fluss"],
-  W: ["Wald", "wald"], G: ["Garten und Park", "garten"], D: ["Dorf und Stadt", "dorf"], O: ["Feld und Wiese", "feld"], A: ["See und Fluss", "see"], M: ["Meer", "meer"] };
+  W: ["Wald", "wald"], G: ["Garten und Park", "garten"], D: ["Dorf und Stadt", "dorf"], H: ["Haus und Wohnung", "haus"], O: ["Feld und Wiese", "feld"], A: ["See und Fluss", "see"], M: ["Meer", "meer"] };
 /* data-filter: gruppe, lebensraum (Kürzel mit Komma) oder arten (ids ohne Buchkürzel, mit Komma) */
-const LR_REIHE = "TSBFWGDOAM";
+const LR_REIHE = "TSBFWGDHOAM";
 const BLUETE = [["grün", "grün-unscheinbar", "#7f9f62"], ["weiß", "weiß", "#f4f1e8"], ["gelb", "gelb", "#f2c230"], ["rot", "rot-rosa", "#d9577a"], ["blau", "blau-violett", "#6a6fd0"]];
 const IC = {
   teich: '<svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="10" ry="4.5"/><path d="M9 16V6"/><rect x="7.7" y="3" width="2.6" height="5" rx="1.3"/><path d="M14 15c0-3 1-5 3-7"/></svg>',
@@ -22,6 +22,7 @@ const IC = {
   wald: '<svg viewBox="0 0 24 24"><path d="M12 3 6.5 10h2.6L4.5 16h15l-4.6-6h2.6z"/><path d="M12 16v5"/></svg>',
   garten: '<svg viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 12c0-4.5 3-7 8-7 0 4.5-3 7-8 7zM12 15c0-3.5-2.5-5.5-7-5.5 0 3.5 2.5 5.5 7 5.5z"/></svg>',
   dorf: '<svg viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5M10 20v-5.5h4V20"/></svg>',
+  haus: '<svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="14.5" rx="1.5"/><path d="M12 3.5V18M5 10.5h14M3 21h18"/></svg>',
   feld: '<svg viewBox="0 0 24 24"><path d="M12 21V6M12 9c-2.6 0-4-1.6-4-4 2.6 0 4 1.6 4 4zM12 9c2.6 0 4-1.6 4-4-2.6 0-4 1.6-4 4zM12 15c-2.6 0-4-1.6-4-4 2.6 0 4 1.6 4 4zM12 15c2.6 0 4-1.6 4-4-2.6 0-4 1.6-4 4z"/></svg>',
   jetzt: '<svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.6"/></svg>',
   suche: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
@@ -87,7 +88,7 @@ function laden(werke, thema = "") {
       const foto = f.foto && f.bilder?.[0] ? [{ src: "bilder/" + f.bilder[0], titel: "", foto: f.foto, url: f.url || "", b: f.masse?.[0], h: f.masse?.[1] }] : [];
       if (z) { (z.fibel ||= []).push(fib); z.bilder.push(...foto); continue; }
       /* ohne Gegenstück im Buch: eigener Eintrag, bei Büchern außer tpw nur auf der Seite, auf der er steht */
-      const e = FIBEL_EIGEN[f.name] || (["wbl", "wba", "wes"].includes(q.werk) && th === thema ? [q.arten[0]?.gruppe || f.gruppe, "Weitere Arten", []] : q.werk !== "tpw" && th === thema ? [f.gruppe, "", []] : null); if (!e) continue;
+      const e = FIBEL_EIGEN[f.name] || (["kda", "wbl", "wba", "wes"].includes(q.werk) && th === thema ? [q.arten[0]?.gruppe || f.gruppe, "Weitere Arten", []] : q.werk !== "tpw" && th === thema ? [f.gruppe, "", []] : null); if (!e) continue;
       d.arten.push({ id: f.id, ids: [f.id], werk: q.werk, kurz: q.kurz, weitere: [], name: f.name, art: f.art, alias: [], latein: f.latein, gruppe: e[0], untergruppe: e[1], lr: [...e[2]], kern: true,
         seiten: "", bilder: foto, felder: f.felder, erkennen: [], mehr: "", fibel: [fib], nurFibel: true, hier: th === thema, fertig: true });
     }
@@ -430,10 +431,10 @@ new MutationObserver(m => {
 }).observe(document.body, { childList: true, subtree: true });
 
 /* Für die Suche: alle Arten eines Werks mit Ziel-Thema */
-const SUCH_BUECHER = { wfd: "voegel", wbl: "wiese", wba: "baeume", wes: "schulgarten/kraeuter-wildpflanzen" };   // Buch: Thema mit seinem Arten-Browser (ohne Fach: Sachunterricht)
+const SUCH_BUECHER = { wfd: "voegel", wgv: "voegel", kda: "insekten-bienen", wbl: "wiese", wba: "baeume", wes: "schulgarten/kraeuter-wildpflanzen" };   // Buch: Thema mit seinem Arten-Browser (ohne Fach: Sachunterricht)
 async function suchListe() {
   const [w, ...b] = await Promise.all([laden("tpw"), ...Object.keys(SUCH_BUECHER).map(k => laden(k).catch(() => ({ arten: [] })))]);
-  return [...wasserListe(w), ...Object.values(SUCH_BUECHER).flatMap((thema, i) => b[i].arten.filter(a => !a.nurFibel).map(a => ({ a, thema, text: a.felder.map(f => f[1]).join(" ") })))];
+  return [...wasserListe(w), ...Object.values(SUCH_BUECHER).flatMap((thema, i) => b[i].arten.filter(a => !a.nurFibel && a.felder.some(f => f[0] !== WUSST)).map(a => ({ a, thema, text: a.felder.map(f => f[1]).join(" ") })))];
 }
 function wasserListe(d) {
   return d.arten.filter(a => !a.nurFibel).map(a => ({ a, thema: a.lr.length === 1 && a.lr[0] === "M" ? "meer-kueste" : "gewaesser" }));

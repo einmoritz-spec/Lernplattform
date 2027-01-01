@@ -86,6 +86,16 @@ AB.quelle({ id: "wfd", cover: "Was fliegt denn da?", fach: "sachunterricht", far
   text: "Kindernaturführer mit 82 heimischen Vögeln. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
   steckbriefe: ["Was fliegt denn da?"] });
 
+AB.quelle({ id: "wgv", cover: "Welcher Gartenvogel ist das?", fach: "sachunterricht", farbe: "#b5532e", kurz: "Welcher Gartenvogel ist das?", titel: "Welcher Gartenvogel ist das?",
+  autoren: "Holger Haag", verlag: "Kosmos", jahr: "2024",
+  text: "Kindernaturführer mit 82 Gartenvögeln. 60 davon stehen auch in „Was fliegt denn da?“, die übrigen 22 als eigene Steckbriefe im Baustein „Steckbrief“.",
+  steckbriefe: ["Welcher Gartenvogel ist das?"] });
+
+AB.quelle({ id: "kda", cover: "Was krabbelt denn da?", fach: "sachunterricht", farbe: "#4a86b5", kurz: "Was krabbelt denn da?", titel: "Was krabbelt denn da?",
+  autoren: "Bärbel Oftring", verlag: "Kosmos", jahr: "2022",
+  text: "Kindernaturführer mit 82 Insekten, Spinnen, Asseln und Tausendfüßern. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Was krabbelt denn da?"] });
+
 AB.quelle({ id: "kintsch", cover: "Schall – was ist das?", fach: "sachunterricht", farbe: "#3b6ea8", kurz: "KiNT-Box „Schall – was ist das?“", titel: "Die KiNT-Boxen, Paket 3: Schall – was ist das?",
   autoren: "Angela Jonen, Inka Nachtigäller, Stefanie Baumann, Kornelia Möller", verlag: "Spectra-Verlag", jahr: "2008",
   text: "Klassenkiste zum Thema Schall. Aus den Sachinformationen stammen die Bausteine unter Sachunterricht → Schall und Hören.",

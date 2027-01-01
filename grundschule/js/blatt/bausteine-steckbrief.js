@@ -113,17 +113,19 @@ const LRM = [
   ["W", "Wald", "#2f7a45", "#e3f1e6", '<path d="M12 3 6.5 10h2.6L4.5 16h15l-4.6-6h2.6z"/><path d="M12 16v5"/>'],
   ["G", "Garten und Park", "#5f7d1c", "#eef4dc", '<path d="M12 21v-9"/><path d="M12 12c0-4.5 3-7 8-7 0 4.5-3 7-8 7zM12 15c0-3.5-2.5-5.5-7-5.5 0 3.5 2.5 5.5 7 5.5z"/>'],
   ["D", "Dorf und Stadt", "#96582a", "#f7ebe1", '<path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5M10 20v-5.5h4V20"/>'],
+  ["H", "Haus und Wohnung", "#75558a", "#f1eaf5", '<rect x="5" y="3.5" width="14" height="14.5" rx="1.5"/><path d="M12 3.5V18M5 10.5h14M3 21h18"/>'],
   ["O", "Feld und Wiese", "#8f6b00", "#f8f0d3", '<path d="M12 21V6M12 9c-2.6 0-4-1.6-4-4 2.6 0 4 1.6 4 4zM12 9c2.6 0 4-1.6 4-4-2.6 0-4 1.6-4 4zM12 15c-2.6 0-4-1.6-4-4 2.6 0 4 1.6 4 4zM12 15c2.6 0 4-1.6 4-4-2.6 0-4 1.6-4 4z"/>'],
   ["A", "See und Fluss", "#16808a", "#e0f1f2", '<path d="M2 12.5 7 6l3.5 4 2.5-3 9 5.5"/><path d="M2 16.5c2.5 0 3.5-1.2 5-1.2s2.5 1.2 5 1.2 3.5-1.2 5-1.2 2.5 1.2 5 1.2"/><path d="M5 20.5c2 0 2.8-1 4-1s2 1 4 1 2.8-1 4-1 2 1 3 1"/>'],
   ["M", "Meer", "#1d4f91", "#e1e8f3", '<path d="M2 18c2.5 0 3.5-1.5 5-1.5S9.5 18 12 18s3.5-1.5 5-1.5 2.5 1.5 5 1.5"/><path d="M3 14c1-5 5-9 10-9 4 0 6 3 4.5 5.5-1 1.6-3.5 1.6-4-.5"/>'],
 ];
 /* Bücher mit eigenen Steckbriefen: Quellenangabe auf dem Blatt */
 const WERKE = { tpw: "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023", wfd: "H. Haag, Was fliegt denn da?, Kosmos 2022",
+  wgv: "H. Haag, Welcher Gartenvogel ist das?, Kosmos 2024", kda: "B. Oftring, Was krabbelt denn da?, Kosmos 2022",
   wbl: "Was blüht denn da?, Kindernaturführer, Kosmos 2022", wba: "Welcher Baum ist das?, Kindernaturführer, Kosmos", wes: "K. Hecker, Welche essbare Pflanze ist das?, Kosmos 2024" };
 const FELD_REIHE = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Alltag", "Herkunft", "Achtung"];
-const FELD_REIHE_BUCH = ["Größe", "Aussehen", "Stimme", "Lebt", "Wächst", "Nest", "Frisst", "Blätter", "Blüte", "Blüht", "Früchte", "Sammelzeit", "Verwenden", "Alltag", "Zu sehen", "Herkunft", "Achtung", "Vorsicht"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
+const FELD_REIHE_BUCH = ["Größe", "Aussehen", "Stimme", "Lebt", "Wächst", "Nest", "Frisst", "Nachwuchs", "Blätter", "Blüte", "Blüht", "Früchte", "Sammelzeit", "Verwenden", "Alltag", "Zu sehen", "Unterwegs", "Herkunft", "Achtung", "Vorsicht"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
 const FELD_STD = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Blätter", "Früchte", "Blüht", "Sammelzeit", "Verwenden", "Vorsicht"];
-const FELD_STD_GROSS = ["Alltag", "Stimme", "Nest", "Zu sehen"];   // in Büchern zusätzlich, wenn eine Karte die Seite füllt (Alltag auch bei zwei)
+const FELD_STD_GROSS = ["Alltag", "Stimme", "Nest", "Nachwuchs", "Zu sehen", "Unterwegs"];   // in Büchern zusätzlich, wenn eine Karte die Seite füllt (Alltag auch bei zwei)
 const istZeichnung = f => /^Zeichnung/.test(f?.foto || "");
 const WUSST = "Wusstest du";
 let KID = 0;

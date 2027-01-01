@@ -347,6 +347,50 @@
     }
   },
   {
+    "id": "wgv",
+    "kurz": "Welcher Gartenvogel ist das?",
+    "titel": "Welcher Gartenvogel ist das? (Kindernaturführer)",
+    "autoren": "Haag, Holger",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2024",
+    "isbn": "978-3-440-50826-8",
+    "fach": "sachunterricht",
+    "seiten": 117,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/haag-2024-welcher-gartenvogel-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Haag, H."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
+    "id": "kda",
+    "kurz": "Was krabbelt denn da?",
+    "titel": "Was krabbelt denn da? Insekten, Spinnen, Tausendfüßer, Asseln (Kindernaturführer)",
+    "autoren": "Oftring, Bärbel",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2022",
+    "isbn": "978-3-440-50637-0",
+    "fach": "sachunterricht",
+    "seiten": 117,
+    "versatz": 3,
+    "drive": "",
+    "pdf": "buecher/oftring-2022-was-krabbelt-denn-da.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Oftring, B."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
     "id": "gaf",
     "kurz": "Gartenfibel",
     "titel": "Entdecke den Garten – Die kleine Gartenfibel",

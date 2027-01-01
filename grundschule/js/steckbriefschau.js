@@ -31,6 +31,8 @@ const ZEIT_GRUPPE = { "Blumen und Kräuter": BLUEHT, "Bäume und Sträucher": BL
 const zeitVon = x => { const w = String(x?.id || "").split("-")[0]; return (w === "tpf" ? ZEIT_GRUPPE[x.gruppe] : ZEITEN[w]) || ZEIT; };
 /* Größenvergleich: bekannte Arten als Maß, Länge in cm aus deren eigenem Steckbrief */
 const MASS = { "Vögel": [["Haussperling", "Spatz", "ein Spatz"], ["Amsel", "Amsel", "eine Amsel"], ["Elster", "Elster", "eine Elster"], ["Graugans", "Graugans", "eine Graugans"]],
+  "Insekten": [["Siebenpunkt-Marienkäfer", "Marienkäfer", "ein Marienkäfer"], ["Honigbiene", "Biene", "eine Biene"], ["Tagpfauenauge", "Tagpfauenauge", "ein Tagpfauenauge"]],
+  "Spinnen, Asseln, Tausendfüßer": [["Siebenpunkt-Marienkäfer", "Marienkäfer", "ein Marienkäfer"], ["Kellerassel", "Kellerassel", "eine Kellerassel"], ["Tagpfauenauge", "Tagpfauenauge", "ein Tagpfauenauge"]],
   "Blumen und Kräuter": [["Gänseblümchen", "Gänseblümchen", "ein Gänseblümchen"], ["Margerite", "Margerite", "eine Margerite"], ["Brennnessel", "Brennnessel", "eine Brennnessel"], ["Sonnenblume", "Sonnenblume", "eine Sonnenblume"]],
   "Bäume und Sträucher": [["Haselnuss", "Haselnuss", "ein Haselstrauch"], ["Apfel", "Apfelbaum", "ein Apfelbaum"], ["Hänge-Birke", "Birke", "eine Birke"], ["Fichte", "Fichte", "eine Fichte"]] };
 /* Pflanzen wachsen in die Höhe; ihre Leiste endet beim nächstgrößeren Maß, sonst wäre das Gänseblümchen neben der Sonnenblume nur ein Strich */
