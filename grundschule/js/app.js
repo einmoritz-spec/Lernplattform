@@ -1349,7 +1349,7 @@ function themaQuellen(t, id, abschnitte, aufgaben, lpRefs) {
   const texte = JSON.stringify([abschnitte.filter(a => a.key !== "medien"), aufgaben]);
   const buecher = new Set((t.buch || []).map(r => r.id));
   for (const m of texte.matchAll(/data-buch=\\"([^|\\"]+)/g)) buecher.add(m[1]);
-  for (const m of texte.matchAll(/data-(?:art|werk)=\\"([a-z]+)[-\\"]/g)) buecher.add(m[1]);
+  for (const m of texte.matchAll(/data-(?:art|werk)=\\"([a-z+]+)[-\\"]/g)) for (const w of m[1].split("+")) buecher.add(w);
   const e = [];
   for (const b of buecher) { const w = buchFinde(b); if (w) e.push({ ...APA.buch(w), auf: (w.pdf || w.teile) && (!nurMitCode(w) || window.Hefte?.frei()) ? w.id + "|1" : "" }); }
   // Hefte, von denen nur das Begleitmaterial da ist: nur, wenn im Thema daraus belegt

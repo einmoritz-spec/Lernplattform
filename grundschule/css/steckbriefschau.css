@@ -77,6 +77,7 @@ html.artv-auf{overflow:hidden}
 .artv-mehr .artv-felder{margin-top:.6em;font-size:.94em}
 .artv-mehr p{margin:.3em 0;font-size:.94em}
 .artv-seite{display:inline-block;margin-top:1em;font-size:.84em;font-weight:700;color:var(--grau);text-decoration:underline;text-decoration-color:var(--linie);text-underline-offset:3px}
+.artv-seite.klein{margin:0;white-space:nowrap}
 .artv-seite:hover{color:var(--tinte)}
 /* Fuß */
 .artv-fuss{display:flex;align-items:center;gap:10px;padding:8px 14px;border-top:1px solid var(--linie);background:var(--karte);font-size:14px}
