@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Mit Licht, Wasser und Luft stellen grüne Pflanzen Zucker her – und geben dabei Sauerstoff ab.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, th15-s-g2, th15-s-6, he-s-natur, th26-s-2
 bild: sachunterricht/fotosynthese-karte.svg
-buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1 | wb 12, 24–25 | wf 82 | schrenk18 96 | spfot 1 | botol 1 | nabuhf 1 | ubastom 14 | ubaforst 1 | dwdksb 7, 8
+buch: lkb 21, 33, 53, 62, 83, 132–133 | splkp 1 | spetio 1 | wb 12, 24–25 | wf 82 | schrenk18 96 | spfot 1 | botol 1 | nabuhf 1 | ubastom 14 | ubaforst 1 | dwdksb 7, 8 | tpf 246–247
 schlagworte: Fotosynthese, Photosynthese, Blattgrün, Chlorophyll, Sauerstoff, Kohlenstoffdioxid, Zucker, Traubenzucker, Stärke, Licht, Blatt, Spaltöffnungen, Wasserpest, Pflanzenernährung, Erzeuger
 ---
 ## Sachinfo
@@ -43,6 +43,9 @@ Joseph Priestley beobachtete 1771, dass grüne Pflanzen Sauerstoff abgeben und s
 - **Mineralstoffe:** Magnesium (Mg²⁺) wird in der Pflanze für die Photosynthese gebraucht. [[lkb 62]]
 - **Ökosystem:** Pflanzen bauen mit Hilfe der Sonnenenergie aus Wasser und Kohlenstoffdioxid Biomasse auf (Produzenten) – das gilt für alle Pflanzen im Garten, auch Zierpflanzen, Wildkräuter, Moose und Algenbeläge auf Baumrinden; Konsumenten sind auf die durch Photosynthese erzeugte organische Substanz direkt oder indirekt angewiesen. „Destruenten ernähren sich wie die Konsumenten im Gegensatz zu den Pflanzen heterotroph, d. h. von anderer organischer Substanz.“ Betrieben wird das System durch die Energie der Sonne (Energiefluss). → [Nahrungsketten](#/thema/sachunterricht/nahrungskette) [[lkb 133]]
 - **Versuchspflanze:** Der Tannenwedel (*Hippuris vulgaris*) mit beblätterten Sprossen unter und über Wasser ist gut geeignet für Photosyntheseversuche. [[lkb 83]]
+
+### Eine Buche in Zahlen
+Eine große Buche hat ungefähr 600 000 Blätter. An einem sonnigen Tag braucht sie rund 400 Liter Wasser, das sind etwa zweieinhalb Badewannen, und stellt daraus 12 kg Zucker her. [[tpf 246]] Das Wasser steigt ohne Pumpe nach oben: Aus winzigen Öffnungen der Blätter verdunstet Wasser, und der dabei entstehende **Sog** zieht neues aus den Wurzeln nach. [[tpf 247]]
 
 ### Warum Fotosynthese für alle wichtig ist
 - Fast der gesamte Sauerstoff der Erdatmosphäre stammt aus der Fotosynthese. [[spfot 1]]

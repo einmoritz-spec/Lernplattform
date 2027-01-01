@@ -86,6 +86,11 @@ AB.quelle({ id: "wfd", cover: "Was fliegt denn da?", fach: "sachunterricht", far
   text: "Kindernaturführer mit 82 heimischen Vögeln. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
   steckbriefe: ["Was fliegt denn da?"] });
 
+AB.quelle({ id: "tpf", cover: "Tier- und Pflanzenführer", fach: "sachunterricht", farbe: "#c8763a", kurz: "Tier- und Pflanzenführer", titel: "Tier- und Pflanzenführer",
+  autoren: "Anita van Saan, Holger Haag, Bärbel Oftring", verlag: "Kosmos", jahr: "2022",
+  text: "Kindernaturführer mit 211 Tieren, Pflanzen und Pilzen aus Stadt, Wiese, Wald und Gewässer. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Tier- und Pflanzenführer"] });
+
 AB.quelle({ id: "wbl", cover: "Was blüht denn da?", fach: "sachunterricht", farbe: "#b8527a", kurz: "Was blüht denn da?", titel: "Was blüht denn da?",
   autoren: "Ursula Stichmann-Marny", verlag: "Kosmos", jahr: "2022",
   text: "Kindernaturführer mit 82 heimischen Blumen und Kräutern. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
