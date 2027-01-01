@@ -86,6 +86,8 @@ def arbeitsordner(ziel, voll):
         if (QUELLEN / "heftmaterial").is_dir(): (g / "heftmaterial").symlink_to(QUELLEN / "heftmaterial")
         for r in PRIV_JS: shutil.copy(QUELLEN / r, g / r)
         if (QUELLEN / "druckmaterial.json").exists(): druckmaterial(g)
+        n = QUELLEN / "nachschlagen.json"   # Wortbilder und Zuordnungen der Seite „Nachschlagen“ (js/nachschlagen.js)
+        if n.exists(): (g / "daten" / "nachschlagen.json").write_text(json.dumps(json.loads(n.read_text(encoding="utf-8")), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         c = DATEIEN / "grundschule" / "daten" / "cover.json"
         if c.exists(): shutil.copy(c, g / "daten" / "cover.json")
     else:
