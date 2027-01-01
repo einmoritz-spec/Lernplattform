@@ -758,9 +758,10 @@ def md(text):
             flush_para(); flush_liste(); flush_tabelle(); flush_steck()
             teile = s[len(":::artenbrowser"):].split()
             werk, filt = teile[0], {k: v.replace("_", " ") for k, v in (t.split("=", 1) for t in teile[1:] if "=" in t)}  # „_“ = Leerzeichen
-            if werk not in ARTEN_WERKE:
-                FEHLER.append(f"Arten-Browser: unbekanntes Werk „{werk}“")
-            browser[0] = True; ARTEN_BROWSER.append(werk)
+            for w_ in werk.split("+"):   # mehrere Bücher: das erste führt, gleiche Arten werden ein Steckbrief (js/artenbrowser.js, ergaenze)
+                if w_ not in ARTEN_WERKE:
+                    FEHLER.append(f"Arten-Browser: unbekanntes Werk „{w_}“")
+            browser[0] = True; ARTEN_BROWSER.append(werk.split("+")[0])
             out.append(f'<div class="artenbrowser" data-werk="{html.escape(werk)}" data-thema="{html.escape(AKTUELL.get("id", ""))}" '
                        f'data-filter="{html.escape(json.dumps(filt, ensure_ascii=False))}"></div>')
             continue

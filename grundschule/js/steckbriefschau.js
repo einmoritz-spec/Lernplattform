@@ -26,7 +26,9 @@ const ZEITEN = {
   wpi: { titel: "Zu finden", jetzt: "Jetzt zu finden", nicht: "Jetzt nicht zu finden", feld: "Zu finden", tip: "Pilze, die in diesem Monat wachsen" },
   kda: { titel: "Unterwegs", jetzt: "Jetzt unterwegs", nicht: "Jetzt nicht unterwegs", feld: "Unterwegs", tip: "Tiere, die in diesem Monat unterwegs sind" },
 };
-const zeitVon = x => ZEITEN[String(x?.id || "").split("-")[0]] || ZEIT;
+/* tpf enthält Tiere, Pflanzen und Pilze: dort entscheidet die Gruppe */
+const ZEIT_GRUPPE = { "Blumen und Kräuter": BLUEHT, "Bäume und Sträucher": BLUEHT, "Pilze": ZEITEN.wpi, "Insekten": ZEITEN.kda, "Schnecken und Würmer": ZEITEN.kda };
+const zeitVon = x => { const w = String(x?.id || "").split("-")[0]; return (w === "tpf" ? ZEIT_GRUPPE[x.gruppe] : ZEITEN[w]) || ZEIT; };
 /* Größenvergleich: bekannte Arten als Maß, Länge in cm aus deren eigenem Steckbrief */
 const MASS = { "Vögel": [["Haussperling", "Spatz", "ein Spatz"], ["Amsel", "Amsel", "eine Amsel"], ["Elster", "Elster", "eine Elster"], ["Graugans", "Graugans", "eine Graugans"]],
   "Blumen und Kräuter": [["Gänseblümchen", "Gänseblümchen", "ein Gänseblümchen"], ["Margerite", "Margerite", "eine Margerite"], ["Brennnessel", "Brennnessel", "eine Brennnessel"], ["Sonnenblume", "Sonnenblume", "eine Sonnenblume"]],
@@ -70,10 +72,10 @@ function groesse() {
     <div class="artv-mass" role="img" aria-label="${esc(text)}">${zeigen.map(([x, t]) => `<span class="${x === a ? "selbst" : ""}" style="left:${pro(mittel(x.cm))}%"><img src="${esc(kleinBild(x.bilder[0].src))}" alt=""><em>${esc(t)}</em></span>`).join("")}<b><i style="width:${pro(mittel(c))}%"></i></b></div>
     <p>${esc(text[0].toUpperCase() + text.slice(1))}<span>${esc(satz)}</span></p></section>`;
 }
-function kasten(t, art = a.kasten) {
-  if (!t) return "";
+function kasten(t, art = a.kasten, dazu = "") {
+  if (!t) return dazu;
   const k = KASTEN[art] ? art : "wichtig";
-  return `<section class="artv-kasten k-${k}">${sym(KASTEN[k][1])}<h4>${KASTEN[k][0]}</h4><p>${esc(t)}</p></section>`;
+  return `<section class="artv-kasten k-${k}">${sym(KASTEN[k][1])}<h4>${KASTEN[k][0]}</h4><p>${esc(t)}${dazu}</p></section>`;
 }
 const feld = (k, v) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`;
 
@@ -102,7 +104,7 @@ function zeichne() {
   const ohne = new Set([gr && "Größe", a.monate && zf].filter(Boolean).filter(k => { const v = fd.find(f => f[0] === k)?.[1] || ""; return k === "Größe" ? GROESSE.test(v) : /^(das ganze Jahr|(von |im )?[A-ZÄ]\S+( bis [A-ZÄ]\S+)?)$/.test(v); }));
   const lr = a.lr[0] || "";
   el.dataset.lr = lr; el.dataset.zk = "artd:" + a.id; el.dataset.zkName = "Steckbrief " + a.name; el.setAttribute("aria-label", "Steckbrief " + a.name);
-  const seite = a.seiten ? `<a class="artv-seite" href="#" data-buch="${esc(o.werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="Im Buch aufschlagen">${esc(o.d.kurz)}, S. ${esc(a.seiten)}</a>` : "";
+  const seite = a.seiten ? `<a class="artv-seite" href="#" data-buch="${esc(a.werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="Im Buch aufschlagen">${esc(a.kurz)}, S. ${esc(a.seiten)}</a>` : "";
   el.querySelector(".artv-text").innerHTML = `<header>
       <div class="artv-marken">${a.giftig ? `<span class="giftig">${GIFT}${esc(a.giftig)}</span>` : ""}${a.lr.map(k => `<span class="lr-${k}">${Artenbrowser.lrSym(k)}${esc(Artenbrowser.lrName(k))}</span>`).join("")}</div>
       <h2>${a.art ? `<small>${esc(String(a.art).toLowerCase())}</small> ` : ""}${esc(a.name)}</h2>
@@ -111,7 +113,8 @@ function zeichne() {
     <dl class="artv-felder">${fd.filter(([k]) => !ohne.has(k)).map(([k, v]) => feld(k, v)).join("")}</dl>
     ${kasten(vorsicht, a.kasten2)}${kasten(wus)}
     ${(a.fibel || []).map(f => `<details class="artv-mehr" ${a.nurFibel ? "open" : ""}><summary>${a.nurFibel ? "" : "Mehr Wissen: "}${esc(f.beleg || f.werkKurz)}</summary>${a.nurFibel ? "" : `<dl class="artv-felder">${f.felder.map(([k, v]) => feld(k, v)).join("")}</dl>`}${f.text ? `<p>${esc(f.text)}</p>` : ""}</details>`).join("")}
-    ${seite}`;
+    ${seite}
+    ${(a.weitere || []).map(w => kasten(w.text, w.kasten, ` <a class="artv-seite klein" href="#" data-buch="${esc(w.werk)}|${esc(w.seiten.split(/[–-]/)[0])}" data-tip="Im Buch aufschlagen">${esc(w.kurz)}, S. ${esc(w.seiten)}</a>`)).join("")}`;
   el.querySelector(".artv-kopfknopf").innerHTML = o.knopf(a);
   el.querySelector(".artv-text").scrollTop = 0; el.querySelector(".artv-blatt").scrollTop = 0;
   buehne(); knoepfe();
