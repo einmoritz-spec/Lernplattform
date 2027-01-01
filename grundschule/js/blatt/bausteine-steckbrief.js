@@ -120,7 +120,7 @@ const LRM = [
 /* Bücher mit eigenen Steckbriefen: Quellenangabe auf dem Blatt */
 const WERKE = { tpw: "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023", wfd: "H. Haag, Was fliegt denn da?, Kosmos 2022",
   tpf: "A. van Saan, H. Haag, B. Oftring, Tier- und Pflanzenführer, Kosmos 2022",
-  wbl: "Was blüht denn da?, Kindernaturführer, Kosmos 2022", wba: "Welcher Baum ist das?, Kindernaturführer, Kosmos", wes: "K. Hecker, Welche essbare Pflanze ist das?, Kosmos 2024" };
+  wbl: "U. Stichmann-Marny, Was blüht denn da?, Kosmos 2022", wba: "H. Haag, Welcher Baum ist das?, Kosmos 2022", wes: "K. Hecker, Welche essbare Pflanze ist das?, Kosmos 2024" };
 const FELD_REIHE = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Alltag", "Herkunft", "Achtung"];
 const FELD_REIHE_BUCH = ["Größe", "Aussehen", "Stimme", "Lebt", "Wächst", "Nest", "Frisst", "Blätter", "Blüte", "Blüht", "Früchte", "Sammelzeit", "Verwenden", "Alltag", "Zu sehen", "Herkunft", "Achtung", "Vorsicht"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
 const FELD_STD = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Blätter", "Früchte", "Blüht", "Sammelzeit", "Verwenden", "Vorsicht"];

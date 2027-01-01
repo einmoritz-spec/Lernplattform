@@ -1,4 +1,4 @@
-/* Große Steckbrief-Ansicht (js/steckbriefschau.js) auf der Vögel-Seite mit Code: alle Arten öffnen, Bild da, nichts ragt heraus, Blättern, Esc, Seite im Buch, aufs Arbeitsblatt.
+/* Große Steckbrief-Ansicht (js/steckbriefschau.js) je Buch auf seiner Themenseite (BUECHER, auswählen mit BUCH=wbl,wba) mit Code: alle Arten öffnen, Bild da, nichts ragt heraus, Blättern, Esc, Seite im Buch, aufs Arbeitsblatt.
    Dazu Kontrolle ohne Code: keine Buchinhalte. Vorher im Repo-Ordner: python3 -m http.server 8765
    Dann: HEFTE=/pfad/zu/Lernplattform-Privat/dateien node grundschule/tools/test/steckbriefschau_test.js  (spielt den geschützten Speicher auf Port 8766 nach) */
 const { chromium } = require("playwright"), http = require("http"), fs = require("fs"), path = require("path");
@@ -14,35 +14,41 @@ const server = http.createServer((q, r) => {
   if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404, k); return r.end(); }
   r.writeHead(200, { ...k, "Content-Type": TYP[f.split(".").pop()] || "application/octet-stream", "Content-Length": fs.statSync(f).size }); fs.createReadStream(f).pipe(r);
 }).listen(8766);
+const BUECHER = [   // Seite, Beispielart und ein Wort, das nur mit Code da sein darf
+  { id: "wfd", seite: "sachunterricht/voegel", arten: 82, pdf: "haag-2022-was-fliegt-denn-da", art: "eisvogel", s: "S. 56", nennt: ["Was fliegt denn da?, Kosmos 2022", "Paschalis Dougalis"], geheim: "Vogeluhr" },
+  { id: "wbl", seite: "sachunterricht/wiese", arten: 82, pdf: "stichmann-marny-2022-was-blueht-denn-da", art: "klatschmohn", s: "S. 54", nennt: ["Was blüht denn da?, Kosmos 2022", "Rita Lüder"], geheim: "Pflanzenfamilien an der Blüte" },
+  { id: "wba", seite: "sachunterricht/baeume", arten: 82, pdf: "haag-2022-welcher-baum-ist-das", art: "stiel-eiche", s: "S. 60", nennt: ["Welcher Baum ist das?, Kosmos 2022", "Sonja Schadwinkel"], geheim: "Nach dem Blatt ordnen" },
+  { id: "wes", seite: "schulgarten/kraeuter-wildpflanzen", arten: 27, pdf: "hecker-2024-welche-essbare-pflanze-ist-das", art: "giersch", s: "S. 14", nennt: ["Welche essbare Pflanze ist das?, Kosmos 2024", "Marianne Golte-Bechtle"], geheim: "Haltbar machen" },
+].filter(x => !process.env.BUCH || process.env.BUCH.split(",").includes(x.id));
 let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHLER") + " " + was); if (!ok) fehler++; };
 (async () => {
   const b = await chromium.launch();
-  const seite = async frei => {
+  const seite = async (B, frei) => {
     const p = await (await b.newContext({ viewport: { width: 1280, height: 800 } })).newPage(); p.on("pageerror", e => pruefe("kein Skriptfehler: " + e.message, false));
-    await p.goto(BASIS + "index.html#/thema/sachunterricht/voegel"); await p.evaluate(() => localStorage.setItem("lernplattform:hefte-server", "http://localhost:8766"));
+    await p.goto(BASIS + "index.html#/thema/" + B.seite); await p.evaluate(() => localStorage.setItem("lernplattform:hefte-server", "http://localhost:8766"));
     await p.waitForFunction(() => window.Hefte && navigator.serviceWorker.controller, null, { timeout: 30000 });
     if (frei) { await p.evaluate(c => Hefte.oeffnen(c), CODE); } await p.reload(); await p.waitForSelector(".arb-k", { timeout: 30000 }); return p;
   };
-  const ohne = async () => {
-    const p = await seite(false), r = await p.evaluate(async () => ({ werke: [...document.querySelectorAll(".artenbrowser")].map(x => x.dataset.werk).join(), arten: (await (await fetch("daten/arten/wfd.json")).json()).arten.length,
-      buch: (await fetch("buecher/haag-2022-was-fliegt-denn-da.pdf")).status, bild: (await fetch("bilder/sachunterricht/wfd/amsel.webp")).status, uhr: document.body.textContent.includes("Vogeluhr") }));
-    pruefe("ohne Code: freie Steckbriefe, nichts aus dem Buch " + JSON.stringify(r), r.werke === "frei" && !r.arten && r.buch === 404 && r.bild === 404 && !r.uhr);
+  const ohne = async B => {
+    const p = await seite(B, false), r = await p.evaluate(async B => ({ werke: [...document.querySelectorAll(".artenbrowser")].map(x => x.dataset.werk).join(), arten: (await (await fetch(`daten/arten/${B.id}.json`)).json()).arten.length,
+      buch: (await fetch(`buecher/${B.pdf}.pdf`)).status, bild: (await fetch(`bilder/sachunterricht/${B.id}/${B.art}.webp`)).status, text: document.body.textContent.includes(B.geheim) }), B);
+    pruefe(B.id + " ohne Code: freie Steckbriefe, nichts aus dem Buch " + JSON.stringify(r), r.werke === "frei" && !r.arten && r.buch === 404 && r.bild === 404 && !r.text);
   };
-  const mit = async () => {
-    const p = await seite(true);
-    const aus = await p.evaluate(async () => { const aus = [], el = document.querySelector(".artenbrowser"), d = await Artenbrowser.laden("wfd");
+  const mit = async B => {
+    const p = await seite(B, true), pruefeB = (was, ok) => pruefe(B.id + " " + was, ok);
+    const aus = await p.evaluate(async B => { const aus = [], el = document.querySelector(".artenbrowser"), d = await Artenbrowser.laden(B.id);
       for (const a of d.arten) { document.querySelector(".artv-zu")?.click(); el._oeffne(a.id); const v = document.querySelector(".artv"), i = v.querySelector("figure img"), f = v.querySelector("figure"), t = v.querySelector(".artv-text");
         if (i) { await i.decode().catch(() => aus.push("Bild " + a.name)); if (i.offsetHeight > f.offsetHeight + 1 || i.offsetWidth > f.offsetWidth + 1) aus.push("ragt heraus " + a.name); } else if (!a.fibel) aus.push("ohne Bild " + a.name);
         if (t.scrollWidth > t.clientWidth + 1) aus.push("zu breit " + a.name); }
-      return d.arten.length > 80 ? aus : ["zu wenige Arten"]; });
-    pruefe("alle Arten in der großen Ansicht " + aus.join(", "), !aus.length);
-    await p.evaluate(() => document.querySelector(".artenbrowser")._oeffne("wfd-eisvogel")); const name = () => p.textContent(".artv h2");
-    const n = await name(); await p.keyboard.press("ArrowRight"); pruefe("Pfeiltaste blättert", await name() !== n); await p.keyboard.press("ArrowLeft"); pruefe("und zurück", await name() === n);
-    await p.click(".artv-seite"); await p.waitForSelector(".pdl-seite canvas", { timeout: 30000 }); pruefe("Seite im Buch geht auf", (await p.textContent(".pdl-pop")).includes("S. 56"));
-    await p.keyboard.press("Escape"); await p.waitForSelector(".pdl-pop", { state: "detached" }); pruefe("danach ist der Steckbrief noch offen", await p.locator(".artv").count() === 1);
-    await p.click(".artv .arb-los"); await p.waitForSelector(".artv .arb-oeffnen", { timeout: 60000 }); await p.click(".artv .arb-oeffnen"); await p.waitForSelector("svg image[href*='wfd/eisvogel']", { timeout: 30000 });
-    const s = await p.evaluate(() => [...document.querySelectorAll("svg")].map(x => x.textContent).join(" ")); pruefe("Arbeitsblatt nennt Buch und Zeichner", s.includes("Was fliegt denn da?, Kosmos 2022") && s.includes("Paschalis Dougalis"));
+      return d.arten.length >= B.arten ? aus : ["zu wenige Arten"]; }, B);
+    pruefeB("alle Arten in der großen Ansicht " + aus.join(", "), !aus.length);
+    await p.evaluate(B => document.querySelector(".artenbrowser")._oeffne(B.id + "-" + B.art), B); const name = () => p.textContent(".artv h2");
+    const n = await name(); await p.keyboard.press("ArrowRight"); pruefeB("Pfeiltaste blättert", await name() !== n); await p.keyboard.press("ArrowLeft"); pruefeB("und zurück", await name() === n);
+    await p.click(".artv-seite"); await p.waitForSelector(".pdl-seite canvas", { timeout: 30000 }); pruefeB("Seite im Buch geht auf", (await p.textContent(".pdl-pop")).includes(B.s));
+    await p.keyboard.press("Escape"); await p.waitForSelector(".pdl-pop", { state: "detached" }); pruefeB("danach ist der Steckbrief noch offen", await p.locator(".artv").count() === 1);
+    await p.click(".artv .arb-los"); await p.waitForSelector(".artv .arb-oeffnen", { timeout: 60000 }); await p.click(".artv .arb-oeffnen"); await p.waitForSelector("svg image[href*='" + B.id + "/" + B.art + "']", { timeout: 30000 });
+    const s = await p.evaluate(() => [...document.querySelectorAll("svg")].map(x => x.textContent).join(" ")); pruefeB("Arbeitsblatt nennt Buch und Zeichner", B.nennt.every(x => s.includes(x)));
   };
-  await Promise.all([ohne(), mit()]);
+  await Promise.all(BUECHER.flatMap(B => [ohne(B), mit(B)]));
   await b.close(); server.close(); server.closeAllConnections?.(); console.log(fehler ? fehler + " Fehler" : "alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });

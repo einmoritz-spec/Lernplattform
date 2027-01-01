@@ -59,7 +59,7 @@ function verzeichnis(arten) {
 /* Ein weiteres Buch zu derselben Art: Text, Größe und Monate bleiben vom ersten Buch, fehlende Felder, Bilder, Lebensräume
    kommen dazu; sein Merkkasten steht mit eigener Seitenangabe unter `weitere`. */
 function ergaenze(z, a, d) {
-  z.bilder.push(...a.bilder.filter(b => !z.bilder.some(x => x.src === b.src)));
+  z.bilder.push(...a.bilder.filter(b => !z.bilder.some(x => x.src === b.src || b.wie && x.wie === b.wie)));
   const da = new Set(z.felder.map(f => f[0]));
   z.felder.splice((z.felder.findIndex(f => f[0] === WUSST) + 1 || z.felder.length + 1) - 1, 0, ...a.felder.filter(f => f[0] !== WUSST && !da.has(f[0]) && !(a.kasten2 && f[0] === "Vorsicht") && !(f[0] === "Zu sehen" && z.monate)));
   for (const l of a.lr) if (!z.lr.includes(l)) z.lr.push(l);
@@ -72,6 +72,13 @@ function ergaenze(z, a, d) {
   if (warn) z.weitere.push({ werk: d.werk, kurz: d.kurz, seiten: a.seiten, kasten: a.kasten2, text: warn });
   z.weitere.push({ werk: d.werk, kurz: d.kurz, seiten: a.seiten, kasten: a.kasten, text: (a.felder.find(f => f[0] === WUSST) || [])[1] || "" });
 }
+/* Steckbrief einer Themenseite über den deutschen Namen zuordnen, außer die lateinischen Namen nennen zwei verschiedene Arten (Garten-Thymian, Feld-Thymian) */
+function nameVon(V, f, werk) {
+  const z = V.name(f.name), [a, b] = [f.latein, z?.latein].map(l => latKurz(l).split(" "));
+  return z && werk !== "tpw" && !/×/.test(f.latein) && a[0] === b[0] && a[1] && b[1] && ![a[1], b[1]].some(x => /^(spec|sect|x)$/.test(x)) && a[1] !== b[1] ? null : z;
+}
+/* Gruppe einer Art, die im führenden Buch fehlt: bei Blumen und Bäumen unter „Weitere Arten“, sonst wie auf der Seite angegeben */
+const eigeneGruppe = (q, f, erstes) => ["wbl", "wba"].includes(q.werk) ? [q.arten[0]?.gruppe || f.gruppe, "Weitere Arten"] : [erstes.arten.some(x => x.gruppe === GRUPPE_ZU[f.gruppe]) ? GRUPPE_ZU[f.gruppe] : f.gruppe, ""];
 const GRUPPE_TPW = { Insekten: "Wirbellose", "Schnecken und Würmer": "Wirbellose", "Blumen und Kräuter": "Pflanzen", "Bäume und Sträucher": "Pflanzen" };   // im Teichführer heißen die Gruppen gröber
 /* Gruppen der freien Steckbriefe → Gruppe im Buch, damit zwischen Säugetieren und Pilzen nicht noch „Tiere des Waldes“ steht */
 const GRUPPE_ZU = { ...Object.fromEntries(["Blumen des Waldes", "Wiesenblumen", "Mit Zwiebel", "Mit Knolle oder Wurzelstock"].map(g => [g, "Blumen und Kräuter"])), ...Object.fromEntries(["Beeren des Waldes", "Laubbäume", "Nadelbäume", "Sträucher"].map(g => [g, "Bäume und Sträucher"])),
@@ -88,12 +95,17 @@ function laden(werke, thema = "") {
       d.arten.push(n); V.rein(n);
     }
     for (const q of alle) for (const [th, l] of Object.entries(q?.fibel || {})) for (const f of l) {
-      const z = FIBEL_ZU[f.name] && d.arten.find(a => a.id === FIBEL_ZU[f.name]) || V.latein(f.latein) || V.name(f.name);
+      const z = FIBEL_ZU[f.name] && d.arten.find(a => a.id === FIBEL_ZU[f.name]) || (/['‘’]/.test(f.latein) ? null : V.latein(f.latein)) || nameVon(V, f, q.werk);   // Gartensorten ('Tristis') sind eigene Steckbriefe
       const fib = { ...f, thema: th, werkKurz: (f.beleg || "").replace(/ S\. .*/, "") };
       const foto = f.foto && f.bilder?.[0] ? [{ src: "bilder/" + f.bilder[0], titel: "", foto: f.foto, url: f.url || "", b: f.masse?.[0], h: f.masse?.[1] }] : [];
-      if (z) { (z.fibel ||= []).push(fib); z.bilder.push(...foto); continue; }
+      if (z) { (z.fibel ||= []).push(fib); z.bilder.push(...foto);
+        if (th === thema && q.werk !== "tpw") {   // steht auf dieser Seite: auch zeigen, wenn der Filter die Art nicht nennt; aus einem weiteren Buch in die Gruppen dieser Seite
+          z.hier = true;
+          if (z.werk !== q.werk) { z.buchGruppe ||= z.gruppe; [z.gruppe, z.untergruppe] = eigeneGruppe(q, f, alle[0]); }
+        }
+        continue; }
       /* ohne Gegenstück im Buch: eigener Eintrag, bei Büchern außer tpw nur auf der Seite, auf der er steht */
-      const e = FIBEL_EIGEN[f.name] || (["wbl", "wba", "wes"].includes(q.werk) && th === thema ? [q.arten[0]?.gruppe || f.gruppe, "Weitere Arten", []] : q.werk !== "tpw" && th === thema ? [GRUPPE_ZU[f.gruppe] && alle[0].arten.some(x => x.gruppe === GRUPPE_ZU[f.gruppe]) ? GRUPPE_ZU[f.gruppe] : f.gruppe, "", []] : null); if (!e) continue;
+      const e = FIBEL_EIGEN[f.name] || (q.werk !== "tpw" && th === thema ? [...eigeneGruppe(q, f, alle[0]), []] : null); if (!e) continue;
       d.arten.push({ id: f.id, ids: [f.id], werk: q.werk, kurz: q.kurz, weitere: [], name: f.name, art: f.art, alias: [], latein: f.latein, gruppe: e[0], untergruppe: e[1], lr: [...e[2]], kern: true,
         seiten: "", bilder: foto, felder: f.felder, erkennen: [], mehr: "", fibel: [fib], nurFibel: true, hier: th === thema, fertig: true });
     }
@@ -160,9 +172,9 @@ function init(el) {
   const frei = werk === "frei", freiD = frei ? freiDaten(el) : null;
   el.innerHTML = `<div class="arb-rahmen lade${frei ? " schlank" : ""}"></div>`;
   Promise.all([frei ? freiD : laden(werk, thema), window.Artenstimmen?.bereit()]).then(([d]) => {
-    /* Filter der Seite: gruppe=Vögel (mehrere mit |), lebensraum=W,O, arten=Igel,Eichhörnchen (Name oder id ohne Buchkürzel) */
+    /* Filter der Seite: gruppe=Vögel (mehrere mit |), lebensraum=W,O, arten=Igel,Eichhörnchen (Name oder id ohne Buchkürzel); dazu=O zeigt außer der Gruppe auch alles aus diesem Lebensraum */
     const nur = basis.arten && new Set(basis.arten.split(",").map(norm));
-    const basisListe = d.arten.filter(a => a.hier || (!basis.gruppe || basis.gruppe.split("|").includes(a.gruppe)) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))) && (!nur || [a.name, ...a.alias].some(n => nur.has(norm(n))) || a.ids?.some(i => nur.has(i.slice(i.indexOf("-") + 1)))));
+    const basisListe = d.arten.filter(a => a.hier || basis.dazu && basis.dazu.split(",").some(x => a.lr.includes(x)) || (!basis.gruppe || basis.gruppe.split("|").includes(a.gruppe)) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))) && (!nur || [a.name, ...a.alias].some(n => nur.has(norm(n))) || a.ids?.some(i => nur.has(i.slice(i.indexOf("-") + 1)))));
     const gruppen = d.gruppen.filter(g => basisListe.some(a => a.gruppe === g));
     const eineGruppe = gruppen.length === 1;
     const unterVon = g => [...new Set(basisListe.filter(a => !g || a.gruppe === g).map(a => a.untergruppe).filter(Boolean))];
@@ -403,7 +415,7 @@ async function aufsBlatt(ids, modus, d, leiste, ps = 2) {
     await Portal.blattKern();
     const doc = ABSpeicher.aktuell();
     const erste = d.arten.find(a => a.id === ids[0]);
-    const gruppe = erste.gruppe + (erste.werk && erste.werk !== "tpw" ? "@" + erste.werk : "");   // Gruppe genau dieses Buchs
+    const gruppe = (erste.buchGruppe || erste.gruppe) + (erste.werk && erste.werk !== "tpw" ? "@" + erste.werk : "");   // Gruppe genau dieses Buchs
     const b = AB.vorschlagBaustein({ typ: "steckbrief", d: { art: "fibel:" + gruppe, items: ids, modus, darst: "karte", proSeite: String(ps), _g: gruppe } });
     const bl = AB.B.steckbrief?.blatt?.(b);
     if (bl && !doc.bs.some(x => x.typ !== "umbruch")) Object.assign(doc.s, bl);
