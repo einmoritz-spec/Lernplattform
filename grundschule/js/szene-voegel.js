@@ -694,7 +694,7 @@ function bild(c, dt, t, s, B) {
   for (const [m, z, fern] of l) if (fern && z) maleVogel(c, m, z); deko();   // hoch oben hinter dem Ast
   for (const [m, z, fern] of l) if (z?.luft && !fern) maleVogel(c, m, z);
   const unten = l.filter(([, z]) => z && !z.luft && !z.sitzt).sort((a, b) => (a[1].vorne ?? a[1].y) - (b[1].vorne ?? b[1].y));
-  for (const [m] of l) if (m.fx.length || m.E) effekte(c, m); for (const [m, z] of unten) { maleVogel(c, m, z); if ((st.alpen || st.wald) && z.boden && !z.sitzt) hinterFels(c, sicht.at(-1), z.y); if (st.fluss) z.unterw || SzFlussVoegel.davor(c, st, sicht.at(-1), m, z); else if (z.nass || z.wat || z.boden) verdecken(c, sicht.at(-1)); }
+  for (const [m] of l) if (m.fx.length || m.E) effekte(c, m); for (const [m, z] of unten) { if (st.wald) { imWald(c, m, z); continue; } maleVogel(c, m, z); if (st.alpen && z.boden) hinterFels(c, sicht.at(-1), z.y); if (st.fluss) z.unterw || SzFlussVoegel.davor(c, st, sicht.at(-1), m, z); else if (z.nass || z.wat || z.boden) verdecken(c, sicht.at(-1)); }
   for (const [m, z] of l) if (z?.sitzt) maleVogel(c, m, z);
   aufraeumen();
 }
@@ -720,6 +720,7 @@ function amHalm(m, z) {
   const auf = z.halt.sorte === "rispe" ? .35 : klemm(1.15 - Math.abs(w) * 1.1, .1, .85); return { ...z, rot: -auf * (ART[m.id].cm > 25 ? .25 : 1) };
 }
 /* Böschung, Halme und Bäume vorn liegen über dem Vogel */
+const imWald = (c, m, z) => SzWald.hinter(c, x => { maleVogel(x, m, z); return sicht.at(-1); }, (x, h) => { if (z.boden) hinterFels(x, h, z.y); if (z.nass || z.wat || z.boden) verdecken(x, h); });
 /* Berge und Wald: Felsen, Farne, Büsche und Bäume, deren Fuß näher ist, liegen über dem Vogel */
 function hinterFels(c, h, y) { if (!h) return; const x = Math.max(0, Math.floor(h.x0 - 6)), w = Math.min(st.breit, Math.ceil(h.x1 + 6)) - x, o = Math.max(0, Math.floor(h.y0 - 6)), u = Math.min(st.hoch, Math.ceil(h.y1 + 8)); if (w <= 0) return; for (const e of st.schichten || []) { const q = e.c.width / st.breit, a = Math.max(o, e.y), b = Math.min(u, e.y + e.h); if (e.fuss > y && b > a && !(st.wald && SzWald.vorTier(c, st, e, x, o, w, u, y))) c.drawImage(e.c, x * q, (a - e.y) * q, w * q, (b - a) * q, x, a, w, b - a); } }
 function verdecken(c, h) { const v = st.vorn; if (!v || !h) return; const x = Math.max(0, Math.floor(h.x0 - 4)), w = Math.min(st.breit, Math.ceil(h.x1 + 4)) - x, y = Math.max(v.y, Math.floor(h.y0 - 4)), b = Math.min(st.hoch, Math.ceil(h.y1 + 14)) - y; if (w <= 0 || b <= 0) return; let nah = false; for (let i = 0; i <= 4; i++) if (st.boden(x + w * i / 4) < y + b + 30 * st.s || x + w * i / 4 < st.breit * .2 || x + w * i / 4 > st.breit * .8) nah = true; if (!nah) return; const q = v.c.width / st.breit; c.drawImage(v.c, x * q, (y - v.y) * q, w * q, b * q, x, y, w, b); const p = document.querySelector("#szHimmel .sz-pf"); if (p?.width) { const g = p.width / st.breit; c.drawImage(p, x * g, y * g, w * g, b * g, x, y, w, b); } }
@@ -739,5 +740,5 @@ const stoerer = [(a, b) => st && Szene.E.tiere && window.SzTiere?.stoert(a, b) |
 window.Sammlung?.quelle?.("vogel", { ART, treffer, portraet, getippt });
 if (window.StartVorab?.mit("voegel")) index();   // beim Laden: Verzeichnis holen, während die Landschaft noch entsteht
 const weg = () => { st = null; sicht = []; aktive = []; bild.ab = 0; };
-return { sicht: () => sicht, probe: { luft, wurf, male: maleVogel } /* für Tests */, imSchilf, get meer() { return !!st?.meer; }, geladen, bereit: () => !an || !Szene.E.voegel || !!IDX, ART, gern, kleid, index, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, dabei, besuch, ufer: x => st?.ufer(x), stoerer, begegnung, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: jetztLage(m, m.u) })), sicht: () => sicht, bilder: blaetter, ast: () => ast, pfaehle: () => pfaehle, deko: (c, ohneAst) => { if (!st || !Szene.E.voegel) return; if (!ohneAst) maleAst(c); malePfaehle(c); } };
+return { sicht: () => sicht, probe: { luft, wurf, male: maleVogel, boden: (c, m, z) => imWald(c, m, z) } /* für Tests */, imSchilf, get meer() { return !!st?.meer; }, geladen, bereit: () => !an || !Szene.E.voegel || !!IDX, ART, gern, kleid, index, bauen, bild, weg, treffer, portraet, laenge, besetzung, waehle, phase, KANAL, dabei, besuch, ufer: x => st?.ufer(x), stoerer, begegnung, stand: () => aktive.map(m => ({ id: m.id, f: m.f, k: !!m.kueken, z: jetztLage(m, m.u) })), sicht: () => sicht, bilder: blaetter, ast: () => ast, pfaehle: () => pfaehle, deko: (c, ohneAst) => { if (!st || !Szene.E.voegel) return; if (!ohneAst) maleAst(c); malePfaehle(c); } };
 })();
