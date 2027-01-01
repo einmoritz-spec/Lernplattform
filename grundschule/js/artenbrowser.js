@@ -71,6 +71,13 @@ function ergaenze(z, a, d) {
   if (warn) z.weitere.push({ werk: d.werk, kurz: d.kurz, seiten: a.seiten, kasten: a.kasten2, text: warn });
   z.weitere.push({ werk: d.werk, kurz: d.kurz, seiten: a.seiten, kasten: a.kasten, text: (a.felder.find(f => f[0] === WUSST) || [])[1] || "" });
 }
+/* Steckbrief einer Themenseite über den deutschen Namen zuordnen, außer die lateinischen Namen nennen zwei verschiedene Arten (Garten-Thymian, Feld-Thymian) */
+function nameVon(V, f, werk) {
+  const z = V.name(f.name), [a, b] = [f.latein, z?.latein].map(l => latKurz(l).split(" "));
+  return z && werk !== "tpw" && !/×/.test(f.latein) && a[0] === b[0] && a[1] && b[1] && ![a[1], b[1]].some(x => /^(spec|sect|x)$/.test(x)) && a[1] !== b[1] ? null : z;
+}
+/* Gruppe einer Art, die im führenden Buch fehlt: bei Blumen und Bäumen unter „Weitere Arten“, sonst wie auf der Seite angegeben */
+const eigeneGruppe = (q, f) => ["wbl", "wba"].includes(q.werk) ? [q.arten[0]?.gruppe || f.gruppe, "Weitere Arten"] : [f.gruppe, ""];
 /* werke: „wfd“ oder mehrere Bücher „wfd+tpf“, das erste führt. Geschützte Bücher sind ohne Code leer. */
 function laden(werke, thema = "") {
   return cache[werke + "|" + thema] ||= Promise.all(werke.split("+").map((w, i) => i ? rohLaden(w).catch(() => null) : rohLaden(w))).then(alle => {
@@ -82,12 +89,17 @@ function laden(werke, thema = "") {
       d.arten.push(n); V.rein(n);
     }
     for (const q of alle) for (const [th, l] of Object.entries(q?.fibel || {})) for (const f of l) {
-      const z = FIBEL_ZU[f.name] && d.arten.find(a => a.id === FIBEL_ZU[f.name]) || V.latein(f.latein) || V.name(f.name);
+      const z = FIBEL_ZU[f.name] && d.arten.find(a => a.id === FIBEL_ZU[f.name]) || (/['‘’]/.test(f.latein) ? null : V.latein(f.latein)) || nameVon(V, f, q.werk);   // Gartensorten ('Tristis') sind eigene Steckbriefe
       const fib = { ...f, thema: th, werkKurz: (f.beleg || "").replace(/ S\. .*/, "") };
       const foto = f.foto && f.bilder?.[0] ? [{ src: "bilder/" + f.bilder[0], titel: "", foto: f.foto, url: f.url || "", b: f.masse?.[0], h: f.masse?.[1] }] : [];
-      if (z) { (z.fibel ||= []).push(fib); z.bilder.push(...foto); continue; }
+      if (z) { (z.fibel ||= []).push(fib); z.bilder.push(...foto);
+        if (th === thema && q.werk !== "tpw") {   // steht auf dieser Seite: auch zeigen, wenn der Filter die Art nicht nennt; aus einem weiteren Buch in die Gruppen dieser Seite
+          z.hier = true;
+          if (z.werk !== q.werk) { z.buchGruppe ||= z.gruppe; [z.gruppe, z.untergruppe] = eigeneGruppe(q, f); }
+        }
+        continue; }
       /* ohne Gegenstück im Buch: eigener Eintrag, bei Büchern außer tpw nur auf der Seite, auf der er steht */
-      const e = FIBEL_EIGEN[f.name] || (["wbl", "wba", "wes"].includes(q.werk) && th === thema ? [q.arten[0]?.gruppe || f.gruppe, "Weitere Arten", []] : q.werk !== "tpw" && th === thema ? [f.gruppe, "", []] : null); if (!e) continue;
+      const e = FIBEL_EIGEN[f.name] || (q.werk !== "tpw" && th === thema ? [...eigeneGruppe(q, f), []] : null); if (!e) continue;
       d.arten.push({ id: f.id, ids: [f.id], werk: q.werk, kurz: q.kurz, weitere: [], name: f.name, art: f.art, alias: [], latein: f.latein, gruppe: e[0], untergruppe: e[1], lr: [...e[2]], kern: true,
         seiten: "", bilder: foto, felder: f.felder, erkennen: [], mehr: "", fibel: [fib], nurFibel: true, hier: th === thema, fertig: true });
     }
@@ -394,7 +406,7 @@ async function aufsBlatt(ids, modus, d, leiste, ps = 2) {
     await Portal.blattKern();
     const doc = ABSpeicher.aktuell();
     const erste = d.arten.find(a => a.id === ids[0]);
-    const gruppe = erste.gruppe + (erste.werk && erste.werk !== "tpw" ? "@" + erste.werk : "");   // Gruppe genau dieses Buchs
+    const gruppe = (erste.buchGruppe || erste.gruppe) + (erste.werk && erste.werk !== "tpw" ? "@" + erste.werk : "");   // Gruppe genau dieses Buchs
     const b = AB.vorschlagBaustein({ typ: "steckbrief", d: { art: "fibel:" + gruppe, items: ids, modus, darst: "karte", proSeite: String(ps), _g: gruppe } });
     const bl = AB.B.steckbrief?.blatt?.(b);
     if (bl && !doc.bs.some(x => x.typ !== "umbruch")) Object.assign(doc.s, bl);

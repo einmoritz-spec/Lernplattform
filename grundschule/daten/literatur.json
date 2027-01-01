@@ -347,6 +347,72 @@
     }
   },
   {
+    "id": "wbl",
+    "kurz": "Was blüht denn da?",
+    "titel": "Was blüht denn da? 85 heimische Blumen (Kindernaturführer)",
+    "autoren": "Stichmann-Marny, Ursula",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2022",
+    "isbn": "978-3-440-50635-6",
+    "fach": "sachunterricht",
+    "seiten": 117,
+    "versatz": 3,
+    "drive": "",
+    "pdf": "buecher/stichmann-marny-2022-was-blueht-denn-da.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Stichmann-Marny, U."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
+    "id": "wba",
+    "kurz": "Welcher Baum ist das?",
+    "titel": "Welcher Baum ist das? 85 heimische Bäume & Sträucher (Kindernaturführer)",
+    "autoren": "Haag, Holger",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2022",
+    "isbn": "978-3-440-50634-9",
+    "fach": "sachunterricht",
+    "seiten": 117,
+    "versatz": 3,
+    "drive": "",
+    "pdf": "buecher/haag-2022-welcher-baum-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Haag, H."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
+    "id": "wes",
+    "kurz": "Welche essbare Pflanze ist das?",
+    "titel": "Welche essbare Pflanze ist das? Heimische Arten bestimmen, mit leckeren Rezepten (Kindernaturführer)",
+    "autoren": "Hecker, Katrin",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2024",
+    "isbn": "978-3-440-50996-8",
+    "fach": "sachunterricht",
+    "seiten": 116,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/hecker-2024-welche-essbare-pflanze-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Hecker, K."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
     "id": "gaf",
     "kurz": "Gartenfibel",
     "titel": "Entdecke den Garten – Die kleine Gartenfibel",
