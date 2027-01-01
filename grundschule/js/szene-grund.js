@@ -94,7 +94,7 @@ function stell(d, ein, feste = []) {
   if (K && H0) hoch = H0 + Math.round((K.H - K.wl) * s);
   st = { d, ort, tal: K, held: H0, sicht, schlicht: !E.zeit && !E.jahr, jahr: hier, feste, h, breit, hoch, handy, dunkel, s, meer, wiese, wald, fluss, schilf, alpen, trocken: wiese || wald || fluss || alpen, mondhell: hell(d), wl: H0 ? H0 - (meer ? 44 : wald ? 26 : fluss ? 40 : schilf ? 62 : alpen ? 34 : 0) : Math.round(hoch * (meer ? .785 : wald || fluss || alpen ? .80 : schilf ? .757 : wiese ? .835 : handy ? .885 : .875)), zeit: E.zeit, nacht: E.zeit ? h.nacht : 0, dunkelheit: Math.max(E.zeit ? h.nacht : 0, dunkel ? .8 : 0) };
   if (!jahr) st.wl = hoch * 1.02; else if (K && !H0) st.wl = hoch - Math.round((K.H - K[ort]) * s);
-  st.bunt = jahr && window.SzBunt?.an(E) ? SzBunt.wahl(st) : null; el.classList.toggle("bunt", !!st.bunt); if (!st.bunt) window.SzBunt?.weg();   // Buntstift: ein fertiges Bild statt der gerechneten Landschaft (szene-bunt.js)
+  st.bunt = jahr && window.SzBunt?.an(E) ? SzBunt.wahl(st, E.stil) : null; el.classList.toggle("bunt", !!st.bunt); if (!st.bunt) window.SzBunt?.weg();   // Buntstift, Pixel, Papierschnitt: ein fertiges Bild statt der gerechneten Landschaft (szene-bunt.js)
   st.grund = grundTon(); if (st.schlicht) st.held = 0;
   el.style.height = (st.held ? hoch : sicht) + "px"; el.classList.toggle("held", !!st.held); el.classList.toggle("schlicht", st.schlicht);
   lage(); bahn(); if (!st.schlicht) himmel(); auslauf(); ton(); rand();
