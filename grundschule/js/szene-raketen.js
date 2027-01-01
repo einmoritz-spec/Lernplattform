@@ -35,6 +35,7 @@ let merk = null;
 function ort(st) {
   const el = document.querySelector("#szHimmel.da"); if (!el || !st.jahr) return null; let R, b, h, eltern, vor;
   if (st.bunt) {
+    if (st.bunt.stil !== "bunt") return null;   // Pixel und Papierschnitt: kein gemessener Horizont
     const L = el.querySelectorAll(".sz-blatt"), bl = L[L.length - 1], z = window.SZ_HORIZONT?.[`${st.ort}-${st.bunt.name.split("-").pop()}`]; if (!bl || !z) return null; b = bl.offsetWidth; h = bl.offsetHeight; eltern = bl; vor = bl.firstChild.nextSibling;
     R = merk?.z === z && merk.h === h ? merk.R : z.match(/.{3}/g).map(v => parseInt(v, 16) / 4095 * h); merk = { z, h, R };
   } else {

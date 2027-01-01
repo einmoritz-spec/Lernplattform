@@ -1,5 +1,5 @@
 /* Startseite im Stil „Buntstift“ (js/szene-bunt.js): ein stehendes Bild ohne Leinwand und ohne laufende Bilder, gemalte Symbole, ab und zu ein Tier, Wechsel in den Einstellungen, Rückfall ohne Bild.
-   Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/startseite_buntstift_test.js · nur ein Teil: NUR=stand, wechsel, tier, rueckfall, formate oder dateien */
+   Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/startseite_buntstift_test.js · nur ein Teil: NUR=stand, wechsel, tier, rueckfall, formate, stile oder dateien */
 const { chromium } = require("playwright"), fs = require("fs"), path = require("path"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 const S = "2027-07-12T11:00:00+02:00", N = "2027-07-12T23:59:00+02:00", W = "2027-01-20T16:40:00+01:00", NUR = process.env.NUR, BILD = path.join(__dirname, "../../bilder/buntstift");
 (async () => {
@@ -40,10 +40,19 @@ const S = "2027-07-12T11:00:00+02:00", N = "2027-07-12T23:59:00+02:00", W = "202
       for (const [f, g] of L) await Promise.all(D.map(async ([l, zeit, j], i) => { const p = await auf({ ort: ["wald", "kueste", "alpen"][i], zeit, g }); await p.waitForTimeout(700); const x = await lage(p); ok(`${f} ${l}`, x.bild === `${["wald", "kueste", "alpen"][i]}-${j}-${l}-${f}.webp` && x.nacht === (l === "nacht") && !x.wartet, x); await p.context().close(); }));
       const p = await auf({ dunkel: true }); await p.waitForTimeout(500); const x = await lage(p); ok("dunkles Design am Tag: helle Schrift", x.nacht, x);
     },
+    async stile() {
+      for (const stil of ["pixel", "papier"]) for (const [f, g] of [["pc", [1280, 800]], ["hoch", [390, 844]]]) {
+        const p = await auf({ ein: { stil }, g }); await p.waitForTimeout(1500); const x = await lage(p);
+        ok(`${stil} ${f}`, x.bild === `see-sommer-tag-${f}.webp` && x.flaeche < 40 && !x.wartet && !x.sym.some(Boolean), x);
+        ok(`${stil} ${f}: Tiere sitzen da`, await p.evaluate(() => document.querySelectorAll(".sz-gast.da").length) >= 3); await p.screenshot({ path: `/tmp/stil-${stil}-${f}.png` }); await p.context().close(); }
+    },
     async dateien() {
       const T = JSON.parse(fs.readFileSync(BILD + "/tiere.json")), fehlt = []; let n = 0;
       for (const o of ["see", "wiese", "kueste", "wald", "fluss", "schilf", "alpen"]) for (const j of ["winter", "fruehling", "sommer", "herbst"]) for (const l of ["tag", "abend", "nacht"]) for (const f of ["breit", "pc", "tab", "hy"]) { const k = `${o}-${j}-${l}-${f}`; n++; if (!fs.existsSync(`${BILD}/${k}.webp`) || !T[k]) fehlt.push(k); else T[k].forEach((t, i) => { if (!fs.existsSync(`${BILD}/${k}-t${i}.webp`)) fehlt.push(`${k}-t${i}`); }); }
       ok(`alle ${n} Bilder und ihre Tiere liegen da`, !fehlt.length, [fehlt.length, ...fehlt.slice(0, 5)]);
+      for (const stil of ["pixel", "papier"]) { const V = path.join(BILD, "..", stil), L = JSON.parse(fs.readFileSync(V + "/tiere.json")), weg = [];
+        for (const o of ["see", "wiese", "kueste", "wald", "fluss", "schilf", "alpen"]) for (const j of ["winter", "fruehling", "sommer", "herbst"]) for (const l of ["tag", "abend", "nacht"]) for (const f of ["pc", "hoch"]) { const k = `${o}-${j}-${l}-${f}`; if (!fs.existsSync(`${V}/${k}.webp`) || !L[k]) weg.push(k); else L[k].forEach((t, i) => { if (!fs.existsSync(`${V}/${k}-t${i}.webp`)) weg.push(`${k}-t${i}`); }); }
+        ok(`${stil}: alle Bilder und ihre Tiere liegen da`, !weg.length, [weg.length, ...weg.slice(0, 5)]); }
     },
   };
   await Promise.all(Object.keys(teile).filter(k => !NUR || NUR.split(",").includes(k)).map(k => teile[k]().catch(e => ok(k, false, e.message.slice(0, 200))))); await b.close(); console.log(schlecht ? schlecht + " Fehler" : "alles gut"); process.exit(schlecht ? 1 : 0);

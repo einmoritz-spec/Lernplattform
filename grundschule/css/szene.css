@@ -180,6 +180,7 @@ body.st-bearb #szRand{height:56px}
 #szHimmel.da .sz-blatt{opacity:1}
 .sz-blatt.neu{animation:vb-da 1.2s ease-out}
 .sz-blatt img{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
+.sz-blatt.pixel img{image-rendering:pixelated}
 .sz-blatt .sz-gast{opacity:0;transition:opacity 2s ease-in-out}
 .sz-blatt .sz-gast.da{opacity:1}
 body.sz.sz-bunt{--papier-f:#fdfbf6;--papier-r:rgba(70,62,48,.10);--papier-s:0 2px 8px rgba(60,70,90,.13)}
