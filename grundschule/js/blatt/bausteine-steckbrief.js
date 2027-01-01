@@ -118,10 +118,12 @@ const LRM = [
   ["M", "Meer", "#1d4f91", "#e1e8f3", '<path d="M2 18c2.5 0 3.5-1.5 5-1.5S9.5 18 12 18s3.5-1.5 5-1.5 2.5 1.5 5 1.5"/><path d="M3 14c1-5 5-9 10-9 4 0 6 3 4.5 5.5-1 1.6-3.5 1.6-4-.5"/>'],
 ];
 /* Bücher mit eigenen Steckbriefen: Quellenangabe auf dem Blatt */
-const WERKE = { tpw: "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023", wfd: "H. Haag, Was fliegt denn da?, Kosmos 2022" };
+const WERKE = { tpw: "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023", wfd: "H. Haag, Was fliegt denn da?, Kosmos 2022",
+  tpf: "A. van Saan, H. Haag, B. Oftring, Tier- und Pflanzenführer, Kosmos 2022",
+  wbl: "Was blüht denn da?, Kindernaturführer, Kosmos 2022", wba: "Welcher Baum ist das?, Kindernaturführer, Kosmos", wes: "K. Hecker, Welche essbare Pflanze ist das?, Kosmos 2024" };
 const FELD_REIHE = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Alltag", "Herkunft", "Achtung"];
-const FELD_REIHE_BUCH = ["Größe", "Aussehen", "Stimme", "Lebt", "Wächst", "Nest", "Frisst", "Blüte", "Alltag", "Zu sehen", "Herkunft", "Achtung"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
-const FELD_STD = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte"];
+const FELD_REIHE_BUCH = ["Größe", "Aussehen", "Stimme", "Lebt", "Wächst", "Nest", "Frisst", "Blätter", "Blüte", "Blüht", "Früchte", "Sammelzeit", "Verwenden", "Alltag", "Zu sehen", "Herkunft", "Achtung", "Vorsicht"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
+const FELD_STD = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Blätter", "Früchte", "Blüht", "Sammelzeit", "Verwenden", "Vorsicht"];
 const FELD_STD_GROSS = ["Alltag", "Stimme", "Nest", "Zu sehen"];   // in Büchern zusätzlich, wenn eine Karte die Seite füllt (Alltag auch bei zwei)
 const istZeichnung = f => /^Zeichnung/.test(f?.foto || "");
 const WUSST = "Wusstest du";

@@ -31,7 +31,7 @@ TITEL_ZU_KEY = {v.lower(): k for k, v in ABSCHNITTE.items()}
 TITEL_ZU_KEY.update({"typische fehlvorstellungen": "fehler", "experimente": "versuche"})
 
 FEHLER = []
-ARTEN_WERKE = ("tpw", "wfd")  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
+ARTEN_WERKE = ("tpw", "wfd", "tpf", "wbl", "wba", "wes")  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
 ARTEN_BROWSER = []      # Werk des Arten-Browsers im gerade gebauten Abschnitt
 ARTEN_FIBEL = {}        # werk -> thema -> Steckbriefe aus Broschüren, die im Browser mit erscheinen
 REZEPTE = []          # alle :::rezept-Blöcke des Portals (für die Rezeptübersicht)
@@ -758,9 +758,10 @@ def md(text):
             flush_para(); flush_liste(); flush_tabelle(); flush_steck()
             teile = s[len(":::artenbrowser"):].split()
             werk, filt = teile[0], {k: v.replace("_", " ") for k, v in (t.split("=", 1) for t in teile[1:] if "=" in t)}  # „_“ = Leerzeichen
-            if werk not in ARTEN_WERKE:
-                FEHLER.append(f"Arten-Browser: unbekanntes Werk „{werk}“")
-            browser[0] = True; ARTEN_BROWSER.append(werk)
+            for w_ in werk.split("+"):   # mehrere Bücher: das erste führt, gleiche Arten werden ein Steckbrief (js/artenbrowser.js, ergaenze)
+                if w_ not in ARTEN_WERKE:
+                    FEHLER.append(f"Arten-Browser: unbekanntes Werk „{w_}“")
+            browser[0] = True; ARTEN_BROWSER.append(werk.split("+")[0])
             out.append(f'<div class="artenbrowser" data-werk="{html.escape(werk)}" data-thema="{html.escape(AKTUELL.get("id", ""))}" '
                        f'data-filter="{html.escape(json.dumps(filt, ensure_ascii=False))}"></div>')
             continue
@@ -834,8 +835,8 @@ def webp_groesse(pfad):
     return 0, 0
 
 
-ARTEN_META = ("id", "art", "alias", "latein", "gruppe", "untergruppe", "lebensraum", "kern", "bild", "fotos", "bildtitel",
-              "familie", "bluete", "stand", "monate", "cm", "kasten")   # monate: 3-10 (zu sehen von März bis Oktober), cm: 14-16 (Größe), kasten: Art des Merkkastens
+ARTEN_META = ("id", "art", "alias", "stichwort", "latein", "gruppe", "untergruppe", "lebensraum", "kern", "bild", "fotos", "bildtitel",
+              "familie", "bluete", "stand", "monate", "cm", "kasten", "kasten2", "giftig")   # monate: 3-10 (zu sehen von März bis Oktober), cm: 14-16 (Größe), kasten: Art des Merkkastens, giftig: ja oder eigener Text wie „Sehr giftig“, stichwort: nur für die Suche (Oberbegriffe, Teile), alias wird als „auch: …“ gezeigt
 
 
 def baue_arten(werk, still=False):
@@ -875,11 +876,15 @@ def baue_arten(werk, still=False):
                      "seiten": block["seiten"], "bilder": bl, "felder": felder,
                      "erkennen": [x.strip() for x in fd.get("Erkennen", "").split("·") if x.strip()], "mehr": fd.get("Mehr", ""),
                      "familie": mt.get("familie", ""), "bluete": mt.get("bluete", ""), "fertig": mt.get("stand") == "fertig"}
+                if mt.get("stichwort"):
+                    a["stichwort"] = [x.strip() for x in mt["stichwort"].split(",") if x.strip()]
                 for k in ("monate", "cm"):   # Zahlenpaare für Monatsleiste und Größenvergleich
                     if mt.get(k):
                         try: a[k] = [float(x) if "." in x else int(x) for x in mt[k].split("-")]; assert len(a[k]) == 2
                         except (ValueError, AssertionError): FEHLER.append(f"{p.name}: {a['name']}: {k} unverständlich „{mt[k]}“")
-                if mt.get("kasten"): a["kasten"] = mt["kasten"]
+                for k in ("kasten", "kasten2"):
+                    if mt.get(k): a[k] = mt[k]
+                if mt.get("giftig"): a["giftig"] = "Giftig" if mt["giftig"] == "ja" else mt["giftig"]
                 if not a["lr"] or not a["gruppe"]:
                     FEHLER.append(f"{p.name}: {a['name']} ohne gruppe/lebensraum")
                 arten.append(a); block = None
