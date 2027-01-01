@@ -7,8 +7,9 @@ window.Artenbrowser = (() => {
 "use strict";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss");
-const LR = { T: ["Teich", "teich"], S: ["See", "see"], B: ["Bach", "bach"], F: ["Fluss", "fluss"], M: ["Meer", "meer"] };
-const LR_REIHE = "TSBFM";
+const LR = { T: ["Teich", "teich"], S: ["See", "see"], B: ["Bach", "bach"], F: ["Fluss", "fluss"],
+  W: ["Wald", "wald"], G: ["Garten und Park", "garten"], D: ["Dorf und Stadt", "dorf"], O: ["Feld und Wiese", "feld"], A: ["See und Fluss", "see"], M: ["Meer", "meer"] };
+const LR_REIHE = "TSBFWGDOAM";
 const BLUETE = [["grün", "grün-unscheinbar", "#7f9f62"], ["weiß", "weiß", "#f4f1e8"], ["gelb", "gelb", "#f2c230"], ["rot", "rot-rosa", "#d9577a"], ["blau", "blau-violett", "#6a6fd0"]];
 const IC = {
   teich: '<svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="10" ry="4.5"/><path d="M9 16V6"/><rect x="7.7" y="3" width="2.6" height="5" rx="1.3"/><path d="M14 15c0-3 1-5 3-7"/></svg>',
@@ -16,6 +17,11 @@ const IC = {
   bach: '<svg viewBox="0 0 24 24"><path d="M2 10c2.5 0 3-3 5.5-3S10 12 13 12s3-3.5 5.5-3.5H22"/><ellipse cx="6.5" cy="17.5" rx="2.4" ry="1.5"/><ellipse cx="13.5" cy="18.5" rx="2.8" ry="1.7"/><ellipse cx="19.8" cy="16.8" rx="1.7" ry="1.2"/></svg>',
   fluss: '<svg viewBox="0 0 24 24"><path d="M2 7.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M2 14.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M19 11h3.5m-2-2 2 2-2 2"/></svg>',
   meer: '<svg viewBox="0 0 24 24"><path d="M2 18c2.5 0 3.5-1.5 5-1.5S9.5 18 12 18s3.5-1.5 5-1.5 2.5 1.5 5 1.5"/><path d="M3 14c1-5 5-9 10-9 4 0 6 3 4.5 5.5-1 1.6-3.5 1.6-4-.5"/></svg>',
+  wald: '<svg viewBox="0 0 24 24"><path d="M12 3 6.5 10h2.6L4.5 16h15l-4.6-6h2.6z"/><path d="M12 16v5"/></svg>',
+  garten: '<svg viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 12c0-4.5 3-7 8-7 0 4.5-3 7-8 7zM12 15c0-3.5-2.5-5.5-7-5.5 0 3.5 2.5 5.5 7 5.5z"/></svg>',
+  dorf: '<svg viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5M10 20v-5.5h4V20"/></svg>',
+  feld: '<svg viewBox="0 0 24 24"><path d="M12 21V6M12 9c-2.6 0-4-1.6-4-4 2.6 0 4 1.6 4 4zM12 9c2.6 0 4-1.6 4-4-2.6 0-4 1.6-4 4zM12 15c-2.6 0-4-1.6-4-4 2.6 0 4 1.6 4 4zM12 15c2.6 0 4-1.6 4-4-2.6 0-4 1.6-4 4z"/></svg>',
+  jetzt: '<svg viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.6"/></svg>',
   suche: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
   zu: '<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>',
   links: '<svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>',
@@ -29,7 +35,8 @@ const IC = {
   ein: '<svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg>',
 };
 /* Broschüren-Steckbriefe ohne Gegenstück im Buch: Gruppe, Untergruppe, Lebensraum */
-const FIBEL_EIGEN = { Blaufelchen: ["Fische", "Lachse und Forellen", ["S"]], Seelachs: ["Fische", "Meeresfische", ["M"]], Dornhai: ["Fische", "Meeresfische", ["M"]] };
+const FIBEL_EIGEN = { Blaufelchen: ["Fische", "Lachse und Forellen", ["S"]], Seelachs: ["Fische", "Meeresfische", ["M"]], Dornhai: ["Fische", "Meeresfische", ["M"]],
+  Weidenmeise: ["Vögel", "Wie ein Spatz", []], Uhu: ["Vögel", "Wie eine Graugans", []], Schleiereule: ["Vögel", "Wie eine Elster", ["D"]] };
 const FIBEL_ZU = { Forelle: "tpw-bachforelle" };
 
 /* ---------- Daten ---------- */
@@ -44,10 +51,11 @@ function laden(werk) {
     for (const [thema, l] of Object.entries(d.fibel || {})) for (const f of l) {
       const z = FIBEL_ZU[f.name] ? d.arten.find(a => a.id === FIBEL_ZU[f.name]) : (f.latein && nachLatein.get(lat(f.latein))) || nachName.get(norm(f.name));
       const fib = { ...f, thema, werkKurz: (f.beleg || "").replace(/ S\. .*/, "") };
-      if (z) { (z.fibel ||= []).push(fib); continue; }
+      const foto = f.foto && f.bilder?.[0] ? [{ src: "bilder/" + f.bilder[0], titel: "", foto: f.foto, url: f.url || "", b: f.masse?.[0], h: f.masse?.[1] }] : [];
+      if (z) { (z.fibel ||= []).push(fib); z.bilder.push(...foto); continue; }
       const e = FIBEL_EIGEN[f.name]; if (!e) continue;
       d.arten.push({ id: f.id, name: f.name, art: f.art, alias: [], latein: f.latein, gruppe: e[0], untergruppe: e[1], lr: e[2], kern: true,
-        seiten: "", bilder: [], felder: f.felder, erkennen: [], mehr: "", fibel: [fib], nurFibel: true, fertig: true });
+        seiten: "", bilder: foto, felder: f.felder, erkennen: [], mehr: "", fibel: [fib], nurFibel: true, fertig: true });
     }
     d.arten.sort((x, y) => REIHE.indexOf(x.gruppe) - REIHE.indexOf(y.gruppe));
     d.arten.forEach((a, i) => { a.i = i; a.lr.sort((x, y) => LR_REIHE.indexOf(x) - LR_REIHE.indexOf(y)); a.such = norm([a.name, ...a.alias, a.latein, a.untergruppe].join(" ")); });
@@ -79,6 +87,7 @@ function bildHtml(a, gross) {
   if (a.frei && bl[0]?.foto) return `<span class="arb-bild foto">${einBild(bl[0], 4 / 3)}</span>`;
   if (a.frei) return bl.length ? `<span class="arb-bild zeichnung">${bl.slice(0, 1).map(b => `<img src="${esc(kleinBild(b.src))}" alt="" loading="lazy">`).join("")}</span>` : `<span class="arb-bild leer"></span>`;
   if (!bl.length) { const f = a.fibel?.[0]?.bilder?.[0]; return f ? `<span class="arb-bild zeichnung"><img src="${esc(kleinBild("bilder/" + f))}" alt="" loading="lazy"></span>` : `<span class="arb-bild leer"></span>`; }
+  if (/^Zeichnung/.test(bl[0].foto || "")) return `<span class="arb-bild frei" data-lr="${esc(a.lr[0] || "")}"><img src="${esc(kleinBild(bl[0].src))}" alt="" loading="lazy"></span>`;   // freigestellt auf ruhigem Grund
   const q = b => b.b && b.h ? b.b / b.h : RAHMEN;
   if (bl.length >= 2 && q(bl[0]) < 1.25 && q(bl[1]) < 1.25)
     return `<span class="arb-bild paar">${bl.slice(0, 2).map(b => einBild(b, RAHMEN / 2)).join("")}</span>`;
@@ -95,12 +104,16 @@ const fotoKnopf = a => { const q = window.Pflanzenfotos?.suchwort(a); return q ?
 /* Tiere: Knopf zu Fotos und Stimmen (js/artenstimmen.js) */
 const stimmenKnopf = a => { const q = window.Artenstimmen?.suchwort(a); return !q ? "" : `<button class="arb-fotos-knopf" data-stimmen="${esc(q.latein)}" data-sammlung="${q.sammlung}" data-tip="${q.sammlung === "voegel" ? "Fotos und Vogelstimmen" : "Tierfotos"}">${q.sammlung === "voegel" ? IC.ton + "Stimmen" : IC.foto + "Fotos"}</button>`; };
 
+/* Bildnachweis: „Zeichnung: …“ steht schon ausgeschrieben da, Fotos nennen nur den Namen */
+const nachweisText = b => !b.foto ? "" : /^Zeichnung/.test(b.foto) ? b.foto : "Foto: " + b.foto;
+
 /* ---------- Browser ---------- */
 const offen = new Set();
 function init(el) {
   if (el.dataset.an) return; el.dataset.an = "1";
   const werk = el.dataset.werk, basis = JSON.parse(el.dataset.filter || "{}"), thema = el.dataset.thema;
-  const Zs = { gruppe: "", unter: "", q: "", lr: new Set(), kern: false, farbe: new Set(), akt: null, wahl: new Set(), modus: "voll", ps: 2, bild: 0 };
+  const Zs = { gruppe: "", unter: "", q: "", lr: new Set(), kern: false, jetzt: false, farbe: new Set(), akt: null, wahl: new Set(), modus: "voll", ps: 2, bild: 0 };
+  const schau = !["frei", "tpw"].includes(werk) && window.Steckbriefschau;   // Bücher mit großer Ansicht statt Seitenspalte
   const frei = werk === "frei", freiD = frei ? freiDaten(el) : null;
   el.innerHTML = `<div class="arb-rahmen lade${frei ? " schlank" : ""}"></div>`;
   Promise.all([frei ? freiD : laden(werk), window.Artenstimmen?.bereit()]).then(([d]) => {
@@ -111,12 +124,12 @@ function init(el) {
     const sichtbar = () => {
       const w = norm(Zs.q).split(/\s+/).filter(Boolean);
       return basisListe.filter(a => (!Zs.gruppe || a.gruppe === Zs.gruppe) && (!Zs.unter || a.untergruppe === Zs.unter)
-        && (!Zs.lr.size || [...Zs.lr].some(x => a.lr.includes(x))) && (!Zs.kern || a.kern)
+        && (!Zs.lr.size || [...Zs.lr].some(x => a.lr.includes(x))) && (!Zs.kern || a.kern) && (!Zs.jetzt || a.monate && Steckbriefschau.inMonat(new Date().getMonth() + 1, a.monate))
         && (!Zs.farbe.size || Zs.farbe.has(a.bluete)) && w.every(x => a.such.includes(x)))
         .sort((x, y) => (y.kern - x.kern) || x.i - y.i);
     };
     const wort = n => frei ? (n === 1 ? "1 Steckbrief" : n + " Steckbriefe") : (n === 1 ? "1 Art" : n + " Arten");
-    el.innerHTML = `<div class="arb-rahmen${frei ? " schlank" : ""}">
+    el.innerHTML = `<div class="arb-rahmen${frei ? " schlank" : schau ? " gross" : ""}">
       ${frei ? "" : `<nav class="arb-nav"></nav>`}
       <div class="arb-mitte">
         <div class="arb-leiste"><label class="arb-suche"${frei ? ` data-tip="Suchen"` : ""}>${IC.suche}<input type="search" placeholder="${frei ? "Suchen" : "Art suchen"}" aria-label="Suchen"></label><div class="arb-chips"></div><span class="arb-zahl"></span></div>
@@ -151,6 +164,7 @@ function init(el) {
       if (lrDa.length > 1) h += lrDa
         .map(([k, [n, ic]]) => `<button class="arb-chip lr-${k} ${Zs.lr.has(k) ? "an" : ""}" data-lr="${k}">${IC[ic]}${n}</button>`).join("");
       if (basisListe.some(a => a.kern)) h += `<button class="arb-chip ${Zs.kern ? "an" : ""}" data-kern="1" data-tip="Arten, die Kinder bei uns gut beobachten können">${IC.stern}Häufig</button>`;
+      if (basisListe.some(a => a.monate && !(a.monate[0] === 1 && a.monate[1] === 12))) h += `<button class="arb-chip ${Zs.jetzt ? "an" : ""}" data-jetzt="1" data-tip="Arten, die in diesem Monat bei uns sind">${IC.jetzt}Jetzt zu sehen</button>`;
       const l = basisListe.filter(a => (!Zs.gruppe || a.gruppe === Zs.gruppe));
       if ((Zs.gruppe === "Pflanzen" || l.every(a => a.gruppe === "Pflanzen")) && l.some(a => a.bluete)) h += `<span class="arb-trenn"></span>` + BLUETE.map(([k, n, f]) => `<button class="arb-chip farbe ${Zs.farbe.has(k) ? "an" : ""}" data-farbe="${k}" data-tip="Blütenfarbe ${n}"><i style="background:${f}"></i></button>`).join("");
       chips.innerHTML = h;
@@ -209,6 +223,12 @@ function init(el) {
     }
     function zeichneDetail() {
       const a = Zs.akt;
+      if (schau) {
+        if (a) schau.auf(a, { liste, d, werk, knopf: fotoKnopf, wahl: Zs.wahl, wechsel: n => zeige(n), zu: () => zeige(null), blatt: (ids, leiste) => aufsBlatt(ids, "voll", d, leiste, 1),
+          waehlen: x => { Zs.wahl.has(x.id) ? Zs.wahl.delete(x.id) : Zs.wahl.add(x.id); zeichneRaster(true); zeichneWahl(); } });
+        else schau.weg(true);
+        return;
+      }
       detail.hidden = !a; el.querySelector(".arb-rahmen").classList.toggle("mit-detail", !!a);
       if (!a) return;
       detail.dataset.zk = "artd:" + a.id; detail.dataset.zkName = "Steckbrief " + a.name;   // Zettel hängen an dieser Art (gemeinsam/zettel.js)
@@ -220,7 +240,7 @@ function init(el) {
       }
       const bl = a.bilder, paar = bl.length >= 2 && bl.every(b => b.b / b.h < 1.25);
       const b = bl[Math.min(Zs.bild, bl.length - 1)];
-      const unter = x => [x.titel, x.foto && "Foto: " + x.foto].filter(Boolean).join(" · ");
+      const unter = x => [x.titel, nachweisText(x)].filter(Boolean).join(" · ");
       const fotos = !bl.length ? "" : paar
         ? `<div class="arb-fotos paar">${bl.map((x, i) => `<figure data-lupe="${i}"><img src="${esc(x.src)}" alt="${esc(a.name)}"><figcaption>${esc(unter(x))}</figcaption></figure>`).join("")}</div>`
         : `<div class="arb-fotos"><figure data-lupe="${Zs.bild}" class="${b.b / b.h < 1.25 ? "hoch" : ""}">${b.b / b.h < 1.25 ? `<span class="arb-hoch"><img class="hg" src="${esc(kleinBild(b.src))}" alt=""><img class="vg" src="${esc(b.src)}" alt="${esc(a.name)}"></span>` : `<img src="${esc(b.src)}" alt="${esc(a.name)}">`}<figcaption>${esc(unter(b))}</figcaption></figure>
@@ -264,8 +284,8 @@ function init(el) {
     }
     el._blaettern = blaettern; el._zu = () => zeige(null);
     el._oeffne = id => { const a = basisListe.find(x => x.id === id); if (!a) return false;
-      Zs.gruppe = eineGruppe ? "" : a.gruppe; Zs.unter = ""; Zs.q = ""; Zs.lr.clear(); Zs.kern = false; Zs.farbe.clear(); such.value = ""; such.parentElement.classList.remove("voll");
-      alles(); zeige(a); el.scrollIntoView({ block: "start", behavior: "smooth" }); return true; };
+      Zs.gruppe = eineGruppe ? "" : a.gruppe; Zs.unter = ""; Zs.q = ""; Zs.lr.clear(); Zs.kern = Zs.jetzt = false; Zs.farbe.clear(); such.value = ""; such.parentElement.classList.remove("voll");
+      alles(); if (schau) el.scrollIntoView({ block: "start" }); zeige(a); if (!schau) el.scrollIntoView({ block: "start", behavior: "smooth" }); return true; };
     function alles() { zeichneNav(); zeichneChips(); zeichneRaster(); zeichneWahl(); if (Zs.akt && !liste.includes(Zs.akt)) zeige(null); else zeichneDetail(); }
     alles();
 
@@ -279,6 +299,7 @@ function init(el) {
       if (ch) {
         if (ch.dataset.lr) Zs.lr.has(ch.dataset.lr) ? Zs.lr.delete(ch.dataset.lr) : Zs.lr.add(ch.dataset.lr);
         if (ch.dataset.kern) Zs.kern = !Zs.kern;
+        if (ch.dataset.jetzt) Zs.jetzt = !Zs.jetzt;
         if (ch.dataset.farbe) Zs.farbe.has(ch.dataset.farbe) ? Zs.farbe.delete(ch.dataset.farbe) : Zs.farbe.add(ch.dataset.farbe);
         alles(); return;
       }
@@ -304,7 +325,7 @@ function init(el) {
       if (t.closest(".arb-nach")) { blaettern(1); return; }
       const bb = t.closest("[data-bild]"); if (bb) { Zs.bild = +bb.dataset.bild; zeichneDetail(); return; }
       const lu = t.closest("[data-lupe]");
-      if (lu && !t.closest("a") && Zs.akt && window.Portal) { const x = Zs.akt.bilder[+lu.dataset.lupe]; Portal.lupe(x.src, (Zs.akt.frei ? [x.titel || Zs.akt.name, x.foto && "Foto: " + x.foto] : [Zs.akt.name, x.titel, x.foto && "Foto: " + x.foto]).filter(Boolean).join(" · ")); return; }
+      if (lu && !t.closest("a") && Zs.akt && window.Portal) { const x = Zs.akt.bilder[+lu.dataset.lupe]; Portal.lupe(x.src, (Zs.akt.frei ? [x.titel || Zs.akt.name, x.foto && "Foto: " + x.foto] : [Zs.akt.name, x.titel, nachweisText(x)]).filter(Boolean).join(" · ")); return; }
       if (t.closest(".arb-blatt")) { const a = Zs.akt; Zs.wahl.has(a.id) ? Zs.wahl.delete(a.id) : Zs.wahl.add(a.id); zeichneRaster(true); zeichneWahl(); zeichneDetail(); return; }
       const mo = t.closest("[data-modus]"); if (mo) { Zs.modus = mo.dataset.modus; zeichneWahl(); return; }
       const pe = t.closest("[data-ps]"); if (pe) { Zs.ps = +pe.dataset.ps; zeichneWahl(); return; }
@@ -322,7 +343,7 @@ function init(el) {
     /* ?art=… in der Adresse: Steckbrief öffnen */
     const art = new URLSearchParams(location.hash.split("?")[1] || "").get("art");
     const a = art && basisListe.find(x => x.id === art);
-    if (a) { Zs.gruppe = eineGruppe ? "" : a.gruppe; alles(); zeige(a); setTimeout(() => el.scrollIntoView({ block: "start", behavior: "smooth" }), 300); }
+    if (a) { Zs.gruppe = eineGruppe ? "" : a.gruppe; alles(); zeige(a); setTimeout(() => el.scrollIntoView({ block: "start", behavior: schau ? "auto" : "smooth" }), 300); }
   }).catch(err => { console.error(err); el.innerHTML = ""; });
 }
 
@@ -334,7 +355,8 @@ async function aufsBlatt(ids, modus, d, leiste, ps = 2) {
     await Portal.blattKern();
     const doc = ABSpeicher.aktuell();
     const erste = d.arten.find(a => a.id === ids[0]);
-    const b = AB.vorschlagBaustein({ typ: "steckbrief", d: { art: "fibel:" + erste.gruppe, items: ids, modus, darst: "karte", proSeite: String(ps), _g: erste.gruppe } });
+    const gruppe = erste.gruppe + (d.werk && d.werk !== "tpw" ? "@" + d.werk : "");   // Gruppe genau dieses Buchs
+    const b = AB.vorschlagBaustein({ typ: "steckbrief", d: { art: "fibel:" + gruppe, items: ids, modus, darst: "karte", proSeite: String(ps), _g: gruppe } });
     const bl = AB.B.steckbrief?.blatt?.(b);
     if (bl && !doc.bs.some(x => x.typ !== "umbruch")) Object.assign(doc.s, bl);
     doc.bs.push(b); ABSpeicher.speichere(doc); Portal.zaehler();
@@ -346,6 +368,7 @@ async function aufsBlatt(ids, modus, d, leiste, ps = 2) {
 /* Tastatur: ←/→ blättert im offenen Steckbrief, Esc schließt – vor den Tasten der Seite */
 document.addEventListener("keydown", e => {
   if (e.ctrlKey || e.altKey || e.metaKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+  if (window.Steckbriefschau?.offen()) return;
   const el = [...offen].find(x => x.isConnected && x.getBoundingClientRect().bottom > 0 && x.getBoundingClientRect().top < innerHeight);
   if (!el || [...document.querySelectorAll(".overlay")].some(o => !o.hidden)) return;
   if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); e.stopImmediatePropagation(); el._blaettern(e.key === "ArrowRight" ? 1 : -1); }
@@ -368,9 +391,12 @@ new MutationObserver(m => {
 }).observe(document.body, { childList: true, subtree: true });
 
 /* Für die Suche: alle Arten eines Werks mit Ziel-Thema */
-async function suchListe(werk = "tpw") {
-  const d = await laden(werk);
+async function suchListe() {
+  const [w, v] = await Promise.all([laden("tpw"), laden("wfd").catch(() => ({ arten: [] }))]);
+  return [...wasserListe(w), ...v.arten.filter(a => !a.nurFibel).map(a => ({ a, thema: "voegel", text: a.felder.map(f => f[1]).join(" ") }))];
+}
+function wasserListe(d) {
   return d.arten.filter(a => !a.nurFibel).map(a => ({ a, thema: a.lr.length === 1 && a.lr[0] === "M" ? "meer-kueste" : "gewaesser" }));
 }
-return { init, laden, suchListe, bildHtml };
+return { init, laden, suchListe, bildHtml, lrName: k => LR[k]?.[0] || "", lrSym: k => IC[LR[k]?.[1]] || "" };
 })();

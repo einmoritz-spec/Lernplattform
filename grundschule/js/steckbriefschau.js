@@ -1,0 +1,140 @@
+/* Steckbrief-Schau: ein Steckbrief bildschirmfüllend, auch für die Tafel. Links das große Bild auf ruhigem Grund, rechts der Text
+   mit Größenvergleich, Monatsleiste und farbigem Kasten, unten der Streifen der übrigen Arten.
+   Aufruf aus dem Arten-Browser (js/artenbrowser.js):
+     Steckbriefschau.auf(art, { liste, d, werk, knopf, wahl: Set, aktiv, waehlen(a), blatt([ids], leiste), zu() })
+   Zusätzliche Angaben einer Art (tools/build.py, ARTEN_META): monate [von, bis], cm [von, bis], kasten. */
+window.Steckbriefschau = (() => {
+"use strict";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"];
+const KASTEN = {
+  erstaunlich: ["Erstaunlich", '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'],
+  wichtig: ["Gut zu wissen", '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3z"/>'],
+  genau: ["Schau genau", '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>'],
+  mitmachen: ["Mach mit", '<path d="M8 11V5.5a1.5 1.5 0 0 1 3 0V11m0-6.5a1.5 1.5 0 0 1 3 0V11m0-4.5a1.5 1.5 0 0 1 3 0V14c0 4-2.5 7-6 7-3 0-4.5-1.5-6-4.5L3.5 13.5a1.5 1.5 0 0 1 2.6-1.5L8 14.5"/>'],
+};
+/* Größenvergleich: bekannte Arten als Maß, Länge in cm aus deren eigenem Steckbrief */
+const MASS = { "Vögel": [["Haussperling", "Spatz", "ein Spatz"], ["Amsel", "Amsel", "eine Amsel"], ["Elster", "Elster", "eine Elster"], ["Graugans", "Graugans", "eine Graugans"]] };
+const sym = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
+const PFEIL_L = sym('<path d="m15 5-7 7 7 7"/>'), PFEIL_R = sym('<path d="m9 5 7 7-7 7"/>');
+const freigestellt = b => /^Zeichnung/.test(b.foto || "");
+
+let el = null, a = null, o = null, bild = 0, vorher = null;
+
+const inMonat = (m, s) => s[0] <= s[1] ? m >= s[0] && m <= s[1] : m >= s[0] || m <= s[1];
+const mittel = c => (c[0] + c[1]) / 2;
+const zahl = x => String(Math.round(x * 10) / 10).replace(".", ",");
+const spanne = c => c[0] === c[1] ? zahl(c[0]) : zahl(c[0]) + " bis " + zahl(c[1]);
+
+function monatsleiste() {
+  const s = a.monate; if (!s) return "";
+  const jetzt = new Date().getMonth() + 1, da = inMonat(jetzt, s);
+  const text = s[0] === 1 && s[1] === 12 ? "das ganze Jahr" : `${MONATE[s[0] - 1]} bis ${MONATE[s[1] - 1]}`;
+  return `<section class="artv-info"><h4>Bei uns zu sehen</h4>
+    <div class="artv-monate" role="img" aria-label="${esc(text)}">${MONATE.map((m, i) => `<i class="${inMonat(i + 1, s) ? "an" : ""} ${i + 1 === jetzt ? "jetzt" : ""}" data-tip="${m}">${m[0]}</i>`).join("")}</div>
+    <p>${esc(text[0].toUpperCase() + text.slice(1))}<span>${da ? "Jetzt zu sehen" : "Jetzt nicht hier"}</span></p></section>`;
+}
+function groesse() {
+  const c = a.cm, M = (MASS[a.gruppe] || []).map(([n, t, w]) => [o.d.arten.find(x => x.name === n), t, w]).filter(x => x[0]?.cm && x[0].bilder[0]);
+  if (!c || M.length < 2) return "";
+  const max = Math.max(c[1], ...M.map(([x]) => mittel(x.cm))) * 1.08, pro = v => (v / max * 100).toFixed(1);
+  const nah = M.reduce((p, q) => Math.abs(mittel(q[0].cm) - mittel(c)) < Math.abs(mittel(p[0].cm) - mittel(c)) ? q : p), gleich = nah[0] === a, v = mittel(c) / mittel(nah[0].cm);
+  const satz = gleich ? "Unser Maß für andere Vögel" : v > 1.5 ? `Viel größer als ${nah[2]}` : v < .67 ? `Viel kleiner als ${nah[2]}` : v > 1.12 ? `Etwas größer als ${nah[2]}` : v < .88 ? `Etwas kleiner als ${nah[2]}` : `Etwa so groß wie ${nah[2]}`;
+  /* bei sehr großen Arten rücken die kleinen Maße zusammen: dann das engere weglassen */
+  const zeigen = M.filter((m, i) => m[0] === a || !i || mittel(m[0].cm) - mittel(M[i - 1][0].cm) > max * .105);
+  return `<section class="artv-info"><h4>So groß</h4>
+    <div class="artv-mass" role="img" aria-label="${esc(spanne(c))} Zentimeter">${zeigen.map(([x, t]) => `<span class="${x === a ? "selbst" : ""}" style="left:${pro(mittel(x.cm))}%"><img src="${esc(kleinBild(x.bilder[0].src))}" alt=""><em>${esc(t)}</em></span>`).join("")}<b><i style="width:${pro(mittel(c))}%"></i></b></div>
+    <p>${esc(spanne(c))} cm<span>${esc(satz)}</span></p></section>`;
+}
+function kasten(t) {
+  if (!t) return "";
+  const k = KASTEN[a.kasten] ? a.kasten : "wichtig";
+  return `<section class="artv-kasten k-${k}">${sym(KASTEN[k][1])}<h4>${KASTEN[k][0]}</h4><p>${esc(t)}</p></section>`;
+}
+const feld = (k, v) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`;
+
+function buehne() {
+  const bl = a.bilder, b = bl[bild], frei = b && freigestellt(b);
+  const nachweis = b && (b.foto ? (frei ? esc(b.foto) : "Foto: " + (b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.foto)}</a>` : esc(b.foto))) : "");
+  el.querySelector(".artv-buehne").innerHTML = b ? `<figure class="${frei ? "frei" : "foto"}"><img src="${esc(b.src)}" alt="${esc(b.titel || a.name)}" style="--b:${b.b || 600};--h:${b.h || 400}"></figure>
+    <div class="artv-unter">${b.titel ? `<b>${esc(b.titel)}</b>` : ""}${nachweis ? `<small>${nachweis}</small>` : ""}</div>
+    ${bl.length > 1 ? `<div class="artv-daumen">${bl.map((x, i) => `<button data-bild="${i}" class="${i === bild ? "an" : ""} ${freigestellt(x) ? "frei" : ""}" aria-label="Bild ${i + 1}${x.titel ? ": " + esc(x.titel) : ""}"><img src="${esc(kleinBild(x.src))}" alt=""></button>`).join("")}</div>` : ""}` : "";
+}
+function knoepfe() {
+  const gew = o.wahl.has(a.id), i = o.liste.indexOf(a);
+  el.querySelector(".artv-fuss").innerHTML = `<button class="artv-vor" data-geh="-1" aria-label="Vorige Art" data-tip="Vorige (←)">${PFEIL_L}</button>
+    <div class="artv-streifen">${o.liste.map(x => `<button data-id="${esc(x.id)}" class="${x === a ? "an" : ""}" aria-label="${esc(x.name)}"><img src="${esc(kleinBild(x.bilder[0]?.src || "bilder/" + (x.fibel?.[0]?.bilder?.[0] || "")))}" alt="" loading="lazy"><span>${esc(x.name)}</span></button>`).join("")}</div>
+    <span class="artv-pos">${i + 1} / ${o.liste.length}</span>
+    <button class="artv-nach" data-geh="1" aria-label="Nächste Art" data-tip="Nächste (→)">${PFEIL_R}</button>
+    <div class="artv-tun"><button class="artv-waehl ${gew ? "an" : ""}" data-waehlen data-tip="Mehrere auswählen und zusammen aufs Arbeitsblatt legen">${gew ? sym('<path d="m5 12 5 5 9-10"/>') + "Ausgewählt" : sym('<path d="M12 5v14M5 12h14"/>') + "Auswählen"}</button>
+      <button class="arb-los">${sym('<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h4"/>')}Aufs Arbeitsblatt</button></div>`;
+  const s = el.querySelector(".artv-streifen"), k = s.querySelector(".an"); if (k) s.scrollLeft = k.offsetLeft - s.clientWidth / 2 + k.offsetWidth / 2;
+}
+function zeichne() {
+  const fd = a.felder.filter(([k]) => k !== "Wusstest du"), wus = (a.felder.find(([k]) => k === "Wusstest du") || [])[1];
+  /* Größe und Zeit stehen schon in den Bildleisten */
+  const ohne = new Set([a.cm && "Größe", a.monate && "Zu sehen"].filter(Boolean).filter(k => { const v = fd.find(f => f[0] === k)?.[1] || ""; return k === "Größe" ? /^[\d,]+( bis [\d,]+)? cm$/.test(v) : /^(das ganze Jahr|(von )?[A-ZÄ]\S+ bis [A-ZÄ]\S+)$/.test(v); }));
+  const lr = a.lr[0] || "";
+  el.dataset.lr = lr; el.dataset.zk = "artd:" + a.id; el.dataset.zkName = "Steckbrief " + a.name; el.setAttribute("aria-label", "Steckbrief " + a.name);
+  const seite = a.seiten ? `<a class="artv-seite" href="#" data-buch="${esc(o.werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="Im Buch aufschlagen">${esc(o.d.kurz)}, S. ${esc(a.seiten)}</a>` : "";
+  el.querySelector(".artv-text").innerHTML = `<header>
+      <div class="artv-marken">${a.lr.map(k => `<span class="lr-${k}">${Artenbrowser.lrSym(k)}${esc(Artenbrowser.lrName(k))}</span>`).join("")}</div>
+      <h2>${a.art ? `<small>${esc(String(a.art).toLowerCase())}</small> ` : ""}${esc(a.name)}</h2>
+      <p class="artv-latein">${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<span>auch: ${esc(a.alias.join(", "))}</span>` : ""}</p></header>
+    <div class="artv-infos">${groesse()}${monatsleiste()}</div>
+    <dl class="artv-felder">${fd.filter(([k]) => !ohne.has(k)).map(([k, v]) => feld(k, v)).join("")}</dl>
+    ${kasten(wus)}
+    ${(a.fibel || []).map(f => `<details class="artv-mehr" ${a.nurFibel ? "open" : ""}><summary>${a.nurFibel ? "" : "Mehr Wissen: "}${esc(f.beleg || f.werkKurz)}</summary>${a.nurFibel ? "" : `<dl class="artv-felder">${f.felder.map(([k, v]) => feld(k, v)).join("")}</dl>`}${f.text ? `<p>${esc(f.text)}</p>` : ""}</details>`).join("")}
+    ${seite}`;
+  el.querySelector(".artv-kopfknopf").innerHTML = o.knopf(a);
+  el.querySelector(".artv-text").scrollTop = 0; el.querySelector(".artv-blatt").scrollTop = 0;
+  buehne(); knoepfe();
+  /* Nachbarn vorab laden, damit das Blättern nicht blitzt */
+  const i = o.liste.indexOf(a), n = o.liste.length; for (const s of [1, -1]) { const b = o.liste[(i + s + n) % n]?.bilder[0]; if (b) new Image().src = b.src; }
+}
+function taste(e) {
+  if (!el || e.ctrlKey || e.altKey || e.metaKey || document.documentElement.classList.contains("pdl-auf") || [...document.querySelectorAll(".overlay")].some(x => !x.hidden)) return;
+  const halt = () => { e.preventDefault(); e.stopImmediatePropagation(); };
+  if (e.key === "Escape") { halt(); weg(); }
+  else if (e.key === "ArrowLeft" || e.key === "ArrowRight") { halt(); geh(e.key === "ArrowRight" ? 1 : -1); }
+  else if (e.key === "Tab") {   // der Fokus bleibt in der Schau
+    const f = [...el.querySelectorAll("button, a[href], summary")].filter(x => x.offsetParent && !x.closest(".artv-streifen")), i = f.indexOf(document.activeElement);
+    if (i < 0 || (e.shiftKey ? i === 0 : i === f.length - 1)) { halt(); f[e.shiftKey ? f.length - 1 : 0]?.focus(); }
+  }
+}
+function geh(s) { const l = o.liste, i = l.indexOf(a); if (l.length > 1) o.wechsel(l[(i + s + l.length) % l.length]); }
+function bauen() {
+  el = document.createElement("div"); el.className = "artv"; el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true"); el.tabIndex = -1;
+  el.innerHTML = `<div class="artv-oben"><span class="artv-kopfknopf"></span><button class="artv-zu" aria-label="Schließen" data-tip="Schließen (Esc)">${sym('<path d="M6 6l12 12M18 6 6 18"/>')}</button></div>
+    <div class="artv-blatt"><div class="artv-buehne"></div><article class="artv-text"></article></div><footer class="artv-fuss"></footer>`;
+  el.addEventListener("click", e => {
+    const t = e.target;
+    if (t.closest(".artv-zu")) return weg();
+    const g = t.closest("[data-geh]"); if (g) return geh(+g.dataset.geh);
+    const b = t.closest("[data-bild]"); if (b) { bild = +b.dataset.bild; buehne(); el.querySelector(`[data-bild="${bild}"]`)?.focus({ preventScroll: true }); return; }
+    const k = t.closest("[data-id]"); if (k) return o.wechsel(o.liste.find(x => x.id === k.dataset.id));
+    if (t.closest("[data-waehlen]")) { o.waehlen(a); knoepfe(); return; }
+    if (t.closest(".arb-los")) return o.blatt([a.id], el.querySelector(".artv-tun"));
+    const st = t.closest("[data-stimmen]"); if (st) { Artenstimmen.auf({ sammlung: st.dataset.sammlung, latein: st.dataset.stimmen, name: a.name }); return; }
+    if (t.closest(".arb-oeffnen")) return weg(true);
+  });
+  /* Wischen auf der Bildseite blättert */
+  let x0 = null, y0 = 0; const bu = el.querySelector(".artv-buehne");
+  bu.addEventListener("touchstart", e => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, { passive: true });
+  bu.addEventListener("touchend", e => { if (x0 == null) return; const t = e.changedTouches[0], dx = t.clientX - x0; x0 = null; if (Math.abs(dx) > 50 && Math.abs(dx) > 1.6 * Math.abs(t.clientY - y0)) geh(dx < 0 ? 1 : -1); }, { passive: true });
+  document.body.append(el); document.documentElement.classList.add("artv-auf"); window.addEventListener("keydown", taste, true);
+}
+function auf(art, opt) {
+  const neu = !el; if (neu) { vorher = document.activeElement; bauen(); }
+  if (art !== a) bild = 0;
+  a = art; o = opt; zeichne();
+  if (neu) el.focus({ preventScroll: true });
+}
+function weg(still) {
+  if (!el) return; const x = el, r = o; el = a = o = null;
+  window.removeEventListener("keydown", taste, true); document.documentElement.classList.remove("artv-auf"); x.remove();
+  if (!still) { r.zu(); if (vorher?.isConnected) vorher.focus({ preventScroll: true }); }
+}
+addEventListener("hashchange", () => weg(true));
+return { auf, weg, offen: () => !!el, inMonat };
+})();

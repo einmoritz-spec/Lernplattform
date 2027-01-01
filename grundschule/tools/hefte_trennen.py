@@ -161,6 +161,8 @@ def privates(text, bild_privat=lambda k: False, mat_privat=lambda k: False):
         if s.startswith("#") and PRIVAT in s:
             j = i + 1
             while j < len(z) and not (z[j].startswith("#") and ebene(z[j]) <= ebene(s)): j += 1
+        elif s.startswith(":::artenbrowser") and PRIVAT in s:   # Einzeiler ohne schließendes :::
+            j = i + 1
         elif re.match(r":::\w", s) and PRIVAT in s:
             j = i + 1
             while j < len(z) and z[j].strip() != ":::": j += 1

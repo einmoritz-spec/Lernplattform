@@ -99,7 +99,7 @@ function steckbriefSchlicht(s, d, c, w, i, gFest, fest, { fs, fz, o, ausfuellen,
 
 
 /* =====================================================================
-   Darstellung „Karte“ – Steckbrief-Karten für die Buch-Steckbriefe (werk: "tpw")
+   Darstellung „Karte“ – Steckbrief-Karten für die Buch-Steckbriefe (WERKE, z. B. "tpw")
    1, 2 oder 4 Karten pro A4-Seite; die Karten füllen die Seite exakt, alle Karten einer Seite haben dieselbe Schriftgröße.
    Fotos werden nie beschnitten: Der Rahmen richtet sich nach dem Seitenverhältnis des Fotos (Paare nebeneinander oder
    untereinander, sonst ruhige Fläche um das ganze Foto).
@@ -110,17 +110,26 @@ const LRM = [
   ["S", "See", "#16808a", "#e0f1f2", '<path d="M2 12.5 7 6l3.5 4 2.5-3 9 5.5"/><path d="M2 16.5c2.5 0 3.5-1.2 5-1.2s2.5 1.2 5 1.2 3.5-1.2 5-1.2 2.5 1.2 5 1.2"/><path d="M5 20.5c2 0 2.8-1 4-1s2 1 4 1 2.8-1 4-1 2 1 3 1"/>'],
   ["B", "Bach", "#3c9fd6", "#e5f3fb", '<path d="M2 10c2.5 0 3-3 5.5-3S10 12 13 12s3-3.5 5.5-3.5H22"/><ellipse cx="6.5" cy="17.5" rx="2.4" ry="1.5"/><ellipse cx="13.5" cy="18.5" rx="2.8" ry="1.7"/><ellipse cx="19.8" cy="16.8" rx="1.7" ry="1.2"/>'],
   ["F", "Fluss", "#2566b0", "#e2ebf6", '<path d="M2 7.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M2 14.5c3 0 3-3 6-3s3 6 6 6 2-3 4-3"/><path d="M19 11h3.5m-2-2 2 2-2 2"/>'],
+  ["W", "Wald", "#2f7a45", "#e3f1e6", '<path d="M12 3 6.5 10h2.6L4.5 16h15l-4.6-6h2.6z"/><path d="M12 16v5"/>'],
+  ["G", "Garten und Park", "#5f7d1c", "#eef4dc", '<path d="M12 21v-9"/><path d="M12 12c0-4.5 3-7 8-7 0 4.5-3 7-8 7zM12 15c0-3.5-2.5-5.5-7-5.5 0 3.5 2.5 5.5 7 5.5z"/>'],
+  ["D", "Dorf und Stadt", "#96582a", "#f7ebe1", '<path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5M10 20v-5.5h4V20"/>'],
+  ["O", "Feld und Wiese", "#8f6b00", "#f8f0d3", '<path d="M12 21V6M12 9c-2.6 0-4-1.6-4-4 2.6 0 4 1.6 4 4zM12 9c2.6 0 4-1.6 4-4-2.6 0-4 1.6-4 4zM12 15c-2.6 0-4-1.6-4-4 2.6 0 4 1.6 4 4zM12 15c2.6 0 4-1.6 4-4-2.6 0-4 1.6-4 4z"/>'],
+  ["A", "See und Fluss", "#16808a", "#e0f1f2", '<path d="M2 12.5 7 6l3.5 4 2.5-3 9 5.5"/><path d="M2 16.5c2.5 0 3.5-1.2 5-1.2s2.5 1.2 5 1.2 3.5-1.2 5-1.2 2.5 1.2 5 1.2"/><path d="M5 20.5c2 0 2.8-1 4-1s2 1 4 1 2.8-1 4-1 2 1 3 1"/>'],
   ["M", "Meer", "#1d4f91", "#e1e8f3", '<path d="M2 18c2.5 0 3.5-1.5 5-1.5S9.5 18 12 18s3.5-1.5 5-1.5 2.5 1.5 5 1.5"/><path d="M3 14c1-5 5-9 10-9 4 0 6 3 4.5 5.5-1 1.6-3.5 1.6-4-.5"/>'],
 ];
+/* Bücher mit eigenen Steckbriefen: Quellenangabe auf dem Blatt */
+const WERKE = { tpw: "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023", wfd: "H. Haag, Was fliegt denn da?, Kosmos 2022" };
 const FELD_REIHE = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Alltag", "Herkunft", "Achtung"];
+const FELD_REIHE_BUCH = ["Größe", "Aussehen", "Stimme", "Lebt", "Wächst", "Nest", "Frisst", "Blüte", "Alltag", "Zu sehen", "Herkunft", "Achtung"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
 const FELD_STD = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte"];
+const FELD_STD_GROSS = ["Alltag", "Stimme", "Nest", "Zu sehen"];   // in Büchern zusätzlich, wenn eine Karte die Seite füllt (Alltag auch bei zwei)
+const istZeichnung = f => /^Zeichnung/.test(f?.foto || "");
 const WUSST = "Wusstest du";
 let KID = 0;
 
-/* Daten aus daten/arten/tpw.json (Lebensraum, Maße der Fotos, Untergruppe) – kern.js lädt sie vor dem Zeichnen;
+/* Daten aus daten/arten/<werk>.json (Lebensraum, Maße der Fotos, Untergruppe) – kern.js lädt sie vor dem Zeichnen;
    ohne sie: Lebensraum leer, Fotos im Format 16:9 angenommen */
 const tpwDaten = () => AB.artDaten;
-const tpwId = s => s && s.werk === "tpw";
 
 /* Kartenmodell einer Art: Foto(s) mit Seitenverhältnis, Lebensraum, Felder */
 function kModell(s, d, ps) {
@@ -130,11 +139,11 @@ function kModell(s, d, ps) {
   const w = String(d.foto || "auto");
   let fotos = alle.slice(0, 2);
   if (w === "1") fotos = alle.slice(0, 1); else if (w === "2") fotos = alle.slice(1, 2).length ? alle.slice(1, 2) : alle.slice(0, 1);
-  else if (w === "auto" && ps === 2) fotos = alle.slice(0, 1);
+  else if (w === "auto" && (ps === 2 || (ps === 4 && istZeichnung(alle[0])))) fotos = alle.slice(0, 1);
   const f = new Map((s.felder || []).filter(x => x[1]).map(x => [x[0], x[1]]));
   const wu = s.text || f.get(WUSST) || ""; f.delete(WUSST);
   return { id: s.id, name: s.name, art: /^(der|die|das)$/i.test(s.art || "") ? s.art.toLowerCase() : (s.art || ""), latein: s.latein || "", lr: s.lr || t.lr || [], fotos, f, wusst: wu,
-    motiv: kMotiv(s), zeichnung: !s.werk, quelle: s.quelle || "" };
+    motiv: kMotiv(s), zeichnung: !s.werk, werk: s.werk || "", quelle: s.quelle || "" };
 }
 /* Was soll im Malrahmen („Ohne Foto“) stehen? Freie Steckbriefe kennen ihre Gruppe nur als Wort (z. B. „Laubbäume“, „Landtechnik“). */
 function kMotiv(s) {
@@ -148,11 +157,12 @@ function kMotiv(s) {
 /* Felder, die bei den gewählten Arten vorkommen, in fester Reihenfolge */
 function kFeldKeys(l) {
   const k = new Set(); for (const s of l) for (const [n, v] of s.felder || []) if (v && n !== WUSST) k.add(n);
-  return [...FELD_REIHE.filter(x => k.has(x)), ...[...k].filter(x => !FELD_REIHE.includes(x))];
+  const R = l.length && l.every(s => s.werk) ? FELD_REIHE_BUCH : FELD_REIHE;
+  return [...R.filter(x => k.has(x)), ...[...k].filter(x => !R.includes(x))];
 }
 /* Buch-Steckbriefe: feste Standardfelder; freie Steckbriefe (Fibeln) haben eigene Feldnamen – dort alle Felder (jede Karte zeigt nur ihre eigenen) */
 const kStdFelder = (ps, l) => {
-  const k = kFeldKeys(l), std = k.filter(x => FELD_STD.includes(x) || (ps !== 4 && x === "Alltag"));
+  const k = kFeldKeys(l), buch = l.every(s => s.werk), std = k.filter(x => FELD_STD.includes(x) || (ps !== 4 && x === "Alltag") || (buch && ps === 1 && FELD_STD_GROSS.includes(x)));
   const basis = std.length >= 2 || l.every(s => s.werk) ? std : k;
   return [...basis, ...(ps === 4 || !l.some(s => s.text || (s.felder || []).some(f => f[0] === WUSST && f[1])) ? [] : [WUSST])];
 };
@@ -316,12 +326,12 @@ function kFotoRoh(cd, bb, x, y, w, h, P, oben) {
     else { s += txt(bx + bw / 2, by + bh / 2 + P.fs * PT * (u ? -.1 : .3), mt, o); if (u) s += AB.uebersetzungSvg(u, { x0: bx + 2, y0: by + bh / 2 + P.fs * PT * .25, w: bw - 4, size: P.fs * .75, farbe: "#b3bdb7", code: P.sprache.code, mitte: true }).svg; }
     return s;
   }
-  if (bb.w < w * .92 && !cd.zeichnung) s += S.rect(x, y, w, h, { fill: KPANEL, farbe: "none", rx: 1.8 });   /* Zeichnungen stehen frei auf Weiß */
+  if (bb.w < w * .92 && !cd.zeichnung && !istZeichnung(bb.items[0]?.f)) s += S.rect(x, y, w, h, { fill: KPANEL, farbe: "none", rx: 1.8 });   /* Zeichnungen stehen frei auf Weiß */
   const ox = x + (w - bb.w) / 2, oy = oben ? y : y + (h - bb.h) / 2;
   for (const it of bb.items) s += kBildSvg(it, ox + it.x, oy + it.y);
   if (!P.quelle) {
     const fo = [...new Set(bb.items.map(i => i.f.foto).filter(Boolean))].join(", ");
-    if (fo) s += txt(ox + bb.w, oy + bb.h + 2.3, "Foto: " + fo, { fam: KFAM, size: 4.6, farbe: KGRAU, anchor: "rechts", ohneTx: true, ohneHilfe: true });
+    if (fo) s += txt(ox + bb.w, oy + bb.h + 2.3, (istZeichnung(bb.items[0]?.f) ? "" : "Foto: ") + fo, { fam: KFAM, size: 4.6, farbe: KGRAU, anchor: "rechts", ohneTx: true, ohneHilfe: true });
   }
   return s;
 }
@@ -542,11 +552,10 @@ function kSeiteFertig(cards, G, P, fs, pl, bau, drs) {
 /* ---------- Seiten aufbauen ---------- */
 function kQuellenZeile(chunk, W, P) {
   /* je Werk die Seiten bündeln: „Gretler …, S. 12, 14“ bzw. „Haustierfibel, S. 6–7, 12–13“; Fibeln vom BMLEH */
-  const GRETLER = "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023";
   const werke = new Map();
   for (const cd of chunk) {
     for (const q of (cd.quelle || "").split(" · ")) {   // Steckbriefe mit Webquellen nennen mehrere Werke
-      const m = /^(.*?) S\. (.*)$/.exec(q), name = cd.zeichnung ? (m ? m[1] : q) : GRETLER;
+      const m = /^(.*?) S\. (.*)$/.exec(q), name = cd.zeichnung ? (m ? m[1] : q) : WERKE[cd.werk] || (m ? m[1] : q);
       if (!name) continue;
       if (!werke.has(name)) werke.set(name, new Set());
       if (m) werke.get(name).add(m[2]);
@@ -554,9 +563,10 @@ function kQuellenZeile(chunk, W, P) {
   }
   const fibel = [...werke.keys()].some(n => /fibel/i.test(n));
   const teile = [...werke].map(([n, s]) => n + (s.size ? ", S. " + [...s].join(", ") : ""));
-  const fotos = P.modus === "ohnefoto" ? [] : [...new Set(chunk.flatMap(cd => cd.fotos.map(f => f.foto)).filter(Boolean))];
+  const nachweise = P.modus === "ohnefoto" ? [] : [...new Set(chunk.flatMap(cd => cd.fotos.map(f => f.foto)).filter(Boolean))];
+  const fotos = nachweise.filter(f => !istZeichnung({ foto: f })), gez = nachweise.filter(f => istZeichnung({ foto: f })).map(f => f.replace(/^Zeichnung: /, ""));
   const bau = (sz, nF, lang) => "Quelle: " + teile.join(" · ") + (fibel ? (lang ? " (Bundesministerium für Landwirtschaft, Ernährung und Heimat)" : " (BMLEH)") : "")
-    + (fotos.length ? " · Fotos: " + fotos.slice(0, nF).join(", ") + (fotos.length > nF ? " u. a." : "") : "");
+    + (gez.length ? " · Zeichnungen: " + gez.join(", ") : "") + (fotos.length ? " · Fotos: " + fotos.slice(0, nF).join(", ") + (fotos.length > nF ? " u. a." : "") : "");
   for (const lang of [true, false]) for (let nF = fotos.length; nF >= 0; nF--) for (let sz = 6; sz >= 4.8; sz -= .4) {
     const t = bau(sz, nF, lang); if (txtBreite(t, { fam: KFAM, size: sz }) <= W) return { t, sz };
   }
@@ -658,8 +668,8 @@ function kPopup() {
   kPopupCss(); document.querySelector(".kp-ueber")?.remove();
   const T = tpwDaten();
   /* freie Steckbriefe (Fibeln): Auswahl aus den Themen der schon gewählten Karten, nach deren Gruppen */
-  const gew = [...kAuswahl()].map(finde).filter(Boolean), frei = gew.length && gew.every(s => !s.werk), themen = new Set(gew.map(s => s.thema));
-  const arten = frei ? ALLE().filter(s => !s.werk && themen.has(s.thema)).map(s => ({ s, t: {} })) : ALLE().filter(s => s.werk === "tpw").map(s => ({ s, t: T.get(s.id) || {} }));
+  const gew = [...kAuswahl()].map(finde).filter(Boolean), frei = gew.length && gew.every(s => !s.werk), themen = new Set(gew.map(s => s.thema)), buecher = new Set(gew.map(s => s.werk).filter(Boolean));
+  const arten = frei ? ALLE().filter(s => !s.werk && themen.has(s.thema)).map(s => ({ s, t: {} })) : ALLE().filter(s => s.werk && (buecher.size ? buecher.has(s.werk) : s.werk === "tpw")).map(s => ({ s, t: T.get(s.id) || {} }));
   const GRP = frei ? [...new Set(arten.map(a => a.s.gruppe))] : ["Säugetiere", "Vögel", "Reptilien und Amphibien", "Fische", "Wirbellose", "Pflanzen"];
   const grp = {}; for (const a of arten) ((grp[a.s.gruppe] ||= {})[a.t.untergruppe || "Weitere"] ||= []).push(a);
   const sortiere = l => frei ? l : l.sort((a, b) => (b.t.kern ? 1 : 0) - (a.t.kern ? 1 : 0) || a.s.name.localeCompare(b.s.name, "de"));
@@ -709,16 +719,19 @@ document.addEventListener("click", e => { if (e.target.closest?.("[data-karten-w
 /* in den vorhandenen Baustein „Steckbrief“ einhängen: Art „Tier/Pflanze/Ich/Buch“ (zum Ausfüllen) oder eine Sammlung fertiger Steckbriefe */
 const ST = AB.B.steckbrief;
 if (ST) {
-  const FIB = "fibel:", istFib = d => String(d.art || "").startsWith(FIB), gruppe = d => String(d.art).slice(FIB.length);
+  const FIB = "fibel:", istFib = d => String(d.art || "").startsWith(FIB), gruppe = d => String(d.art).slice(FIB.length).replace(/@.*/, ""),
+    /* „fibel:Vögel@wfd“: Gruppe eines bestimmten Buchs; ohne Zusatz wie bisher tpw oder ein freier Steckbrief */
+    buchVon = d => (/@(.+)$/.exec(String(d.art || "")) || [])[1] || "", artWert = s => FIB + s.gruppe + (s.werk && s.werk !== "tpw" ? "@" + s.werk : ""),
+    inGruppe = d => { const a = String(d.art || ""); return s => artWert(s) === a; };
   const artF = ST.f.find(f => f.k === "art"), alt = artF.o, altRender = ST.render.bind(ST);
-  const quellen = {}; for (const s of ALLE()) (quellen[s.quelle.replace(/ S\. .*/, "")] ||= new Set()).add(s.gruppe);
+  const quellen = {}; for (const s of ALLE()) (quellen[s.quelle.replace(/ S\. .*/, "")] ||= new Map()).set(artWert(s), s.gruppe);
   const altNeu = ST.neu; ST.neu = () => ({ ...altNeu(), modus: "voll", spalten: "0", bilder: "alle", gr: 70, text: false, quelle: true });
   /* Karte: Buch-Steckbriefe (werk: "tpw"); die alte Fibel-Darstellung bleibt für alle übrigen Steckbriefe */
-  const tpwGruppe = d => istFib(d) && ALLE().some(s => s.werk === "tpw" && s.gruppe === gruppe(d));
+  const tpwGruppe = d => istFib(d) && ALLE().some(s => s.werk && inGruppe(d)(s));
   const karte = d => d.darst === "karte" || (d.darst == null && tpwGruppe(d));
-  const tpwSel = d => (d.items || []).some(id => finde(id)?.werk === "tpw") || tpwGruppe(d);
+  const tpwSel = d => (d.items || []).some(id => finde(id)?.werk) || tpwGruppe(d);
   const karteListe = d => (d.items || []).map(finde).filter(Boolean);
-  const vorwahl = g => { const l = ALLE().filter(s => s.gruppe === g), T = tpwDaten(); return [...l].sort((a, b) => (T.get(b.id)?.kern ? 1 : 0) - (T.get(a.id)?.kern ? 1 : 0)).slice(0, 2).map(s => s.id); };
+  const vorwahl = d => { const l = ALLE().filter(inGruppe(d)), T = tpwDaten(); return [...l].sort((a, b) => (T.get(b.id)?.kern ? 1 : 0) - (T.get(a.id)?.kern ? 1 : 0)).slice(0, 2).map(s => s.id); };
   /* Feldauswahl bleibt „automatisch“, solange sie nicht von Hand geändert wurde (folgt dann Arten und Karten pro Seite) */
   const kSync = d => {
     const ps = [1, 2, 4].includes(+d.proSeite) ? +d.proSeite : 2, auto = JSON.stringify(kStdFelder(ps, karteListe(d)));
@@ -730,15 +743,15 @@ if (ST) {
   ST.gen = function (d) { altGen?.call(this, d);
     if (istFib(d) && d.darst == null && tpwGruppe(d)) d.darst = "karte";
     if (istFib(d)) {
-      const g = gruppe(d);
-      if (karte(d)) { if ((d._g !== undefined && d._g !== g) || !(d.items || []).length) d.items = vorwahl(g); }   /* Karten dürfen Arten mehrerer Gruppen mischen */
-      else if (!(d.items || []).some(id => finde(id)?.gruppe === g)) d.items = ALLE().filter(s => s.gruppe === g).slice(0, 2).map(s => s.id);
+      const g = gruppe(d) + (buchVon(d) && "@" + buchVon(d));
+      if (karte(d)) { if ((d._g !== undefined && d._g !== g) || !(d.items || []).length) d.items = vorwahl(d); }   /* Karten dürfen Arten mehrerer Gruppen mischen */
+      else if (!(d.items || []).some(id => finde(id) && inGruppe(d)(finde(id)))) d.items = ALLE().filter(inGruppe(d)).slice(0, 2).map(s => s.id);
       d._g = g;
     }
     if (karte(d)) kSync(d); };
   artF.gen = true;
   artF.t = "katwahl";
-  artF.o = [["Zum Ausfüllen", alt], ...Object.entries(quellen).map(([q, g]) => [q, [...g].map(x => [FIB + x, x])])];
+  artF.o = [["Zum Ausfüllen", alt], ...Object.entries(quellen).map(([q, g]) => [q, [...g]])];
   for (const f of ST.f) if (f !== artF) { const w = f.wenn; f.wenn = d => !istFib(d) && !karte(d) && (!w || w(d)); }
   const wennF = d => istFib(d) && !karte(d), wennK = d => karte(d), wennKA = d => karte(d) && ["ausfuellen", "gemischt", "forscher"].includes(d.modus);
   const keys = d => kFeldKeys(karteListe(d)).concat(kFeldKeys(karteListe(d)).length ? [WUSST] : []);
@@ -770,7 +783,7 @@ if (ST) {
   /* alte Auswahl der Steckbriefe (Fibel-Stil) */
   ST.f.splice(ST.f.findIndex(f => f.k === "modus" && f.wenn === wennF) + 1, 0,
     { t: "eigen", k: "items", l: "Steckbriefe auswählen", wenn: wennF, html: d => { const an = new Set(d.items || []);
-      const l = ALLE().filter(s => s.gruppe === gruppe(d) || an.has(s.id));
+      const l = ALLE().filter(s => inGruppe(d)(s) || an.has(s.id));
       return `<div class="ab-seg mehr raster" style="--sp:2" data-mehrliste="items">${l.map(s => `<button data-v="${s.id}" class="${an.has(s.id) ? "an" : ""}">${s.name}</button>`).join("")}</div>`; } });
   ST.such += " waldfibel wald baum bäume laubbaum nadelbaum eiche buche fichte reh fuchs eichhörnchen luchs pilze beeren blumen farn moos fertig";
   /* Steckbriefe allein auf dem Blatt: Querformat ohne Blattkopf */
@@ -778,12 +791,12 @@ if (ST) {
   ST.render = function (d, c) {
     if (karte(d)) {
       let l = karteListe(d);
-      if (!l.length) { const g = ALLE().find(s => s.werk === "tpw")?.gruppe; l = vorwahl(g).map(finde).filter(Boolean); }
+      if (!l.length) { const s = ALLE().find(s => s.werk); l = s ? vorwahl({ art: artWert(s) }).map(finde).filter(Boolean) : []; }
       return l.length ? kartenRender(d, c, l) : { h: 10, svg: "" };
     }
     if (!istFib(d)) return altRender(d, c);
     let l = (d.items || []).map(finde).filter(s => s);
-    if (!l.length) { d.items = ALLE().filter(s => s.gruppe === gruppe(d)).slice(0, 2).map(s => s.id); l = d.items.map(finde).filter(Boolean); }
+    if (!l.length) { d.items = ALLE().filter(inGruppe(d)).slice(0, 2).map(s => s.id); l = d.items.map(finde).filter(Boolean); }
     if (!l.length) return { h: 10, svg: "" };
     const e = { ...d, bild: d.bilder || "alle", gr: d.gr || 70 };
     const gap = 12, sp = +d.spalten || (l.length === 1 ? 1 : (c.w >= 150 ? 2 : 1)), w = (c.w - (sp - 1) * gap) / sp;
@@ -807,11 +820,11 @@ if (ST) {
     }
     y -= 7;
     if (d.quelle !== false) {
-      const WERK = { tpw: "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023" };
       const fibel = [...new Set(l.filter(s => !s.werk).map(s => s.quelle.replace(/ S\. .*/, "")).filter(Boolean))].join(", ");
-      const buecher = [...new Set(l.filter(s => s.werk).map(s => WERK[s.werk] || s.quelle.replace(/ S\. .*/, "")))];
-      const fotos = [...new Set(l.flatMap(s => (s.fotos || []).slice(0, e.bild === "keins" ? 0 : e.bild === "eins" ? 1 : 2)).filter(Boolean))];
-      const q = [fibel && fibel + (/fibel/i.test(fibel) ? " (Bundesministerium für Landwirtschaft, Ernährung und Heimat)" : ""), ...buecher, fotos.length && "Fotos: " + fotos.join(", ")].filter(Boolean).join(" · ");
+      const buecher = [...new Set(l.filter(s => s.werk).map(s => WERKE[s.werk] || s.quelle.replace(/ S\. .*/, "")))];
+      const nachweise = [...new Set(l.flatMap(s => (s.fotos || []).slice(0, e.bild === "keins" ? 0 : e.bild === "eins" ? 1 : 2)).filter(Boolean))];
+      const fotos = nachweise.filter(f => !/^Zeichnung/.test(f)), gez = nachweise.filter(f => /^Zeichnung/.test(f)).map(f => f.replace(/^Zeichnung: /, ""));
+      const q = [fibel && fibel + (/fibel/i.test(fibel) ? " (Bundesministerium für Landwirtschaft, Ernährung und Heimat)" : ""), ...buecher, gez.length && "Zeichnungen: " + gez.join(", "), fotos.length && "Fotos: " + fotos.join(", ")].filter(Boolean).join(" · ");
       if (q) { svg += txt(0, y + 4.5, "Quelle: " + q, { fam: c.fam, size: c.size * .62, farbe: FARBE.grau }); y += 6; }
     }
     return { h: y, svg, br };

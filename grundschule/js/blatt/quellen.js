@@ -81,6 +81,11 @@ AB.quelle({ id: "tpw", bild: "bilder/buecher/tpw.webp", cover: "Am Wasser", fach
   kapitel: { werlebtwo: "Artporträts · S. 56–301", aufbaubild: "Umschlagklappen · S. 321–322", pflanzenzonen: "Pflanzenzonen · S. 15–16", flusslauf: "Fließgewässer · S. 24–31", nager: "Säugetiere · S. 56–61",
     "gw-teich": "Artporträts", "gw-voegel-see": "S. 64–119", "gw-insekten": "S. 210–235", "gw-fische-bach": "S. 130–143", "gw-strand": "S. 156–209, 298–301", "gw-ufer": "S. 244–295", "gw-saeuger": "S. 56–63", "gw-amphibien": "S. 120–129" } });
 
+AB.quelle({ id: "wfd", cover: "Was fliegt denn da?", fach: "sachunterricht", farbe: "#3f7f3a", kurz: "Was fliegt denn da?", titel: "Was fliegt denn da?",
+  autoren: "Holger Haag", verlag: "Kosmos", jahr: "2022",
+  text: "Kindernaturführer mit 82 heimischen Vögeln. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Was fliegt denn da?"] });
+
 AB.quelle({ id: "kintsch", cover: "Schall – was ist das?", fach: "sachunterricht", farbe: "#3b6ea8", kurz: "KiNT-Box „Schall – was ist das?“", titel: "Die KiNT-Boxen, Paket 3: Schall – was ist das?",
   autoren: "Angela Jonen, Inka Nachtigäller, Stefanie Baumann, Kornelia Möller", verlag: "Spectra-Verlag", jahr: "2008",
   text: "Klassenkiste zum Thema Schall. Aus den Sachinformationen stammen die Bausteine unter Sachunterricht → Schall und Hören.",
