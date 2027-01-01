@@ -1,7 +1,7 @@
 /* Spechtbaum im Wald der Startseite: ein alter Baum ganz vorn am Rand, in dem Spechte ihre Höhle bauen (Modell: tools/baeume/spechtbaum.js).
    Alles hängt nur am Datum, nichts wird gespeichert: Im Spechtjahr (Oktober bis September) gehört der Baum einer Art. Im Herbst zimmert sie eine Schlafhöhle, im Frühling eine Bruthöhle.
    Mehr entsteht in dieser Zeit nicht. Die Bruthöhle durchläuft: bauen, ruhen, brueten, fuettern, junge (gucken heraus, erst kleine, jeden Tag weiter), fluegge (sitzen auf dem Ast), fertig.
-   Die Bruthöhle vom Vorjahr ist noch zu sehen, ihr Holz ist nachgedunkelt. Dauer von Bau, Brut und Nestlingszeit nach NABU und Wikipedia, der Beginn ist ausgelost.
+   Zu sehen ist immer nur die jüngste Höhle (Wunsch von Moritz: nie zwei untereinander). Die Bruthöhle vom Vorjahr bleibt mit nachgedunkeltem Holz, bis im Herbst die neue beginnt. Dauer von Bau, Brut und Nestlingszeit nach NABU und Wikipedia, der Beginn ist ausgelost.
    stand(datum) was gerade ist · lage(st) Ort und Maß des Baums · male(c, st) Baum mit Höhlen · besuch(W, …) Auftritte für szene-voegel.js · imLoch() Vogel schaut aus dem Loch · nah(), nahBild() Baum aus der Nähe (nah.js) */
 window.SzHoehle = (() => {
 "use strict";
@@ -27,7 +27,7 @@ function plan(j) {
 const fertigBis = (l, t) => klemm((t - l.ab) / l.bau);
 /* t Tagesnummer mit Bruchteil. bau 0..1, tag Tag der Phase, von so viele Tage hat sie */
 function stand(d) {
-  const t = nummer(d) + (d.getHours() + d.getMinutes() / 60) / 24, j = d.getFullYear() + (d.getMonth() > 8 ? 1 : 0), p = plan(j), v = plan(j - 1), L = []; if (v.baum === p.baum) for (const l of [v.brut]) L.push({ ...l, q: 1, alt: (t - l.ab) / 365 }); for (const l of [p.herbst, p.brut]) if (t > l.ab) L.push({ ...l, q: fertigBis(l, t), alt: Math.max(0, t - l.ab - l.bau) / 365 });
+  const t = nummer(d) + (d.getHours() + d.getMinutes() / 60) / 24, j = d.getFullYear() + (d.getMonth() > 8 ? 1 : 0), p = plan(j), v = plan(j - 1), l = t > p.brut.ab ? p.brut : t > p.herbst.ab ? p.herbst : v.baum === p.baum ? v.brut : null, L = l ? [{ ...l, q: fertigBis(l, t), alt: Math.max(0, t - l.ab - l.bau) / 365 }] : [];   // immer nur die jüngste Höhle, nie zwei am Stamm
   const ph = (n, loch, a, b) => ({ phase: n, loch, tag: Math.floor(t - a) + 1, von: Math.round(b - a), q: klemm((t - a) / (b - a)) }), H = p.herbst, B = p.brut, gu = p.aus - GUCKT; let z;
   if (t < H.ab) z = ph("frei", null, t - 1, t); else if (t < H.ab + H.bau) z = ph("bauen", H, H.ab, H.ab + H.bau); else if (t < B.ab) z = ph("schlafen", H, H.ab + H.bau, B.ab); else if (t < B.ab + B.bau) z = ph("bauen", B, B.ab, B.ab + B.bau); else if (t < p.brut0) z = ph("ruhen", B, B.ab + B.bau, p.brut0); else if (t < p.schlupf) z = ph("brueten", B, p.brut0, p.schlupf); else if (t < gu) z = ph("fuettern", B, p.schlupf, gu); else if (t < p.aus) z = ph("junge", B, gu, p.aus); else if (t < p.aus + FLUEGGE) z = ph("fluegge", B, p.aus, p.aus + FLUEGGE); else z = ph("frei", null, t - 1, t);
   return { id: p.id, baum: p.baum, loecher: L, ...z };
