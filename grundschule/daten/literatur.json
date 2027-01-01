@@ -325,6 +325,28 @@
     }
   },
   {
+    "id": "wfd",
+    "kurz": "Was fliegt denn da?",
+    "titel": "Was fliegt denn da? 85 heimische Vogelarten und ihre Gesänge (Kindernaturführer)",
+    "autoren": "Haag, Holger",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2022",
+    "isbn": "978-3-440-50636-3",
+    "fach": "sachunterricht",
+    "seiten": 117,
+    "versatz": 3,
+    "drive": "",
+    "pdf": "buecher/haag-2022-was-fliegt-denn-da.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Haag, H."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
     "id": "gaf",
     "kurz": "Gartenfibel",
     "titel": "Entdecke den Garten – Die kleine Gartenfibel",

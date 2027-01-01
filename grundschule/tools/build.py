@@ -31,7 +31,7 @@ TITEL_ZU_KEY = {v.lower(): k for k, v in ABSCHNITTE.items()}
 TITEL_ZU_KEY.update({"typische fehlvorstellungen": "fehler", "experimente": "versuche"})
 
 FEHLER = []
-ARTEN_WERKE = ("tpw",)  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
+ARTEN_WERKE = ("tpw", "wfd")  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
 ARTEN_BROWSER = []      # Werk des Arten-Browsers im gerade gebauten Abschnitt
 ARTEN_FIBEL = {}        # werk -> thema -> Steckbriefe aus Broschüren, die im Browser mit erscheinen
 REZEPTE = []          # alle :::rezept-Blöcke des Portals (für die Rezeptübersicht)
@@ -683,7 +683,7 @@ def md(text):
         STECK_AKT.append({"id": sid, "masse": masse, "name": name, "art": art, "latein": latein, "gruppe": gruppe,
                           "bilder": [x.strip() for x in bild.split(",") if x.strip()],
                           "felder": [[k, re.sub(r"\s*\[\[[^\]]*\]\]", "", v)] for k, v in daten], "text": re.sub(r"\s*\[\[[^\]]*\]\]", "", absatz), **({"fotos": [foto]} if foto else {}),
-                          "quelle": quelle_k})
+                          "quelle": quelle_k, "url_": foto_url})   # url_: nur für den Arten-Browser, siehe unten
         steck_puffer.append((gruppe, h, {"id": sid, "name": name, "art": art, "latein": latein, "gruppe": gruppe,
             "bilder": [{"src": "bilder/" + x.strip(), "titel": (bildtitel if i == 0 and bildtitel else ""), "b": m_[0], "h": m_[1], **({"foto": foto, "url": foto_url} if foto and i == 0 else {})}
                        for i, (x, m_) in enumerate(zip([x for x in bild.split(",") if x.strip()], masse))],
@@ -835,7 +835,7 @@ def webp_groesse(pfad):
 
 
 ARTEN_META = ("id", "art", "alias", "latein", "gruppe", "untergruppe", "lebensraum", "kern", "bild", "fotos", "bildtitel",
-              "familie", "bluete", "stand")
+              "familie", "bluete", "stand", "monate", "cm", "kasten")   # monate: 3-10 (zu sehen von März bis Oktober), cm: 14-16 (Größe), kasten: Art des Merkkastens
 
 
 def baue_arten(werk, still=False):
@@ -875,6 +875,11 @@ def baue_arten(werk, still=False):
                      "seiten": block["seiten"], "bilder": bl, "felder": felder,
                      "erkennen": [x.strip() for x in fd.get("Erkennen", "").split("·") if x.strip()], "mehr": fd.get("Mehr", ""),
                      "familie": mt.get("familie", ""), "bluete": mt.get("bluete", ""), "fertig": mt.get("stand") == "fertig"}
+                for k in ("monate", "cm"):   # Zahlenpaare für Monatsleiste und Größenvergleich
+                    if mt.get(k):
+                        try: a[k] = [float(x) if "." in x else int(x) for x in mt[k].split("-")]; assert len(a[k]) == 2
+                        except (ValueError, AssertionError): FEHLER.append(f"{p.name}: {a['name']}: {k} unverständlich „{mt[k]}“")
+                if mt.get("kasten"): a["kasten"] = mt["kasten"]
                 if not a["lr"] or not a["gruppe"]:
                     FEHLER.append(f"{p.name}: {a['name']} ohne gruppe/lebensraum")
                 arten.append(a); block = None
@@ -1068,10 +1073,10 @@ def baue_thema(pfad, fach):
         _sl = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower().translate(str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"}))).strip("-")
         _ids = set()
         for st in STECK_AKT:
-            sid = st.pop("id")
+            sid, url_ = st.pop("id"), st.pop("url_")
             STECK_ALLE.append({"id": sid, "thema": tid, "themaTitel": kopf.get("titel", tid), "fach": fach, **st})
             if ARTEN_BROWSER:
-                ARTEN_FIBEL.setdefault(ARTEN_BROWSER[-1], {}).setdefault(tid, []).append({"id": sid, "beleg": st["quelle"], **{k: st[k] for k in ("name", "art", "latein", "gruppe", "bilder", "felder", "text")}})
+                ARTEN_FIBEL.setdefault(ARTEN_BROWSER[-1], {}).setdefault(tid, []).append({"id": sid, "beleg": st["quelle"], **{k: st[k] for k in ("name", "art", "latein", "gruppe", "bilder", "felder", "text")}, **({"foto": st["fotos"][0], "url": url_, "masse": st["masse"][:1]} if st.get("fotos") else {})})
         bilder += b
         abschnitte.append({"key": key, "titel": ABSCHNITTE[key], "land": land, "html": h})
     if not kopf.get("titel"):

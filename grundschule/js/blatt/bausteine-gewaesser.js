@@ -160,7 +160,7 @@ const GENAU = ["T", "S", "B", "F", "M"].map(k => [k, LRM[k][0], [k]]);
 const spaltenVon = d => d.ebene === "genau" ? GENAU : GROB;
 const okVon = (d, a) => spaltenVon(d).map((s, i) => s[2].some(k => (a.lr || []).includes(k)) ? i : -1).filter(i => i >= 0);
 function wlwPool(d) {
-  const l = [...tpw().values()].filter(a => a.kern && a.bilder?.length && (a.lr || []).length && (d.gruppe === "alle" || !d.gruppe || a.gruppe === d.gruppe));
+  const l = [...tpw().values()].filter(a => a.id.startsWith("tpw-") && a.kern && a.bilder?.length && (a.lr || []).length && (d.gruppe === "alle" || !d.gruppe || a.gruppe === d.gruppe));
   return l.filter(a => d.ebene === "genau" || d.eindeutig === false || okVon(d, a).length === 1);
 }
 /* ausgewogen: reihum aus den Spalten wählen, damit nicht fast alles „Meer“ ist */

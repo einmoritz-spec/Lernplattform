@@ -16,6 +16,7 @@ ap.add_argument("ein"); ap.add_argument("aus")
 ap.add_argument("--dpi", type=int, default=150)
 ap.add_argument("--qualitaet", type=int, default=70)
 ap.add_argument("--auslassen", default="", help="PDF-Seiten (z. B. 110,234), deren Bilder unverändert bleiben (Farbabweichung)")
+ap.add_argument("--masken", action="store_true", help="auch freigestellte Bilder (mit weicher Maske) verkleinern, die Maske selbst bleibt unverändert")
 ap.add_argument("--behalten", action="store_true", help="Ausgabe auch bei Abweichungen behalten (nur zum Ansehen)")
 a = ap.parse_args()
 
@@ -83,7 +84,9 @@ for seite in pdf.pages:
         gesehen.add(roh.objgen)
         try:
             pi = pikepdf.PdfImage(roh)
-            if roh.get("/SMask") is not None or roh.get("/Mask") is not None or pi.bits_per_component == 1: continue
+            maske = roh.get("/SMask")
+            if maske is not None and not (a.masken and maske.get("/Matte") is None): continue
+            if roh.get("/Mask") is not None or pi.bits_per_component == 1: continue
             im = bild_lesen(roh, pi)
         except Exception:
             continue
@@ -102,6 +105,9 @@ for seite in pdf.pages:
         for k in ("/DecodeParms", "/Decode"):
             if k in roh: del roh[k]
         alt += vorher; neu += buf.tell()
+for o in pdf.objects:  # Bearbeitungsangaben je Bild und Seite (XMP) braucht zum Lesen niemand
+    if isinstance(o, (pikepdf.Dictionary, pikepdf.Stream)) and "/Metadata" in o and o.objgen != pdf.Root.objgen: del o["/Metadata"]
+pdf.remove_unreferenced_resources()
 pdf.save(a.aus, compress_streams=True, object_stream_mode=pikepdf.ObjectStreamMode.generate)
 print(f"Bilder: {alt/1e6:.1f} MB → {neu/1e6:.1f} MB", file=sys.stderr)
 schlecht = pruefen(a.ein, a.aus, len(pdf.pages))

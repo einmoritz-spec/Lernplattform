@@ -76,11 +76,14 @@ function spaetFuer(doc) {
 }
 /* Artdaten (Lebensraum, Fotos) vorab per fetch laden: synchrones XHR geht am Service Worker vorbei, offline blieben die Bausteine leer.
    Ein Fehlschlag wird nicht gemerkt, beim nächsten Öffnen wird wieder geladen. */
-const artDaten = new Map();
+const artDaten = new Map(), WEITERE_ARTEN = ["wfd"];
 let artP = null;
 const artenHolen = () => { const v = window.ABVorab; window.ABVorab = null; return v || fetch("daten/arten/tpw.json"); };   // app.js holt sie beim direkten Öffnen schon vorab
 const artenLaden = () => artP ||= artenHolen().then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(j => { for (const a of j.arten) artDaten.set(a.id, a); window.AB?.cacheLeeren?.(); })
+  .then(async j => {
+    const weitere = await Promise.all(WEITERE_ARTEN.map(w => fetch(`daten/arten/${w}.json`).then(r => r.ok ? r.json() : null).catch(() => null)));   // geschützte Bücher: ohne Code leer
+    for (const d of [j, ...weitere]) for (const a of d?.arten || []) artDaten.set(a.id, a);
+    window.AB?.cacheLeeren?.(); })
   .catch(e => { artP = null; console.warn("Artdaten", e); });
 let basisDa = null;
 async function schriftenLaden(doc) {

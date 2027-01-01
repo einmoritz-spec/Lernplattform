@@ -139,6 +139,8 @@ window.Suche = (() => {
   const lieder = () => !window.Faecher.an("musik") || !FAECHER.musik ? [] : Q.lieder ||= [["Rhythmusbaukasten", "rhythmus", "rhythmus noten klatschen takt instrumente silben"], ["Lieder anhören und mitsingen", "lieder", "lied singen noten liederbuch kanon"], ...(liederRoh || []).map(l => [l.t, "lieder/" + l.id, "lied noten singen " + l.g + " " + l.q])]
     .map(([b, h, s]) => feld({ href: "#/musik/" + h, b, ic: IC.note, f: "var(--musik)", k: h.startsWith("lieder/") ? "Lied" : "Musik" }, b, s));
   const auf = () => Q.auf ||= SEITEN.map(([b, href, ic, s]) => feld({ href: href[0] === "@" ? "#" : href, knopf: href[0] === "@" ? href.slice(1) : "", b, ic: IC[ic], f: "var(--akzent)", k: /^#\/klasse/.test(href) ? "Tafeltool" : /^#\/gestalten/.test(href) ? "Unterricht gestalten" : "" }, b, s));
+  /* Bücher der Literaturliste, die sich hier aufschlagen lassen (geschützte nur mit Code) */
+  const buecher = () => Q.buecher ||= !Z.lit ? null : Z.lit.filter(b => b.pdf && b.reihe !== "ref" && (window.Hefte?.frei() || !b.pdf.startsWith("buecher/"))).map(b => feld({ href: "#", buch: b.id + "|1", b: b.titel, k: ["Buch", b.autoren].filter(Boolean).join(" · "), ic: IC.buch, f: "var(--akzent)" }, b.titel, [b.autoren, b.verlag, "buch literatur"].filter(Boolean).join(" ")));
   const druck = () => (window.Druckmaterial?.liste() || []).map(m => ({ m, ti: glatt(m.titel), tx: glatt(Druckmaterial.suchtext(m) + " ausdrucken druckmaterial kopiervorlage"), kl: m.klassen, titel0: m.titel }));   // nur mit Code
   const klassenl = () => Q.kl ||= !Z.kl?.eintraege ? null : Z.kl.eintraege.map(e => {
     const kat = [[e.kategorie, ""], ...(e.auch || [])].flatMap(([id, u]) => [Z.kl.kategorien.find(k => k.id === id)?.name, u]);
@@ -167,7 +169,7 @@ window.Suche = (() => {
     const titel = e.gruppe ? e.gruppe + " · " + e.kurz : e.titel, kat = refRoh.kategorien.find(k => k.id === e.kat)?.name || "";
     return feld({ href: e.word || "#", buch: e.word ? "" : `ref-${e.id}|${e.start || 1}`, lade: !!e.word, b: titel, k: [kat, e.word ? "Word-Vorlage" : e.seiten + " S."].join(" · "), ic: IC.blatt, f: "var(--akzent)" }, titel, [e.titel, kat, "referendariat"].join(" "));
   }));
-  const arten = () => Q.arten ||= !Z.arten?.length ? null : Z.arten.map(x => feld({ x }, [x.a.name, ...x.a.alias].join(" "), x.a.latein));
+  const arten = () => Q.arten ||= !Z.arten?.length ? null : Z.arten.map(x => feld({ x }, [x.a.name, ...x.a.alias].join(" "), [x.a.latein, x.text].filter(Boolean).join(" ")));
   const hefte = () => Q.hefte ||= !Z.hefte?.length ? null : Z.hefte.flatMap(h => h.artikel.map(a => feld({ a }, a.titel, a.text + " " + a.material + " " + h.titel)));
   /* Texte der Themen liegen getrennt vom Verzeichnis, damit die App schneller startet (ältere index.json enthält sie noch) */
   let texteLaufen = false;
@@ -207,7 +209,7 @@ window.Suche = (() => {
     const E = {};
     E.themen = top(themen().filter(x => passtLand(x.t)), F, (x, w) => { const g = zaehle(x.tx, " " + w[0] + " ", 8); return g * .3 + Math.min(4, zaehle(x.tx, " " + w[0], g + 4) - g) * .1 + (x.kurz.includes(" " + w[0]) ? 1.5 : 0); });
     for (const t of E.themen) t.ganz = t.w.every(x => zaehle(t.x.tx, " " + x + " ", 3) === 3);   // das Wort kommt im Thema oft vor
-    E.auf = top([...auf(), ...lieder()], F).filter(x => x.s >= 2);
+    E.auf = top([...auf(), ...lieder(), ...(buecher() || [])], F).filter(x => x.s >= 2);
     for (const k of ["blaetter", "planung", "zettel", "bausteine"]) E[k] = top(Q[k], F);
     E.stunden = top(stunden(), F);
     E.fertig = top(fertige(), F);
