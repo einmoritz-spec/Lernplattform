@@ -9,6 +9,7 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "
 const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss");
 const LR = { T: ["Teich", "teich"], S: ["See", "see"], B: ["Bach", "bach"], F: ["Fluss", "fluss"],
   W: ["Wald", "wald"], G: ["Garten und Park", "garten"], D: ["Dorf und Stadt", "dorf"], O: ["Feld und Wiese", "feld"], A: ["See und Fluss", "see"], M: ["Meer", "meer"] };
+/* data-filter: gruppe, lebensraum (Kürzel mit Komma) oder arten (ids ohne Buchkürzel, mit Komma) */
 const LR_REIHE = "TSBFWGDOAM";
 const BLUETE = [["grün", "grün-unscheinbar", "#7f9f62"], ["weiß", "weiß", "#f4f1e8"], ["gelb", "gelb", "#f2c230"], ["rot", "rot-rosa", "#d9577a"], ["blau", "blau-violett", "#6a6fd0"]];
 const IC = {
@@ -53,7 +54,7 @@ function laden(werk) {
       const fib = { ...f, thema, werkKurz: (f.beleg || "").replace(/ S\. .*/, "") };
       const foto = f.foto && f.bilder?.[0] ? [{ src: "bilder/" + f.bilder[0], titel: "", foto: f.foto, url: f.url || "", b: f.masse?.[0], h: f.masse?.[1] }] : [];
       if (z) { (z.fibel ||= []).push(fib); z.bilder.push(...foto); continue; }
-      const e = FIBEL_EIGEN[f.name]; if (!e) continue;
+      const e = FIBEL_EIGEN[f.name] || (["wbl", "wba", "wes"].includes(werk) && [gruppen[0], "Weitere Arten", []]); if (!e) continue;   // in Pflanzenbüchern bleibt jeder Steckbrief des Themas erhalten
       d.arten.push({ id: f.id, name: f.name, art: f.art, alias: [], latein: f.latein, gruppe: e[0], untergruppe: e[1], lr: e[2], kern: true,
         seiten: "", bilder: foto, felder: f.felder, erkennen: [], mehr: "", fibel: [fib], nurFibel: true, fertig: true });
     }
@@ -117,7 +118,7 @@ function init(el) {
   const frei = werk === "frei", freiD = frei ? freiDaten(el) : null;
   el.innerHTML = `<div class="arb-rahmen lade${frei ? " schlank" : ""}"></div>`;
   Promise.all([frei ? freiD : laden(werk), window.Artenstimmen?.bereit()]).then(([d]) => {
-    const basisListe = d.arten.filter(a => (!basis.gruppe || a.gruppe === basis.gruppe) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))));
+    const basisListe = d.arten.filter(a => (!schau || !a.nurFibel || werk === "wfd" || a.fibel[0].thema === thema) && (!basis.arten || basis.arten.split(",").includes(a.id.slice(a.id.indexOf("-") + 1))) && (!basis.gruppe || a.gruppe === basis.gruppe) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))));
     const gruppen = d.gruppen.filter(g => basisListe.some(a => a.gruppe === g));
     const eineGruppe = gruppen.length === 1;
     const unterVon = g => [...new Set(basisListe.filter(a => !g || a.gruppe === g).map(a => a.untergruppe).filter(Boolean))];
@@ -128,6 +129,7 @@ function init(el) {
         && (!Zs.farbe.size || Zs.farbe.has(a.bluete)) && w.every(x => a.such.includes(x)))
         .sort((x, y) => (y.kern - x.kern) || x.i - y.i);
     };
+    const zeit = window.Steckbriefschau?.zeitVon(basisListe[0]) || {};   // Worte der Monatsleiste je Buch
     const wort = n => frei ? (n === 1 ? "1 Steckbrief" : n + " Steckbriefe") : (n === 1 ? "1 Art" : n + " Arten");
     el.innerHTML = `<div class="arb-rahmen${frei ? " schlank" : schau ? " gross" : ""}">
       ${frei ? "" : `<nav class="arb-nav"></nav>`}
@@ -164,7 +166,7 @@ function init(el) {
       if (lrDa.length > 1) h += lrDa
         .map(([k, [n, ic]]) => `<button class="arb-chip lr-${k} ${Zs.lr.has(k) ? "an" : ""}" data-lr="${k}">${IC[ic]}${n}</button>`).join("");
       if (basisListe.some(a => a.kern)) h += `<button class="arb-chip ${Zs.kern ? "an" : ""}" data-kern="1" data-tip="Arten, die Kinder bei uns gut beobachten können">${IC.stern}Häufig</button>`;
-      if (basisListe.some(a => a.monate && !(a.monate[0] === 1 && a.monate[1] === 12))) h += `<button class="arb-chip ${Zs.jetzt ? "an" : ""}" data-jetzt="1" data-tip="Arten, die in diesem Monat bei uns sind">${IC.jetzt}Jetzt zu sehen</button>`;
+      if (basisListe.some(a => a.monate && !(a.monate[0] === 1 && a.monate[1] === 12))) h += `<button class="arb-chip ${Zs.jetzt ? "an" : ""}" data-jetzt="1" data-tip="${zeit.tip}">${IC.jetzt}${zeit.jetzt}</button>`;
       const l = basisListe.filter(a => (!Zs.gruppe || a.gruppe === Zs.gruppe));
       if ((Zs.gruppe === "Pflanzen" || l.every(a => a.gruppe === "Pflanzen")) && l.some(a => a.bluete)) h += `<span class="arb-trenn"></span>` + BLUETE.map(([k, n, f]) => `<button class="arb-chip farbe ${Zs.farbe.has(k) ? "an" : ""}" data-farbe="${k}" data-tip="Blütenfarbe ${n}"><i style="background:${f}"></i></button>`).join("");
       chips.innerHTML = h;
@@ -181,7 +183,7 @@ function init(el) {
       $(".arb-zahl").textContent = wort(liste.length);
       raster.innerHTML = liste.length ? liste.slice(0, bis).map(a => `<div class="arb-k ${Zs.akt === a ? "akt" : ""} ${Zs.wahl.has(a.id) ? "gew" : ""}" data-id="${esc(a.id)}" data-zk="art:${esc(a.id)}" data-zk-name="${esc(a.name)}" role="button" tabindex="0">
           ${bildHtml(a)}<button class="arb-haken" data-tip="Auswählen" aria-label="Auswählen">${IC.haken}</button>
-          ${a.lr.length ? `<span class="arb-lr">${a.lr.map(x => `<i class="lr-${x}" data-tip="${LR[x][0]}">${IC[LR[x][1]]}</i>`).join("")}</span>` : ""}
+          ${a.lr.length || a.giftig ? `<span class="arb-lr">${a.giftig ? `<i class="giftig" data-tip="${esc(a.giftig)}">${Steckbriefschau.GIFT}</i>` : ""}${a.lr.map(x => `<i class="lr-${x}" data-tip="${LR[x][0]}">${IC[LR[x][1]]}</i>`).join("")}</span>` : ""}
           <b>${frei && a.art && !/^(der|die|das)$/i.test(a.art) ? `<small>${esc(a.art)}</small> ` : ""}${esc(a.name)}</b></div>`).join("") + (bis < liste.length ? `<button class="arb-mehr">Weitere zeigen<small>${bis} von ${liste.length}</small></button>` : "") : `<div class="arb-nix">${frei ? "Nichts gefunden." : "Keine Art gefunden."}</div>`;
     }
     function zeichneWahl() {
@@ -391,9 +393,10 @@ new MutationObserver(m => {
 }).observe(document.body, { childList: true, subtree: true });
 
 /* Für die Suche: alle Arten eines Werks mit Ziel-Thema */
+const SUCH_BUECHER = { wfd: "voegel", wbl: "wiese", wba: "baeume", wes: "schulgarten/kraeuter-wildpflanzen" };   // Buch: Thema mit seinem Arten-Browser (ohne Fach: Sachunterricht)
 async function suchListe() {
-  const [w, v] = await Promise.all([laden("tpw"), laden("wfd").catch(() => ({ arten: [] }))]);
-  return [...wasserListe(w), ...v.arten.filter(a => !a.nurFibel).map(a => ({ a, thema: "voegel", text: a.felder.map(f => f[1]).join(" ") }))];
+  const [w, ...b] = await Promise.all([laden("tpw"), ...Object.keys(SUCH_BUECHER).map(k => laden(k).catch(() => ({ arten: [] })))]);
+  return [...wasserListe(w), ...Object.values(SUCH_BUECHER).flatMap((thema, i) => b[i].arten.filter(a => !a.nurFibel).map(a => ({ a, thema, text: a.felder.map(f => f[1]).join(" ") })))];
 }
 function wasserListe(d) {
   return d.arten.filter(a => !a.nurFibel).map(a => ({ a, thema: a.lr.length === 1 && a.lr[0] === "M" ? "meer-kueste" : "gewaesser" }));
