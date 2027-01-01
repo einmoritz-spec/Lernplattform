@@ -68,7 +68,7 @@ function groesse() {
   const satz = gleich ? (a.gruppe === "Vögel" ? "Unser Maß für andere Vögel" : "Unser Maß für andere Arten") : v > 1.5 ? `Viel ${mehr} als ${nah[2]}` : v < .67 ? `Viel ${weniger} als ${nah[2]}` : v > 1.12 ? `Etwas ${mehr} als ${nah[2]}` : v < .88 ? `Etwas ${weniger} als ${nah[2]}` : `Etwa so ${hoch ? "hoch" : "groß"} wie ${nah[2]}`;
   const text = spanne(c, a.felder.find(f => f[0] === "Größe")?.[1] || "");
   /* bei sehr großen Arten rücken die kleinen Maße zusammen: dann das engere weglassen */
-  const zeigen = M.filter(m => m[0] === a || !hoch || mittel(m[0].cm) > max * .05).reduce((l, m) => m[0] === a || !l.length || mittel(m[0].cm) - mittel(l[l.length - 1][0].cm) > max * (hoch ? .17 : .105) ? [...l, m] : l, []);
+  const zeigen = M.filter(m => m[0] === a || !hoch || mittel(m[0].cm) > max * .05).reduce((l, m) => m[0] === a || !l.length || mittel(m[0].cm) - mittel(l[l.length - 1][0].cm) > max * (hoch ? .22 : .105) ? [...l, m] : l, []);
   return `<section class="artv-info"><h4>${hoch ? "So hoch" : "So groß"}</h4>
     <div class="artv-mass" role="img" aria-label="${esc(text)}">${zeigen.map(([x, t]) => `<span class="${x === a ? "selbst" : ""}" style="left:${pro(mittel(x.cm))}%"><img src="${esc(kleinBild(x.bilder[0].src))}" alt=""><em>${esc(t)}</em></span>`).join("")}<b><i style="width:${pro(mittel(c))}%"></i></b></div>
     <p>${esc(text[0].toUpperCase() + text.slice(1))}<span>${esc(satz)}</span></p></section>`;
