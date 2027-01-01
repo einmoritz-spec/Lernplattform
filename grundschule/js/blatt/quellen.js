@@ -101,6 +101,21 @@ AB.quelle({ id: "tpf", cover: "Tier- und Pflanzenführer", fach: "sachunterricht
   text: "Kindernaturführer mit 211 Tieren, Pflanzen und Pilzen aus Stadt, Wiese, Wald und Gewässer. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
   steckbriefe: ["Tier- und Pflanzenführer"] });
 
+AB.quelle({ id: "wbl", cover: "Was blüht denn da?", fach: "sachunterricht", farbe: "#b8527a", kurz: "Was blüht denn da?", titel: "Was blüht denn da?",
+  autoren: "Ursula Stichmann-Marny", verlag: "Kosmos", jahr: "2022",
+  text: "Kindernaturführer mit 82 heimischen Blumen und Kräutern. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Was blüht denn da?"] });
+
+AB.quelle({ id: "wba", cover: "Welcher Baum ist das?", fach: "sachunterricht", farbe: "#5b7f3a", kurz: "Welcher Baum ist das?", titel: "Welcher Baum ist das?",
+  autoren: "Holger Haag", verlag: "Kosmos", jahr: "2022",
+  text: "Kindernaturführer mit 82 Bäumen und Sträuchern. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Welcher Baum ist das?"] });
+
+AB.quelle({ id: "wes", cover: "Welche essbare Pflanze ist das?", fach: "sachunterricht", farbe: "#a8622a", kurz: "Welche essbare Pflanze ist das?", titel: "Welche essbare Pflanze ist das?",
+  autoren: "Katrin Hecker", verlag: "Kosmos", jahr: "2024",
+  text: "Kindernaturführer mit 27 essbaren Wildpflanzen und Rezepten. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Welche essbare Pflanze ist das?"] });
+
 AB.quelle({ id: "kintsch", cover: "Schall – was ist das?", fach: "sachunterricht", farbe: "#3b6ea8", kurz: "KiNT-Box „Schall – was ist das?“", titel: "Die KiNT-Boxen, Paket 3: Schall – was ist das?",
   autoren: "Angela Jonen, Inka Nachtigäller, Stefanie Baumann, Kornelia Möller", verlag: "Spectra-Verlag", jahr: "2008",
   text: "Klassenkiste zum Thema Schall. Aus den Sachinformationen stammen die Bausteine unter Sachunterricht → Schall und Hören.",

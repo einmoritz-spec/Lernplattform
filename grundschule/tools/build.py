@@ -843,6 +843,8 @@ def baue_arten(werk, still=False):
     """inhalte/arten/<werk>/*.md -> Liste der Arten. Kleingeschriebene Schlüssel sind Metadaten,
     großgeschriebene sind Steckbrief-Felder (in dieser Reihenfolge). „Erkennen“ und „Mehr“ nur im Browser."""
     arten = []
+    gl = ROOT / "inhalte" / "arten" / "gleiche-bilder.md"   # Bilder, die in mehreren Büchern stehen (tools/arten_gleiche_bilder.py)
+    gleich = {b: z.split(" = ")[0] for z in (gl.read_text(encoding="utf-8").split("\n") if gl.exists() else []) for b in z.split(" = ") if b}
     for p in sorted((ROOT / "inhalte" / "arten" / werk).glob("*.md")):
         block = None
         for raw in p.read_text(encoding="utf-8").split("\n"):
@@ -867,6 +869,7 @@ def baue_arten(werk, still=False):
                         FEHLER.append(f"{p.name}: Bild fehlt „{b}“")
                     bl.append({"src": "bilder/" + b, "titel": titel[i] if i < len(titel) else "",
                                "foto": fotos[i] if i < len(fotos) else "", "b": br, "h": ho})
+                    if b in gleich: bl[-1]["wie"] = gleich[b]
                 felder = [[k, v] for k, v in block["felder"] if k not in ("Erkennen", "Mehr")]
                 fd = dict(block["felder"])
                 a = {"id": mt.get("id") or f"{werk}-" + re.sub(r"[^a-z0-9]+", "-", block["name"].lower()), "name": block["name"],

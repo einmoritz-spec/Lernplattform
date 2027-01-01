@@ -35,9 +35,10 @@ const MASS = { "Vögel": [["Haussperling", "Spatz", "ein Spatz"], ["Amsel", "Ams
   "Spinnen, Asseln, Tausendfüßer": [["Siebenpunkt-Marienkäfer", "Marienkäfer", "ein Marienkäfer"], ["Kellerassel", "Kellerassel", "eine Kellerassel"], ["Tagpfauenauge", "Tagpfauenauge", "ein Tagpfauenauge"]],
   "Blumen und Kräuter": [["Gänseblümchen", "Gänseblümchen", "ein Gänseblümchen"], ["Margerite", "Margerite", "eine Margerite"], ["Brennnessel", "Brennnessel", "eine Brennnessel"], ["Sonnenblume", "Sonnenblume", "eine Sonnenblume"]],
   "Bäume und Sträucher": [["Haselnuss", "Haselnuss", "ein Haselstrauch"], ["Apfel", "Apfelbaum", "ein Apfelbaum"], ["Hänge-Birke", "Birke", "eine Birke"], ["Fichte", "Fichte", "eine Fichte"]],
-  "Säugetiere": [["Feldmaus", "Feldmaus", "eine Feldmaus"], ["Eichhörnchen", "Eichhörnchen", "ein Eichhörnchen"], ["Feldhase", "Feldhase", "ein Feldhase"], ["Reh", "Reh", "ein Reh"], ["Rothirsch", "Hirsch", "ein Rothirsch"]] };
+  "Säugetiere": [["Feldmaus", "Feldmaus", "eine Feldmaus"], ["Eichhörnchen", "Eichhörnchen", "ein Eichhörnchen"], ["Feldhase", "Feldhase", "ein Feldhase"], ["Reh", "Reh", "ein Reh"], ["Rothirsch", "Hirsch", "ein Rothirsch"]],
+  "Essbare Wildpflanzen": [["Gänseblümchen", "Gänseblümchen", "ein Gänseblümchen"], ["Rot-Klee", "Rotklee", "ein Rotklee"], ["Brennnessel", "Brennnessel", "eine Brennnessel"], ["Haselnuss", "Haselnuss", "ein Haselstrauch"], ["Birke", "Birke", "eine Birke"]] };
 /* Pflanzen wachsen in die Höhe; ihre Leiste endet beim nächstgrößeren Maß, sonst wäre das Gänseblümchen neben der Sonnenblume nur ein Strich */
-const HOCH = new Set(["Blumen und Kräuter", "Bäume und Sträucher"]);
+const HOCH = new Set(["Blumen und Kräuter", "Bäume und Sträucher", "Essbare Wildpflanzen"]);
 const sym = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
 const PFEIL_L = sym('<path d="m15 5-7 7 7 7"/>'), PFEIL_R = sym('<path d="m9 5 7 7-7 7"/>');
 const GIFT = sym('<path d="M12 3a7.5 7.5 0 0 0-4.5 13.5V20h9v-3.5A7.5 7.5 0 0 0 12 3z"/><path d="M9.2 11v.1M14.8 11v.1" stroke-width="3.2"/><path d="M10.5 20v-2.4M13.5 20v-2.4"/>');
@@ -61,9 +62,9 @@ function monatsleiste() {
     <p>${esc(text[0].toUpperCase() + text.slice(1))}<span>${da ? w.jetzt : w.nicht}</span></p></section>`;
 }
 function groesse() {
-  const c = a.cm, hoch = HOCH.has(a.gruppe); let M = (MASS[a.gruppe] || []).map(([n, t, w]) => [o.d.arten.find(x => x.name === n), t, w]).filter(x => x[0]?.cm && x[0].bilder[0]);
+  const c = a.cm, gr = a.buchGruppe || a.gruppe, hoch = HOCH.has(gr); let M = (MASS[gr] || []).map(([n, t, w]) => [o.d.arten.find(x => x.name === n), t, w]).filter(x => x[0]?.cm && x[0].bilder[0]);
   if (!c || M.length < 2) return "";
-  if (hoch || a.gruppe === "Säugetiere") { const i = M.findIndex(x => mittel(x[0].cm) >= mittel(c)); if (i >= 0) M = M.slice(0, Math.max(2, i + 1)); }
+  if (hoch || gr === "Säugetiere") { const i = M.findIndex(x => mittel(x[0].cm) >= mittel(c)); if (i >= 0) M = M.slice(0, Math.max(2, i + 1)); }
   const max = Math.max(c[1], ...M.map(([x]) => mittel(x.cm))) * 1.08, pro = v => (v / max * 100).toFixed(1);
   const nah = M.reduce((p, q) => Math.abs(mittel(q[0].cm) - mittel(c)) < Math.abs(mittel(p[0].cm) - mittel(c)) ? q : p), gleich = nah[0] === a, v = mittel(c) / mittel(nah[0].cm);
   const mehr = hoch ? "höher" : "größer", weniger = hoch ? "niedriger" : "kleiner";
@@ -71,7 +72,7 @@ function groesse() {
   const text = spanne(c, a.felder.find(f => f[0] === "Größe")?.[1] || "");
   /* bei sehr großen Arten rücken die kleinen Maße zusammen: dann das engere weglassen */
   const zeigen = [], weit = (m, n) => Math.abs(mittel(m[0].cm) - mittel(n[0].cm)) > max * Math.max(.105, (m[1].length + n[1].length) * .011);   // so breit sind die Namen
-  for (const m of [...M.filter(m => m[0] === a), nah, ...M]) if (!zeigen.includes(m) && zeigen.every(n => weit(m, n))) zeigen.push(m);
+  for (const m of [...M.filter(m => m[0] === a), nah, ...M.filter(m => !hoch || mittel(m[0].cm) > max * .05)]) if (!zeigen.includes(m) && zeigen.every(n => weit(m, n))) zeigen.push(m);
   return `<section class="artv-info"><h4>${hoch ? "So hoch" : "So groß"}</h4>
     <div class="artv-mass" role="img" aria-label="${esc(text)}">${zeigen.map(([x, t]) => `<span class="${x === a ? "selbst" : ""}" style="left:${pro(mittel(x.cm))}%"><img src="${esc(kleinBild(x.bilder[0].src))}" alt=""><em>${esc(t)}</em></span>`).join("")}<b><i style="width:${pro(mittel(c))}%"></i></b></div>
     <p>${esc(text[0].toUpperCase() + text.slice(1))}<span>${esc(satz)}</span></p></section>`;
