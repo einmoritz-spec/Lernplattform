@@ -249,10 +249,20 @@ function vorTier(c, st, e, x, o, w, u, y) {
     if (b.ding && b.id !== "fichte3") c.rect(a, b.y - h * 1.02, z - a, f - b.y + h * 1.02); else if (/^fichte/.test(b.id)) { c.moveTo(b.x, b.y - h * 1.05); c.lineTo(z + 3, b.y - h * .06); c.lineTo(b.x + h * .08, f); c.lineTo(b.x - h * .08, f); c.lineTo(a - 3, b.y - h * .06); c.closePath(); } else { c.rect(a, b.y - h * 1.02, z - a, h * .80); c.rect(b.x - h * .055, b.y - h * .3, h * .11, f - b.y + h * .3); } }
   if (n) { c.clip(); const q = e.c.width / st.breit, a = Math.max(o, e.y), b = Math.min(u, e.y + e.h); if (b > a) c.drawImage(e.c, x * q, (a - e.y) * q, w * q, (b - a) * q, x, a, w, b - a); } c.restore(); return true;
 }
+/* Ein Tier hinter dem, was näher ist: Es kommt erst allein auf eine eigene Fläche, dort wird weggenommen, was davor steht, dann liegt es auf der Landschaft.
+   Die Landschaft selbst wird nie ein zweites Mal gemalt, denn über ihr liegen schon Nebel und Strahlen: Ein neuer Ausschnitt stünde als dunkler Kasten darin.
+   tier(x) malt und liefert den Kasten { x0, y0, x1, y1 } (ohne: alles), davor(x, Kasten) malt, was näher ist */
+let allein = null;
+function hinter(c, tier, davor) {
+  const x = allein ||= leinwand(1, 1).getContext("2d"), l = x.canvas, { width: b, height: h } = c.canvas; if (l.width !== b || l.height !== h) { l.width = b; l.height = h; }
+  x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.globalCompositeOperation = "source-over"; x.clearRect(0, 0, b, h); const t = c.getTransform(); x.setTransform(t); const k = tier(x); if (davor) { x.globalAlpha = 1; x.globalCompositeOperation = "destination-out"; davor(x, k); }
+  let x0 = 0, y0 = 0, x1 = b, y1 = h; if (k) { const r = 40 + (k.x1 - k.x0) + (k.y1 - k.y0); x0 = Math.max(0, Math.floor((k.x0 - r) * t.a + t.e)); y0 = Math.max(0, Math.floor((k.y0 - r) * t.d + t.f)); x1 = Math.min(b, Math.ceil((k.x1 + r) * t.a + t.e)); y1 = Math.min(h, Math.ceil((k.y1 + r) * t.d + t.f)); }
+  if (x1 <= x0 || y1 <= y0) return; c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.drawImage(l, x0, y0, x1 - x0, y1 - y0, x0, y0, x1 - x0, y1 - y0); c.restore();
+}
 /* Für Vögel zu Fuß: die Ecken eines Wegs außen herum, null heißt, geradeaus ist frei. Kleine Vögel dürfen unter die Wedel, nur nicht mitten hindurch */
 function ecken(st, a, b, l) {
   const H = hindernisse(st), klar = (p, q) => { const n = Math.ceil(Math.hypot(q[0] - p[0], (q[1] - p[1]) * TIEF) / 9), k = H.map(h => Math.min(.97, drin(h, ...a, l) * .96, drin(h, ...b, l) * .96)); for (let i = 1; i < n; i++) for (let j = 0; j < H.length; j++) if (drin(H[j], p[0] + (q[0] - p[0]) * i / n, p[1] + (q[1] - p[1]) * i / n, l) < k[j]) return false; return true; }; if (klar(a, b)) return null;
   const P = pfad(st, a, b, () => l, 1 + Math.abs(Math.round(a[0] * 31 + b[0] * 17 + b[1]))).P.map(p => [p.x, p.y]), L = []; let i = 0; while (i < P.length - 1) { let k = Math.min(P.length - 1, i + 1); for (let j = P.length - 1; j > i + 1; j -= Math.max(1, Math.floor(P.length / 40))) if (klar(P[i], P[j])) { k = j; break; } L.push(P[k]); i = k; } return L.filter((p, i) => i === L.length - 1 || Math.abs(p[0] - (L[i - 1] || a)[0]) > 5);
 }
-return { NAH, TIEF, pfad, ecken, vorTier, drin, frei, hindernisse, umriss, anker, baum, da: () => !!blatt, bilder, ebenen, wasser, merken, fertig, bild, weg };
+return { NAH, TIEF, pfad, ecken, vorTier, hinter, drin, frei, hindernisse, umriss, anker, baum, da: () => !!blatt, bilder, ebenen, wasser, merken, fertig, bild, weg };
 })();
