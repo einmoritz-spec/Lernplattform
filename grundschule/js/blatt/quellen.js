@@ -86,6 +86,16 @@ AB.quelle({ id: "wfd", cover: "Was fliegt denn da?", fach: "sachunterricht", far
   text: "Kindernaturführer mit 82 heimischen Vögeln. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
   steckbriefe: ["Was fliegt denn da?"] });
 
+AB.quelle({ id: "wpi", cover: "Welcher Pilz ist das?", fach: "sachunterricht", farbe: "#9c5a2c", kurz: "Welcher Pilz ist das?", titel: "Welcher Pilz ist das?",
+  autoren: "Bärbel Oftring", verlag: "Kosmos", jahr: "2022",
+  text: "Kindernaturführer mit 82 heimischen Pilzen. Die Steckbriefe mit Zeichnungen und Fotos stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Welcher Pilz ist das?"] });
+
+AB.quelle({ id: "wst", cover: "Welcher Stein ist das?", fach: "sachunterricht", farbe: "#5b6b7c", kurz: "Welcher Stein ist das?", titel: "Welcher Stein ist das?",
+  autoren: "Rupert Hochleitner", verlag: "Kosmos", jahr: "2023",
+  text: "Kindernaturführer mit 78 Mineralien, Edelsteinen, Gesteinen und Fossilien. Die Steckbriefe mit Fotos stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Welcher Stein ist das?"] });
+
 AB.quelle({ id: "wgv", cover: "Welcher Gartenvogel ist das?", fach: "sachunterricht", farbe: "#b5532e", kurz: "Welcher Gartenvogel ist das?", titel: "Welcher Gartenvogel ist das?",
   autoren: "Holger Haag", verlag: "Kosmos", jahr: "2024",
   text: "Kindernaturführer mit 82 Gartenvögeln. 60 davon stehen auch in „Was fliegt denn da?“, die übrigen 22 als eigene Steckbriefe im Baustein „Steckbrief“.",

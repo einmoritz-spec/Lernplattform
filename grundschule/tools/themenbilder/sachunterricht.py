@@ -7098,3 +7098,58 @@ def K_internet():
     o += linie("M738 414L712 356", "#C8A06A", 5) + linie("M712 356C698 390 706 436 714 464", "#D9E4FF", 1.8) + linie("M714 464v14q0 10 -8 8q-6 -2 -5 -8", METALL_D, 3.5) + g(rect(-17, -11, 34, 23, "#FFFFFF", 3) + linie("M-15 -9L0 3L15 -9", "#5C8BE4", 3) + kreis(10, -10, 6, ROT), 715, 462, 1, 10) + ell(734, 416, 9, 6, "#4C9A80", 40)
     o = o[:k0] + g(o[k0:], 42.7, 39.2, 0.92)
     return o
+
+
+# ---------- Steine und Fossilien ----------
+
+@bild("steine", (205, 0, 540, 540))
+def steine():
+    rnd = random.Random(7)
+    d, v = verlauf([(0, "#A9DEC3", 1), (1, "#E9F4D3", 1)]); o = d + rect(-20, 0, 1000, H, v) + schein(250, 90, 330, "#FFF3C4", .9)
+    # Vulkan weit hinten
+    o += pfad("M560 250L690 92Q706 80 722 84L752 86Q766 84 778 98L930 250Z", "#86BBA5") + pfad("M735 86L752 86Q766 84 778 98L930 250H790Z", "#6FA892")
+    o += "".join(ell(x, y, a, b, f) for x, y, a, b, f in ((742, 62, 46, 24, "#F4F8EC"), (778, 38, 58, 28, "#EAF3E4"), (826, 18, 50, 24, "#F4F8EC"))) + linie("M736 88C730 116 742 130 734 156", "#F58A2C", 9) + linie("M756 90C764 112 758 124 768 142", "#F9BC3C", 6)
+    # Felswand aus Schichten
+    lagen = [(196, "#8FCB8E"), (214, "#D9A566"), (262, "#F0CC8F"), (304, "#C98550"), (350, "#E8B878"), (400, "#A9663F"), (446, "#C98F5E")]
+    def welle(y, a=10): return f"M-20 {y}C140 {y-a*2} 260 {y+a*2} 420 {y}S700 {y-a*2} 980 {y+a}V560H-20Z"
+    o += "".join(pfad(welle(y), f) for y, f in lagen)
+    for y, f, n in ((236, "#C08D50", 16), (284, "#DDB473", 14), (328, "#AF6F3E", 15), (376, "#D2A05F", 14), (424, "#8F5232", 15)):
+        for i in range(n): x = rnd.uniform(0, 940); o += linie(f"M{x:.0f} {y+rnd.uniform(-6,6):.0f}h{rnd.uniform(18,52):.0f}", f, 4)
+    o += "".join(linie(f"M{x} 198q-6 -16 -12 -22M{x} 198q2 -18 4 -28M{x} 198q8 -12 16 -18", "#5FAE72", 4) for x in (60, 190, 905))
+    # Ammonit in der Wand
+    def ammonit(x, y, r, hell, mittel, tief):
+        aus = ""
+        pts = [(r*(.99**i)*cos(-.5 + i*.155), r*(.99**i)*sin(-.5 + i*.155)) for i in range(0, 260)]
+        aus += g(pfad("M" + "L".join(f"{px:.1f} {py:.1f}" for px, py in pts[:41]) + "Z", "#5F3522", 'opacity=".35"'), 8, 10) + pfad("M" + "L".join(f"{px:.1f} {py:.1f}" for px, py in pts[:41]) + "Z", mittel)
+        for i in range(0, 170, 2):
+            a = -.5 + i*.155; R1 = r*(.99**i); R2 = r*(.99**(i+40.5))
+            if R1 < r*.13: break
+            aus += linie(f"M{R1*cos(a)*.96:.1f} {R1*sin(a)*.96:.1f}Q{(R1+R2)/2*cos(a+.1):.1f} {(R1+R2)/2*sin(a+.1):.1f} {R2*cos(a+.02)*1.05:.1f} {R2*sin(a+.02)*1.05:.1f}", hell, max(2.5, R1*.055))
+        aus += linie("M" + "L".join(f"{px:.1f} {py:.1f}" for px, py in pts[40:]), tief, 6)
+        return g(aus + ell(-r*.38, -r*.52, r*.3, r*.12, "#fff", -38, 'opacity=".28"'), x, y)
+    o += ell(488, 322, 160, 140, "#8F5232", -6, 'opacity=".55"') + ammonit(492, 308, 148, "#F7DDA9", "#D9964A", "#7E452A")
+    # kleine Fossilien: Muschel und Farn
+    mu = pfad("M0 46C-54 40 -62 -8 -36 -30C-14 -48 14 -48 36 -30C62 -8 54 40 0 46Z", "#F6E3BE") + "".join(linie(f"M0 42L{x} {y}", "#CFA878", 4) for x, y in ((-44, -8), (-27, -28), (-9, -37), (9, -37), (27, -28), (44, -8))) + pfad("M-16 40H16L10 54H-10Z", "#E2C08D")
+    o += ell(252, 292, 66, 58, "#9C6238", 0, 'opacity=".4"') + g(mu, 250, 284, .95, -16)
+    farn = linie("M0 70C-6 30 -2 -20 20 -76", "#5F3522", 6) + "".join(linie(f"M{-3+i*2.2:.0f} {56-i*16}Q{s*(30-i*2.4):.0f} {44-i*16} {s*(46-i*4.6)+i*2:.0f} {30-i*16}", "#5F3522", 8-i*.5) for i in range(8) for s in (-1, 1))
+    o += g(farn, 820, 318, 1.05, 14, 'opacity=".72"')
+    # Boden mit Steinen davor
+    o += pfad("M-20 470C180 440 380 486 560 466S840 448 980 470V560H-20Z", F4) + pfad("M-20 496C200 474 420 508 620 492S860 482 980 496V560H-20Z", "#174B3E")
+    def stein(x, y, b, h, f, d_, l, e=""):
+        s = pfad(f"M{-b} {h*.5}C{-b*1.06} {-h*.2} {-b*.5} {-h} {b*.05} {-h}C{b*.7} {-h*.96} {b*1.05} {-h*.15} {b} {h*.5}C{b*.6} {h*.72} {-b*.6} {h*.72} {-b} {h*.5}Z", f)
+        return g(s + in_form(s, ell(b*.55, h*.45, b*.9, h*.9, d_) + ell(-b*.1, -h*.35, b*.95, h*.75, f) + e) + ell(-b*.38, -h*.6, b*.24, h*.1, l, -18), x, y)
+    # Granit mit Sprenkeln
+    spr = "".join(ell(rnd.uniform(-84, 84), rnd.uniform(-56, 40), rnd.uniform(3, 8), rnd.uniform(2, 5), rnd.choice(["#4B5568", "#F2F4F5", "#E3A08D", "#4B5568"]), rnd.uniform(0, 90)) for _ in range(75))
+    o += schatten(270, 506, 120, 14, "#0E2A22", .5) + stein(268, 468, 92, 60, "#BFC6CC", "#98A2AC", "#fff", spr)
+    # Amethystdruse
+    def druse(x, y):
+        h = pfad("M-112 62C-132 -6 -96 -92 -14 -104C72 -114 126 -50 116 30C112 66 92 78 60 80H-76C-96 80 -106 76 -112 62Z", "#8A7462") + pfad("M60 -88C112 -62 124 -12 116 30C112 66 92 78 60 80H10C90 60 100 -20 60 -88Z", "#6C5848")
+        h += pfad("M-88 46C-102 -6 -74 -72 -12 -80C56 -88 98 -38 90 24C86 52 72 58 50 60H-58C-76 60 -84 56 -88 46Z", "#EFE6F4") + pfad("M-76 40C-88 -4 -64 -62 -10 -69C50 -76 86 -32 79 22C76 44 64 48 44 50H-50C-66 50 -73 48 -76 40Z", "#4A2F7C")
+        loch = pfad("M-76 40C-88 -4 -64 -62 -10 -69C50 -76 86 -32 79 22C76 44 64 48 44 50H-50C-66 50 -73 48 -76 40Z", "#000"); z = ""
+        for cx, cy, b, l, w in ((-62, 30, 15, 58, 58), (-64, -6, 14, 46, 92), (-46, -40, 14, 44, 138), (-8, -62, 15, 46, 176), (34, -54, 14, 46, 212), (66, -22, 14, 44, 250), (72, 14, 14, 50, 282), (-34, 50, 17, 66, 20), (52, 48, 16, 60, -24), (-6, 56, 20, 84, 4), (24, 54, 15, 54, -12)):
+            z += g(pfad(f"M{-b} 0V{-l*.62:.0f}L0 {-l}V0Z", "#B99BE8") + pfad(f"M{b} 0V{-l*.62:.0f}L0 {-l}V0Z", "#8257C4") + pfad(f"M{-b*.35:.0f} 0V{-l*.72:.0f}L0 {-l}L{b*.35:.0f} {-l*.72:.0f}V0Z", "#9C76D8"), cx, cy, 1, w)
+        return g(h + in_form(loch, z + ell(0, -8, 60, 34, "#fff", 0, 'opacity=".07"')) + "".join(pfad(f"M{a} {b_-9}L{a+3} {b_-3}L{a+9} {b_}L{a+3} {b_+3}L{a} {b_+9}L{a-3} {b_+3}L{a-9} {b_}L{a-3} {b_-3}Z", "#fff") for a, b_ in ((-22, -18), (36, -4))), x, y)
+    o += schatten(618, 508, 130, 15, "#0E2A22", .5) + druse(614, 428)
+    o += schatten(440, 512, 62, 9, "#0E2A22", .5) + stein(438, 488, 52, 34, "#E9553D", "#B9382A", "#F8A48F", linie("M-60 4C-20 -14 20 10 60 -10", "#F7C9B4", 7))
+    o += stein(800, 490, 64, 40, "#4B5568", "#36404F", "#8793A5") + stein(896, 502, 44, 28, "#F0D9A8", "#D3B377", "#fff") + stein(96, 498, 70, 38, "#F4F0E6", "#D5CDBB", "#fff", linie("M-80 10C-20 -6 20 16 80 -6", "#C9BFA8", 5)) + stein(364, 514, 26, 15, "#5FAE9A", "#3F8A78", "#BFE6DA")
+    return o

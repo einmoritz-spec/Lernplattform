@@ -71186,5 +71186,331 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "wpi",
+    "kurz": "Welcher Pilz ist das?",
+    "titel": "Welcher Pilz ist das? 85 heimische Pilzarten entdecken (Kindernaturführer)",
+    "autoren": "Oftring, Bärbel",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2022",
+    "isbn": "978-3-440-50680-6",
+    "fach": "sachunterricht",
+    "seiten": 118,
+    "versatz": 3,
+    "drive": "",
+    "pdf": "buecher/oftring-2022-welcher-pilz-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Oftring, B."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
+    "id": "wst",
+    "kurz": "Welcher Stein ist das?",
+    "titel": "Welcher Stein ist das? Mineralien, Gesteine, Fossilien (Kindernaturführer)",
+    "autoren": "Hochleitner, Rupert",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2023",
+    "isbn": "978-3-440-50745-2",
+    "fach": "sachunterricht",
+    "seiten": 117,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/hochleitner-2023-welcher-stein-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Hochleitner, R."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
+    "id": "klxgest",
+    "kurz": "Klexikon: Gestein",
+    "titel": "Gestein",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Gestein",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Gestein",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxmin",
+    "kurz": "Klexikon: Mineral",
+    "titel": "Mineral",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Mineral",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Mineral",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxkri",
+    "kurz": "Klexikon: Kristall",
+    "titel": "Kristall",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Kristall",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Kristall",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxedel",
+    "kurz": "Klexikon: Edelstein",
+    "titel": "Edelstein",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Edelstein",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Edelstein",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxfos",
+    "kurz": "Klexikon: Fossil",
+    "titel": "Fossil",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Fossil",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Fossil",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxvul",
+    "kurz": "Klexikon: Vulkan",
+    "titel": "Vulkan",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Vulkan",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Vulkan",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxkalk",
+    "kurz": "Klexikon: Kalk",
+    "titel": "Kalk",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Kalk",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Kalk",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxsand",
+    "kurz": "Klexikon: Sand",
+    "titel": "Sand",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Sand",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Sand",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxkohl",
+    "kurz": "Klexikon: Kohle",
+    "titel": "Kohle",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Kohle",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Kohle",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxero",
+    "kurz": "Klexikon: Erosion",
+    "titel": "Erosion",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Erosion",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Erosion",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxdia",
+    "kurz": "Klexikon: Diamant",
+    "titel": "Diamant",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Diamant",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Diamant",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "tuegest",
+    "kurz": "Uni Tübingen: Gesteine",
+    "titel": "Gesteine (Fachbereich Geowissenschaften)",
+    "autoren": "",
+    "verlag": "Eberhard Karls Universität Tübingen",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://uni-tuebingen.de/de/87349",
+    "apa": {
+      "org": "Universität Tübingen",
+      "url": "https://uni-tuebingen.de/de/87349",
+      "zusatz": "abgerufen am 01.01.2027",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "tuemin",
+    "kurz": "Uni Tübingen: Mineralbestimmung",
+    "titel": "Bestimmungsmerkmale der Minerale (Fachbereich Geowissenschaften)",
+    "autoren": "",
+    "verlag": "Eberhard Karls Universität Tübingen",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://uni-tuebingen.de/de/87354",
+    "apa": {
+      "org": "Universität Tübingen",
+      "url": "https://uni-tuebingen.de/de/87354",
+      "zusatz": "abgerufen am 01.01.2027",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "pwmohs",
+    "kurz": "Planet Wissen: Mohssche Härteskala",
+    "titel": "Die Mohssche Härteskala",
+    "autoren": "Stephan, Rolf",
+    "verlag": "WDR, Planet Wissen",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.planet-wissen.de/natur/schmuck/edelsteine/edelsteine-friedrich-mohs-haerteskala-100.html",
+    "apa": {
+      "org": "Planet Wissen",
+      "url": "https://www.planet-wissen.de/natur/schmuck/edelsteine/edelsteine-friedrich-mohs-haerteskala-100.html",
+      "zusatz": "abgerufen am 01.01.2027"
+    },
+    "web": true
   }
 ]

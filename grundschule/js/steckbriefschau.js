@@ -3,7 +3,7 @@
    Aufruf aus dem Arten-Browser (js/artenbrowser.js):
      Steckbriefschau.auf(art, { liste, d, werk, knopf, wahl: Set, aktiv, waehlen(a), blatt([ids], leiste), zu() })
    Zusätzliche Angaben einer Art (tools/build.py, ARTEN_META): monate [von, bis], cm [von, bis], kasten,
-   kasten2 (zweiter Kasten darüber, Text im Feld „Vorsicht“), giftig („Giftig“, „Sehr giftig“ …: Marke mit Totenkopf). */
+   kasten2 (zweiter Kasten darüber, Text im Feld „Vorsicht“), haerte [von, bis] (Mohs), giftig („Giftig“, „Sehr giftig“ …: Marke mit Totenkopf). */
 window.Steckbriefschau = (() => {
 "use strict";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -35,6 +35,7 @@ const MASS = { "Vögel": [["Haussperling", "Spatz", "ein Spatz"], ["Amsel", "Ams
   "Spinnen, Asseln, Tausendfüßer": [["Siebenpunkt-Marienkäfer", "Marienkäfer", "ein Marienkäfer"], ["Kellerassel", "Kellerassel", "eine Kellerassel"], ["Tagpfauenauge", "Tagpfauenauge", "ein Tagpfauenauge"]],
   "Blumen und Kräuter": [["Gänseblümchen", "Gänseblümchen", "ein Gänseblümchen"], ["Margerite", "Margerite", "eine Margerite"], ["Brennnessel", "Brennnessel", "eine Brennnessel"], ["Sonnenblume", "Sonnenblume", "eine Sonnenblume"]],
   "Bäume und Sträucher": [["Haselnuss", "Haselnuss", "ein Haselstrauch"], ["Apfel", "Apfelbaum", "ein Apfelbaum"], ["Hänge-Birke", "Birke", "eine Birke"], ["Fichte", "Fichte", "eine Fichte"]],
+  "Pilze": [["Echter Pfifferling", "Pfifferling", "ein Pfifferling"], ["Fliegenpilz", "Fliegenpilz", "ein Fliegenpilz"], ["Riesen-Bovist", "Riesen-Bovist", "ein Riesen-Bovist"]],
   "Säugetiere": [["Feldmaus", "Feldmaus", "eine Feldmaus"], ["Eichhörnchen", "Eichhörnchen", "ein Eichhörnchen"], ["Feldhase", "Feldhase", "ein Feldhase"], ["Reh", "Reh", "ein Reh"], ["Rothirsch", "Hirsch", "ein Rothirsch"]],
   "Essbare Wildpflanzen": [["Gänseblümchen", "Gänseblümchen", "ein Gänseblümchen"], ["Rot-Klee", "Rotklee", "ein Rotklee"], ["Brennnessel", "Brennnessel", "eine Brennnessel"], ["Haselnuss", "Haselnuss", "ein Haselstrauch"], ["Birke", "Birke", "eine Birke"]] };
 /* Pflanzen wachsen in die Höhe; ihre Leiste endet beim nächstgrößeren Maß, sonst wäre das Gänseblümchen neben der Sonnenblume nur ein Strich */
@@ -42,7 +43,12 @@ const HOCH = new Set(["Blumen und Kräuter", "Bäume und Sträucher", "Essbare W
 const sym = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
 const PFEIL_L = sym('<path d="m15 5-7 7 7 7"/>'), PFEIL_R = sym('<path d="m9 5 7 7-7 7"/>');
 const GIFT = sym('<path d="M12 3a7.5 7.5 0 0 0-4.5 13.5V20h9v-3.5A7.5 7.5 0 0 0 12 3z"/><path d="M9.2 11v.1M14.8 11v.1" stroke-width="3.2"/><path d="M10.5 20v-2.4M13.5 20v-2.4"/>');
-const freigestellt = b => /^(Zeichnung|Freigestelltes Foto)/.test(b.foto || "");
+const freigestellt = b => b.frei || /^(Zeichnung|Freigestelltes Foto)/.test(b.foto || "");
+/* Steine haben keinen Lebensraum: der Grund hinter dem Bild richtet sich nach der Gruppe */
+const STEIN = { Mineralien: "mi", Edelsteine: "ed", Gesteine: "ge", Fossilien: "fo" };
+const grund = x => x.lr[0] || STEIN[x.gruppe] || "";
+/* Strich auf der Strichtafel: Farbe je Angabe im Feld „Strichfarbe“ */
+const STRICH = { blau: "#3f74b5", rot: "#a63d2b", "gelb bis braun": "#b98a35", "grün": "#5d9a4b", "schwarz bis grau": "#45474d", "weiß": "#fdfdfb" };
 
 let el = null, a = null, o = null, bild = 0, vorher = null;
 
@@ -74,8 +80,22 @@ function groesse() {
   const zeigen = [], weit = (m, n) => Math.abs(mittel(m[0].cm) - mittel(n[0].cm)) > max * Math.max(.105, (m[1].length + n[1].length) * .011);   // so breit sind die Namen
   for (const m of [...M.filter(m => m[0] === a), nah, ...M.filter(m => !hoch || mittel(m[0].cm) > max * .05)]) if (!zeigen.includes(m) && zeigen.every(n => weit(m, n))) zeigen.push(m);
   return `<section class="artv-info"><h4>${hoch ? "So hoch" : "So groß"}</h4>
-    <div class="artv-mass" role="img" aria-label="${esc(text)}">${zeigen.map(([x, t]) => `<span class="${x === a ? "selbst" : ""}" style="left:${pro(mittel(x.cm))}%"><img src="${esc(kleinBild(x.bilder[0].src))}" alt=""><em>${esc(t)}</em></span>`).join("")}<b><i style="width:${pro(mittel(c))}%"></i></b></div>
+    <div class="artv-mass" role="img" aria-label="${esc(text)}">${zeigen.map(([x, t]) => `<span class="${x === a ? "selbst" : ""} ${pro(mittel(x.cm)) > 86 ? "rand" : ""}" style="left:${pro(mittel(x.cm))}%"><img src="${esc(kleinBild(x.bilder[0].src))}" alt=""><em>${esc(t)}</em></span>`).join("")}<b><i style="width:${pro(mittel(c))}%"></i></b></div>
     <p>${esc(text[0].toUpperCase() + text.slice(1))}<span>${esc(satz)}</span></p></section>`;
+}
+function haerte() {
+  const c = a.haerte; if (!c) return "";
+  const text = c[0] === c[1] ? zahl(c[0]) : zahl(c[0]) + " bis " + zahl(c[1]);
+  const satz = c[1] <= 2 ? "Der Fingernagel ritzt ihn" : c[0] < 3 ? "Kaum härter als ein Fingernagel" : c[0] < 5.8 ? "Ein Messer ritzt ihn" : c[0] < 10 ? "Ritzt Glas" : "Härter als alles andere";
+  return `<section class="artv-info"><h4>Härte</h4>
+    <div class="artv-monate artv-haerte" role="img" aria-label="Härte ${esc(text)} von 10">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(n => `<i class="${n <= Math.round(mittel(c)) ? "an" : ""}">${n}</i>`).join("")}</div>
+    <p>${esc(text)}<span>${satz}</span></p></section>`;
+}
+function strich() {
+  const f = a.haerte && a.felder.find(x => x[0] === "Strichfarbe")?.[1]; if (!STRICH[f]) return "";
+  return `<section class="artv-info"><h4>Strichfarbe</h4>
+    <svg class="artv-strich ${f === "weiß" ? "dunkel" : ""}" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M14 25c22-9 40 4 62-3s38-8 58-1 34 1 52-5" stroke="${STRICH[f]}"/></svg>
+    <p>${esc(f[0].toUpperCase() + f.slice(1))}<span>Spur auf rauem Porzellan</span></p></section>`;
 }
 function kasten(t, art = a.kasten, dazu = "") {
   if (!t) return dazu;
@@ -86,7 +106,7 @@ const feld = (k, v) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`;
 
 function buehne() {
   const bl = a.bilder, b = bl[bild], frei = b && freigestellt(b);
-  const nachweis = b && (b.foto ? (frei ? esc(b.foto) : "Foto: " + (b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.foto)}</a>` : esc(b.foto))) : "");
+  const nachweis = b && (b.foto ? (/^Zeichnung/.test(b.foto) ? esc(b.foto) : "Foto: " + (b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.foto)}</a>` : esc(b.foto))) : "");
   el.querySelector(".artv-buehne").innerHTML = b ? `<figure class="${frei ? "frei" : "foto"}"><img src="${esc(b.src)}" alt="${esc(b.titel || a.name)}" style="--b:${b.b || 600};--h:${b.h || 400}"></figure>
     <div class="artv-unter">${b.titel ? `<b>${esc(b.titel)}</b>` : ""}${nachweis ? `<small>${nachweis}</small>` : ""}</div>
     ${bl.length > 1 ? `<div class="artv-daumen">${bl.map((x, i) => `<button data-bild="${i}" class="${i === bild ? "an" : ""} ${freigestellt(x) ? "frei" : ""}" aria-label="Bild ${i + 1}${x.titel ? ": " + esc(x.titel) : ""}"><img src="${esc(kleinBild(x.src))}" alt=""></button>`).join("")}</div>` : ""}` : "";
@@ -106,20 +126,21 @@ function zeichne() {
   const fd = a.felder.filter(([k]) => k !== "Wusstest du" && !(vorsicht && k === "Vorsicht")), wus = (a.felder.find(([k]) => k === "Wusstest du") || [])[1];
   /* Größe und Zeit stehen schon in den Bildleisten */
   const gr = groesse(), zf = zeitVon(a).feld;
+  if (a.haerte) for (const k of ["Härte", "Strichfarbe"]) { const i = fd.findIndex(f => f[0] === k); if (i >= 0) fd.splice(i, 1); }
   const ohne = new Set([gr && "Größe", a.monate && zf].filter(Boolean).filter(k => { const v = fd.find(f => f[0] === k)?.[1] || ""; return k === "Größe" ? GROESSE.test(v) : /^(das ganze Jahr|(von |im )?[A-ZÄ]\S+( bis [A-ZÄ]\S+)?)$/.test(v); }));
-  const lr = a.lr[0] || "";
+  const lr = grund(a);
   el.dataset.lr = lr; el.dataset.zk = "artd:" + a.id; el.dataset.zkName = "Steckbrief " + a.name; el.setAttribute("aria-label", "Steckbrief " + a.name);
   const seite = a.seiten ? `<a class="artv-seite" href="#" data-buch="${esc(a.werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="Im Buch aufschlagen">${esc(a.kurz)}, S. ${esc(a.seiten)}</a>` : "";
   el.querySelector(".artv-text").innerHTML = `<header>
-      <div class="artv-marken">${a.giftig ? `<span class="giftig">${GIFT}${esc(a.giftig)}</span>` : ""}${a.lr.map(k => `<span class="lr-${k}">${Artenbrowser.lrSym(k)}${esc(Artenbrowser.lrName(k))}</span>`).join("")}</div>
+      <div class="artv-marken">${a.giftig ? `<span class="giftig">${GIFT}${esc(a.giftig)}</span>` : ""}${a.lr.map(k => `<span class="lr-${k}">${Artenbrowser.lrSym(k)}${esc(Artenbrowser.lrName(k))}</span>`).join("")}${STEIN[a.gruppe] ? `<span class="nur">${esc(a.gruppe)}</span>` : ""}</div>
       <h2>${a.art ? `<small>${esc(String(a.art).toLowerCase())}</small> ` : ""}${esc(Artenbrowser.mitArtikel(a))}</h2>
       <p class="artv-latein">${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<span>auch: ${esc(a.alias.join(", "))}</span>` : ""}</p></header>
-    <div class="artv-infos">${gr}${monatsleiste()}</div>
+    <div class="artv-infos">${gr}${monatsleiste()}${haerte()}${strich()}</div>
     <dl class="artv-felder">${fd.filter(([k]) => !ohne.has(k)).map(([k, v]) => feld(k, v)).join("")}</dl>
     ${kasten(vorsicht, a.kasten2)}${kasten(wus)}
     ${(a.fibel || []).map(f => `<details class="artv-mehr" ${a.nurFibel ? "open" : ""}><summary>${a.nurFibel ? "" : "Mehr Wissen: "}${esc(f.beleg || f.werkKurz)}</summary>${a.nurFibel ? "" : `<dl class="artv-felder">${f.felder.map(([k, v]) => feld(k, v)).join("")}</dl>`}${f.text ? `<p>${esc(f.text)}</p>` : ""}</details>`).join("")}
     ${seite}
-    ${(a.weitere || []).map(w => kasten(w.text, w.kasten, ` <a class="artv-seite klein" href="#" data-buch="${esc(w.werk)}|${esc(w.seiten.split(/[–-]/)[0])}" data-tip="Im Buch aufschlagen">${esc(w.kurz)}, S. ${esc(w.seiten)}</a>`)).join("")}`;
+    ${(a.weitere || []).map(w => kasten(w.text, w.kasten, ` <a class="artv-seite klein" href="#" data-buch="${esc(w.werk)}|${esc(w.seiten.split(/[–-]/)[0])}" data-tip="Im Buch aufschlagen">${esc(w.kurz)}, S. ${esc(w.seiten)}</a>`)).join("")}${a.gruppe === "Pilze" ? `<p class="artv-hinweis">Nicht zum Bestimmen von Speisepilzen geeignet.</p>` : ""}`;
   el.querySelector(".artv-kopfknopf").innerHTML = o.knopf(a);
   el.querySelector(".artv-text").scrollTop = 0; el.querySelector(".artv-blatt").scrollTop = 0;
   buehne(); knoepfe();
@@ -170,5 +191,5 @@ function weg(still) {
   if (!still) { r.zu(); if (vorher?.isConnected) vorher.focus({ preventScroll: true }); }
 }
 addEventListener("hashchange", () => weg(true));
-return { auf, weg, offen: () => !!el, inMonat, zeitVon, GIFT };
+return { auf, weg, offen: () => !!el, inMonat, zeitVon, GIFT, freigestellt, grund, stein: x => !!STEIN[x?.gruppe] };
 })();
