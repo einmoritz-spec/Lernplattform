@@ -1271,6 +1271,9 @@ body.nur-planung .logo-wahl .logo span{display:inline!important;font-size:17px}
 .abschnitt>h2 .h2-zusatz{font-size:12px;font-weight:800;color:var(--hell);letter-spacing:.06em}
 .abschnitt>h2 #quKopie{margin-left:auto;font-size:13.5px}
 .apa-inline{background:none;padding:0;max-height:none;font-size:15px;line-height:1.6}
+.apa-auf{display:inline-block;text-indent:0;padding:3px 7px;margin:-3px 0;border-radius:7px;color:var(--akzent);vertical-align:-1px}
+.apa-auf:hover{background:var(--akzent-hell)}
+@media (hover:none){.apa-auf{padding:9px 11px;margin:-9px 0}}
 .apa-inline p{margin:0 0 9px;padding-left:2.2em;text-indent:-2.2em}
 
 /* Sachinfo: ein Block je Unterthema */

@@ -438,7 +438,7 @@ async function zeigeThema(fach, id) {
     }
   }
   const qListe = themaQuellen(t, id, abschnitte, aufgaben, [...lpRefs, ...kmkRefs, ...prRefs]);
-  if (qListe.length) teile.push({ key: "quellen", html: `<div class="apa-liste apa-inline">${qListe.map(q => `<p>${q.html}</p>`).join("")}</div>` });
+  if (qListe.length) teile.push({ key: "quellen", html: `<div class="apa-liste apa-inline">${qListe.map(q => `<p>${q.html}${q.auf ? ` <a class="apa-auf" href="#" data-buch="${esc(q.auf)}" data-tip="Öffnen" aria-label="Öffnen">${BUCH_SVG}</a>` : ""}</p>`).join("")}</div>` });
   const reiter = THEMA_REITER.filter(r => teile.some(s => r[2].includes(s.key)));
   const gemerkt = Z.merk.includes(key), il = window.Themenbild?.von({ fach, id });
   haupt().innerHTML = `
@@ -1351,10 +1351,10 @@ function themaQuellen(t, id, abschnitte, aufgaben, lpRefs) {
   for (const m of texte.matchAll(/data-buch=\\"([^|\\"]+)/g)) buecher.add(m[1]);
   for (const m of texte.matchAll(/data-(?:art|werk)=\\"([a-z]+)[-\\"]/g)) buecher.add(m[1]);
   const e = [];
-  for (const b of buecher) { const w = buchFinde(b); if (w) e.push(APA.buch(w)); }
+  for (const b of buecher) { const w = buchFinde(b); if (w) e.push({ ...APA.buch(w), auf: (w.pdf || w.teile) && (!nurMitCode(w) || window.Hefte?.frei()) ? w.id + "|1" : "" }); }
   // Hefte, von denen nur das Begleitmaterial da ist: nur, wenn im Thema daraus belegt
   const belegt = a => [...texte.matchAll(new RegExp(`data-buch=\\\\"${a.heft.id}\\|(\\d+)`, "g"))].some(m => +m[1] >= a.seite && +m[1] <= a.bis);
-  for (const a of Z.zsThema[id] || []) if (!a.heft.nur || belegt(a)) e.push(APA.artikel(a, a.heft));
+  for (const a of Z.zsThema[id] || []) if (!a.heft.nur || belegt(a)) e.push({ ...APA.artikel(a, a.heft), auf: a.heft.nur ? "" : a.heft.id + "|" + a.seite });
   const plaene = new Set();
   for (const r of lpRefs) if (!plaene.has(r.plan)) { plaene.add(r.plan); if (r.plan.apa_hrsg) e.push(APA.lehrplan(r.plan)); }
   return APA.verzeichnis(e);
