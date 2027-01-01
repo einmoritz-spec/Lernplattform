@@ -169,7 +169,7 @@ window.Suche = (() => {
     const titel = e.gruppe ? e.gruppe + " · " + e.kurz : e.titel, kat = refRoh.kategorien.find(k => k.id === e.kat)?.name || "";
     return feld({ href: e.word || "#", buch: e.word ? "" : `ref-${e.id}|${e.start || 1}`, lade: !!e.word, b: titel, k: [kat, e.word ? "Word-Vorlage" : e.seiten + " S."].join(" · "), ic: IC.blatt, f: "var(--akzent)" }, titel, [e.titel, kat, "referendariat"].join(" "));
   }));
-  const arten = () => Q.arten ||= !Z.arten?.length ? null : Z.arten.map(x => feld({ x }, [x.a.name, ...x.a.alias].join(" "), [x.a.latein, x.text].filter(Boolean).join(" ")));
+  const arten = () => Q.arten ||= !Z.arten?.length ? null : Z.arten.map(x => feld({ x }, [x.a.name, ...x.a.alias, ...x.a.stichwort || []].join(" "), [x.a.latein, x.text].filter(Boolean).join(" ")));
   const hefte = () => Q.hefte ||= !Z.hefte?.length ? null : Z.hefte.flatMap(h => h.artikel.map(a => feld({ a }, a.titel, a.text + " " + a.material + " " + h.titel)));
   /* Texte der Themen liegen getrennt vom Verzeichnis, damit die App schneller startet (ältere index.json enthält sie noch) */
   let texteLaufen = false;

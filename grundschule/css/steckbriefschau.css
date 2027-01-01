@@ -103,7 +103,8 @@ html.artv-auf{overflow:hidden}
 @media (max-width:1180px){.artv-streifen button{width:72px}}
 @media (max-width:820px),(max-aspect-ratio:1/1){
   .artv{--k:16px}
-  .artv-blatt{display:block;overflow:auto}
+  .artv{overflow:hidden}
+  .artv-blatt{display:block;overflow:hidden auto}
   .artv-buehne{height:min(52vh,118vw);padding:58px 18px 12px}
   .artv-text{overflow:visible;padding:16px 18px 24px}
   .artv-text>*{max-width:none}
@@ -120,11 +121,12 @@ html.artv-auf{overflow:hidden}
   .artv-infos{grid-template-columns:minmax(0,1fr)}
   .artv-felder{columns:1}
   .artv-fuss{gap:6px;padding-left:10px;padding-right:10px}
-  .artv-pos{min-width:3.2em;font-size:12.5px}
+  .artv-pos{min-width:3.2em;font-size:12.5px;white-space:nowrap}
   .artv-vor,.artv-nach{width:42px;height:42px}
   .artv-waehl{font-size:0;gap:0!important;padding:0 12px!important}
   .artv-tun .arb-los,.artv-tun a{padding:0 12px 0 10px;font-size:13.5px}
 }
+@media (max-width:420px){.artv-tun .arb-los>svg{display:none}.artv-tun .arb-los{padding:0 12px}}
 html.gs-dunkel .artv{--gr:#7cc7a1}
 html.gs-dunkel .artv,html.gs-dunkel .arb-bild.frei{--g1:#dfe5dc;--g2:#a9b6a4}
 html.gs-dunkel .artv-tun .arb-los{background:#1f6b4b}
