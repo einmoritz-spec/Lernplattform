@@ -26,7 +26,8 @@ function frei(st, y) {
 }
 /* Böschung: Streifen, auf dem ein Tier vorn stehen kann. seite: links oder rechts */
 function hang(st, r, id, kanal, mehrere) {
-  if (st.alpen) { const D = st.hoch - st.wl, T = st.teich, tief = Math.max(T.y + T.ry * 1.25, st.wl + D * .2), y = st.held ? st.wl + D * (.10 + .20 * r()) : misch(tief, st.wl + D * .82, { klein: .62, klein2: .2, klein3: .4 }[kanal] ?? .5) + (r() - .5) * D * .1, [lo, hi] = st.held ? [.60, .94] : [[.16, .52], [.46, .84]][kanal === "klein" ? 0 : 1]; return { b: () => y, lo: lo * st.breit, hi: hi * st.breit, links: st.held ? false : lo < .3, tief: 0, mehr: D * .05 }; }
+  if (st.alpen) { const D = st.hoch - st.wl, T = st.teich, tief = Math.max(T.y + T.ry * 1.25, st.wl + D * .2), y0 = st.held ? st.wl + D * (.10 + .20 * r()) : misch(tief, st.wl + D * .82, { klein: .62, klein2: .2, klein3: .4 }[kanal] ?? .5) + (r() - .5) * D * .1, [lo, hi] = st.held ? [.60, .94] : [[.16, .52], [.46, .84]][kanal === "klein" ? 0 : 1]; /* die Höhe in der Nähe, auf der am wenigsten im Weg steht */
+    let y = y0, gut = -1e9; for (let d = -.14; d < .15; d += .02) { const Y = y0 + d * D; if (Y > st.boden(lo * st.breit) - 8 * st.s || Y < st.wl + D * .06) continue; let n = -Math.abs(d) * 20; for (let i = 0; i < 12; i++) for (const t of [0, .05]) n -= st.belegt(misch(lo, hi, i / 11) * st.breit, Y + t * D, 30 * st.s); if (n > gut) { gut = n; y = Y; } } return { b: () => y, lo: lo * st.breit, hi: hi * st.breit, links: st.held ? false : lo < .3, tief: 0, mehr: D * .05 }; }
   const L = { wiese: st.handy ? [[.05, .36]] : [[.05, .36], [.64, .93]], see: st.handy ? [[.075, .13], [.87, .925]] : [[.025, .145], [.855, .975]], kueste: [st.handy ? [.89, .97] : [.745, .94]] }[st.ort], w = r(); let i = Math.floor(w * L.length);
   if (st.ort === "wiese" && id !== "hermelin" && w < .8) i = 0; if (id === "murmeltier" || id === "biber") i = 0; if (mehrere) i = kanal === "klein" ? 0 : L.length - 1; const [a, b] = L[Math.min(i, L.length - 1)], lo = a * st.breit, hi = b * st.breit;
   /* Steile Böschung: Die Tiere gehen weiter unten auf einer flacheren Linie, sonst hingen sie schräg in der Luft */
@@ -36,13 +37,12 @@ function hang(st, r, id, kanal, mehrere) {
 }
 
 /* ---------- Berge ---------- */
-/* Hinter dem Bergsee vorbei oder davor, nie hinein */
-const umSee = (st, x, y) => { const T = st.teich, X = (x - T.x) / T.rx, Y = (y - T.y) / T.ry; return Math.hypot(X, Y) > 1.15 ? y : T.y + (Y < -.2 ? -1.3 : 1.25) * T.ry; };
-const randY = (st, links, i) => { const x = links ? 2 : st.breit - 2; return Math.max(st.kante(x) + (st.hoch - st.wl) * .12, st.wl + (st.hoch - st.wl) * .02) + (i * .37 + .2) % 1 * (st.hoch - st.wl) * .06; };
+/* Ein freies Stück am Rand, an dem ein Tier der Länge l hereinkommt */
+const randY = (st, links, i, l = 40) => { const x = links ? 2 : st.breit - 2, D = st.hoch - st.wl, y = Math.max(st.kante(x) + D * .12, st.wl + D * .02) + (i * .37 + .2) % 1 * D * .06; for (let d = 0; d < D * .8 && y + d < (st.held ? st.wl + D * .6 : st.hoch - 12 * st.s); d += 3) if ([-.5, 0, .6].every(q => !st.belegt(x + (links ? 1 : -1) * q * l, y + d, l))) return y + d; return y; };
 /* Weg der Großen über die Matte. geroell: hinten bei den Blöcken, sonst überall. Einmal führt er manchmal ans Wasser */
 function almplan(st, r, id, DAUER, ecke) {
   const B = st.breit, D = st.hoch - st.wl, T = st.teich, links = r() < .5, raus = r() < .65 ? links : !links, n = Math.max(3, Math.round((5 + Math.floor(r() * 3)) * DAUER / 1200)), P = [], hinten = ecke === "geroell"; let x = links ? .26 : .74;
-  for (let i = 0; i < n; i++) { const X = x * B, o = st.kante(X) + D * .09, u = st.held ? st.wl + D * .30 : st.boden(X) - D * .07; P.push({ x: X, y: umSee(st, X, misch(o, u, hinten ? r() * .35 : .12 + .72 * r())) }); x = klemm(x + (r() - .5) * .42, .24, .76); }
+  for (let i = 0; i < n; i++) { const X = x * B, o = st.kante(X) + D * .09, u = st.held ? st.wl + D * .30 : st.boden(X) - D * .07; P.push({ x: X, y: misch(o, u, hinten ? r() * .35 : .12 + .72 * r()) }); x = klemm(x + (r() - .5) * .42, .24, .76); }
   const zeiten = [], ende = DAUER - 60; let t = 40 + r() * 20; for (let i = 0; i < n; i++) { zeiten.push(t); t += (ende - 50) / n * (.75 + .5 * r()); } const f = (ende - 40) / t;
   if (r() < .4 && st.jahr !== "winter") P[1 + Math.floor(r() * (n - 2))] = { x: T.x + (r() < .5 ? -1 : 1) * T.rx * 1.22, y: T.y };
   return { P, trink: -1, zeiten: zeiten.map(z => z * Math.min(1, f)), ende, links, raus };
@@ -53,13 +53,13 @@ function amFels(m, st, W, H) {
   const { r, S, I } = m, A = st.absaetze; if (A.length < 2 || !I.gang.galopp) return; const N = I.gang.galopp[0], versatz = m.i, oben = [];
   /* Weg hinauf: jeder Satz höchstens 2,6 m weit und 1,7 m hoch */
   const nah = (a, b) => Math.abs(a.x - b.x) < 2.6 * 96 * a.m && Math.abs(a.y - b.y) < 1.7 * 96 * a.m && a !== b; let p = A[0]; oben.push(p); const da = new Set([p]); for (let i = 0; i < 9; i++) { const l = A.filter(q => nah(p, q) && !da.has(q) && q.y < p.y + 20 * p.m); if (!l.length) break; l.sort((a, b) => a.y - b.y); p = l[0]; da.add(p); oben.push(p); }
-  if (oben.length <= versatz) return; const ziele = oben.slice(0, oben.length - versatz), fuss = { x: A[0].x + (A[0].re ? 1 : -1) * (105 + versatz * 70) * A[0].m, y: A[0].fuss + (7 + versatz * 9) * st.s }, aus = [A[0].re ? st.breit + 90 : -90, randY(st, !A[0].re, versatz)];
+  if (oben.length <= versatz) return; const ziele = oben.slice(0, oben.length - versatz), unten = { x: A[0].x + (A[0].re ? 1 : -1) * (105 + versatz * 70) * A[0].m, y: A[0].fuss + (7 + versatz * 9) * st.s }, [fx, fy] = st.platz(unten.x, unten.y, 70 * A[0].m), fuss = { x: fx, y: fy }, aus = [A[0].re ? st.breit + 90 : -90, randY(st, !A[0].re, versatz)];
   const fest = (n, P) => { for (const q of S.slice(n)) { const z = q.z; q.z = u => { const v = z(u); return v && { mass: P.m, oben: 1, ...v }; }; } };
   const satz = (von, nach, m0, m1) => { H.zu("ruhe"); H.dreh(nach.x > von.x); const n = S.length, re = nach.x > von.x, weit = Math.hypot(nach.x - von.x, nach.y - von.y), d = .46 + weit / (96 * m0) * .16, hoch = Math.max(10 * m0, (von.y - nach.y) * .35 + weit * .20); H.stueck(d, u => { const q = klemm(u / d), fl = klemm((q - .14) / .70), f = q * (N - 1.01), i = Math.floor(f); return { x: misch(von.x, nach.x, fl), y: misch(von.y, nach.y, fl), re, b: "galopp" + i, b2: "galopp" + (i + 1), m: f - i, hoch: 4 * fl * (1 - fl) * hoch, mass: misch(m0, m1, fl), oben: 1, geht: true }; }); fest(n, { m: m1 }); H.setze(nach.x, nach.y, re); };
   const weile = (P, bis) => { const n = S.length, halte = d => H.halte(Math.max(.2, Math.min(d, bis - H.t()))); while (H.t() < bis) H.wahl([3, () => { H.zu("wachsam"); halte(4 + r() * 9); H.zu("ruhe"); }], [2, () => { H.zu("gucken"); halte(2 + r() * 4); H.zu("ruhe"); }], [2, () => halte(3 + r() * 7)], [.8, () => H.dreh(r() < .5)], [I.f.liegen && P.breite > 1.3 && bis - H.t() > 60 ? 1.2 : 0, () => { H.zu("liegen"); H.halte(Math.min(bis - H.t() - 8, 40 + r() * 60)); H.zu("ruhe"); }]); H.zu("ruhe"); fest(n, P); };
   H.start(2 + versatz * 9 + r() * 4); H.setze(aus[0], aus[1], !A[0].re); H.gehe(fuss.x, fuss.y); H.halte(2 + r() * 4); const takt = klemm(620 / oben.length, 60, 170), ende = W.ende - 125 + (2 - versatz) * 24,   // Wer später kommt, bleibt eine Stufe tiefer und geht zuerst: nie zwei auf demselben Absatz
      m0 = W.mass(m, fuss.y) / (W.mass(m, fuss.y, { mass: 1 }));
-  while (H.t() < 26 + versatz * takt) { H.zu("aesen"); H.halte(3 + r() * 5); H.zu("wachsam"); H.halte(2 + r() * 4); H.zu("ruhe"); }
+  while (H.t() < 26 + versatz * (takt + 12) + 4 /* erst wenn der Vorige vom Absatz fort ist */) { H.zu("aesen"); H.halte(3 + r() * 5); H.zu("wachsam"); H.halte(2 + r() * 4); H.zu("ruhe"); }
   satz(fuss, ziele[0], m0, ziele[0].m); for (let i = 0; i < ziele.length; i++) { const letzte = i === ziele.length - 1; weile(ziele[i], letzte ? ende : 26 + (versatz + i + 1) * takt + versatz * 12); if (!letzte) satz(ziele[i], ziele[i + 1], ziele[i].m, ziele[i + 1].m); }
   for (let i = ziele.length - 1; i > 0; i--) { satz(ziele[i], ziele[i - 1], ziele[i].m, ziele[i - 1].m); weile(ziele[i - 1], H.t() + 2 + r() * 4); } satz(ziele[0], fuss, ziele[0].m, m0); H.gehe(aus[0], aus[1]);
 }
@@ -170,5 +170,5 @@ function bau(c, st, b, a) {
   const G = c.createLinearGradient(0, -w * .24, 0, w * .14); G.addColorStop(0, F([18, 14, 10], 1)); G.addColorStop(.6, F([34, 26, 19], 1)); G.addColorStop(1, F([84, 65, 46], 1)); c.fillStyle = G; c.beginPath(); for (let i = 0; i < 26; i++) { const u = i / 26 * 6.283, q = .90 + .16 * zu(); c.lineTo(Math.cos(u) * w * .50 * q, Math.sin(u) * w * (Math.sin(u) < 0 ? .23 : .15) * q); } c.closePath(); c.fill();
   if (gras) { c.lineCap = "round"; for (let i = 0; i < 34; i++) { const u = Math.PI * (1.03 + .94 * zu()), x = Math.cos(u) * w * .56, y = Math.sin(u) * w * .25, h = w * (.07 + .14 * zu()); c.strokeStyle = F(gras.map(v => v * (.75 + .5 * zu())), .95); c.lineWidth = Math.max(.6, w * .018); c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + (zu() - .5) * h, y - h * .5, x + (zu() - .5) * h * 1.6, y + h * (zu() - .7)); c.stroke(); } } c.restore();
 }
-return { flussSicht, flussplan, flussWasser, watet, blasen, almplan, randY, umSee, amFels, GAESTE, OFT, hang, imWasser, amStrand, wasser, bau, frei };
+return { flussSicht, flussplan, flussWasser, watet, blasen, almplan, randY, amFels, GAESTE, OFT, hang, imWasser, amStrand, wasser, bau, frei };
 })();

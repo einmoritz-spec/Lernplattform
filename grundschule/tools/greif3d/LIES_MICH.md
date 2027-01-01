@@ -17,6 +17,7 @@ Alles im Ordner `tools/greif3d`, `<id>` ist die Kennung wie in `bilder/voegel/3d
 | Vergleich mit Fotos | `python3 fotos.py …` |
 | In die App: `<id>.b3d` und Eintrag `eigen` | `node einbauen.js <id>` |
 | Fernbilder der Landschaft | `node blatt.js <id>` (Probe: `ZIEL=<ordner>`) |
+| Laufbilder für Arten, die schreiten | `node laufen.js <id>`, dann `node blatt.js <id>` |
 | Bilder der Sammlung | `node ../portraet/backen.js <id>` |
 | Test | im Ordner des Repos `python3 -m http.server 8765`, dann `node grundschule/tools/test/bussard_test.js` |
 

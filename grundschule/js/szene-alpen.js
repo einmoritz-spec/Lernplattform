@@ -100,11 +100,11 @@ function see(c, st, m, himmel) {
   const L = st.ton.L, G = c.createLinearGradient(0, o, 0, Y + ry), U = mix([74, 92, 58], [40, 60, 50], .3).map((v, i) => v * L[i]), W = [26, 74, 80].map((v, i) => v * (.2 + .8 * L[i])); G.addColorStop(0, css(U, .85)); G.addColorStop(.28, css(U, .55)); G.addColorStop(.42, css(W, .20)); G.addColorStop(1, css(W, .55)); c.fillStyle = G; c.fillRect(x0, o, b, ry * 2); c.restore();
 }
 function* matte(c, st, dpr, himmel) {
-  const m = yield* matteRechnen(st, dpr), M = st.matte; st.schichten = [];
+  const m = yield* matteRechnen(st, dpr), M = st.matte; st.schichten = []; st.felsbild = null;
   if (m) {
     if (st.jahr !== "winter") see(c, st, m, himmel); yield; c.imageSmoothingQuality = "high"; c.drawImage(m.c, m.x, m.y, m.b, m.h); yield;
-    /* Felsen und Bäume, hinter denen Tiere verschwinden: nach Entfernung in Gruppen */
-    if (m.fels) { const F = [...M.fels, ...M.baum.filter(b => b[4] > M.F / (M.hk ? 11.5 : 33)).map(([id, x, y, h]) => { const w = h * (/^latsche/.test(id) ? 1.5 : .32); return [x - w, x + w, y - h * 1.03, y]; })].filter(f => (f[3] - f[2]) * M.k > 16).sort((p, q) => p[3] - q[3]), n = Math.min(12, F.length); for (let i = 0; i < n; i++) { const G = F.slice(Math.floor(i * F.length / n), Math.floor((i + 1) * F.length / n)), o = Math.min(...G.map(f => f[2])) - 2, u = Math.max(...G.map(f => f[3])) + 3, k = m.c.width / m.b, z = leinwand(Math.round(st.breit * k), Math.ceil((u - o) * M.k * k)), x = z.getContext("2d"); x.setTransform(k, 0, 0, k, 0, -(M.y0 + o * M.k) * k); x.beginPath(); for (const f of G) x.rect(M.x0 + (f[0] - 2) * M.k, M.y0 + (f[2] - 2) * M.k, (f[1] - f[0] + 4) * M.k, (f[3] - f[2] + 5) * M.k); x.clip(); x.drawImage(m.fels, m.x, m.y, m.b, m.h); st.schichten.push({ c: z, y: M.y0 + o * M.k, h: (u - o) * M.k, fuss: M.y0 + G.reduce((s, f) => s + f[3], 0) / G.length * M.k }); yield; } }
+    /* Felsen, Latschen und Bäume, hinter denen Tiere verschwinden (st.davor) */
+    st.felsbild = m.fels && { c: m.fels, x: m.x, y: m.y, b: m.b, h: m.h };
   }
   /* unterster Streifen: dahinter verschwinden Tiere ganz vorn */
   const o = Math.floor(Math.min(...Array.from({ length: 30 }, (_, i) => st.boden(i / 29 * st.breit)))) - 4, h = st.hoch - o, v = leinwand(Math.round(st.breit * dpr), Math.round(h * dpr)), x = v.getContext("2d"); x.setTransform(dpr, 0, 0, dpr, 0, -o * dpr); x.beginPath(); x.moveTo(-5, st.hoch); for (let i = -5; i <= st.breit + 6; i += 3) x.lineTo(i, st.boden(i) - (rausch(i / 2.3, 5) * 5 * st.s)); x.lineTo(st.breit + 6, st.hoch); x.closePath(); x.clip(); if (m) x.drawImage(m.c, m.x, m.y, m.b, m.h); M.vorn = v; M.vornH = h;
