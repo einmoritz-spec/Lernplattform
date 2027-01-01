@@ -119,12 +119,13 @@ const LRM = [
 ];
 /* Bücher mit eigenen Steckbriefen: Quellenangabe auf dem Blatt */
 const WERKE = { tpw: "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023", wfd: "H. Haag, Was fliegt denn da?, Kosmos 2022",
-  wbl: "Was blüht denn da?, Kindernaturführer, Kosmos 2022", wba: "Welcher Baum ist das?, Kindernaturführer, Kosmos", wes: "K. Hecker, Welche essbare Pflanze ist das?, Kosmos 2024" };
+  wbl: "Was blüht denn da?, Kindernaturführer, Kosmos 2022", wba: "Welcher Baum ist das?, Kindernaturführer, Kosmos", wes: "K. Hecker, Welche essbare Pflanze ist das?, Kosmos 2024",
+  wpi: "B. Oftring, Welcher Pilz ist das?, Kosmos 2022", wst: "R. Hochleitner, Welcher Stein ist das?, Kosmos 2023" };
 const FELD_REIHE = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Alltag", "Herkunft", "Achtung"];
-const FELD_REIHE_BUCH = ["Größe", "Aussehen", "Stimme", "Lebt", "Wächst", "Nest", "Frisst", "Blätter", "Blüte", "Blüht", "Früchte", "Sammelzeit", "Verwenden", "Alltag", "Zu sehen", "Herkunft", "Achtung", "Vorsicht"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
-const FELD_STD = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Blätter", "Früchte", "Blüht", "Sammelzeit", "Verwenden", "Vorsicht"];
-const FELD_STD_GROSS = ["Alltag", "Stimme", "Nest", "Zu sehen"];   // in Büchern zusätzlich, wenn eine Karte die Seite füllt (Alltag auch bei zwei)
-const istZeichnung = f => /^Zeichnung/.test(f?.foto || "");
+const FELD_REIHE_BUCH = ["Größe", "Härte", "Strichfarbe", "Aussehen", "Besteht aus", "Zeit", "Geruch", "Stimme", "Lebt", "Lebensweise", "Wächst", "Entsteht", "Fundorte", "Nest", "Frisst", "Blätter", "Blüte", "Blüht", "Früchte", "Sammelzeit", "Verwenden", "Alltag", "Zu sehen", "Zu finden", "Partner", "Heute", "Verwendung", "Schutz", "Speisepilz", "Herkunft", "Achtung", "Vorsicht"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
+const FELD_STD = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Blätter", "Früchte", "Blüht", "Sammelzeit", "Verwenden", "Vorsicht", "Härte", "Besteht aus", "Zeit", "Lebensweise", "Entsteht", "Verwendung", "Speisepilz"];
+const FELD_STD_GROSS = ["Alltag", "Stimme", "Nest", "Zu sehen", "Strichfarbe", "Fundorte", "Heute", "Geruch", "Partner", "Zu finden", "Schutz"];   // in Büchern zusätzlich, wenn eine Karte die Seite füllt (Alltag auch bei zwei)
+const istZeichnung = f => /^Zeichnung/.test(f?.foto || ""), stehtFrei = f => f?.frei || istZeichnung(f);   // freigestellt: ohne grauen Kasten
 const WUSST = "Wusstest du";
 let KID = 0;
 
@@ -136,11 +137,11 @@ const tpwDaten = () => AB.artDaten;
 function kModell(s, d, ps) {
   const t = tpwDaten().get(s.id) || {};
   const alle = (t.bilder?.length ? t.bilder : (s.bilder || []).map((b, i) => { const m = (s.masse || [])[i] || []; return { src: "bilder/" + b, foto: (s.fotos || [])[i] || "", b: m[0], h: m[1] }; }))
-    .map(b => ({ src: b.src.startsWith("bilder/") ? b.src : "bilder/" + b.src, r: b.b && b.h ? b.b / b.h : 16 / 9, foto: b.foto || "" }));
+    .map(b => ({ src: b.src.startsWith("bilder/") ? b.src : "bilder/" + b.src, r: b.b && b.h ? b.b / b.h : 16 / 9, foto: b.foto || "", frei: b.frei }));
   const w = String(d.foto || "auto");
   let fotos = alle.slice(0, 2);
   if (w === "1") fotos = alle.slice(0, 1); else if (w === "2") fotos = alle.slice(1, 2).length ? alle.slice(1, 2) : alle.slice(0, 1);
-  else if (w === "auto" && (ps === 2 || (ps === 4 && istZeichnung(alle[0])))) fotos = alle.slice(0, 1);
+  else if (w === "auto" && (ps === 2 || (ps === 4 && stehtFrei(alle[0])))) fotos = alle.slice(0, 1);
   const f = new Map((s.felder || []).filter(x => x[1]).map(x => [x[0], x[1]]));
   const wu = s.text || f.get(WUSST) || ""; f.delete(WUSST);
   return { id: s.id, name: s.name, art: /^(der|die|das)$/i.test(s.art || "") ? s.art.toLowerCase() : (s.art || ""), latein: s.latein || "", lr: s.lr || t.lr || [], fotos, f, wusst: wu,
@@ -149,6 +150,7 @@ function kModell(s, d, ps) {
 /* Was soll im Malrahmen („Ohne Foto“) stehen? Freie Steckbriefe kennen ihre Gruppe nur als Wort (z. B. „Laubbäume“, „Landtechnik“). */
 function kMotiv(s) {
   if (s.gruppe === "Pflanzen") return "Male die Pflanze.";
+  if (/^(Pilze|Mineralien|Edelsteine|Gesteine|Fossilien)$/.test(s.gruppe)) return "Male ein Bild dazu.";
   if (s.werk) return "Male das Tier.";
   const g = s.gruppe || "";
   if (/lebensmittel|getränk|süß|eiweiß|technik|pilz/i.test(g)) return "Male ein Bild dazu.";
@@ -327,7 +329,7 @@ function kFotoRoh(cd, bb, x, y, w, h, P, oben) {
     else { s += txt(bx + bw / 2, by + bh / 2 + P.fs * PT * (u ? -.1 : .3), mt, o); if (u) s += AB.uebersetzungSvg(u, { x0: bx + 2, y0: by + bh / 2 + P.fs * PT * .25, w: bw - 4, size: P.fs * .75, farbe: "#b3bdb7", code: P.sprache.code, mitte: true }).svg; }
     return s;
   }
-  if (bb.w < w * .92 && !cd.zeichnung && !istZeichnung(bb.items[0]?.f)) s += S.rect(x, y, w, h, { fill: KPANEL, farbe: "none", rx: 1.8 });   /* Zeichnungen stehen frei auf Weiß */
+  if (bb.w < w * .92 && !cd.zeichnung && !stehtFrei(bb.items[0]?.f)) s += S.rect(x, y, w, h, { fill: KPANEL, farbe: "none", rx: 1.8 });   /* Zeichnungen stehen frei auf Weiß */
   const ox = x + (w - bb.w) / 2, oy = oben ? y : y + (h - bb.h) / 2;
   for (const it of bb.items) s += kBildSvg(it, ox + it.x, oy + it.y);
   if (!P.quelle) {

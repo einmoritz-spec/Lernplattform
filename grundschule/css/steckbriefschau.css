@@ -8,6 +8,10 @@ html.artv-auf{overflow:hidden}
 [data-lr=O]{--g1:#fbf6e0;--g2:#ecdfae}
 [data-lr=A]{--g1:#eaf5f8;--g2:#bedbe5}
 [data-lr=M]{--g1:#e8f2f8;--g2:#b5cfe2}
+[data-lr=mi]{--g1:#f2f3f7;--g2:#cdd3e0}
+[data-lr=ed]{--g1:#f7f1f6;--g2:#dccbdc}
+[data-lr=ge]{--g1:#f5f2ec;--g2:#d8d0c2}
+[data-lr=fo]{--g1:#faf4e4;--g2:#e7d7b0}
 .arb-bild.frei{background:radial-gradient(circle at 50% 42%,var(--g1),var(--g2))}
 .arb-bild.frei img{object-fit:contain;padding:5px}
 .arb-rahmen.gross .arb-chips{order:3;flex-basis:100%}
@@ -55,11 +59,18 @@ html.artv-auf{overflow:hidden}
 .artv-monate i{font-style:normal;text-align:center;font-size:.74em;font-weight:800;line-height:2.1;border-radius:5px;background:var(--flaeche);color:var(--hell)}
 .artv-monate .an{background:#2f8a5b;color:#fff}
 .artv-monate .jetzt{box-shadow:0 0 0 2px var(--karte),0 0 0 4px #e0a11b}
+.artv-haerte{grid-template-columns:repeat(10,1fr)}
+.artv-haerte .an{background:#55698a}
+.artv-marken .nur{padding-left:11px}
+.artv .artv-strich{width:100%;height:2.1em;margin:auto 0 0;border-radius:6px;background:#f3f1ec;box-shadow:inset 0 0 0 1px rgba(40,40,40,.16)}
+.artv .artv-strich.dunkel{background:#34373d}
+.artv-strich path{fill:none;stroke-width:5;stroke-linecap:round;opacity:.9}
 .artv-mass{position:relative;padding-top:3.9em;margin-top:.2em}
 .artv-mass span{position:absolute;top:0;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;width:3em}
 .artv-mass span img{height:1.9em;max-width:2.6em;object-fit:contain}
 .artv-mass em{font-style:normal;font-size:.66em;font-weight:700;line-height:1.5;color:var(--grau);white-space:nowrap}
 .artv-mass span:after{content:"";width:1px;height:1.15em;background:var(--hell);opacity:.6}
+.artv-mass .rand em{transform:translateX(-22%)}
 .artv-mass .selbst em{color:var(--gr)}
 .artv-mass b{display:block;height:.62em;border-radius:1em;background:var(--flaeche);overflow:hidden}
 .artv-mass b i{display:block;height:100%;border-radius:1em;background:#2f8a5b}
@@ -79,6 +90,7 @@ html.artv-auf{overflow:hidden}
 .artv-mehr .artv-felder{margin-top:.6em;font-size:.94em}
 .artv-mehr p{margin:.3em 0;font-size:.94em}
 .artv-seite{display:inline-block;margin-top:1em;font-size:.84em;font-weight:700;color:var(--grau);text-decoration:underline;text-decoration-color:var(--linie);text-underline-offset:3px}
+.artv-hinweis{margin:.9em 0 0;font-size:.84em;color:var(--grau)}
 .artv-seite.klein{margin:0;white-space:nowrap}
 .artv-seite:hover{color:var(--tinte)}
 /* Fuß */
@@ -127,9 +139,17 @@ html.artv-auf{overflow:hidden}
 }
 html.gs-dunkel .artv{--gr:#7cc7a1}
 html.gs-dunkel .artv,html.gs-dunkel .arb-bild.frei{--g1:#dfe5dc;--g2:#a9b6a4}
+html.gs-dunkel :is([data-lr=mi],[data-lr=ge]){--g1:#dddfe5!important;--g2:#a4abba!important}
+html.gs-dunkel [data-lr=ed]{--g1:#e6dde5!important;--g2:#b8a5b8!important}
+html.gs-dunkel [data-lr=fo]{--g1:#e8e0d3!important;--g2:#bba98e!important}
 html.gs-dunkel .artv-tun .arb-los{background:#1f6b4b}
 html.gs-dunkel .artv-daumen button.an{box-shadow:0 0 0 3px #145a3e}
 html.gs-dunkel .artv-mass span img{background:#d9dde2;border-radius:6px;padding:2px}
 html.gs-dunkel .artv-streifen img{background:#c9d0c6;border-radius:7px;padding:2px}
 @media (prefers-reduced-motion:reduce){.artv,.artv-buehne figure img{animation:none}}
 @media print{.artv{display:none}}
+/* Buchfotos in den Sachinfos (Pilze, Steine): nebeneinander, Bildunterschrift so breit wie das Bild */
+figure.bild:has(img[src*="/sach-"]){display:inline-block;vertical-align:top;width:min-content;margin:10px 18px 12px 0}
+figure.bild img[src*="/sach-"]{display:block;height:200px;width:auto;max-width:none;border-radius:10px}
+figure.bild:has(img[src*="/sach-"]) figcaption{text-align:left;line-height:1.4}
+@media (max-width:620px){figure.bild:has(img[src*="/sach-"]){display:block;width:auto;margin-right:0}figure.bild img[src*="/sach-"]{height:auto;max-width:100%}}

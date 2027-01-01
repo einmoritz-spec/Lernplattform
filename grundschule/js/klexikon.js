@@ -53,6 +53,7 @@ const THEMEN = {
   "sachunterricht/wasser": "Wasser|Wasserkreislauf|Eis|Flüssigkeit|Gas|Regen|Wolke|Grundwasser|Trinkwasser|Kläranlage|Brunnen|Meer",
   "sachunterricht/luft": "Luft|Sauerstoff|Stickstoff|Wind|Atmosphäre|Atmung|Lunge|Vakuum|Fallschirm|Flugzeug|Ballon|Windrad",
   "sachunterricht/schwimmen-sinken": "Schiff|Unterseeboot|Archimedes|Schwimmen|Wasser|Eisberg|Holz|Hafen|Titanic",
+  "sachunterricht/steine": "Gestein|Mineral|Kristall|Edelstein|Diamant|Fossil|Dinosaurier|Vulkan|Kalk|Sand|Kohle|Erosion",
   "sachunterricht/magnetismus": "Magnet|Kompass|Eisen|Metall|Nordpol|Südpol|Magnetschwebebahn|Elektrizität",
   "sachunterricht/stoffe": "Holz|Metall|Glas|Kunststoff|Papier|Gummi|Leder|Wolle|Keramik|Eisen|Textilie|Rohstoff",
   "sachunterricht/schall": "Schall|Ohr|Laut|Lärm|Echo|Stimme|Musikinstrument|Glocke|Trommel|Gebärdensprache",

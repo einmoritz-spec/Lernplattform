@@ -43,7 +43,7 @@ const WUSST = "Wusstest du";
 const FIBEL_ZU = { Forelle: "tpw-bachforelle" };
 
 /* ---------- Daten ---------- */
-const REIHE = ["Säugetiere", "Vögel", "Reptilien und Amphibien", "Fische", "Insekten", "Spinnen, Asseln, Tausendfüßer", "Schnecken und Würmer", "Wirbellose", "Blumen und Kräuter", "Essbare Wildpflanzen", "Bäume und Sträucher", "Farne und Moose", "Pflanzen", "Pilze"];
+const REIHE = ["Säugetiere", "Vögel", "Reptilien und Amphibien", "Fische", "Insekten", "Spinnen, Asseln, Tausendfüßer", "Schnecken und Würmer", "Wirbellose", "Blumen und Kräuter", "Essbare Wildpflanzen", "Bäume und Sträucher", "Farne und Moose", "Pflanzen", "Pilze", "Mineralien", "Edelsteine", "Gesteine", "Fossilien"];
 const rang = g => (REIHE.indexOf(g) + 1) || 99;
 const latKurz = s => norm(s).replace(/[×.,]/g, " ").split(/\s+/).filter(Boolean).slice(0, 2).join(" ");
 const cache = {};
@@ -121,7 +121,7 @@ function bildHtml(a, gross) {
   if (a.frei && bl[0]?.foto) return `<span class="arb-bild foto">${einBild(bl[0], 4 / 3)}</span>`;
   if (a.frei) return bl.length ? `<span class="arb-bild zeichnung">${bl.slice(0, 1).map(b => `<img src="${esc(kleinBild(b.src))}" alt="" loading="lazy">`).join("")}</span>` : `<span class="arb-bild leer"></span>`;
   if (!bl.length) { const f = a.fibel?.[0]?.bilder?.[0]; return f ? `<span class="arb-bild zeichnung"><img src="${esc(kleinBild("bilder/" + f))}" alt="" loading="lazy"></span>` : `<span class="arb-bild leer"></span>`; }
-  if (/^Zeichnung/.test(bl[0].foto || "")) return `<span class="arb-bild frei" data-lr="${esc(a.lr[0] || "")}"><img src="${esc(kleinBild(bl[0].src))}" alt="" loading="lazy"></span>`;   // freigestellt auf ruhigem Grund
+  if (Steckbriefschau.freigestellt(bl[0])) return `<span class="arb-bild frei" data-lr="${esc(Steckbriefschau.grund(a))}"><img src="${esc(kleinBild(bl[0].src))}" alt="" loading="lazy"></span>`;   // freigestellt auf ruhigem Grund
   const q = b => b.b && b.h ? b.b / b.h : RAHMEN;
   if (bl.length >= 2 && q(bl[0]) < 1.25 && q(bl[1]) < 1.25)
     return `<span class="arb-bild paar">${bl.slice(0, 2).map(b => einBild(b, RAHMEN / 2)).join("")}</span>`;
@@ -165,11 +165,12 @@ function init(el) {
         .sort((x, y) => (y.kern - x.kern) || x.i - y.i);
     };
     const zeit = window.Steckbriefschau?.zeitVon(basisListe[0]) || {};   // Worte der Monatsleiste je Buch
-    const wort = n => frei ? (n === 1 ? "1 Steckbrief" : n + " Steckbriefe") : (n === 1 ? "1 Art" : n + " Arten");
+    const stein = !frei && window.Steckbriefschau?.stein(basisListe[0]);   // Steine sind keine Arten
+    const wort = n => frei || stein ? (n === 1 ? "1 Steckbrief" : n + " Steckbriefe") : (n === 1 ? "1 Art" : n + " Arten");
     el.innerHTML = `<div class="arb-rahmen${frei ? " schlank" : schau ? " gross" : ""}">
       ${frei ? "" : `<nav class="arb-nav"></nav>`}
       <div class="arb-mitte">
-        <div class="arb-leiste"><label class="arb-suche"${frei ? ` data-tip="Suchen"` : ""}>${IC.suche}<input type="search" placeholder="${frei ? "Suchen" : "Art suchen"}" aria-label="Suchen"></label><div class="arb-chips"></div><span class="arb-zahl"></span></div>
+        <div class="arb-leiste"><label class="arb-suche"${frei ? ` data-tip="Suchen"` : ""}>${IC.suche}<input type="search" placeholder="${frei ? "Suchen" : stein ? "Stein suchen" : "Art suchen"}" aria-label="Suchen"></label><div class="arb-chips"></div><span class="arb-zahl"></span></div>
         <div class="arb-raster" tabindex="-1"></div>
         <div class="arb-wahl" hidden></div>
       </div>
@@ -200,7 +201,7 @@ function init(el) {
       const lrDa = Object.entries(LR).filter(([k]) => (!basis.lebensraum || basis.lebensraum.split(",").includes(k)) && basisListe.some(a => a.lr.includes(k)));
       if (lrDa.length > 1) h += lrDa
         .map(([k, [n, ic]]) => `<button class="arb-chip lr-${k} ${Zs.lr.has(k) ? "an" : ""}" data-lr="${k}">${IC[ic]}${n}</button>`).join("");
-      if (basisListe.some(a => a.kern)) h += `<button class="arb-chip ${Zs.kern ? "an" : ""}" data-kern="1" data-tip="Arten, die Kinder bei uns gut beobachten können">${IC.stern}Häufig</button>`;
+      if (basisListe.some(a => a.kern)) h += `<button class="arb-chip ${Zs.kern ? "an" : ""}" data-kern="1" data-tip="${stein ? "Steine und Fossilien, die viele Kinder schon kennen" : "Arten, die Kinder bei uns gut beobachten können"}">${IC.stern}${stein ? "Bekannt" : "Häufig"}</button>`;
       if (basisListe.some(a => a.monate && !(a.monate[0] === 1 && a.monate[1] === 12))) h += `<button class="arb-chip ${Zs.jetzt ? "an" : ""}" data-jetzt="1" data-tip="${zeit.tip}">${IC.jetzt}${zeit.jetzt}</button>`;
       const l = basisListe.filter(a => (!Zs.gruppe || a.gruppe === Zs.gruppe));
       if ((Zs.gruppe === "Pflanzen" || l.every(a => a.gruppe === "Pflanzen")) && l.some(a => a.bluete)) h += `<span class="arb-trenn"></span>` + BLUETE.map(([k, n, f]) => `<button class="arb-chip farbe ${Zs.farbe.has(k) ? "an" : ""}" data-farbe="${k}" data-tip="Blütenfarbe ${n}"><i style="background:${f}"></i></button>`).join("");
@@ -219,7 +220,7 @@ function init(el) {
       raster.innerHTML = liste.length ? liste.slice(0, bis).map(a => `<div class="arb-k ${Zs.akt === a ? "akt" : ""} ${Zs.wahl.has(a.id) ? "gew" : ""}" data-id="${esc(a.id)}" data-zk="art:${esc(a.id)}" data-zk-name="${esc(a.name)}" role="button" tabindex="0">
           ${bildHtml(a)}<button class="arb-haken" data-tip="Auswählen" aria-label="Auswählen">${IC.haken}</button>
           ${a.lr.length || a.giftig ? `<span class="arb-lr">${a.giftig ? `<i class="giftig" data-tip="${esc(a.giftig)}">${Steckbriefschau.GIFT}</i>` : ""}${a.lr.map(x => `<i class="lr-${x}" data-tip="${LR[x][0]}">${IC[LR[x][1]]}</i>`).join("")}</span>` : ""}
-          <b>${frei && a.art && !/^(der|die|das)$/i.test(a.art) ? `<small>${esc(a.art)}</small> ` : ""}${esc(a.name)}</b></div>`).join("") + (bis < liste.length ? `<button class="arb-mehr">Weitere zeigen<small>${bis} von ${liste.length}</small></button>` : "") : `<div class="arb-nix">${frei ? "Nichts gefunden." : "Keine Art gefunden."}</div>`;
+          <b>${frei && a.art && !/^(der|die|das)$/i.test(a.art) ? `<small>${esc(a.art)}</small> ` : ""}${esc(a.name)}</b></div>`).join("") + (bis < liste.length ? `<button class="arb-mehr">Weitere zeigen<small>${bis} von ${liste.length}</small></button>` : "") : `<div class="arb-nix">${frei ? "Nichts gefunden." : stein ? "Kein Stein gefunden." : "Keine Art gefunden."}</div>`;
     }
     function zeichneWahl() {
       wahl.hidden = !Zs.wahl.size;
@@ -430,7 +431,7 @@ new MutationObserver(m => {
 }).observe(document.body, { childList: true, subtree: true });
 
 /* Für die Suche: alle Arten eines Werks mit Ziel-Thema */
-const SUCH_BUECHER = { wfd: "voegel", wbl: "wiese", wba: "baeume", wes: "schulgarten/kraeuter-wildpflanzen" };   // Buch: Thema mit seinem Arten-Browser (ohne Fach: Sachunterricht)
+const SUCH_BUECHER = { wpi: "wald", wst: "steine", wfd: "voegel", wbl: "wiese", wba: "baeume", wes: "schulgarten/kraeuter-wildpflanzen" };   // Buch: Thema mit seinem Arten-Browser (ohne Fach: Sachunterricht)
 async function suchListe() {
   const [w, ...b] = await Promise.all([laden("tpw"), ...Object.keys(SUCH_BUECHER).map(k => laden(k).catch(() => ({ arten: [] })))]);
   return [...wasserListe(w), ...Object.values(SUCH_BUECHER).flatMap((thema, i) => b[i].arten.filter(a => !a.nurFibel).map(a => ({ a, thema, text: a.felder.map(f => f[1]).join(" ") })))];

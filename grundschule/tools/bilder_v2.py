@@ -1784,6 +1784,19 @@ def schwimmen():
     return o
 
 
+@bild("sachunterricht/steine")
+def steine():
+    o = schatten(150, 178, 126, 7)
+    o += form("M28 174 C20 142 40 116 74 114 C106 112 124 138 118 170 C116 178 36 182 28 174 Z", "#cbd5e1", "#94a3b8", dx=-4, dy=-3, sw=2.4)
+    for x, y in [(50, 140), (68, 128), (86, 142), (60, 160), (98, 158), (80, 166), (44, 158)]:
+        o += C(x, y, 2.6, "#64748b", None, 0)
+    o += form("M112 176 C104 120 136 78 184 78 C232 78 252 124 242 176 Z", "#c8874a", "#a8703a", dx=-4, dy=-2, sw=2.6)
+    o += kreis(178, 130, 36, "#f1d3a0", sw=2.4, hl=False)
+    o += P("M" + " L".join(f"{178 + 35*.983**k*math.cos(-.3 + k*.16):.1f} {130 + 35*.983**k*math.sin(-.3 + k*.16):.1f}" for k in range(150)), "none", "#a86f35", 3)
+    o += form("M246 176 L246 146 L256 128 L266 146 L266 176 Z", "#b99be8", "#8257c4", dx=-3, dy=0, sw=2.4) + form("M262 176 L262 158 L270 146 L278 158 L278 176 Z", "#d3c1f3", "#9c76d8", dx=-2, dy=0, sw=2.2)
+    return o
+
+
 @bild("sachunterricht/stoffe")
 def stoffe():
     o = schatten(150, 176, 130, 7)

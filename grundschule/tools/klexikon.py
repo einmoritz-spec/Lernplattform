@@ -54,7 +54,7 @@ def main():
     themen = dict(re.findall(r'^  "([a-z]+/[a-z0-9-]+)": "([^"]+)",$', js, re.M))
     index = {f"{t['fach']}/{t['id']}" for t in json.loads((ORT / "daten/index.json").read_text())}
     fehler = [f"kein Thema: {k}" for k in themen if k not in index]
-    tiere = {a["kx"] for p in (ORT / "daten/arten").glob("*.json") for a in json.loads(p.read_text())["arten"] if a.get("kx")}   # Artikel in der Großansicht der Tiere
+    tiere = {a["kx"] for p in (ORT / "daten/arten").glob("*.json") for a in json.loads(p.read_text()).get("arten", []) if a.get("kx")}   # Artikel in der Großansicht der Tiere
     namen = sorted({x for v in themen.values() for x in v.split("|")} | tiere)
     eigene = {b["name"]: b["url"] for q in hole(list="allimages", ailimit=500, aiprop="url") for b in q["allimages"]}
     stapel = [namen[i:i + 20] for i in range(0, len(namen), 20)]
