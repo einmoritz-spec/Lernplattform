@@ -315,6 +315,8 @@
       "326": 326
     },
     "pdf": "buecher/tpw.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
     "apa": {
       "autoren": [
         "Gretler, T."
