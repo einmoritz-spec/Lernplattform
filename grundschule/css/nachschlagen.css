@@ -1,0 +1,93 @@
+/* „Nachschlagen“ (js/nachschlagen.js): links die Liste, rechts der Eintrag; am Handy nacheinander */
+.na-kopf{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.na-kopf h1{margin:0;font-size:26px;font-weight:800;line-height:1.25}
+.na-such{flex:1 1 300px;display:flex;align-items:center;gap:10px;height:48px;max-width:560px;margin-left:auto;padding:0 16px;border-radius:13px;background:var(--karte);border:1.5px solid var(--linie);color:var(--grau)}
+.na-such:focus-within{border-color:var(--akzent)}
+.na svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.na-such svg{width:20px;height:20px;flex:none}
+.na-such input{flex:1;min-width:0;border:0;outline:0;background:none;font:600 16px Nunito,sans-serif;color:var(--tinte)}
+.na-teile{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+.na-teile a{display:flex;align-items:center;min-height:38px;padding:0 15px;border-radius:99px;background:var(--flaeche);color:var(--grau);font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap}
+.na-teile a:hover{color:var(--tinte)}
+.na-teile a.an{background:var(--akzent-hell);color:var(--akzent-text,var(--akzent))}
+.na-flaeche{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px;align-items:start}
+.na.breit .na-flaeche{display:block}.na.breit .na-liste{display:none}
+.na-liste,.na-eintrag{border-radius:16px;background:var(--karte);box-shadow:var(--schatten)}
+.na-liste{position:relative;height:min(660px,calc(100vh - 250px));min-height:340px;overflow-y:auto;padding:12px;overscroll-behavior:contain}
+.na-eintrag{min-width:0;padding:26px 30px}
+.na-abc{display:grid;grid-template-columns:repeat(9,1fr);gap:2px;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--linie)}
+.na-abc button{height:30px;border:0;border-radius:8px;background:none;color:var(--grau);font:700 14px Nunito,sans-serif;cursor:pointer}
+.na-abc button:hover{background:var(--flaeche);color:var(--tinte)}
+.na-abc button.an{background:var(--akzent);color:#fff}
+.na-liste h3{margin:14px 10px 4px;font-size:13px;font-weight:800;color:var(--grau)}
+.na-liste h3:first-child{margin-top:4px}
+.na-z{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 5px;padding:7px 10px;border-radius:9px;color:var(--tinte);font-size:15.5px;font-weight:600;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
+.na-z:hover{background:var(--flaeche)}
+.na-z.an{background:var(--akzent-hell)}
+.na-z small{flex-basis:100%;color:var(--grau);font-size:13px}
+.na-punkt{align-self:center;width:7px;height:7px;margin-left:3px;border-radius:50%;background:var(--akzent)}
+/* Artikel wie auf den Begriffskarten: der blau, die rot, das grün */
+.na-art{font-style:normal;font-weight:700}.na-art.der{color:#2d6cdf}.na-art.die{color:#d8383d}.na-art.das{color:#1b8a4b}
+html.gs-dunkel .na-art.der{color:#86b0ff}html.gs-dunkel .na-art.die{color:#ff9094}html.gs-dunkel .na-art.das{color:#6fd199}
+.na-eintrag header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.na-eintrag h2{margin:0;font-size:25px;font-weight:800;line-height:1.25;overflow-wrap:anywhere}
+.na-eintrag h2.na-wort{font-size:38px}
+.na-wort small{font-size:.5em;color:var(--grau)}
+.na-unter{margin:4px 0 0;color:var(--grau);font-size:15px}
+.na-mit.bild{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:26px;align-items:start}
+.na-eintrag dl{margin:20px 0 0}
+.na-r{margin-bottom:16px}
+.na-r dt{margin-bottom:4px;color:var(--grau);font-size:13.5px;font-weight:700}
+.na-r dd{display:flex;flex-wrap:wrap;gap:6px;margin:0;font-size:19px;font-weight:600;line-height:1.4}
+.na-silben{letter-spacing:.02em}.na-silben i{margin:0 5px;color:var(--akzent);font-style:normal;font-weight:400}
+.na-chip,.na-wolke>*{padding:5px 12px;border-radius:10px;background:var(--flaeche);color:var(--tinte);font-size:15.5px;font-weight:600;text-decoration:none}
+.na-wolke{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.na-wolke>*{padding:8px 15px;font-size:18px}
+.na-chip:hover,.na-wolke a:hover{background:var(--akzent-hell)}
+.na-bilder{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
+.na-bilder.breit{display:block;max-width:760px}
+.na-bild{min-width:0;margin:0}
+/* die Zeichnungen sind freigestellt und gehören auf Papier: auch im dunklen Design heller Grund */
+.na-bf{position:relative;display:flex;align-items:center;justify-content:center;padding:16px;border-radius:14px;background:#f6f1e6}
+.na-bf img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain}
+.na-bild.klein .na-bf img,.na-galerie .na-bf img{height:150px}
+.na-bilder.breit .na-bf{padding:0;background:#fff;overflow:hidden}.na-bilder.breit .na-bf img{max-height:460px}
+.na-bild figcaption{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin-top:7px;font-size:14.5px;font-weight:700}
+.na-bild figcaption a:first-child:not(.quelle){color:var(--tinte);text-decoration:none}
+.na-bild figcaption a:first-child:not(.quelle):hover{text-decoration:underline}
+.na-galerie{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:22px 18px;margin-top:20px}
+.na-text{max-width:68ch;margin:16px 0 0;font-size:18px;line-height:1.6}
+.na-bsp{max-width:72ch;margin:16px 0 0;padding:14px 18px;border-radius:12px;background:var(--flaeche);font-size:18px;line-height:1.65}
+.na-wa{color:var(--w)}html.gs-dunkel .na-wa{color:color-mix(in srgb,var(--w) 55%,#fff)}
+.na-eintrag footer{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:24px}
+.na-eintrag footer[hidden]{display:none}
+.na-eintrag footer .knopf{min-height:42px;height:auto;padding:8px 16px;font-size:15px;text-decoration:none}
+.na-rein{background:var(--akzent);color:#fff}.na-rein:hover{background:var(--akzent);color:#fff;filter:brightness(1.06)}
+.na-rein.an{background:var(--akzent-hell);color:var(--akzent-text,var(--akzent))}
+.na-eintrag .na-fest{position:sticky;bottom:12px;padding:10px 14px;border-radius:14px;background:var(--karte);box-shadow:0 0 0 1px var(--linie),0 8px 26px rgba(20,28,44,.18)}
+.na-tab{margin-top:16px}.na-tab table{width:100%;border-collapse:collapse;font-size:16.5px}
+.na-tab th{padding:8px 10px;border-bottom:2px solid var(--linie);color:var(--grau);font-size:13.5px;text-align:left}
+.na-tab td{padding:9px 10px;border-bottom:1px solid var(--linie)}
+.na-tab tr[data-verb]{cursor:pointer}.na-tab tr[data-verb]:hover{background:var(--flaeche)}.na-tab tr.an{background:var(--akzent-hell)}
+.na-tab input{width:18px;height:18px;accent-color:var(--akzent);pointer-events:none}
+.na-nur{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.na-nichts{padding:10px;color:var(--grau)}
+.na-zurueck{display:none}
+@media (max-width:860px){
+  .na-mit.bild{display:flex;flex-direction:column-reverse;gap:0}.na-mit.bild>*{width:100%}
+  .na-flaeche{grid-template-columns:240px minmax(0,1fr)}
+}
+@media (max-width:700px){
+  .na-kopf h1{font-size:22px}.na-such{flex-basis:100%;max-width:none}
+  .na-teile{flex-wrap:nowrap;overflow-x:auto;margin:14px -16px;padding:0 16px;scrollbar-width:none}.na-teile a{min-height:42px}
+  .na-flaeche{display:block}
+  .na-liste{height:auto;min-height:0;overflow:visible}.na-z{min-height:42px;align-items:center}
+  .na-abc{grid-template-columns:repeat(7,1fr)}.na-abc button{height:40px;font-size:16px}
+  .na:not(.breit):not(.offen) .na-eintrag,.na.offen:not(.breit) .na-liste{display:none}
+  .na-eintrag{padding:18px 16px}.na-eintrag h2.na-wort{font-size:31px}
+  .na-zurueck{display:inline-flex;align-items:center;gap:5px;min-height:40px;margin:-8px 0 6px -4px;color:var(--grau);font-size:15px;font-weight:700;text-decoration:none}.na-zurueck svg{width:18px;height:18px}
+  .na-galerie{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px 12px}.na-galerie .na-bf img{height:110px}
+  .na-tab thead{display:none}.na-tab table,.na-tab tbody{display:block}
+  .na-tab tr{display:grid;grid-template-columns:34px 1fr;border-bottom:1px solid var(--linie);padding:8px 4px}.na-tab td{display:block;grid-column:2;padding:2px 0;border:0}.na-tab td:first-child{grid-column:1;grid-row:1/span 4;padding-top:5px}
+  .na-tab td[data-k]:not([data-k=""])::before{content:attr(data-k) ": ";color:var(--grau);font-size:13.5px}
+}

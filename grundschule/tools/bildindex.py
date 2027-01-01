@@ -262,9 +262,20 @@ def mathebilder():
             rein(f"bilder/textaufgaben/{t[7]}.webp", titel, g, t[1])
 
 
+def wortbilder():
+    """Zeichnungen aus dem Duden Grundschulwörterbuch (daten/nachschlagen.json gibt es nur in der geschützten Fassung)."""
+    p = DATEN / "nachschlagen.json"
+    if not p.exists():
+        return
+    g = gruppe("duden-wb", "Wortbilder (Duden)", sort=24)
+    for n, wort, titel, *_ in json.loads(p.read_text(encoding="utf-8"))["bilder"]:
+        rein(f"bilder/deutsch/duden/gwb/{n}.webp", titel, g)
+
+
 def main():
     themen()
     steckbriefe()
+    wortbilder()
     mathebilder()
     zeitschriften()
     material()
