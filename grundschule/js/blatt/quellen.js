@@ -96,6 +96,16 @@ AB.quelle({ id: "wst", cover: "Welcher Stein ist das?", fach: "sachunterricht", 
   text: "Kindernaturführer mit 78 Mineralien, Edelsteinen, Gesteinen und Fossilien. Die Steckbriefe mit Fotos stehen im Baustein „Steckbrief“.",
   steckbriefe: ["Welcher Stein ist das?"] });
 
+AB.quelle({ id: "wgv", cover: "Welcher Gartenvogel ist das?", fach: "sachunterricht", farbe: "#b5532e", kurz: "Welcher Gartenvogel ist das?", titel: "Welcher Gartenvogel ist das?",
+  autoren: "Holger Haag", verlag: "Kosmos", jahr: "2024",
+  text: "Kindernaturführer mit 82 Gartenvögeln. 60 davon stehen auch in „Was fliegt denn da?“, die übrigen 22 als eigene Steckbriefe im Baustein „Steckbrief“.",
+  steckbriefe: ["Welcher Gartenvogel ist das?"] });
+
+AB.quelle({ id: "kda", cover: "Was krabbelt denn da?", fach: "sachunterricht", farbe: "#4a86b5", kurz: "Was krabbelt denn da?", titel: "Was krabbelt denn da?",
+  autoren: "Bärbel Oftring", verlag: "Kosmos", jahr: "2022",
+  text: "Kindernaturführer mit 82 Insekten, Spinnen, Asseln und Tausendfüßern. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Was krabbelt denn da?"] });
+
 AB.quelle({ id: "tpf", cover: "Tier- und Pflanzenführer", fach: "sachunterricht", farbe: "#c8763a", kurz: "Tier- und Pflanzenführer", titel: "Tier- und Pflanzenführer",
   autoren: "Anita van Saan, Holger Haag, Bärbel Oftring", verlag: "Kosmos", jahr: "2022",
   text: "Kindernaturführer mit 211 Tieren, Pflanzen und Pilzen aus Stadt, Wiese, Wald und Gewässer. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",

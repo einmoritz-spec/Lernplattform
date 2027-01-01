@@ -5,6 +5,7 @@ html.artv-auf{overflow:hidden}
 [data-lr=W]{--g1:#eef4e9;--g2:#c9dabf}
 [data-lr=G]{--g1:#f5f8e6;--g2:#dbe5b9}
 [data-lr=D]{--g1:#f8f2ea;--g2:#e6d6c4}
+[data-lr=H]{--g1:#f6f1f8;--g2:#dccfe3}
 [data-lr=O]{--g1:#fbf6e0;--g2:#ecdfae}
 [data-lr=A]{--g1:#eaf5f8;--g2:#bedbe5}
 [data-lr=M]{--g1:#e8f2f8;--g2:#b5cfe2}
@@ -13,7 +14,8 @@ html.artv-auf{overflow:hidden}
 [data-lr=ge]{--g1:#f5f2ec;--g2:#d8d0c2}
 [data-lr=fo]{--g1:#faf4e4;--g2:#e7d7b0}
 .arb-bild.frei{background:radial-gradient(circle at 50% 42%,var(--g1),var(--g2))}
-.arb-bild.frei img{object-fit:contain;padding:5px}
+.arb-bild.frei img{object-fit:contain;padding:5px 26px 5px 8px}
+.arb-bild.frei~.arb-lr{flex-flow:column wrap-reverse;max-height:68px;gap:2px}   /* Zeichen am Rand, nicht über dem Kopf des Tiers */
 .arb-rahmen.gross .arb-chips{order:3;flex-basis:100%}
 .arb-rahmen.gross .arb-suche{max-width:320px}
 .artv{--gr:#145a3e;--k:clamp(15px,.55vw + 9.5px,23px);position:fixed;inset:0;z-index:95;display:grid;grid-template:minmax(0,1fr) auto/minmax(0,1fr);background:var(--karte);color:var(--tinte);font-size:var(--k);line-height:1.42;outline:0;animation:artv-ein .18s ease-out}
