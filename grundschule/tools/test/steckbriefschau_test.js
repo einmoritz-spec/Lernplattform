@@ -37,7 +37,7 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
   const mit = async B => {
     const p = await seite(B, true), pruefeB = (was, ok) => pruefe(B.id + " " + was, ok);
     const aus = await p.evaluate(async B => { const aus = [], el = document.querySelector(".artenbrowser"), d = await Artenbrowser.laden(B.id);
-      for (const a of d.arten) { document.querySelector(".artv-zu")?.click(); el._oeffne(a.id); const v = document.querySelector(".artv"), i = v.querySelector("figure img"), f = v.querySelector("figure"), t = v.querySelector(".artv-text");
+      for (const a of d.arten) { document.querySelector(".artv-zu")?.click(); if (!el._oeffne(a.id) && a.nurFibel) continue; const v = document.querySelector(".artv"), i = v.querySelector("figure img"), f = v.querySelector("figure"), t = v.querySelector(".artv-text");
         if (i) { await i.decode().catch(() => aus.push("Bild " + a.name)); if (i.offsetHeight > f.offsetHeight + 1 || i.offsetWidth > f.offsetWidth + 1) aus.push("ragt heraus " + a.name); } else if (!a.fibel) aus.push("ohne Bild " + a.name);
         if (t.scrollWidth > t.clientWidth + 1) aus.push("zu breit " + a.name); }
       return d.arten.length >= B.arten ? aus : ["zu wenige Arten"]; }, B);
@@ -49,6 +49,37 @@ let fehler = 0; const pruefe = (was, ok) => { console.log((ok ? "ok    " : "FEHL
     await p.click(".artv .arb-los"); await p.waitForSelector(".artv .arb-oeffnen", { timeout: 60000 }); await p.click(".artv .arb-oeffnen"); await p.waitForSelector("svg image[href*='" + B.id + "/" + B.art + "']", { timeout: 30000 });
     const s = await p.evaluate(() => [...document.querySelectorAll("svg")].map(x => x.textContent).join(" ")); pruefeB("Arbeitsblatt nennt Buch und Zeichner", B.nennt.every(x => s.includes(x)));
   };
-  await Promise.all(BUECHER.flatMap(B => [ohne(B), mit(B)]));
+  const ohneNeu = async () => {
+    const p = await seite({ seite: "sachunterricht/insekten-bienen" }, false), r = await p.evaluate(async () => ({
+      neu: await Promise.all(["buecher/oftring-2022-was-krabbelt-denn-da.pdf", "buecher/haag-2024-welcher-gartenvogel-ist-das.pdf", "bilder/sachunterricht/kda/honigbiene.webp", "bilder/sachunterricht/wgv/saatkraehe.webp"].map(async x => (await fetch(x)).status)),
+      arten: (await Promise.all(["kda", "wgv"].map(async w => (await (await fetch(`daten/arten/${w}.json`)).json()).arten.length))).join() }));
+    pruefe("Gartenvogel und Krabbelbuch ohne Code: nichts da " + JSON.stringify(r), r.neu.every(x => x === 404) && r.arten === "0,0");
+  };
+  /* Insektenseite: „Was krabbelt denn da?“; Vogelseite: „Gartenvogel“ mit „Was fliegt denn da?“ zusammengeführt */
+  const krabbelt = async () => {
+    const p = await seite({ seite: "sachunterricht/insekten-bienen" }, true);
+    const aus = await p.evaluate(async () => { const aus = [], el = document.querySelector(".artenbrowser"), d = await Artenbrowser.laden(el.dataset.werk, el.dataset.thema), w = ms => new Promise(r => setTimeout(r, ms));
+      for (const a of d.arten) { document.querySelector(".artv-zu")?.click(); if (!el._oeffne(a.id)) continue; const v = document.querySelector(".artv"), t = v.querySelector(".artv-text"), f = v.querySelector("figure"); if (!v.querySelector("figure img") && !a.nurFibel) aus.push("ohne Bild " + a.name);
+        for (let n = 0; n < a.bilder.length; n++) { if (n) v.querySelectorAll(".artv-daumen button")[n].click(); const i = v.querySelector("figure img"), g = v.querySelector("figure"); await i.decode().catch(() => aus.push("Bild " + a.name)); if (i.offsetHeight > g.offsetHeight + 1 || i.offsetWidth > g.offsetWidth + 1) aus.push("ragt heraus " + a.name + n); }
+        if (t.scrollWidth > t.clientWidth + 1) aus.push("zu breit " + a.name); if (a.kasten2 && !t.querySelector(".k-" + a.kasten2)) aus.push("Warnung fehlt " + a.name); }
+      if (document.querySelector(".artenbrowser").dataset.werk === "kda+tpf" && d.arten.find(a => a.id === "kda-tagpfauenauge").bilder.filter(b => !b.src.includes("insekten-bienen")).length !== 2) aus.push("Bild doppelt");
+      const doppelt = d.arten.map(a => a.latein).filter((l, i, x) => l && x.indexOf(l) !== i); if (doppelt.length) aus.push("doppelt " + doppelt);
+      return d.arten.filter(a => a.id.startsWith("kda-")).length === 82 ? aus : ["nicht 82 Arten"]; });
+    pruefe("Was krabbelt: alle Arten und Bilder in der großen Ansicht " + aus.join(", "), !aus.length);
+    await p.evaluate(() => { document.querySelector(".artv-zu")?.click(); document.querySelector(".artenbrowser")._oeffne("kda-honigbiene"); });
+    await p.click(".artv-seite"); await p.waitForSelector(".pdl-seite canvas", { timeout: 30000 }); pruefe("Was krabbelt: Seite im Buch geht auf", (await p.textContent(".pdl-pop")).includes("S. 56"));
+    await p.keyboard.press("Escape"); await p.waitForSelector(".pdl-pop", { state: "detached" });
+    await p.click(".artv .arb-los"); await p.waitForSelector(".artv .arb-oeffnen", { timeout: 60000 }); await p.click(".artv .arb-oeffnen"); await p.waitForSelector("svg image[href*='kda/honigbiene']", { timeout: 30000 });
+    const s = await p.evaluate(() => [...document.querySelectorAll("svg")].map(x => x.textContent).join(" ")); pruefe("Was krabbelt: Arbeitsblatt nennt Buch und Zeichnerin", s.includes("Was krabbelt denn da?, Kosmos 2022") && s.includes("Marianne Golte-Bechtle"));
+  };
+  const gartenvogel = async () => {
+    const p = await seite({ seite: "sachunterricht/voegel" }, true);
+    const r = await p.evaluate(async () => { const el = document.querySelector(".artenbrowser"), d = await Artenbrowser.laden(el.dataset.werk, el.dataset.thema), a = d.arten.find(x => x.id === "wfd-amsel"), lat = d.arten.map(x => x.latein.split(" ").slice(0, 2).join(" ")).filter(Boolean);
+      const such = (await Artenbrowser.suchListe()).filter(x => x.a.name === "Amsel" && x.thema === "voegel").length;
+      return { werk: el.dataset.werk, buch: d.arten.filter(x => !x.nurFibel).length, doppelt: lat.filter((l, i) => lat.indexOf(l) !== i), weitere: a.weitere.map(w => w.werk).join(), such, neu: d.arten.filter(x => x.werk === "wgv").length }; });
+    pruefe("Gartenvogel: 104 Arten, keine doppelt " + JSON.stringify(r), r.werk.startsWith("wfd+wgv") && r.buch >= 104 && !r.doppelt.length && r.weitere.includes("wgv") && r.such === 1 && r.neu === 22);
+    await p.evaluate(() => document.querySelector(".artenbrowser")._oeffne("wgv-saatkraehe")); await p.click(".artv-seite"); await p.waitForSelector(".pdl-seite canvas", { timeout: 30000 }); pruefe("Gartenvogel: Seite im Buch geht auf", (await p.textContent(".pdl-pop")).includes("S. 85"));
+  };
+  await Promise.all(BUECHER.flatMap(B => [ohne(B), mit(B)]).concat(process.env.BUCH ? [] : [ohneNeu(), krabbelt(), gartenvogel()]));
   await b.close(); server.close(); server.closeAllConnections?.(); console.log(fehler ? fehler + " Fehler" : "alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });

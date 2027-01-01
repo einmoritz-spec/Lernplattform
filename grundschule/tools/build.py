@@ -31,7 +31,7 @@ TITEL_ZU_KEY = {v.lower(): k for k, v in ABSCHNITTE.items()}
 TITEL_ZU_KEY.update({"typische fehlvorstellungen": "fehler", "experimente": "versuche"})
 
 FEHLER = []
-ARTEN_WERKE = ("tpw", "wfd", "tpf", "wbl", "wba", "wes")  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
+ARTEN_WERKE = ("tpw", "wfd", "wgv", "kda", "tpf", "wbl", "wba", "wes")  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
 ARTEN_BROWSER = []      # Werk des Arten-Browsers im gerade gebauten Abschnitt
 ARTEN_FIBEL = {}        # werk -> thema -> Steckbriefe aus Broschüren, die im Browser mit erscheinen
 REZEPTE = []          # alle :::rezept-Blöcke des Portals (für die Rezeptübersicht)
@@ -1376,6 +1376,7 @@ def main():
             "arten": arten, "fibel": ARTEN_FIBEL.get(werk, {})}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"Arten {werk}:", len(arten), "davon ausgearbeitet:", sum(a["fertig"] for a in arten))
         for a in arten:  # auch als Steckbriefe fürs Arbeitsblatt
+            if not any(k != "Wusstest du" for k, _ in a["felder"]): continue   # nur Ergänzung zur selben Art in einem anderen Buch (wgv zu wfd)
             STECK_ALLE.append({"id": a["id"], "thema": werk, "themaTitel": werke.get(werk, {}).get("kurz", werk), "fach": "sachunterricht",
                                "werk": werk, "name": a["name"], "art": a["art"], "latein": a["latein"], "gruppe": a["gruppe"],
                                "bilder": [b["src"][len("bilder/"):] for b in a["bilder"]], "fotos": [b["foto"] for b in a["bilder"]],
