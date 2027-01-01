@@ -2,7 +2,8 @@
    mit Größenvergleich, Monatsleiste und farbigem Kasten, unten der Streifen der übrigen Arten.
    Aufruf aus dem Arten-Browser (js/artenbrowser.js):
      Steckbriefschau.auf(art, { liste, d, werk, knopf, wahl: Set, aktiv, waehlen(a), blatt([ids], leiste), zu() })
-   Zusätzliche Angaben einer Art (tools/build.py, ARTEN_META): monate [von, bis], cm [von, bis], kasten. */
+   Zusätzliche Angaben einer Art (tools/build.py, ARTEN_META): monate [von, bis], cm [von, bis], kasten,
+   kasten2 (zweiter Kasten darüber, Text im Feld „Vorsicht“), giftig („Giftig“, „Sehr giftig“ …: Marke mit Totenkopf). */
 window.Steckbriefschau = (() => {
 "use strict";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -11,12 +12,32 @@ const KASTEN = {
   erstaunlich: ["Erstaunlich", '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'],
   wichtig: ["Gut zu wissen", '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3z"/>'],
   genau: ["Schau genau", '<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/>'],
+  fingerweg: ["Finger weg", '<path d="M12 3.5 21.5 20h-19z"/><path d="M12 10v4.5M12 17.2v.1"/>'],
+  verwechseln: ["Nicht verwechseln", '<circle cx="8.5" cy="12" r="5.5"/><circle cx="15.5" cy="12" r="5.5"/>'],
   mitmachen: ["Mach mit", '<path d="M8 11V5.5a1.5 1.5 0 0 1 3 0V11m0-6.5a1.5 1.5 0 0 1 3 0V11m0-4.5a1.5 1.5 0 0 1 3 0V14c0 4-2.5 7-6 7-3 0-4.5-1.5-6-4.5L3.5 13.5a1.5 1.5 0 0 1 2.6-1.5L8 14.5"/>'],
 };
+KASTEN.finger = KASTEN.fingerweg;
+/* Worte der Monatsleiste je Buch (Kürzel = Anfang der id); feld: Steckbrieffeld, das dieselbe Zeit nennt */
+const ZEIT = { titel: "Bei uns zu sehen", jetzt: "Jetzt zu sehen", nicht: "Jetzt nicht hier", feld: "Zu sehen", tip: "Arten, die in diesem Monat bei uns sind" };
+const BLUEHT = { titel: "Blütezeit", jetzt: "Blüht jetzt", nicht: "Blüht gerade nicht", feld: "Blüht", tip: "Pflanzen, die in diesem Monat blühen" };
+const ZEITEN = {
+  wbl: BLUEHT, wba: BLUEHT,
+  wes: { titel: "Sammelzeit", jetzt: "Jetzt sammeln", nicht: "Gerade keine Sammelzeit", feld: "Sammelzeit", tip: "Pflanzen, die man in diesem Monat sammeln kann" },
+  wpi: { titel: "Zu finden", jetzt: "Jetzt zu finden", nicht: "Jetzt nicht zu finden", feld: "Zu finden", tip: "Pilze, die in diesem Monat wachsen" },
+  kda: { titel: "Unterwegs", jetzt: "Jetzt unterwegs", nicht: "Jetzt nicht unterwegs", feld: "Unterwegs", tip: "Tiere, die in diesem Monat unterwegs sind" },
+};
+/* tpf enthält Tiere, Pflanzen und Pilze: dort entscheidet die Gruppe */
+const ZEIT_GRUPPE = { "Blumen und Kräuter": BLUEHT, "Bäume und Sträucher": BLUEHT, "Pilze": ZEITEN.wpi, "Insekten": ZEITEN.kda, "Schnecken und Würmer": ZEITEN.kda };
+const zeitVon = x => { const w = String(x?.id || "").split("-")[0]; return (w === "tpf" ? ZEIT_GRUPPE[x.gruppe] : ZEITEN[w]) || ZEIT; };
 /* Größenvergleich: bekannte Arten als Maß, Länge in cm aus deren eigenem Steckbrief */
-const MASS = { "Vögel": [["Haussperling", "Spatz", "ein Spatz"], ["Amsel", "Amsel", "eine Amsel"], ["Elster", "Elster", "eine Elster"], ["Graugans", "Graugans", "eine Graugans"]] };
+const MASS = { "Vögel": [["Haussperling", "Spatz", "ein Spatz"], ["Amsel", "Amsel", "eine Amsel"], ["Elster", "Elster", "eine Elster"], ["Graugans", "Graugans", "eine Graugans"]],
+  "Blumen und Kräuter": [["Gänseblümchen", "Gänseblümchen", "ein Gänseblümchen"], ["Margerite", "Margerite", "eine Margerite"], ["Brennnessel", "Brennnessel", "eine Brennnessel"], ["Sonnenblume", "Sonnenblume", "eine Sonnenblume"]],
+  "Bäume und Sträucher": [["Haselnuss", "Haselnuss", "ein Haselstrauch"], ["Apfel", "Apfelbaum", "ein Apfelbaum"], ["Hänge-Birke", "Birke", "eine Birke"], ["Fichte", "Fichte", "eine Fichte"]] };
+/* Pflanzen wachsen in die Höhe; ihre Leiste endet beim nächstgrößeren Maß, sonst wäre das Gänseblümchen neben der Sonnenblume nur ein Strich */
+const HOCH = new Set(["Blumen und Kräuter", "Bäume und Sträucher"]);
 const sym = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
 const PFEIL_L = sym('<path d="m15 5-7 7 7 7"/>'), PFEIL_R = sym('<path d="m9 5 7 7-7 7"/>');
+const GIFT = sym('<path d="M12 3a7.5 7.5 0 0 0-4.5 13.5V20h9v-3.5A7.5 7.5 0 0 0 12 3z"/><path d="M9.2 11v.1M14.8 11v.1" stroke-width="3.2"/><path d="M10.5 20v-2.4M13.5 20v-2.4"/>');
 const freigestellt = b => /^Zeichnung/.test(b.foto || "");
 
 let el = null, a = null, o = null, bild = 0, vorher = null;
@@ -24,27 +45,32 @@ let el = null, a = null, o = null, bild = 0, vorher = null;
 const inMonat = (m, s) => s[0] <= s[1] ? m >= s[0] && m <= s[1] : m >= s[0] || m <= s[1];
 const mittel = c => (c[0] + c[1]) / 2;
 const zahl = x => String(Math.round(x * 10) / 10).replace(".", ",");
-const spanne = c => c[0] === c[1] ? zahl(c[0]) : zahl(c[0]) + " bis " + zahl(c[1]);
+/* Größe in Worten: wie im Feld „Größe“ (auch „bis zu 40 m“), sonst aus den Zahlen */
+const GROESSE = /^(bis zu |etwa )?[\d,]+( (mm|cm|m))?( bis [\d,]+)? (mm|cm|m)$/;
+const spanne = (c, f) => GROESSE.test(f) ? f : (c[0] === c[1] ? zahl(c[0]) : zahl(c[0]) + " bis " + zahl(c[1])) + " cm";
 
 function monatsleiste() {
   const s = a.monate; if (!s) return "";
-  const jetzt = new Date().getMonth() + 1, da = inMonat(jetzt, s);
-  const text = s[0] === 1 && s[1] === 12 ? "das ganze Jahr" : `${MONATE[s[0] - 1]} bis ${MONATE[s[1] - 1]}`;
-  return `<section class="artv-info"><h4>Bei uns zu sehen</h4>
+  const jetzt = new Date().getMonth() + 1, da = inMonat(jetzt, s), w = zeitVon(a);
+  const text = s[0] === 1 && s[1] === 12 ? "das ganze Jahr" : s[0] === s[1] ? MONATE[s[0] - 1] : `${MONATE[s[0] - 1]} bis ${MONATE[s[1] - 1]}`;
+  return `<section class="artv-info"><h4>${w.titel}</h4>
     <div class="artv-monate" role="img" aria-label="${esc(text)}">${MONATE.map((m, i) => `<i class="${inMonat(i + 1, s) ? "an" : ""} ${i + 1 === jetzt ? "jetzt" : ""}" data-tip="${m}">${m[0]}</i>`).join("")}</div>
-    <p>${esc(text[0].toUpperCase() + text.slice(1))}<span>${da ? "Jetzt zu sehen" : "Jetzt nicht hier"}</span></p></section>`;
+    <p>${esc(text[0].toUpperCase() + text.slice(1))}<span>${da ? w.jetzt : w.nicht}</span></p></section>`;
 }
 function groesse() {
-  const c = a.cm, M = (MASS[a.gruppe] || []).map(([n, t, w]) => [o.d.arten.find(x => x.name === n), t, w]).filter(x => x[0]?.cm && x[0].bilder[0]);
+  const c = a.cm, hoch = HOCH.has(a.gruppe); let M = (MASS[a.gruppe] || []).map(([n, t, w]) => [o.d.arten.find(x => x.name === n), t, w]).filter(x => x[0]?.cm && x[0].bilder[0]);
   if (!c || M.length < 2) return "";
+  if (hoch) { const i = M.findIndex(x => mittel(x[0].cm) >= mittel(c)); if (i >= 0) M = M.slice(0, Math.max(2, i + 1)); }
   const max = Math.max(c[1], ...M.map(([x]) => mittel(x.cm))) * 1.08, pro = v => (v / max * 100).toFixed(1);
   const nah = M.reduce((p, q) => Math.abs(mittel(q[0].cm) - mittel(c)) < Math.abs(mittel(p[0].cm) - mittel(c)) ? q : p), gleich = nah[0] === a, v = mittel(c) / mittel(nah[0].cm);
-  const satz = gleich ? "Unser Maß für andere Vögel" : v > 1.5 ? `Viel größer als ${nah[2]}` : v < .67 ? `Viel kleiner als ${nah[2]}` : v > 1.12 ? `Etwas größer als ${nah[2]}` : v < .88 ? `Etwas kleiner als ${nah[2]}` : `Etwa so groß wie ${nah[2]}`;
+  const mehr = hoch ? "höher" : "größer", weniger = hoch ? "niedriger" : "kleiner";
+  const satz = gleich ? (a.gruppe === "Vögel" ? "Unser Maß für andere Vögel" : "Unser Maß für andere Arten") : v > 1.5 ? `Viel ${mehr} als ${nah[2]}` : v < .67 ? `Viel ${weniger} als ${nah[2]}` : v > 1.12 ? `Etwas ${mehr} als ${nah[2]}` : v < .88 ? `Etwas ${weniger} als ${nah[2]}` : `Etwa so ${hoch ? "hoch" : "groß"} wie ${nah[2]}`;
+  const text = spanne(c, a.felder.find(f => f[0] === "Größe")?.[1] || "");
   /* bei sehr großen Arten rücken die kleinen Maße zusammen: dann das engere weglassen */
   const zeigen = M.filter((m, i) => m[0] === a || !i || mittel(m[0].cm) - mittel(M[i - 1][0].cm) > max * .105);
-  return `<section class="artv-info"><h4>So groß</h4>
-    <div class="artv-mass" role="img" aria-label="${esc(spanne(c))} Zentimeter">${zeigen.map(([x, t]) => `<span class="${x === a ? "selbst" : ""}" style="left:${pro(mittel(x.cm))}%"><img src="${esc(kleinBild(x.bilder[0].src))}" alt=""><em>${esc(t)}</em></span>`).join("")}<b><i style="width:${pro(mittel(c))}%"></i></b></div>
-    <p>${esc(spanne(c))} cm<span>${esc(satz)}</span></p></section>`;
+  return `<section class="artv-info"><h4>${hoch ? "So hoch" : "So groß"}</h4>
+    <div class="artv-mass" role="img" aria-label="${esc(text)}">${zeigen.map(([x, t]) => `<span class="${x === a ? "selbst" : ""}" style="left:${pro(mittel(x.cm))}%"><img src="${esc(kleinBild(x.bilder[0].src))}" alt=""><em>${esc(t)}</em></span>`).join("")}<b><i style="width:${pro(mittel(c))}%"></i></b></div>
+    <p>${esc(text[0].toUpperCase() + text.slice(1))}<span>${esc(satz)}</span></p></section>`;
 }
 function kasten(t, art = a.kasten, dazu = "") {
   if (!t) return dazu;
@@ -71,19 +97,21 @@ function knoepfe() {
   const s = el.querySelector(".artv-streifen"), k = s.querySelector(".an"); if (k) s.scrollLeft = k.offsetLeft - s.clientWidth / 2 + k.offsetWidth / 2;
 }
 function zeichne() {
-  const fd = a.felder.filter(([k]) => k !== "Wusstest du"), wus = (a.felder.find(([k]) => k === "Wusstest du") || [])[1];
+  const vorsicht = a.kasten2 && a.felder.find(([k]) => k === "Vorsicht")?.[1];   // zweiter Kasten
+  const fd = a.felder.filter(([k]) => k !== "Wusstest du" && !(vorsicht && k === "Vorsicht")), wus = (a.felder.find(([k]) => k === "Wusstest du") || [])[1];
   /* Größe und Zeit stehen schon in den Bildleisten */
-  const ohne = new Set([a.cm && "Größe", a.monate && "Zu sehen"].filter(Boolean).filter(k => { const v = fd.find(f => f[0] === k)?.[1] || ""; return k === "Größe" ? /^[\d,]+( bis [\d,]+)? cm$/.test(v) : /^(das ganze Jahr|(von )?[A-ZÄ]\S+ bis [A-ZÄ]\S+)$/.test(v); }));
+  const gr = groesse(), zf = zeitVon(a).feld;
+  const ohne = new Set([gr && "Größe", a.monate && zf].filter(Boolean).filter(k => { const v = fd.find(f => f[0] === k)?.[1] || ""; return k === "Größe" ? GROESSE.test(v) : /^(das ganze Jahr|(von |im )?[A-ZÄ]\S+( bis [A-ZÄ]\S+)?)$/.test(v); }));
   const lr = a.lr[0] || "";
   el.dataset.lr = lr; el.dataset.zk = "artd:" + a.id; el.dataset.zkName = "Steckbrief " + a.name; el.setAttribute("aria-label", "Steckbrief " + a.name);
   const seite = a.seiten ? `<a class="artv-seite" href="#" data-buch="${esc(a.werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="Im Buch aufschlagen">${esc(a.kurz)}, S. ${esc(a.seiten)}</a>` : "";
   el.querySelector(".artv-text").innerHTML = `<header>
-      <div class="artv-marken">${a.lr.map(k => `<span class="lr-${k}">${Artenbrowser.lrSym(k)}${esc(Artenbrowser.lrName(k))}</span>`).join("")}</div>
+      <div class="artv-marken">${a.giftig ? `<span class="giftig">${GIFT}${esc(a.giftig)}</span>` : ""}${a.lr.map(k => `<span class="lr-${k}">${Artenbrowser.lrSym(k)}${esc(Artenbrowser.lrName(k))}</span>`).join("")}</div>
       <h2>${a.art ? `<small>${esc(String(a.art).toLowerCase())}</small> ` : ""}${esc(a.name)}</h2>
       <p class="artv-latein">${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<span>auch: ${esc(a.alias.join(", "))}</span>` : ""}</p></header>
-    <div class="artv-infos">${groesse()}${monatsleiste()}</div>
+    <div class="artv-infos">${gr}${monatsleiste()}</div>
     <dl class="artv-felder">${fd.filter(([k]) => !ohne.has(k)).map(([k, v]) => feld(k, v)).join("")}</dl>
-    ${kasten(wus)}
+    ${kasten(vorsicht, a.kasten2)}${kasten(wus)}
     ${(a.fibel || []).map(f => `<details class="artv-mehr" ${a.nurFibel ? "open" : ""}><summary>${a.nurFibel ? "" : "Mehr Wissen: "}${esc(f.beleg || f.werkKurz)}</summary>${a.nurFibel ? "" : `<dl class="artv-felder">${f.felder.map(([k, v]) => feld(k, v)).join("")}</dl>`}${f.text ? `<p>${esc(f.text)}</p>` : ""}</details>`).join("")}
     ${seite}
     ${(a.weitere || []).map(w => kasten(w.text, w.kasten, ` <a class="artv-seite klein" href="#" data-buch="${esc(w.werk)}|${esc(w.seiten.split(/[–-]/)[0])}" data-tip="Im Buch aufschlagen">${esc(w.kurz)}, S. ${esc(w.seiten)}</a>`)).join("")}`;
@@ -137,5 +165,5 @@ function weg(still) {
   if (!still) { r.zu(); if (vorher?.isConnected) vorher.focus({ preventScroll: true }); }
 }
 addEventListener("hashchange", () => weg(true));
-return { auf, weg, offen: () => !!el, inMonat };
+return { auf, weg, offen: () => !!el, inMonat, zeitVon, GIFT };
 })();

@@ -31,7 +31,7 @@ TITEL_ZU_KEY = {v.lower(): k for k, v in ABSCHNITTE.items()}
 TITEL_ZU_KEY.update({"typische fehlvorstellungen": "fehler", "experimente": "versuche"})
 
 FEHLER = []
-ARTEN_WERKE = ("tpw", "wfd")  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
+ARTEN_WERKE = ("tpw", "wfd", "wbl", "wba", "wes")  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
 ARTEN_BROWSER = []      # Werk des Arten-Browsers im gerade gebauten Abschnitt
 ARTEN_FIBEL = {}        # werk -> thema -> Steckbriefe aus Broschüren, die im Browser mit erscheinen
 REZEPTE = []          # alle :::rezept-Blöcke des Portals (für die Rezeptübersicht)
@@ -836,7 +836,7 @@ def webp_groesse(pfad):
 
 
 ARTEN_META = ("id", "art", "alias", "latein", "gruppe", "untergruppe", "lebensraum", "kern", "bild", "fotos", "bildtitel",
-              "familie", "bluete", "stand", "monate", "cm", "kasten")   # monate: 3-10 (zu sehen von März bis Oktober), cm: 14-16 (Größe), kasten: Art des Merkkastens
+              "familie", "bluete", "stand", "monate", "cm", "kasten", "kasten2", "giftig")   # monate: 3-10 (zu sehen von März bis Oktober), cm: 14-16 (Größe), kasten: Art des Merkkastens, giftig: ja oder eigener Text wie „Sehr giftig“
 
 
 def baue_arten(werk, still=False):
@@ -880,7 +880,9 @@ def baue_arten(werk, still=False):
                     if mt.get(k):
                         try: a[k] = [float(x) if "." in x else int(x) for x in mt[k].split("-")]; assert len(a[k]) == 2
                         except (ValueError, AssertionError): FEHLER.append(f"{p.name}: {a['name']}: {k} unverständlich „{mt[k]}“")
-                if mt.get("kasten"): a["kasten"] = mt["kasten"]
+                for k in ("kasten", "kasten2"):
+                    if mt.get(k): a[k] = mt[k]
+                if mt.get("giftig"): a["giftig"] = "Giftig" if mt["giftig"] == "ja" else mt["giftig"]
                 if not a["lr"] or not a["gruppe"]:
                     FEHLER.append(f"{p.name}: {a['name']} ohne gruppe/lebensraum")
                 arten.append(a); block = None
