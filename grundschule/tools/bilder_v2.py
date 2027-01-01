@@ -1784,6 +1784,21 @@ def schwimmen():
     return o
 
 
+@bild("sachunterricht/sternenhimmel")
+def sternenhimmel():
+    rnd = random.Random(5)
+    o = form(d_rr(0, 0, 300, 200, 16), "#1c2b5e", sh=False, st=None)
+    for _ in range(60):
+        o += C(rnd.uniform(8, 292), rnd.uniform(8, 150), rnd.uniform(.5, 1.3), "#ffffff", None, extra=f' opacity="{rnd.uniform(.35, .85):.2f}"')
+    w = [(38, 62), (76, 40), (110, 46), (144, 54), (154, 90), (212, 84), (220, 40)]
+    o += P("M" + " L".join(f"{x} {y}" for x, y in w) + " L144 54", "none", "#8ea5e6", 2)
+    for x, y in w:
+        o += C(x, y, 7.5, "#ffe9a8", None, extra=' opacity=".28"') + C(x, y, 3.8, "#fff6d8", None)
+    o += P("M212 84 L220 40", "none", "#8ea5e6", 2) + P("M232 128 L272 112", "none", "#ffe9a8", 2.4) + C(232, 128, 3, "#fff", None)
+    o += clip(d_rr(0, 0, 300, 200, 16), P("M-4 168 C60 142 120 172 180 156 S270 150 304 164 V204 H-4 Z", "#1d4a57", None))
+    return o
+
+
 @bild("sachunterricht/steine")
 def steine():
     o = schatten(150, 178, 126, 7)

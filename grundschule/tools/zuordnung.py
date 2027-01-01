@@ -103,6 +103,7 @@ Z = {
 "skelett-bewegung": "lsa-s34-mensch he-s-natur th26-s-1 th26-s-5 th15-s-2",
 "pubertaet": "lsa-s34-mensch he-s-natur th26-s-1 th15-s-2",
 "steine": "lsa-s34-region he-s-natur he-s-erkunden th15-s-12",
+"sternenhimmel": "lsa-s34-region he-s-natur he-s-erkunden th15-s-15",
 "wetter": "lsa-s12-natur he-s-natur th26-s-7 th15-s-8 he-s-dokumentieren he-s-darstellen",
 "wasser": "lsa-s12-natur he-s-natur th26-s-8 th26-s-9 th15-s-9 he-s-erkunden",
 "luft": "lsa-s34-energie he-s-natur th26-s-8 th15-s-10 he-s-erkunden",
@@ -225,6 +226,10 @@ PR = {
 "pr-sowi-tb6"
 ],
 "steine": [
+"pr-geo-tb1",
+"pr-geo-tb4"
+],
+"sternenhimmel": [
 "pr-geo-tb1",
 "pr-geo-tb4"
 ],

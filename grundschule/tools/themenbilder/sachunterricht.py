@@ -7153,3 +7153,39 @@ def steine():
     o += schatten(440, 512, 62, 9, "#0E2A22", .5) + stein(438, 488, 52, 34, "#E9553D", "#B9382A", "#F8A48F", linie("M-60 4C-20 -14 20 10 60 -10", "#F7C9B4", 7))
     o += stein(800, 490, 64, 40, "#4B5568", "#36404F", "#8793A5") + stein(896, 502, 44, 28, "#F0D9A8", "#D3B377", "#fff") + stein(96, 498, 70, 38, "#F4F0E6", "#D5CDBB", "#fff", linie("M-80 10C-20 -6 20 16 80 -6", "#C9BFA8", 5)) + stein(364, 514, 26, 15, "#5FAE9A", "#3F8A78", "#BFE6DA")
     return o
+
+
+# ---------- Sterne und Weltraum ----------
+
+@bild("sternenhimmel", (250, 0, 540, 540))
+def sternenhimmel():
+    rnd = random.Random(11)
+    d, v = verlauf([(0, "#0F1A4A", 1), (.62, "#2F4A96", 1), (1, "#6C8FD0", 1)]); o = d + rect(-20, 0, 1000, H, v)
+    # Milchstraße schräg über den Himmel
+    o += g("".join(ell(rnd.uniform(-560, 560), rnd.gauss(0, 30), rnd.uniform(60, 150), rnd.uniform(22, 52), f, 0, f'opacity="{a}"') for f, a in (("#8FA6EE", .07), ("#C9B6F2", .07), ("#FFFFFF", .05)) for _ in range(16)), 470, 190, 1, -32)
+    o += "".join(kreis(rnd.uniform(0, 960), rnd.uniform(0, 400), rnd.choice((1.2, 1.7, 2.3)), "#E9EEFF", f'opacity="{rnd.uniform(.45, .95):.2f}"') for _ in range(150))
+    o += g("".join(kreis(rnd.uniform(-540, 540), rnd.gauss(0, 34), rnd.choice((1, 1.5, 2)), "#FFFFFF", 'opacity=".8"') for _ in range(130)), 470, 190, 1, -32)
+    def stern(x, y, r, f="#FFF6D8"): return schein(x, y, r*2.6, f, .34) + pfad("M" + "L".join(f"{x + (r if i % 2 == 0 else r*.42)*sin(i*pi/4):.1f} {y - (r if i % 2 == 0 else r*.42)*cos(i*pi/4):.1f}" for i in range(8)) + "Z", f) + kreis(x, y, r*.42, "#FFFFFF")
+    # Großer Wagen
+    w = [(300, 196), (372, 150), (436, 158), (500, 170), (522, 234), (628, 222), (640, 142)]
+    o += linie("M" + "L".join(f"{x} {y}" for x, y in w) + "L500 170", "#9DB4F2", 4, 'opacity=".85"') + "".join(stern(x, y, 17 if i != 3 else 13) for i, (x, y) in enumerate(w))
+    # Sternschnuppe
+    d, v = verlauf([(0, "#FFF3C4", 0), (1, "#FFF3C4", .95)], "waagerecht"); o += d + g(pfad("M-150 0L0 -6A6 6 0 0 1 0 6Z", v) + kreis(0, 0, 6, "#FFFFFF"), 800, 250, 1, 24)
+    # Hügel, Bäume
+    o += pfad("M-20 430C140 372 320 420 470 398S800 356 980 412V560H-20Z", "#2B5A7A") + pfad("M-20 470C180 430 360 476 540 446S840 430 980 462V560H-20Z", "#1D4A57")
+    o += "".join(tanne(x, y, q, "#163E49", "#0F323C") for x, y, q in ((40, 478, 1.1), (112, 486, .8), (880, 470, 1), (938, 478, 1.3)))
+    o += pfad("M-20 506C200 470 420 508 620 484S860 486 980 500V560H-20Z", "#123540")
+    # Fernrohr auf drei Beinen, zeigt zum Wagen
+    o += schatten(440, 512, 92, 10, "#07191F", .5)
+    o += linie("M424 400L386 512M436 400L494 510", HOLZ_D, 11) + linie("M430 398L438 516", HOLZ, 12) + kreis(430, 396, 15, METALL_D) + kreis(428, 393, 9, METALL)
+    rohr = rect(-92, -19, 150, 38, "#E9553D", 7) + rect(-92, 2, 150, 17, "#C63E2C", 6) + rect(52, -25, 62, 50, "#F3F1EA", 8) + rect(52, 3, 62, 22, "#CDD3DA", 7) + ell(114, 0, 8, 25, "#22366B") + ell(113, -4, 4, 13, "#8FB0F5") + rect(-124, -11, 36, 22, "#3A4A78", 5) + rect(-136, -14, 14, 28, "#22366B", 4) + rect(-30, -30, 62, 9, "#F9BC3C", 4) + rect(-80, -13, 126, 6, "#F58A72", 3)
+    o += g(rohr, 430, 372, 1, -42)
+    # Kind daneben, zeigt nach oben
+    hx, hy = 560, 404
+    o += schatten(566, 514, 52, 8, "#07191F", .5)
+    o += linie("M552 470V506M578 470V506", "#22366B", 17) + pfad("M540 512C540 500 562 500 562 512ZM568 512C568 500 592 500 592 512Z", "#7A4A2E")
+    o += pfad("M536 482C530 442 540 424 565 424S600 442 594 482Z", "#F9BC3C") + pfad("M574 424C594 428 600 446 594 482H578C586 460 586 440 574 424Z", "#E29A1E")
+    o += linie("M588 440L628 388", "#F9BC3C", 16) + kreis(632, 383, 8.5, "#EDB98F") + linie("M632 380L641 366", "#EDB98F", 6) + linie("M544 442L528 472", "#E29A1E", 15) + kreis(526, 477, 8, "#EDB98F")
+    o += kreis(565, 396, 29, "#EDB98F") + pfad("M535 396C531 366 548 354 566 354S600 366 595 392C580 388 566 380 558 372C554 384 546 392 535 396Z", "#E9553D") + kreis(566, 352, 9, "#FFF3DC") + linie("M537 393C552 390 556 380 559 374C568 383 582 390 594 391", "#FFF3DC", 8)
+    o += kreis(577, 398, 3, "#3A2A22") + kreis(590, 396, 2.6, "#3A2A22") + linie("M578 409Q585 414 590 408", "#A85F45", 3)
+    return o
