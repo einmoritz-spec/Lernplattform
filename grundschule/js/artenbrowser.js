@@ -52,18 +52,19 @@ const rohLaden = werk => roh[werk] ||= fetch(`daten/arten/${werk}.json`).then(r 
 /* Verzeichnis einer Artenliste: findet dieselbe Art über den lateinischen Namen, sonst über den deutschen */
 function verzeichnis(arten) {
   const nachLatein = new Map(), nachName = new Map();
-  const rein = a => { if (latKurz(a.latein)) nachLatein.set(latKurz(a.latein), a); for (const n of [a.name, ...a.alias]) if (!nachName.has(norm(n))) nachName.set(norm(n), a); };
+  const rein = a => { if (latKurz(a.latein)) nachLatein.set(latKurz(a.latein), a); for (const n of [a.name, ...a.alias, ...a.stichwort || []]) if (!nachName.has(norm(n))) nachName.set(norm(n), a); };
   arten.forEach(rein);
   return { rein, latein: l => l && nachLatein.get(latKurz(l)), name: n => nachName.get(norm(n)) };
 }
 /* Ein weiteres Buch zu derselben Art: Text, Größe und Monate bleiben vom ersten Buch, fehlende Felder, Bilder, Lebensräume
    kommen dazu; sein Merkkasten steht mit eigener Seitenangabe unter `weitere`. */
 function ergaenze(z, a, d) {
-  z.bilder.push(...a.bilder.filter(b => !z.bilder.some(x => x.src === b.src)));
+  z.bilder.push(...a.bilder.filter(b => !z.bilder.some(x => x.src === b.src || b.wie && x.wie === b.wie)));
   const da = new Set(z.felder.map(f => f[0]));
   z.felder.splice((z.felder.findIndex(f => f[0] === WUSST) + 1 || z.felder.length + 1) - 1, 0, ...a.felder.filter(f => f[0] !== WUSST && !da.has(f[0]) && !(a.kasten2 && f[0] === "Vorsicht") && !(f[0] === "Zu sehen" && z.monate)));
   for (const l of a.lr) if (!z.lr.includes(l)) z.lr.push(l);
   if (z.lr.some(x => "TSBF".includes(x))) z.lr = z.lr.filter(x => x !== "A");   // „See und Fluss“ nicht neben Teich, See, Bach, Fluss
+  if (a.stichwort) z.stichwort = [...z.stichwort || [], ...a.stichwort];
   for (const n of [a.name, ...a.alias]) if (norm(n) !== norm(z.name) && !z.alias.some(x => norm(x) === norm(n))) z.alias.push(n);
   for (const k of ["monate", "cm", "giftig", "familie", "bluete", "untergruppe", "latein"]) if (!z[k] && a[k]) z[k] = a[k];
   z.kern ||= a.kern; z.ids.push(a.id);
@@ -71,6 +72,17 @@ function ergaenze(z, a, d) {
   if (warn) z.weitere.push({ werk: d.werk, kurz: d.kurz, seiten: a.seiten, kasten: a.kasten2, text: warn });
   z.weitere.push({ werk: d.werk, kurz: d.kurz, seiten: a.seiten, kasten: a.kasten, text: (a.felder.find(f => f[0] === WUSST) || [])[1] || "" });
 }
+/* Steckbrief einer Themenseite über den deutschen Namen zuordnen, außer die lateinischen Namen nennen zwei verschiedene Arten (Garten-Thymian, Feld-Thymian) */
+function nameVon(V, f, werk) {
+  const z = V.name(f.name), [a, b] = [f.latein, z?.latein].map(l => latKurz(l).split(" "));
+  return z && werk !== "tpw" && !/×/.test(f.latein) && a[0] === b[0] && a[1] && b[1] && ![a[1], b[1]].some(x => /^(spec|sect|x)$/.test(x)) && a[1] !== b[1] ? null : z;
+}
+/* Gruppe einer Art, die im führenden Buch fehlt: bei Blumen und Bäumen unter „Weitere Arten“, sonst wie auf der Seite angegeben */
+const eigeneGruppe = (q, f, erstes) => ["wbl", "wba"].includes(q.werk) ? [q.arten[0]?.gruppe || f.gruppe, "Weitere Arten"] : [erstes.arten.some(x => x.gruppe === GRUPPE_ZU[f.gruppe]) ? GRUPPE_ZU[f.gruppe] : f.gruppe, ""];
+const GRUPPE_TPW = { Insekten: "Wirbellose", "Schnecken und Würmer": "Wirbellose", "Blumen und Kräuter": "Pflanzen", "Bäume und Sträucher": "Pflanzen" };   // im Teichführer heißen die Gruppen gröber
+/* Gruppen der freien Steckbriefe → Gruppe im Buch, damit zwischen Säugetieren und Pilzen nicht noch „Tiere des Waldes“ steht */
+const GRUPPE_ZU = { ...Object.fromEntries(["Blumen des Waldes", "Wiesenblumen", "Mit Zwiebel", "Mit Knolle oder Wurzelstock"].map(g => [g, "Blumen und Kräuter"])), ...Object.fromEntries(["Beeren des Waldes", "Laubbäume", "Nadelbäume", "Sträucher"].map(g => [g, "Bäume und Sträucher"])),
+  "Tiere des Waldes": "Säugetiere", Winterschlaf: "Säugetiere", Winterstarre: "Schnecken und Würmer", "Pilze des Waldes": "Pilze", "Ureinwohner des Waldes": "Farne und Moose", ...Object.fromEntries(["Bienen, Wespen und Ameisen", "Käfer und Wanzen", "Schmetterlinge", "Heuschrecken und Grillen", "Weitere Insekten"].map(g => [g, "Insekten"])) };
 /* werke: „wfd“ oder mehrere Bücher „wfd+tpf“, das erste führt. Geschützte Bücher sind ohne Code leer. */
 function laden(werke, thema = "") {
   return cache[werke + "|" + thema] ||= Promise.all(werke.split("+").map((w, i) => i ? rohLaden(w).catch(() => null) : rohLaden(w))).then(alle => {
@@ -79,20 +91,26 @@ function laden(werke, thema = "") {
       const z = q !== alle[0] && (V.latein(a.latein) || V.name(a.name));
       if (z) { ergaenze(z, a, q); continue; }
       const n = { ...a, werk: q.werk, kurz: q.kurz, ids: [a.id], alias: [...a.alias], lr: [...a.lr], bilder: [...a.bilder], felder: [...a.felder], weitere: [] };
+      const g = q !== alle[0] && alle[0].werk === "tpw" && GRUPPE_TPW[n.gruppe]; if (g) { n.untergruppe = n.gruppe; n.gruppe = g; }
       d.arten.push(n); V.rein(n);
     }
     for (const q of alle) for (const [th, l] of Object.entries(q?.fibel || {})) for (const f of l) {
-      const z = FIBEL_ZU[f.name] && d.arten.find(a => a.id === FIBEL_ZU[f.name]) || V.latein(f.latein) || V.name(f.name);
+      const z = FIBEL_ZU[f.name] && d.arten.find(a => a.id === FIBEL_ZU[f.name]) || (/['‘’]/.test(f.latein) ? null : V.latein(f.latein)) || nameVon(V, f, q.werk);   // Gartensorten ('Tristis') sind eigene Steckbriefe
       const fib = { ...f, thema: th, werkKurz: (f.beleg || "").replace(/ S\. .*/, "") };
       const foto = f.foto && f.bilder?.[0] ? [{ src: "bilder/" + f.bilder[0], titel: "", foto: f.foto, url: f.url || "", b: f.masse?.[0], h: f.masse?.[1] }] : [];
-      if (z) { (z.fibel ||= []).push(fib); z.bilder.push(...foto); continue; }
+      if (z) { (z.fibel ||= []).push(fib); z.bilder.push(...foto);
+        if (th === thema && q.werk !== "tpw") {   // steht auf dieser Seite: auch zeigen, wenn der Filter die Art nicht nennt; aus einem weiteren Buch in die Gruppen dieser Seite
+          z.hier = true;
+          if (z.werk !== q.werk) { z.buchGruppe ||= z.gruppe; [z.gruppe, z.untergruppe] = eigeneGruppe(q, f, alle[0]); }
+        }
+        continue; }
       /* ohne Gegenstück im Buch: eigener Eintrag, bei Büchern außer tpw nur auf der Seite, auf der er steht */
-      const e = FIBEL_EIGEN[f.name] || (["wbl", "wba", "wes"].includes(q.werk) && th === thema ? [q.arten[0]?.gruppe || f.gruppe, "Weitere Arten", []] : q.werk !== "tpw" && th === thema ? [f.gruppe, "", []] : null); if (!e) continue;
+      const e = FIBEL_EIGEN[f.name] || (q.werk !== "tpw" && th === thema ? [...eigeneGruppe(q, f, alle[0]), []] : null); if (!e) continue;
       d.arten.push({ id: f.id, ids: [f.id], werk: q.werk, kurz: q.kurz, weitere: [], name: f.name, art: f.art, alias: [], latein: f.latein, gruppe: e[0], untergruppe: e[1], lr: [...e[2]], kern: true,
         seiten: "", bilder: foto, felder: f.felder, erkennen: [], mehr: "", fibel: [fib], nurFibel: true, hier: th === thema, fertig: true });
     }
     d.arten.sort((x, y) => rang(x.gruppe) - rang(y.gruppe));
-    d.arten.forEach((a, i) => { a.i = i; a.lr.sort((x, y) => LR_REIHE.indexOf(x) - LR_REIHE.indexOf(y)); a.such = norm([a.name, ...a.alias, a.latein, a.untergruppe].join(" ")); });
+    d.arten.forEach((a, i) => { a.i = i; a.lr.sort((x, y) => LR_REIHE.indexOf(x) - LR_REIHE.indexOf(y)); a.such = norm([a.name, ...a.alias, ...a.stichwort || [], a.latein, a.untergruppe].join(" ")); });
     d.gruppen = [...new Set(d.arten.map(a => a.gruppe))];
     return d;
   });
@@ -138,6 +156,9 @@ const fotoKnopf = a => { const q = window.Pflanzenfotos?.suchwort(a); return q ?
 /* Tiere: Knopf zu Fotos und Stimmen (js/artenstimmen.js) */
 const stimmenKnopf = a => { const q = window.Artenstimmen?.suchwort(a); return !q ? "" : `<button class="arb-fotos-knopf" data-stimmen="${esc(q.latein)}" data-sammlung="${q.sammlung}" data-tip="${q.sammlung === "voegel" ? "Fotos und Vogelstimmen" : "Tierfotos"}">${q.sammlung === "voegel" ? IC.ton + "Stimmen" : IC.foto + "Fotos"}</button>`; };
 
+/* Name hinter dem Artikel: „der“ + „Großer Abendsegler“ → „Große Abendsegler“, „das Kleines …“ → „Kleine …“ */
+const mitArtikel = a => /^der$/i.test(a.art) ? a.name.replace(/^([A-ZÄÖÜ][a-zäöüß]+e)r (?=[A-ZÄÖÜ])/, "$1 ") : /^das$/i.test(a.art) ? a.name.replace(/^([A-ZÄÖÜ][a-zäöüß]+e)s (?=[A-ZÄÖÜ])/, "$1 ") : a.name;
+
 /* Bildnachweis: „Zeichnung: …“ steht schon ausgeschrieben da, Fotos nennen nur den Namen */
 const nachweisText = b => !b.foto ? "" : /^Zeichnung/.test(b.foto) ? b.foto : "Foto: " + b.foto;
 
@@ -151,9 +172,9 @@ function init(el) {
   const frei = werk === "frei", freiD = frei ? freiDaten(el) : null;
   el.innerHTML = `<div class="arb-rahmen lade${frei ? " schlank" : ""}"></div>`;
   Promise.all([frei ? freiD : laden(werk, thema), window.Artenstimmen?.bereit()]).then(([d]) => {
-    /* Filter der Seite: gruppe=Vögel (mehrere mit |), lebensraum=W,O, arten=Igel,Eichhörnchen (Name oder id ohne Buchkürzel) */
+    /* Filter der Seite: gruppe=Vögel (mehrere mit |), lebensraum=W,O, arten=Igel,Eichhörnchen (Name oder id ohne Buchkürzel); dazu=O zeigt außer der Gruppe auch alles aus diesem Lebensraum */
     const nur = basis.arten && new Set(basis.arten.split(",").map(norm));
-    const basisListe = d.arten.filter(a => a.hier || (!basis.gruppe || basis.gruppe.split("|").includes(a.gruppe)) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))) && (!nur || [a.name, ...a.alias].some(n => nur.has(norm(n))) || a.ids?.some(i => nur.has(i.slice(i.indexOf("-") + 1)))));
+    const basisListe = d.arten.filter(a => a.hier || basis.dazu && basis.dazu.split(",").some(x => a.lr.includes(x)) || (!basis.gruppe || basis.gruppe.split("|").includes(a.gruppe)) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))) && (!nur || [a.name, ...a.alias].some(n => nur.has(norm(n))) || a.ids?.some(i => nur.has(i.slice(i.indexOf("-") + 1)))));
     const gruppen = d.gruppen.filter(g => basisListe.some(a => a.gruppe === g));
     const eineGruppe = gruppen.length === 1;
     const unterVon = g => [...new Set(basisListe.filter(a => !g || a.gruppe === g).map(a => a.untergruppe).filter(Boolean))];
@@ -251,7 +272,7 @@ function init(el) {
         : `<img src="${esc(bl[0].src)}" alt="${esc(bl[0].titel || a.name)}">`}</figure></div>`
         : bl.length ? `<div class="arb-zeich${bl.length > 1 ? " paar" : ""}">${bl.slice(0, 2).map((x, i) => `<figure data-lupe="${i}" style="--r:${x.b && x.h ? (x.b / x.h).toFixed(3) : 1}"><img src="${esc(x.src)}" alt="${esc(x.titel || a.name)}"></figure>`).join("")}</div>` : "";
       return `<div class="arb-dkopf">
-          <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(a.name)}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}</div>
+          <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(mitArtikel(a))}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}</div>
           <div class="arb-dknopf">${fotoKnopf(a)}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
         <div class="arb-dinhalt">${fotos}
           ${a.felder.length ? `<dl class="arb-felder">${a.felder.map(([k, v]) => feld(k, v, true)).join("")}</dl>` : ""}
@@ -289,7 +310,7 @@ function init(el) {
       const seite = a.seiten ? `<a class="quelle" href="#" data-buch="${esc(a.werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="${esc(a.kurz)}">S. ${esc(a.seiten)}</a>` : "";
       const weitere = (a.weitere || []).map(w => `<div class="arb-wuss">${IC.idee}${w.text ? `<b>Wusstest du?</b> ${esc(w.text)} ` : ""}<a class="quelle" href="#" data-buch="${esc(w.werk)}|${esc(w.seiten.split(/[–-]/)[0])}" data-tip="${esc(w.kurz)}">${esc(w.kurz)}, S. ${esc(w.seiten)}</a></div>`).join("");
       detail.innerHTML = `<div class="arb-dkopf">
-          <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(a.name)}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<small>auch: ${esc(a.alias.join(", "))}</small>` : ""}</div>
+          <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(mitArtikel(a))}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<small>auch: ${esc(a.alias.join(", "))}</small>` : ""}</div>
           <div class="arb-dknopf">${fotoKnopf(a)}${seite}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
         <div class="arb-dinhalt">${fotos}
           <div class="arb-marken">${a.lr.map(k => `<span class="lr-${k} an">${IC[LR[k][1]]}${LR[k][0]}</span>`).join("")}${a.familie ? `<span class="fam">${esc(a.familie)}</span>` : ""}</div>
@@ -395,7 +416,7 @@ async function aufsBlatt(ids, modus, d, leiste, ps = 2) {
     await Portal.blattKern();
     const doc = ABSpeicher.aktuell();
     const erste = d.arten.find(a => a.id === ids[0]);
-    const gruppe = erste.gruppe + (erste.werk && erste.werk !== "tpw" ? "@" + erste.werk : "");   // Gruppe genau dieses Buchs
+    const gruppe = (erste.buchGruppe || erste.gruppe) + (erste.werk && erste.werk !== "tpw" ? "@" + erste.werk : "");   // Gruppe genau dieses Buchs
     const b = AB.vorschlagBaustein({ typ: "steckbrief", d: { art: "fibel:" + gruppe, items: ids, modus, darst: "karte", proSeite: String(ps), _g: gruppe } });
     const bl = AB.B.steckbrief?.blatt?.(b);
     if (bl && !doc.bs.some(x => x.typ !== "umbruch")) Object.assign(doc.s, bl);
@@ -432,12 +453,19 @@ new MutationObserver(m => {
 
 /* Für die Suche: alle Arten eines Werks mit Ziel-Thema */
 const SUCH_BUECHER = { wpi: "wald", wst: "steine", wfd: "voegel", wbl: "wiese", wba: "baeume", wes: "schulgarten/kraeuter-wildpflanzen" };   // Buch: Thema mit seinem Arten-Browser (ohne Fach: Sachunterricht)
+/* tpf reicht über viele Themen: nach Gruppe, sonst nach Lebensraum. Arten, die schon ein anderes Buch hat, stehen dort. */
+const SUCH_GRUPPE = { "Vögel": "voegel", "Insekten": "insekten-bienen", "Bäume und Sträucher": "baeume", "Reptilien und Amphibien": "amphibien" };
+const themaVon = a => SUCH_GRUPPE[a.gruppe] || (a.lr[0] === "A" ? "teich-see" : a.lr.includes("W") && a.lr[0] !== "O" ? "wald" : a.lr.includes("O") ? "wiese" : "teich-see");
 async function suchListe() {
-  const [w, ...b] = await Promise.all([laden("tpw"), ...Object.keys(SUCH_BUECHER).map(k => laden(k).catch(() => ({ arten: [] })))]);
-  return [...wasserListe(w), ...Object.values(SUCH_BUECHER).flatMap((thema, i) => b[i].arten.filter(a => !a.nurFibel).map(a => ({ a, thema, text: a.felder.map(f => f[1]).join(" ") })))];
+  const leer = () => ({ arten: [] });
+  const [w, t, ...b] = await Promise.all([laden("tpw"), laden("tpf").catch(leer), ...Object.keys(SUCH_BUECHER).map(k => laden(k).catch(leer))]);
+  const eintrag = (a, thema) => ({ a, thema, text: a.felder.map(f => f[1]).join(" ") });
+  const buecher = Object.values(SUCH_BUECHER).flatMap((thema, i) => b[i].arten.filter(a => !a.nurFibel).map(a => eintrag(a, thema)));
+  const V = verzeichnis([...w.arten, ...buecher.map(x => x.a)]);
+  return [...wasserListe(w), ...buecher, ...t.arten.filter(a => !a.nurFibel && !V.latein(a.latein) && !V.name(a.name)).map(a => eintrag(a, themaVon(a)))];
 }
 function wasserListe(d) {
   return d.arten.filter(a => !a.nurFibel).map(a => ({ a, thema: a.lr.length === 1 && a.lr[0] === "M" ? "meer-kueste" : "gewaesser" }));
 }
-return { init, laden, suchListe, bildHtml, lrName: k => LR[k]?.[0] || "", lrSym: k => IC[LR[k]?.[1]] || "" };
+return { init, laden, suchListe, bildHtml, mitArtikel, lrName: k => LR[k]?.[0] || "", lrSym: k => IC[LR[k]?.[1]] || "" };
 })();

@@ -347,45 +347,91 @@
     }
   },
   {
-    "id": "wpi",
-    "kurz": "Welcher Pilz ist das?",
-    "titel": "Welcher Pilz ist das? 85 heimische Pilzarten entdecken (Kindernaturführer)",
-    "autoren": "Oftring, Bärbel",
+    "id": "tpf",
+    "kurz": "Tier- und Pflanzenführer",
+    "titel": "Tier- und Pflanzenführer. Kindernaturführer",
+    "autoren": "van Saan, Anita; Haag, Holger; Oftring, Bärbel",
     "verlag": "Franckh-Kosmos, Stuttgart",
     "jahr": "2022",
-    "isbn": "978-3-440-50680-6",
+    "isbn": "978-3-440-50638-7",
     "fach": "sachunterricht",
-    "seiten": 118,
-    "versatz": 3,
+    "seiten": 259,
+    "versatz": 2,
     "drive": "",
-    "pdf": "buecher/oftring-2022-welcher-pilz-ist-das.pdf",
+    "pdf": "buecher/van-saan-et-al-2022-tier-und-pflanzenfuehrer.pdf",
     "reihe": "eigene",
     "gruppe": "Sachunterricht",
     "apa": {
       "autoren": [
+        "van Saan, A.",
+        "Haag, H.",
         "Oftring, B."
       ],
       "verlag": "Franckh-Kosmos"
     }
   },
   {
-    "id": "wst",
-    "kurz": "Welcher Stein ist das?",
-    "titel": "Welcher Stein ist das? Mineralien, Gesteine, Fossilien (Kindernaturführer)",
-    "autoren": "Hochleitner, Rupert",
+    "id": "wbl",
+    "kurz": "Was blüht denn da?",
+    "titel": "Was blüht denn da? 85 heimische Blumen (Kindernaturführer)",
+    "autoren": "Stichmann-Marny, Ursula",
     "verlag": "Franckh-Kosmos, Stuttgart",
-    "jahr": "2023",
-    "isbn": "978-3-440-50745-2",
+    "jahr": "2022",
+    "isbn": "978-3-440-50635-6",
     "fach": "sachunterricht",
     "seiten": 117,
-    "versatz": 1,
+    "versatz": 3,
     "drive": "",
-    "pdf": "buecher/hochleitner-2023-welcher-stein-ist-das.pdf",
+    "pdf": "buecher/stichmann-marny-2022-was-blueht-denn-da.pdf",
     "reihe": "eigene",
     "gruppe": "Sachunterricht",
     "apa": {
       "autoren": [
-        "Hochleitner, R."
+        "Stichmann-Marny, U."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
+    "id": "wba",
+    "kurz": "Welcher Baum ist das?",
+    "titel": "Welcher Baum ist das? 85 heimische Bäume & Sträucher (Kindernaturführer)",
+    "autoren": "Haag, Holger",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2022",
+    "isbn": "978-3-440-50634-9",
+    "fach": "sachunterricht",
+    "seiten": 117,
+    "versatz": 3,
+    "drive": "",
+    "pdf": "buecher/haag-2022-welcher-baum-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Haag, H."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
+    "id": "wes",
+    "kurz": "Welche essbare Pflanze ist das?",
+    "titel": "Welche essbare Pflanze ist das? Heimische Arten bestimmen, mit leckeren Rezepten (Kindernaturführer)",
+    "autoren": "Hecker, Katrin",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2024",
+    "isbn": "978-3-440-50996-8",
+    "fach": "sachunterricht",
+    "seiten": 116,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/hecker-2024-welche-essbare-pflanze-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Hecker, K."
       ],
       "verlag": "Franckh-Kosmos"
     }
@@ -71096,6 +71142,50 @@
       "ohneJahr": true
     },
     "web": true
+  },
+  {
+    "id": "wpi",
+    "kurz": "Welcher Pilz ist das?",
+    "titel": "Welcher Pilz ist das? 85 heimische Pilzarten entdecken (Kindernaturführer)",
+    "autoren": "Oftring, Bärbel",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2022",
+    "isbn": "978-3-440-50680-6",
+    "fach": "sachunterricht",
+    "seiten": 118,
+    "versatz": 3,
+    "drive": "",
+    "pdf": "buecher/oftring-2022-welcher-pilz-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Oftring, B."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
+    "id": "wst",
+    "kurz": "Welcher Stein ist das?",
+    "titel": "Welcher Stein ist das? Mineralien, Gesteine, Fossilien (Kindernaturführer)",
+    "autoren": "Hochleitner, Rupert",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2023",
+    "isbn": "978-3-440-50745-2",
+    "fach": "sachunterricht",
+    "seiten": 117,
+    "versatz": 1,
+    "drive": "",
+    "pdf": "buecher/hochleitner-2023-welcher-stein-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Hochleitner, R."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
   },
   {
     "id": "klxgest",

@@ -31,7 +31,7 @@ TITEL_ZU_KEY = {v.lower(): k for k, v in ABSCHNITTE.items()}
 TITEL_ZU_KEY.update({"typische fehlvorstellungen": "fehler", "experimente": "versuche"})
 
 FEHLER = []
-ARTEN_WERKE = ("tpw", "wfd", "wbl", "wba", "wes", "wpi", "wst")  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
+ARTEN_WERKE = ("tpw", "wfd", "tpf", "wbl", "wba", "wes", "wpi", "wst")  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
 ARTEN_BROWSER = []      # Werk des Arten-Browsers im gerade gebauten Abschnitt
 ARTEN_FIBEL = {}        # werk -> thema -> Steckbriefe aus Broschüren, die im Browser mit erscheinen
 REZEPTE = []          # alle :::rezept-Blöcke des Portals (für die Rezeptübersicht)
@@ -835,8 +835,8 @@ def webp_groesse(pfad):
     return 0, 0
 
 
-ARTEN_META = ("id", "art", "alias", "latein", "gruppe", "untergruppe", "lebensraum", "kern", "bild", "fotos", "bildtitel",
-              "familie", "bluete", "stand", "monate", "cm", "kasten", "kasten2", "giftig", "frei", "haerte")   # frei: 1,3 (Nummern der freigestellten Fotos), haerte: 2.5-3 (Mohs, statt Lebensraum bei Steinen), monate: 3-10 (zu sehen von März bis Oktober), cm: 14-16 (Größe), kasten: Art des Merkkastens, giftig: ja oder eigener Text wie „Sehr giftig“
+ARTEN_META = ("id", "art", "alias", "stichwort", "latein", "gruppe", "untergruppe", "lebensraum", "kern", "bild", "fotos", "bildtitel",
+              "familie", "bluete", "stand", "monate", "cm", "kasten", "kasten2", "giftig", "frei", "haerte")   # frei: 1,3 (Nummern der freigestellten Fotos), haerte: 2.5-3 (Mohs, statt Lebensraum bei Steinen), monate: 3-10 (zu sehen von März bis Oktober), cm: 14-16 (Größe), kasten: Art des Merkkastens, giftig: ja oder eigener Text wie „Sehr giftig“, stichwort: nur für die Suche (Oberbegriffe, Teile), alias wird als „auch: …“ gezeigt
 
 
 STEIN_GRUPPEN = ("Mineralien", "Edelsteine", "Gesteine", "Fossilien")   # ohne Lebensraum
@@ -846,6 +846,8 @@ def baue_arten(werk, still=False):
     """inhalte/arten/<werk>/*.md -> Liste der Arten. Kleingeschriebene Schlüssel sind Metadaten,
     großgeschriebene sind Steckbrief-Felder (in dieser Reihenfolge). „Erkennen“ und „Mehr“ nur im Browser."""
     arten = []
+    gl = ROOT / "inhalte" / "arten" / "gleiche-bilder.md"   # Bilder, die in mehreren Büchern stehen (tools/arten_gleiche_bilder.py)
+    gleich = {b: z.split(" = ")[0] for z in (gl.read_text(encoding="utf-8").split("\n") if gl.exists() else []) for b in z.split(" = ") if b}
     for p in sorted((ROOT / "inhalte" / "arten" / werk).glob("*.md")):
         block = None
         for raw in p.read_text(encoding="utf-8").split("\n"):
@@ -870,6 +872,7 @@ def baue_arten(werk, still=False):
                         FEHLER.append(f"{p.name}: Bild fehlt „{b}“")
                     bl.append({"src": "bilder/" + b, "titel": titel[i] if i < len(titel) else "",
                                "foto": fotos[i] if i < len(fotos) else "", "b": br, "h": ho, **({"frei": True} if str(i + 1) in frei else {})})
+                    if b in gleich: bl[-1]["wie"] = gleich[b]
                 felder = [[k, v] for k, v in block["felder"] if k not in ("Erkennen", "Mehr")]
                 fd = dict(block["felder"])
                 a = {"id": mt.get("id") or f"{werk}-" + re.sub(r"[^a-z0-9]+", "-", block["name"].lower()), "name": block["name"],
@@ -879,6 +882,8 @@ def baue_arten(werk, still=False):
                      "seiten": block["seiten"], "bilder": bl, "felder": felder,
                      "erkennen": [x.strip() for x in fd.get("Erkennen", "").split("·") if x.strip()], "mehr": fd.get("Mehr", ""),
                      "familie": mt.get("familie", ""), "bluete": mt.get("bluete", ""), "fertig": mt.get("stand") == "fertig"}
+                if mt.get("stichwort"):
+                    a["stichwort"] = [x.strip() for x in mt["stichwort"].split(",") if x.strip()]
                 if mt.get("haerte") and "-" not in mt["haerte"]: mt["haerte"] += "-" + mt["haerte"]
                 for k in ("monate", "cm", "haerte"):   # Zahlenpaare für Monatsleiste, Größenvergleich und Härteleiste
                     if mt.get(k):

@@ -33,13 +33,15 @@ const zeitVon = x => { const w = String(x?.id || "").split("-")[0]; return (w ==
 const MASS = { "Vögel": [["Haussperling", "Spatz", "ein Spatz"], ["Amsel", "Amsel", "eine Amsel"], ["Elster", "Elster", "eine Elster"], ["Graugans", "Graugans", "eine Graugans"]],
   "Blumen und Kräuter": [["Gänseblümchen", "Gänseblümchen", "ein Gänseblümchen"], ["Margerite", "Margerite", "eine Margerite"], ["Brennnessel", "Brennnessel", "eine Brennnessel"], ["Sonnenblume", "Sonnenblume", "eine Sonnenblume"]],
   "Bäume und Sträucher": [["Haselnuss", "Haselnuss", "ein Haselstrauch"], ["Apfel", "Apfelbaum", "ein Apfelbaum"], ["Hänge-Birke", "Birke", "eine Birke"], ["Fichte", "Fichte", "eine Fichte"]],
-  "Pilze": [["Echter Pfifferling", "Pfifferling", "ein Pfifferling"], ["Fliegenpilz", "Fliegenpilz", "ein Fliegenpilz"], ["Riesen-Bovist", "Riesen-Bovist", "ein Riesen-Bovist"]] };
+  "Pilze": [["Echter Pfifferling", "Pfifferling", "ein Pfifferling"], ["Fliegenpilz", "Fliegenpilz", "ein Fliegenpilz"], ["Riesen-Bovist", "Riesen-Bovist", "ein Riesen-Bovist"]],
+  "Säugetiere": [["Feldmaus", "Feldmaus", "eine Feldmaus"], ["Eichhörnchen", "Eichhörnchen", "ein Eichhörnchen"], ["Feldhase", "Feldhase", "ein Feldhase"], ["Reh", "Reh", "ein Reh"], ["Rothirsch", "Hirsch", "ein Rothirsch"]],
+  "Essbare Wildpflanzen": [["Gänseblümchen", "Gänseblümchen", "ein Gänseblümchen"], ["Rot-Klee", "Rotklee", "ein Rotklee"], ["Brennnessel", "Brennnessel", "eine Brennnessel"], ["Haselnuss", "Haselnuss", "ein Haselstrauch"], ["Birke", "Birke", "eine Birke"]] };
 /* Pflanzen wachsen in die Höhe; ihre Leiste endet beim nächstgrößeren Maß, sonst wäre das Gänseblümchen neben der Sonnenblume nur ein Strich */
-const HOCH = new Set(["Blumen und Kräuter", "Bäume und Sträucher"]);
+const HOCH = new Set(["Blumen und Kräuter", "Bäume und Sträucher", "Essbare Wildpflanzen"]);
 const sym = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
 const PFEIL_L = sym('<path d="m15 5-7 7 7 7"/>'), PFEIL_R = sym('<path d="m9 5 7 7-7 7"/>');
 const GIFT = sym('<path d="M12 3a7.5 7.5 0 0 0-4.5 13.5V20h9v-3.5A7.5 7.5 0 0 0 12 3z"/><path d="M9.2 11v.1M14.8 11v.1" stroke-width="3.2"/><path d="M10.5 20v-2.4M13.5 20v-2.4"/>');
-const gezeichnet = b => /^Zeichnung/.test(b.foto || ""), freigestellt = b => b.frei || gezeichnet(b);
+const freigestellt = b => b.frei || /^(Zeichnung|Freigestelltes Foto)/.test(b.foto || "");
 /* Steine haben keinen Lebensraum: der Grund hinter dem Bild richtet sich nach der Gruppe */
 const STEIN = { Mineralien: "mi", Edelsteine: "ed", Gesteine: "ge", Fossilien: "fo" };
 const grund = x => x.lr[0] || STEIN[x.gruppe] || "";
@@ -64,16 +66,17 @@ function monatsleiste() {
     <p>${esc(text[0].toUpperCase() + text.slice(1))}<span>${da ? w.jetzt : w.nicht}</span></p></section>`;
 }
 function groesse() {
-  const c = a.cm, hoch = HOCH.has(a.gruppe); let M = (MASS[a.gruppe] || []).map(([n, t, w]) => [o.d.arten.find(x => x.name === n), t, w]).filter(x => x[0]?.cm && x[0].bilder[0]);
+  const c = a.cm, gr = a.buchGruppe || a.gruppe, hoch = HOCH.has(gr); let M = (MASS[gr] || []).map(([n, t, w]) => [o.d.arten.find(x => x.name === n), t, w]).filter(x => x[0]?.cm && x[0].bilder[0]);
   if (!c || M.length < 2) return "";
-  if (hoch) { const i = M.findIndex(x => mittel(x[0].cm) >= mittel(c)); if (i >= 0) M = M.slice(0, Math.max(2, i + 1)); }
+  if (hoch || gr === "Säugetiere") { const i = M.findIndex(x => mittel(x[0].cm) >= mittel(c)); if (i >= 0) M = M.slice(0, Math.max(2, i + 1)); }
   const max = Math.max(c[1], ...M.map(([x]) => mittel(x.cm))) * 1.08, pro = v => (v / max * 100).toFixed(1);
   const nah = M.reduce((p, q) => Math.abs(mittel(q[0].cm) - mittel(c)) < Math.abs(mittel(p[0].cm) - mittel(c)) ? q : p), gleich = nah[0] === a, v = mittel(c) / mittel(nah[0].cm);
   const mehr = hoch ? "höher" : "größer", weniger = hoch ? "niedriger" : "kleiner";
   const satz = gleich ? (a.gruppe === "Vögel" ? "Unser Maß für andere Vögel" : "Unser Maß für andere Arten") : v > 1.5 ? `Viel ${mehr} als ${nah[2]}` : v < .67 ? `Viel ${weniger} als ${nah[2]}` : v > 1.12 ? `Etwas ${mehr} als ${nah[2]}` : v < .88 ? `Etwas ${weniger} als ${nah[2]}` : `Etwa so ${hoch ? "hoch" : "groß"} wie ${nah[2]}`;
   const text = spanne(c, a.felder.find(f => f[0] === "Größe")?.[1] || "");
   /* bei sehr großen Arten rücken die kleinen Maße zusammen: dann das engere weglassen */
-  const zeigen = M.filter((m, i) => m[0] === a || !i || mittel(m[0].cm) - mittel(M[i - 1][0].cm) > max * .105);
+  const zeigen = [], weit = (m, n) => Math.abs(mittel(m[0].cm) - mittel(n[0].cm)) > max * Math.max(.105, (m[1].length + n[1].length) * .011);   // so breit sind die Namen
+  for (const m of [...M.filter(m => m[0] === a), nah, ...M.filter(m => !hoch || mittel(m[0].cm) > max * .05)]) if (!zeigen.includes(m) && zeigen.every(n => weit(m, n))) zeigen.push(m);
   return `<section class="artv-info"><h4>${hoch ? "So hoch" : "So groß"}</h4>
     <div class="artv-mass" role="img" aria-label="${esc(text)}">${zeigen.map(([x, t]) => `<span class="${x === a ? "selbst" : ""} ${pro(mittel(x.cm)) > 86 ? "rand" : ""}" style="left:${pro(mittel(x.cm))}%"><img src="${esc(kleinBild(x.bilder[0].src))}" alt=""><em>${esc(t)}</em></span>`).join("")}<b><i style="width:${pro(mittel(c))}%"></i></b></div>
     <p>${esc(text[0].toUpperCase() + text.slice(1))}<span>${esc(satz)}</span></p></section>`;
@@ -101,7 +104,7 @@ const feld = (k, v) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`;
 
 function buehne() {
   const bl = a.bilder, b = bl[bild], frei = b && freigestellt(b);
-  const nachweis = b && (b.foto ? (gezeichnet(b) ? esc(b.foto) : "Foto: " + (b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.foto)}</a>` : esc(b.foto))) : "");
+  const nachweis = b && (b.foto ? (/^Zeichnung/.test(b.foto) ? esc(b.foto) : "Foto: " + (b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.foto)}</a>` : esc(b.foto))) : "");
   el.querySelector(".artv-buehne").innerHTML = b ? `<figure class="${frei ? "frei" : "foto"}"><img src="${esc(b.src)}" alt="${esc(b.titel || a.name)}" style="--b:${b.b || 600};--h:${b.h || 400}"></figure>
     <div class="artv-unter">${b.titel ? `<b>${esc(b.titel)}</b>` : ""}${nachweis ? `<small>${nachweis}</small>` : ""}</div>
     ${bl.length > 1 ? `<div class="artv-daumen">${bl.map((x, i) => `<button data-bild="${i}" class="${i === bild ? "an" : ""} ${freigestellt(x) ? "frei" : ""}" aria-label="Bild ${i + 1}${x.titel ? ": " + esc(x.titel) : ""}"><img src="${esc(kleinBild(x.src))}" alt=""></button>`).join("")}</div>` : ""}` : "";
@@ -128,7 +131,7 @@ function zeichne() {
   const seite = a.seiten ? `<a class="artv-seite" href="#" data-buch="${esc(a.werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="Im Buch aufschlagen">${esc(a.kurz)}, S. ${esc(a.seiten)}</a>` : "";
   el.querySelector(".artv-text").innerHTML = `<header>
       <div class="artv-marken">${a.giftig ? `<span class="giftig">${GIFT}${esc(a.giftig)}</span>` : ""}${a.lr.map(k => `<span class="lr-${k}">${Artenbrowser.lrSym(k)}${esc(Artenbrowser.lrName(k))}</span>`).join("")}${STEIN[a.gruppe] ? `<span class="nur">${esc(a.gruppe)}</span>` : ""}</div>
-      <h2>${a.art ? `<small>${esc(String(a.art).toLowerCase())}</small> ` : ""}${esc(a.name)}</h2>
+      <h2>${a.art ? `<small>${esc(String(a.art).toLowerCase())}</small> ` : ""}${esc(Artenbrowser.mitArtikel(a))}</h2>
       <p class="artv-latein">${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<span>auch: ${esc(a.alias.join(", "))}</span>` : ""}</p></header>
     <div class="artv-infos">${gr}${monatsleiste()}${haerte()}${strich()}</div>
     <dl class="artv-felder">${fd.filter(([k]) => !ohne.has(k)).map(([k, v]) => feld(k, v)).join("")}</dl>
