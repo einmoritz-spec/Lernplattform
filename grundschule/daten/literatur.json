@@ -1089,7 +1089,9 @@
     "seiten": 148,
     "versatz": 3,
     "drive": "",
-    "pdf": "literatur/duden/gsg.pdf",
+    "pdf": "buecher/holzwarth-raether-2013-grundschulgrammatik.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
     "apa": {
       "autoren": [
         "Holzwarth-Raether, U.",
@@ -1110,7 +1112,9 @@
     "seiten": 80,
     "versatz": 2,
     "drive": "",
-    "pdf": "literatur/duden/ssf.pdf",
+    "pdf": "buecher/holzwarth-raether-2016-so-schreibe-ich-fehlerfrei.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
     "apa": {
       "autoren": [
         "Holzwarth-Raether, U.",
@@ -1132,7 +1136,9 @@
     "seiten": 256,
     "versatz": 2,
     "drive": "",
-    "pdf": "literatur/duden/gwb.pdf",
+    "pdf": "buecher/holzwarth-raether-2012-grundschulwoerterbuch.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
     "apa": {
       "autoren": [
         "Holzwarth-Raether, U.",
@@ -1155,7 +1161,9 @@
     "seiten": 112,
     "versatz": 2,
     "drive": "",
-    "pdf": "literatur/duden/mmg.pdf",
+    "pdf": "buecher/clausen-2012-mach-mit-grammatik.pdf",
+    "reihe": "eigene",
+    "gruppe": "Deutsch",
     "apa": {
       "autoren": [
         "Clausen, M."

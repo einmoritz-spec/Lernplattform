@@ -34,7 +34,7 @@ Texterkennung für `mmg`: `tesseract -l deu` ist installiert; jede Aufgabe danac
 ## 4. Portal
 
 ### 4.1 Literatur
-- [x] `gsg`, `ssf`, `gwb`, `mmg` in `daten/literatur.json` (fach `deutsch`) mit `"pdf"`: **Lesefassung** nach `literatur/duden/<id>.pdf` (E1), „S.“ öffnet die Stelle direkt. Lesefassung mit `tools/pdf_lesefassung.py` (150 dpi, JPEG 70; Text und Vektoren bleiben): getestet 15.12.2026 – mmg 70 → 11 MB, gsg 11 → 5,4 MB, gwb 17 → 7,9 MB, ssf 18 → 12 MB, Schrift im Vergleich gleich gut lesbar. **Vorher** alle Bilder, Cover und Seitenausschnitte aus dem **Original** holen, nie aus der Lesefassung. `versatz` je Buch am PDF prüfen (`gsg`: PDF-Seite = Buchseite + 3; `gwb`: + 2; `ssf` und `mmg` nachzählen).
+- [x] `gsg`, `ssf`, `gwb`, `mmg` in `daten/literatur.json` (fach `deutsch`) mit `"pdf"`: **Lesefassung** nach `literatur/duden/<id>.pdf` (E1; seit 02.01.2027 nur mit Code unter `buecher/` im privaten Repo), „S.“ öffnet die Stelle direkt. Lesefassung mit `tools/pdf_lesefassung.py` (150 dpi, JPEG 70; Text und Vektoren bleiben): getestet 15.12.2026 – mmg 70 → 11 MB, gsg 11 → 5,4 MB, gwb 17 → 7,9 MB, ssf 18 → 12 MB, Schrift im Vergleich gleich gut lesbar. **Vorher** alle Bilder, Cover und Seitenausschnitte aus dem **Original** holen, nie aus der Lesefassung. `versatz` je Buch am PDF prüfen (`gsg`: PDF-Seite = Buchseite + 3; `gwb`: + 2; `ssf` und `mmg` nachzählen).
 
 ### 4.2 Themenseiten (Sachinfo aus `gsg`, Strategien aus `ssf`)
 Vorgehen wie in `FACHBUCH_VORGEHEN.md`: Inhalt gründlich aus dem Buch, in eigenen Worten, Belege gebündelt hinter `###`, eigene Zusätze `[[ohne Beleg]]`. Die vorhandene Sachinfo wird **geprüft und ergänzt, nicht weggeworfen**; wo sie dem Buch widerspricht, notieren und Moritz zeigen.

@@ -358,6 +358,7 @@ function zeigeFach(fach, bereich, mehr) {
       <div class="raster">${kacheln.join("")}</div>`;
   }
   if (fach === "musik" && !bereich) { cssLaden("css/musik.css"); html = MUSIK_START + html; }
+  if (fach === "deutsch" && !bereich && html && window.Hefte?.frei()) { cssLaden("css/musik.css"); html = `<div class="mus-start"><a href="#/nachschlagen">${NACHSCHLAGEN_IC}<span><b>Nachschlagen</b><small>Wörter, Wortfelder, Verbformen und Grammatik aus den Duden-Büchern</small></span></a></div>` + html; }
   haupt().innerHTML = `<div class="seite">${html || `<div class="leer">Für diese Auswahl gibt es keine Themen.</div>`}</div>`;
 }
 
@@ -450,6 +451,7 @@ async function zeigeThema(fach, id) {
         <button data-tip="Stunde planen" aria-label="Stunde planen" class="plan-knopf" id="planKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.500 15.500h5"/></svg><span>Stunde planen</span></button>
         <button data-tip="An die Tafel (t)" id="tafelKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5M10 7.5l4 2-4 2z"/></svg></button>
         <button data-tip="${gemerkt ? "Gemerkt" : "Merken"}" id="merkKnopf" class="${gemerkt ? "an" : ""}">${ICON.merk}</button>
+        ${fach === "deutsch" && NACHSCHLAGEN_ORT[id] && window.Hefte?.frei() ? `<button class="nach-knopf" data-tip="Nachschlagen" aria-label="Nachschlagen">${NACHSCHLAGEN_IC}<span>Nachschlagen</span></button>` : ""}
       </div></div>
     </div>
     ${t.feld && FELDER[t.feld] ? feldLeiste({ ...t, id }) : ""}
@@ -461,6 +463,7 @@ async function zeigeThema(fach, id) {
       </div>
     </div>`;
 
+  $(".nach-knopf")?.addEventListener("click", () => { location.hash = "#/nachschlagen/" + NACHSCHLAGEN_ORT[id]; });
   if ($(".th-feld")) window.Mobil?.unterleiste($(".th-feld"));
   ThemaNav.kopf({ titel: t.titel, zurueck: { href: `#/${fach}/${t.bereich}`, name: bereichName(fach, t.bereich) }, wahl: g => themaReiter(g, true),
     reiter: reiter.map(r => ({ id: r[0], name: r[1], kurz: { hefte: "Hefte", material: "Material" }[r[0]], n: r[0] === "hefte" ? heftListe.length : 0 })) });
@@ -1417,6 +1420,16 @@ async function zeigeBlaetter(teile) {
   if (da()) await BlaetterUebersicht.zeige(haupt(), { teile, da, themen: Z.index.filter(passtLand), faecher: faecherSichtbar().map(f => [f, fachName(f)]), bereiche: f => FAECHER[f].bereiche,
     klassen: Z.klassen, klassenWahl: klassenWahl(), unterleiste, kern: blattKern, alleKlassen: () => { Z.klassen.clear(); ls.set("klassen", []); if (/^#\/blaetter(\/[^/]+\/thema\/.+)?$/.test(location.hash)) route(); else location.hash = "#/blaetter"; } });
 }
+/* Wörter, Wortfelder, Verbformen und Grammatik aus den Duden-Büchern (js/nachschlagen.js), nur mit Code */
+async function zeigeNachschlagen(teile) {
+  kopf("deutsch"); unterleiste(""); const da = nochDa();
+  await Promise.all([cssLaden("css/pflanzenfotos.css"), cssLaden("css/nachschlagen.css"), ladeSkript("js/nachschlagen.js")]);
+  if (da()) await Nachschlagen.zeige(haupt(), teile, da);
+}
+const NACHSCHLAGEN_IC = '<svg viewBox="0 0 24 24"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v14H6.5A1.5 1.5 0 0 0 5 18.5zM5 18.5A1.5 1.5 0 0 0 6.5 20H19v-3"/><circle cx="11.5" cy="9" r="2.6"/><path d="m13.5 11 2 2"/></svg>';
+/* Themen, in deren Kopf der Knopf „Nachschlagen“ steht, mit der passenden Ansicht */
+const NACHSCHLAGEN_ORT = { woerterbuch: "woerter", nomen: "grammatik/nomen-gross", adjektive: "grammatik/adj-was", verben: "verbformen", pronomen: "grammatik/pron-personal", "kleine-wortarten": "grammatik/praep", satzarten: "grammatik/satzarten",
+  satzgefuege: "grammatik/nebensatz", satzglieder: "grammatik/satz-umstellen", wortfamilien: "grammatik/wortfamilie", rechtschreibstrategien: "rechtschreiben", "erzaehlung-schreiben": "wortfelder", "kreatives-schreiben": "wortfelder", schreibprozess: "wortfelder" };
 /* Ladeanzeigen: Bild je Bereich (GSLader in index.html); Balken mit Fortschritt; Hinweis, falls es lange dauert */
 /* Handy in Desktop-Ansicht (Viewport 1280): Ladeanzeige so groß wie am PC – Zoom = Layoutbreite / echte Bildschirmbreite */
 function laderZoom() {
@@ -2179,6 +2192,7 @@ function ebeneHoeher(h) {
   if (p[0] === "thema") { const t = Z.index.find(x => x.fach === p[1] && x.id === p[2]); return `#/${p[1]}/${t?.bereich || ""}`; }
   if (FAECHER[p[0]] && p[1]) return `#/${p[0]}`;
   if (p[0] === "referendariat" && p[1]) return "#/referendariat";
+  if (p[0] === "nachschlagen") return p[2] ? `#/nachschlagen/${p[1]}` : "#/deutsch";
   if (p[0] === "blaetter" && p[1]) return p[2] ? `#/blaetter/${p[1].replace(/^ab:/, "")}` : "#/blaetter";
   if (p[0] === "lehrplan" && p[3]) return `#/lehrplan/${p[1]}/${p[2]}`;
   if (p[0] === "gestalten" && p[3]) return `#/gestalten/${p[1]}/${p[2]}`;
@@ -2310,6 +2324,7 @@ async function routeZeigen(p) {
   else if (p[0] === "zettel") { kopf(""); unterleiste(""); window.Zettel?.seite(haupt()); }
   else if (p[0] === "arbeitsblatt") await zeigeBlatt(p.slice(1));
   else if (p[0] === "blaetter") await zeigeBlaetter(p.slice(1));
+  else if (p[0] === "nachschlagen") await zeigeNachschlagen(p.slice(1));
   else if (p[0] === "galerie") zeigeGalerie();
   else if (p[0] === "zeitschriften") await zeigeZeitschriften(p[1]);
   else if (p[0] === "referendariat") { kopf("referendariat"); const da = nochDa(); await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]); if (da()) await window.Referendariat.zeige(haupt(), unterleiste, p[1], p[2]); }

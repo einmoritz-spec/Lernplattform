@@ -179,7 +179,7 @@ AB.quelle({ id: "bwgs", bild: "bilder/buecher/bwgs.webp", cover: "Basis­wissen 
   blaetter: () => [...(AB.BWGS || []).filter(x => (x.q || "bwgs") === "bwgs"), ...(AB.BWGS_KLASSE || [])], samml: g => { const b = g.split(" · ")[0]; return b === "Lernen planen" ? "ab:material/" + b : "ab:deutsch/" + b; } });
 
 AB.quelle({ id: "gsg", bild: "bilder/buecher/gsg.webp", cover: "Grund­schul­gram­matik", fach: "deutsch", farbe: "#d35400", kurz: "Die Grundschulgrammatik", titel: "Die Grundschulgrammatik",
-  autoren: "Holzwarth-Raether, Müller-Wolfangel", verlag: "Duden", jahr: "2013", pdf: "literatur/duden/gsg.pdf",
+  autoren: "Holzwarth-Raether, Müller-Wolfangel", verlag: "Duden", jahr: "2013",
   text: "Nachschlage-Grammatik für Kinder ab Klasse 2: Wortarten, Wortbildung und Satzbildung mit Bildern und Beispielgeschichten. Daraus stammen die Merkkästen der Deutsch-Bausteine, die Regeln und Fachbegriffe in den Sammlungen, die Sachinfo und Bilder der Themenseiten zur Grammatik.",
   regeln: true, blaetter: () => (AB.BWGS || []).filter(x => x.q === "gsg"), samml: g => "ab:deutsch/" + g.split(" · ")[0],
   inhalt: [{ name: "Sachinfo und Bilder im Portal", grund: "Themenseiten Nomen, Verben, Adjektive, Pronomen, Kleine Wortarten, Wortfamilien, Satzglieder, Satzarten, Satzgefüge" },
@@ -188,7 +188,7 @@ AB.quelle({ id: "gsg", bild: "bilder/buecher/gsg.webp", cover: "Grund­schul­gr
 
 
 AB.quelle({ id: "gwb", bild: "bilder/buecher/gwb.webp", cover: "Grund­schul­wörter­buch", fach: "deutsch", farbe: "#c0392b", kurz: "Das Grundschulwörterbuch", titel: "Das Grundschulwörterbuch",
-  autoren: "", verlag: "Duden", jahr: "2012", pdf: "literatur/duden/gwb.pdf",
+  autoren: "", verlag: "Duden", jahr: "2012",
   text: "Wörterbuch für die Grundschule mit rund 6000 Stichwörtern. Daraus stammen die echten Seitenzahlen der Wörterbuch-Aufgaben, die Wortfelder („Sag es besser!“), die Merkwörter und die schwierigen Verbformen.",
   regeln: true,
   inhalt: [{ name: "Wörterverzeichnis (S. 8–201)", grund: "Seitenzahlen und Wörter der Aufgaben im Baustein „Im Wörterbuch nachschlagen“ (auch steht nach … und vor …, Haupteintrag, Wort zerlegen, schwieriger Anfang); Artikel und Mehrzahl für eigene Nomen im Baustein „Nomen“" },
@@ -198,7 +198,7 @@ AB.quelle({ id: "gwb", bild: "bilder/buecher/gwb.webp", cover: "Grund­schul­w�
     { name: "Fachbegriffe (S. 256)", grund: "Fachbegriffe Konsonant und Synonym" }] });
 
 AB.quelle({ id: "ssf", bild: "bilder/buecher/ssf.webp", cover: "So schreibe ich fehler­frei", fach: "deutsch", farbe: "#2b8a3e", kurz: "So schreibe ich fehlerfrei", titel: "So schreibe ich fehlerfrei in der Grundschule",
-  autoren: "Holzwarth-Raether, Neidthardt", verlag: "Duden", jahr: "2016", pdf: "literatur/duden/ssf.pdf",
+  autoren: "Holzwarth-Raether, Neidthardt", verlag: "Duden", jahr: "2016",
   text: "Übungsheft zu fünf Rechtschreibstrategien: Mitsprechen, Nachdenken, Merken, Nachschlagen und Kontrollieren, mit Diktaten. Die Übungen stehen als fertige Blätter bei Deutsch → Rechtschreiben, die Nachschlage-Übungen im Baustein „Im Wörterbuch nachschlagen“, die Strategien des Hefts im Baustein „Rechtschreibstrategien“.",
   regeln: true,
   inhalt: [{ name: "Merkkästen (Strategien, Verlängern und Ableiten, Nachschlagen)", grund: "Feld „Merkkasten“ bei Rechtschreib-Forscher, Rechtschreibstrategien, Abschreibtext und Im Wörterbuch nachschlagen; auch als Regeln in der Sammlung Rechtschreiben" },
@@ -211,7 +211,7 @@ AB.quelle({ id: "ssf", bild: "bilder/buecher/ssf.webp", cover: "So schreibe ich 
     { name: "Seiten, die an Bildern des Hefts hängen", grund: "nicht übernommen (S. 8, 9, 13, 16, 27, 47, 51, 55, 58, 59, 69)" }] });
 
 AB.quelle({ id: "mmg", bild: "bilder/buecher/mmg.webp", cover: "Mach mit! Gram­matik", fach: "deutsch", farbe: "#e67e22", kurz: "Mach mit! Grammatik 3./4. Klasse", titel: "Mach mit! Eltern-Kind-Lerntraining Grammatik 3./4. Klasse",
-  autoren: "Clausen, Raab (Hrsg.)", verlag: "Duden", jahr: "2012", pdf: "literatur/duden/mmg.pdf",
+  autoren: "Clausen, Raab (Hrsg.)", verlag: "Duden", jahr: "2012",
   text: "25 Trainingsrunden mit je acht kurzen Aufgaben zu Wortarten, Satzlehre, Wortfamilien und Wortfeldern sowie Vokalen, Konsonanten und Doppellauten, jeweils mit ein bis drei Sternen. Die Aufgaben stehen als Kurzaufgaben in den Sammlungen „Arbeitsblätter“ von Sprache untersuchen und Rechtschreiben.",
   inhalt: [{ name: "200 Aufgaben der Trainingsrunden", grund: "Sammlungen Sprache untersuchen und Rechtschreiben → Arbeitsblätter → Kurzaufgaben (nach Thema, Sterne-Filter)" },
     { name: "Sprachrätsel (S. 21, 37, 53, 73, 83, 89, 101)", grund: "fertige Blätter, Chip „Rätsel“ in Sprache untersuchen und Rechtschreiben" },

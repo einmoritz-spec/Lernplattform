@@ -50,6 +50,8 @@ html.titel-weg .tn-titel{opacity:1;visibility:visible;transform:none}
   .thema-kopf .aktionen button{background:var(--flaeche)}
   .thema-kopf .aktionen button:hover{background:var(--akzent-hell);color:var(--akzent-text)}
   .thema-kopf .aktionen button.plan-knopf{width:auto;display:flex;align-items:center;gap:7px;padding:0 16px 0 12px;font:800 14.5px Nunito,sans-serif;white-space:nowrap;background:var(--akzent);color:#fff}
+  .thema-kopf .aktionen button.nach-knopf{width:auto;display:flex;align-items:center;gap:7px;padding:0 15px 0 11px;font:800 14.5px Nunito,sans-serif;white-space:nowrap}
+  .thema-kopf .aktionen button.nach-knopf::after{content:none}
   .thema-kopf .aktionen button.plan-knopf:hover{filter:brightness(1.07)}
   html.gs-dunkel .thema-kopf .aktionen button.plan-knopf{color:#12161d}
 }
@@ -141,7 +143,7 @@ body.kopf-weg .thema-seite>.seitenleiste{top:22px}
   .thema-kopf .aktionen{gap:0;margin-right:-8px}
   .thema-kopf .aktionen button,.thema-kopf .aktionen button.plan-knopf{width:38px;height:40px;color:var(--grau)}
   .thema-kopf .aktionen button.an{color:var(--akzent)}
-  .thema-kopf .aktionen .plan-knopf span{display:none}
+  .thema-kopf .aktionen :is(.plan-knopf,.nach-knopf) span{display:none}
   .thema-kopf{position:relative}.thema-kopf .chip-gruppe{position:static}
   .thema-kopf .gruppe-liste{left:16px;right:16px;width:auto;max-width:none;max-height:45vh}
   .unterleiste.th-feld{height:var(--ul-h,44px);margin:6px 16px 0;padding:0;border-radius:11px;background:var(--akzent-hell)}
