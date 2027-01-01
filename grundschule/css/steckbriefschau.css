@@ -32,7 +32,8 @@ html.artv-auf{overflow:hidden}
 .artv-buehne figure{flex:1;min-height:0;width:100%;margin:0;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center}
 .artv-buehne figure img{display:block;min-width:0;min-height:0;width:calc(var(--b)*2px);height:calc(var(--h)*2px);max-width:100%;max-height:100%;object-fit:contain;animation:artv-bild .28s ease-out}
 @keyframes artv-bild{from{opacity:0;transform:scale(.97)}}
-.artv-buehne .foto img{width:auto;height:auto;min-width:min(100%,520px);border-radius:12px;box-shadow:0 6px 26px rgba(30,38,51,.2)}
+.artv-buehne .foto{container-type:size} /* Foto füllt die Bühne im eigenen Seitenverhältnis, ohne Streifen an den Seiten */
+.artv-buehne .foto img{width:min(100cqw,100cqh*var(--b)/var(--h),max(520px,var(--b)*2px));height:auto;max-height:100cqh;border-radius:12px;box-shadow:0 6px 26px rgba(30,38,51,.2)}
 .artv-unter{text-align:center;min-height:2.4em;padding-top:10px;line-height:1.3}
 .artv-unter b{display:block;font-weight:700}
 .artv-unter small{font-size:11.5px;color:#4b564f}
