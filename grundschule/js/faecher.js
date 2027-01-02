@@ -2,10 +2,11 @@
    Neues Fach: hier eine Zeile, dazu die Farbe in css/app.css und css/dunkel.css, FAECHER und REIHE in tools/build.py, das Symbol
    bilder/symbol-<fach>.svg (und -dunkel.svg) und die Themen unter inhalte/<fach>/. Ablauf: plan/MUSIK_PLAN.md.
    Abschalten: Einstellungen → „Meine Fächer“ (gsp.faecherAus). Aus heißt: nichts vom Fach ist zu sehen, auch keine Bausteine.
-   Fächer mit „spaeter“ sind anfangs aus (Moritz, 29.12.2026) und werden dort eingeschaltet (gsp.faecherAn).
+   Fächer mit „spaeter“ oder „anfangsAus“ sind anfangs aus (Moritz, 29.12.2026 und 2.1.2027) und werden dort eingeschaltet (gsp.faecherAn).
    Felder: name, kurz (enge Stellen), kuerzel (Stundenplan am Handy), nur (Länder, in denen es das Fach gibt), editor (Schlüssel im Arbeitsblatt-Editor),
    bald: noch ohne Themen, das Fach gibt es in der App noch nicht (Zeile löschen, sobald Themen da sind),
-   spaeter: kam nach dem Stundenplan dazu – abgeschaltet bleibt der Name dort als einfaches Unterrichtsfach stehen. */
+   spaeter: kam nach dem Stundenplan dazu – abgeschaltet bleibt der Name dort als einfaches Unterrichtsfach stehen,
+   anfangsAus: gab es schon immer, ist aber nur auf Wunsch zu sehen; sonst wie ein selbst abgeschaltetes Fach. */
 (() => {
   const ALLE = {
     mathe: { name: "Mathematik", kurz: "Mathe", kuerzel: "Ma", editor: "mathe", bereiche: [
@@ -19,7 +20,7 @@
       ["raum", "Raum und Mobilität"], ["zeit", "Zeit und Wandel"], ["gesellschaft", "Zusammenleben"], ["medien", "Medien"]] },
     schulgarten: { name: "Schulgarten", kuerzel: "SG", editor: "f:schulgarten", nur: ["th"], bereiche: [
       ["gestalten", "Garten gestalten"], ["anbau", "Anbau und Pflege"], ["ernte", "Ernte und Verwertung"], ["natur", "Natur erleben und schützen"]] },
-    werken: { name: "Werken", kuerzel: "We", editor: "f:werken", nur: ["th"], bereiche: [
+    werken: { name: "Werken", kuerzel: "We", editor: "f:werken", nur: ["th"], anfangsAus: true, bereiche: [
       ["werkraum", "Werkraum und Planung"], ["papier", "Papier"], ["textil", "Textil"], ["holz", "Holz"],
       ["modelle", "Modelle und Fahrzeuge"], ["strom", "Strom und Getriebe"], ["programmieren", "Programmieren"]] },
     musik: { name: "Musik", kuerzel: "Mu", editor: "f:musik", spaeter: true, bereiche: [
@@ -34,10 +35,10 @@
   };
   const F = Object.fromEntries(Object.entries(ALLE).filter(([, x]) => !x.bald));
   const lies = k => { try { const a = JSON.parse(localStorage.getItem(k)); return Array.isArray(a) ? a : []; } catch { return []; } };
-  const ids = Object.keys(F), spaeter = ids.filter(f => F[f].spaeter);
-  const aus = () => { const a = lies("gsp.faecherAus").filter(f => F[f] && !F[f].spaeter), n = lies("gsp.faecherAn"); return [...a, ...spaeter.filter(f => !n.includes(f))]; };
+  const ids = Object.keys(F), zuerstAus = f => !!(F[f]?.spaeter || F[f]?.anfangsAus);
+  const aus = () => { const a = lies("gsp.faecherAus").filter(f => F[f] && !zuerstAus(f)), n = lies("gsp.faecherAn"); return [...a, ...ids.filter(f => zuerstAus(f) && !n.includes(f))]; };
   const an = f => !aus().includes(f);
-  const setze = (f, ein) => { const s = !!F[f]?.spaeter, k = s ? "gsp.faecherAn" : "gsp.faecherAus", l = lies(k).filter(x => x !== f); if (ein === s) l.push(f); localStorage.setItem(k, JSON.stringify(l)); };
+  const setze = (f, ein) => { const s = zuerstAus(f), k = s ? "gsp.faecherAn" : "gsp.faecherAus", l = lies(k).filter(x => x !== f); if (ein === s) l.push(f); localStorage.setItem(k, JSON.stringify(l)); };
   window.Faecher = {
     F, ids, aus, an, setze,
     sichtbar: () => { const a = aus(); return ids.filter(f => !a.includes(f)); },
