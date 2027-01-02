@@ -1,5 +1,6 @@
 /* Lebendige Startseite ein- und ausschalten: Tageszeit, Jahreszeit, Feste (jedes für sich) und Bewegung.
    Gespeichert in localStorage „gsp.szene“ (wird mit den anderen Geräten abgeglichen), alles ist von Anfang an eingeschaltet.
+   Die Landschaft selbst erscheint erst, wenn man sie wählt (js/hintergrund.js); voreingestellt ist der schlichte Hintergrund.
    js/hintergrund.js ruft zeige() auf, wenn weder Verlauf noch Foto noch „Ohne“ gewählt ist, sonst weg().
    Zeichnen: js/szene.js, Feste: js/szene-feste.js, Stile: css/szene.css */
 window.SzeneStart = (() => {
@@ -63,7 +64,7 @@ window.SzeneStart = (() => {
   document.addEventListener("input", e => { const i = e.target; if (!i.matches?.("#ewStart [data-szm]")) return; E.menge = +i.value; speichern(); const t = MENGE[E.menge - 1], r = i.closest(".ew-regler"); i.setAttribute("aria-valuetext", t); r.style.setProperty("--p", (E.menge - 1) * 25 + "%"); $("b", r).textContent = E.menge; $("small", r).textContent = t; });
   function einstellungen() {
     const b = $("#ewStart"); if (!b) return;
-    b.innerHTML = `${window.GSHg?.eigen() ? `<p class="ew-hin"><span>Gerade ist ein eigener Hintergrund gewählt.</span><button data-szland>Landschaft zeigen</button></p>` : ""}
+    b.innerHTML = `${window.GSHg?.eigen() ? `<p class="ew-hin"><span>${GSHg.schlicht() ? "Gerade ist die Startseite schlicht, ohne Landschaft." : "Gerade ist ein eigener Hintergrund gewählt."}</span><button data-szland>Landschaft zeigen</button></p>` : ""}
       <div class="ew-feste ew-stil"${E.jahr ? "" : " inert"}><p>Welcher Stil?</p><span class="ew-chips">${STILE.map(([k, n]) => `<button class="ew-chip ${E.stil === k ? "an" : ""}" data-szs="${k}" aria-pressed="${E.stil === k}">${HAKEN}${n}</button>`).join("")}</span><small class="ew-quelle">${STILE.find(s => s[0] === E.stil)[2]}</small></div>
       <div class="ew-knoepfe">${(w => `<button class="ew-knopf ${w ? "an" : ""}" data-szw role="switch" aria-checked="${w}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span class="ew-kt"><b>Weiterarbeiten</b><small>Zuletzt geöffnete Stunden, Blätter, Themen</small></span><span class="m-schalter"><i></i></span></button>`)(!!window.Start?.weiter())}${[NAMENSCHALTER, ...HAUPT].map(([k, n, t, i]) => `<button class="ew-knopf ${E[k] ? "an" : ""}"${k === "blumen" && window.SzBunt?.an(E) ? " disabled" : ""} data-szk="${k}" role="switch" aria-checked="${E[k]}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg><span class="ew-kt"><b>${n}</b><small>${t}</small></span><span class="m-schalter"><i></i></span></button>`).join("")}</div>
       <div class="ew-feste ew-menge"${E.voegel || E.tiere ? "" : " inert"}><p id="ewMenge">Wie viele Tiere?</p><div class="ew-regler" style="--p:${(E.menge - 1) * 25}%"><input type="range" min="1" max="5" step="1" value="${E.menge}" data-szm aria-labelledby="ewMenge" aria-valuetext="${MENGE[E.menge - 1]}"><b>${E.menge}</b><small>${MENGE[E.menge - 1]}</small></div></div>
@@ -73,10 +74,10 @@ window.SzeneStart = (() => {
   document.addEventListener("click", e => {
     const t = e.target.closest?.("#ewStart button"); if (!t) return;
     if ("szw" in t.dataset) { Start.weiter(!Start.weiter()); einstellungen(); $("#ewStart [data-szw]")?.focus({ preventScroll: true }); return; }
-    if ("szs" in t.dataset) { E.stil = t.dataset.szs; speichern(); neu(); einstellungen(); $(`#ewStart [data-szs="${E.stil}"]`)?.focus({ preventScroll: true }); return; }
+    if ("szs" in t.dataset) { E.stil = t.dataset.szs; speichern(); ausSchlicht(); neu(); einstellungen(); $(`#ewStart [data-szs="${E.stil}"]`)?.focus({ preventScroll: true }); return; }
     const k = t.dataset.szk, f = t.dataset.szf;
     if ("szo" in t.dataset); else if (k) E[k] = !E[k]; else if (f) E.aus = E.aus.includes(f) ? E.aus.filter(x => x !== f) : [...E.aus, f]; else { landschaftAn(); window.GSHg?.setze("ohne"); }
-    if ("szo" in t.dataset) { E.ort = t.dataset.szo; speichern(); neu(); einstellungen(); $(`#ewStart [data-szo="${E.ort}"]`)?.focus({ preventScroll: true }); return; }
+    if ("szo" in t.dataset) { E.ort = t.dataset.szo; speichern(); ausSchlicht(); neu(); einstellungen(); $(`#ewStart [data-szo="${E.ort}"]`)?.focus({ preventScroll: true }); return; }
     speichern(); neu(); einstellungen(); $(k ? `[data-szk="${k}"]` : f ? `[data-szf="${f}"]` : "[data-szk]", $("#ewStart"))?.focus({ preventScroll: true });
   });
   /* Pfeiltasten links und rechts: vorige oder nächste Landschaft, in der Reihenfolge der Einstellungen. Gilt wie die Wahl dort und bleibt gespeichert */
@@ -90,5 +91,7 @@ window.SzeneStart = (() => {
   /* Kachel „Landschaft“ in der Hintergrundwahl */
   const landschaft = () => E.zeit || E.jahr;
   const landschaftAn = () => { if (!landschaft()) { E.zeit = E.jahr = true; speichern(); } };
+  /* Wer bei schlichter Startseite einen Stil oder eine Landschaft antippt, will sie sehen */
+  const ausSchlicht = () => { if (window.GSHg?.schlicht()) { landschaftAn(); GSHg.setze("ohne"); } };
   return { ferien: () => holtFerien, zeige, weg, einstellungen, landschaft, landschaftAn };
 })();

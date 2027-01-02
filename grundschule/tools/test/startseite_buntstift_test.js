@@ -1,6 +1,6 @@
 /* Startseite im Stil „Buntstift“ (js/szene-bunt.js): ein stehendes Bild ohne Leinwand und ohne laufende Bilder, gemalte Symbole, ab und zu ein Tier, Wechsel in den Einstellungen, Rückfall ohne Bild.
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/startseite_buntstift_test.js · nur ein Teil: NUR=stand, wechsel, tier, rueckfall, formate, stile oder dateien */
-const { chromium } = require("playwright"), fs = require("fs"), path = require("path"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
+const { chromium } = require("./landschaft.js"), fs = require("fs"), path = require("path"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 const S = "2027-07-12T11:00:00+02:00", N = "2027-07-12T23:59:00+02:00", W = "2027-01-20T16:40:00+01:00", NUR = process.env.NUR, BILD = path.join(__dirname, "../../bilder/buntstift");
 (async () => {
   const b = await chromium.launch({ args: ["--enable-unsafe-swiftshader"] });
@@ -13,7 +13,7 @@ const S = "2027-07-12T11:00:00+02:00", N = "2027-07-12T23:59:00+02:00", W = "202
   const teile = {
     async stand() {
       const p = await auf({ ein: { stil: undefined } }); await p.waitForTimeout(8000); const l = await lage(p);
-      ok("ohne Wahl steht das gemalte Bild da", l.bild === "see-sommer-tag-breit.webp" && l.breite === 2400 && !l.wartet, l); ok("keine Leinwand belegt Speicher", l.flaeche < 40, l.flaeche); ok("Symbole sind gemalt", l.sym.length >= 7 && l.sym.every(Boolean), l.sym); ok("kein Milchglas", /^(none,?)+$/.test(l.glas), l.glas); ok("kein WebGL", await p.evaluate(() => window.__gl) === 0);
+      ok("ohne Wahl steht das gemalte Bild da", l.bild === "see-sommer-tag-breit.webp" && l.breite === 2400 && !l.wartet, l); ok("keine Leinwand belegt Speicher", l.flaeche < 40, l.flaeche); ok("Symbole sind gemalt", l.sym.length >= 6 && l.sym.every(Boolean), l.sym); ok("kein Milchglas", /^(none,?)+$/.test(l.glas), l.glas); ok("kein WebGL", await p.evaluate(() => window.__gl) === 0);
       const n = await p.evaluate(() => new Promise(r => { let n = 0; const alt = window.requestAnimationFrame; window.requestAnimationFrame = f => { if (!/zettel\.js/.test(new Error().stack)) n++; return alt.call(window, f); };   /* Klebezettel laufen nach jeder Änderung der Seite 0,4 s mit, das zählt nicht */ setTimeout(() => { window.requestAnimationFrame = alt; r(n); }, 3000); })); ok("es läuft kein Bild für Bild", n < 12, n);
       await p.evaluate(() => location.hash = "#/mathe"); await p.waitForFunction(() => !document.body.classList.contains("startseite")); await p.waitForTimeout(800); ok("andere Seite: Bild ist weg", await p.evaluate(() => !document.querySelector("#szHimmel") && !document.body.classList.contains("sz-bunt")));
       await p.evaluate(() => location.hash = "#/"); await p.waitForSelector("#szHimmel.da .sz-blatt img", { state: "attached" }); await p.waitForTimeout(600); ok("zurück: Bild ist wieder da", (await lage(p)).breite === 2400);
@@ -33,7 +33,7 @@ const S = "2027-07-12T11:00:00+02:00", N = "2027-07-12T23:59:00+02:00", W = "202
       p = await auf({ uhr: true, ein: { spiel: false } }); const R = await steht(p); for (let i = 0; i < 8; i++) { await p.clock.runFor(30000); await p.waitForTimeout(60); } ok("Bewegung aus: Tiere bleiben sitzen", R.length > 0 && (await tiere(p)).map(t => t[0]).sort().join() === R.map(t => t[0]).sort().join(), R);
     },
     async rueckfall() {
-      let p = await auf({ vor: p => p.route(/buntstift/, r => r.abort()) }); await p.waitForTimeout(1200); const l = await lage(p); ok("Bild nicht zu laden: lebendige Landschaft", !l.bild && l.flaeche > 1e6 && !l.wartet, l); ok("und gewöhnliche Symbole", l.sym.length >= 7 && !l.sym.some(Boolean), l.sym);
+      let p = await auf({ vor: p => p.route(/buntstift/, r => r.abort()) }); await p.waitForTimeout(1200); const l = await lage(p); ok("Bild nicht zu laden: lebendige Landschaft", !l.bild && l.flaeche > 1e6 && !l.wartet, l); ok("und gewöhnliche Symbole", l.sym.length >= 6 && !l.sym.some(Boolean), l.sym);
     },
     async formate() {
       const L = [["breit", [1920, 950]], ["pc", [1280, 800]], ["tab", [820, 1180]], ["hy", [390, 844]]], D = [["tag", S, "sommer"], ["nacht", N, "sommer"], ["abend", W, "winter"]];

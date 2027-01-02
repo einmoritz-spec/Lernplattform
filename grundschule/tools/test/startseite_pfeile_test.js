@@ -1,6 +1,6 @@
 /* Startseite: Pfeiltasten links und rechts wechseln die Landschaft (js/szene-start.js), in beiden Stilen.
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node tools/test/startseite_pfeile_test.js [Ordner für Bilder] */
-const { chromium } = require("playwright"), BILDER = process.argv[2];
+const { chromium } = require("./landschaft.js"), BILDER = process.argv[2];
 let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 (async () => {
   const b = await chromium.launch(), auf = async (szene, mehr = {}) => { const c = await b.newContext({ viewport: { width: 1280, height: 800 }, serviceWorkers: "block", timezoneId: "Europe/Berlin", locale: "de-DE" }), p = await c.newPage(); p.setDefaultTimeout(40000); p.on("pageerror", e => ok("Skriptfehler", false, e.message));

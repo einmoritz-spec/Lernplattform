@@ -1,6 +1,6 @@
 /* Startseite: Die Namen unter den Fächern lassen sich in den Einstellungen ausblenden („Namen der Fächer“).
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node tools/test/startseite_namen_test.js [Ordner für Bilder] */
-const { chromium } = require("playwright");
+const { chromium } = require("./landschaft.js");
 const B = "http://localhost:8765/grundschule/index.html#/", BILDER = process.argv[2];
 let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 (async () => {

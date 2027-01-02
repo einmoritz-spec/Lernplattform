@@ -2316,6 +2316,7 @@ async function routeZeigen(p) {
   }
   if (!p[0]) zeigeStart();
   else if (Faecher.verborgen(p[0] === "thema" || p[0] === "lehrplan" ? p[1] : p[0]) && FAECHER[p[0] === "thema" || p[0] === "lehrplan" ? p[1] : p[0]].spaeter) zeigeAus(p[0] === "thema" || p[0] === "lehrplan" ? p[1] : p[0]);
+  else if (FAECHER[p[0]] && !fachAn(p[0])) zeigeAus(p[0]);   // Themen abgeschalteter Fächer ohne „spaeter“ (z. B. Werken) bleiben über alte Links lesbar
   else if (FAECHER[p[0]]) await zeigeFach(p[0], p[1], p[2]);
   else if (p[0] === "thema") await zeigeThema(p[1], p[2]);
   else if (p[0] === "lehrplan") await zeigeLehrplan(p[1], p[2], p[3]);

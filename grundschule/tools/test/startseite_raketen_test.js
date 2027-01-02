@@ -1,6 +1,6 @@
 /* Silvesterraketen auf der Startseite (js/szene-raketen.js): wann, wo, in beiden Stilen, kein Konfetti beim Klicken, nichts läuft dazwischen.
    Server: im Ordner des Repos  python3 -m http.server 8765 · Aufruf: node grundschule/tools/test/startseite_raketen_test.js · nur ein Teil: NUR=wann, bunt, leben, klick oder aus */
-const { chromium } = require("playwright"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
+const { chromium } = require("./landschaft.js"); let schlecht = 0; const ok = (n, b, x = "") => { if (!b) schlecht++; console.log(b ? "ok" : "FEHLER", n, b ? "" : JSON.stringify(x)); };
 const NUR = process.env.NUR, ORTE = ["see", "wiese", "kueste", "wald", "fluss", "schilf", "alpen"], NACHT = "2026-12-31T22:30:00+01:00";
 (async () => {
   const b = await chromium.launch({ args: ["--use-gl=swiftshader", "--enable-webgl", "--ignore-gpu-blocklist"] });
