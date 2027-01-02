@@ -126,6 +126,11 @@ AB.quelle({ id: "wes", cover: "Welche essbare Pflanze ist das?", fach: "sachunte
   text: "Kindernaturführer mit 27 essbaren Wildpflanzen und Rezepten. Die Steckbriefe mit den Zeichnungen stehen im Baustein „Steckbrief“.",
   steckbriefe: ["Welche essbare Pflanze ist das?"] });
 
+AB.quelle({ id: "wsr", cover: "Welcher Stern ist das?", fach: "sachunterricht", farbe: "#2b3f7d", kurz: "Welcher Stern ist das?", titel: "Welcher Stern ist das?",
+  autoren: "Susanne und Thorsten Dambeck", verlag: "Kosmos", jahr: "2022",
+  text: "Kindernaturführer mit Sternbildern, Planeten, Galaxien und Raumfahrt. Die 75 Steckbriefe mit Zeichnungen und Fotos stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Welcher Stern ist das?"] });
+
 AB.quelle({ id: "kintsch", cover: "Schall – was ist das?", fach: "sachunterricht", farbe: "#3b6ea8", kurz: "KiNT-Box „Schall – was ist das?“", titel: "Die KiNT-Boxen, Paket 3: Schall – was ist das?",
   autoren: "Angela Jonen, Inka Nachtigäller, Stefanie Baumann, Kornelia Möller", verlag: "Spectra-Verlag", jahr: "2008",
   text: "Klassenkiste zum Thema Schall. Aus den Sachinformationen stammen die Bausteine unter Sachunterricht → Schall und Hören.",

@@ -3,6 +3,7 @@
    Aufruf aus dem Arten-Browser (js/artenbrowser.js):
      Steckbriefschau.auf(art, { liste, d, werk, knopf, wahl: Set, aktiv, waehlen(a), blatt([ids], leiste), zu() })
    Zusätzliche Angaben einer Art (tools/build.py, ARTEN_META): monate [von, bis], cm [von, bis], kasten,
+   weit [von, bis, Einheit, Stern] (so lange ist das Licht unterwegs: s, min, h, J) und dm (Durchmesser in km) bei Himmelskörpern,
    kasten2 (zweiter Kasten darüber, Text im Feld „Vorsicht“), haerte [von, bis] (Mohs), giftig („Giftig“, „Sehr giftig“ …: Marke mit Totenkopf). */
 window.Steckbriefschau = (() => {
 "use strict";
@@ -24,6 +25,7 @@ const ZEITEN = {
   wbl: BLUEHT, wba: BLUEHT,
   wes: { titel: "Sammelzeit", jetzt: "Jetzt sammeln", nicht: "Gerade keine Sammelzeit", feld: "Sammelzeit", tip: "Pflanzen, die man in diesem Monat sammeln kann" },
   wpi: { titel: "Zu finden", jetzt: "Jetzt zu finden", nicht: "Jetzt nicht zu finden", feld: "Zu finden", tip: "Pilze, die in diesem Monat wachsen" },
+  wsr: { titel: "Gut zu sehen", jetzt: "Jetzt am Abendhimmel", nicht: "Gerade nicht zu sehen", feld: "Zu sehen", tip: "Sternbilder, die in diesem Monat abends zu sehen sind" },
   kda: { titel: "Unterwegs", jetzt: "Jetzt unterwegs", nicht: "Jetzt nicht unterwegs", feld: "Unterwegs", tip: "Tiere, die in diesem Monat unterwegs sind" },
 };
 /* tpf enthält Tiere, Pflanzen und Pilze: dort entscheidet die Gruppe */
@@ -45,7 +47,7 @@ const PFEIL_L = sym('<path d="m15 5-7 7 7 7"/>'), PFEIL_R = sym('<path d="m9 5 7
 const GIFT = sym('<path d="M12 3a7.5 7.5 0 0 0-4.5 13.5V20h9v-3.5A7.5 7.5 0 0 0 12 3z"/><path d="M9.2 11v.1M14.8 11v.1" stroke-width="3.2"/><path d="M10.5 20v-2.4M13.5 20v-2.4"/>');
 const freigestellt = b => b.frei || /^(Zeichnung|Freigestelltes Foto)/.test(b.foto || "");
 /* Steine haben keinen Lebensraum: der Grund hinter dem Bild richtet sich nach der Gruppe */
-const STEIN = { Mineralien: "mi", Edelsteine: "ed", Gesteine: "ge", Fossilien: "fo" };
+const STEIN = { Mineralien: "mi", Edelsteine: "ed", Gesteine: "ge", Fossilien: "fo", Sternbilder: "no", Sonnensystem: "no", "Sterne und Galaxien": "no", Raumfahrt: "ra" };   // no = Nachthimmel
 const grund = x => x.lr[0] || STEIN[x.gruppe] || "";
 /* Strich auf der Strichtafel: Farbe je Angabe im Feld „Strichfarbe“ */
 const STRICH = { blau: "#3f74b5", rot: "#a63d2b", "gelb bis braun": "#b98a35", "grün": "#5d9a4b", "schwarz bis grau": "#45474d", "weiß": "#fdfdfb" };
@@ -97,6 +99,44 @@ function strich() {
     <svg class="artv-strich ${f === "weiß" ? "dunkel" : ""}" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M14 25c22-9 40 4 62-3s38-8 58-1 34 1 52-5" stroke="${STRICH[f]}"/></svg>
     <p>${esc(f[0].toUpperCase() + f.slice(1))}<span>Spur auf rauem Porzellan</span></p></section>`;
 }
+/* So weit weg: Strecke als Laufzeit des Lichts, mit bekannten Zielen als Maß. Jeder Schritt nach rechts ist viel weiter als der vorige. */
+const SEK = { s: 1, min: 60, h: 3600, J: 31557600 };
+const ZIELE = [["Mond", 1.28], ["Sonne", 499], ["Neptun", 14500], ["Nächster Stern", 4.24 * SEK.J], ["Mitte der Milchstraße", 26000 * SEK.J], ["Andromedagalaxie", 2.5e6 * SEK.J]];
+const gross = n => n >= 1e6 ? zahl(n / 1e6) + (n === 1e6 ? " Million" : " Millionen") : n >= 100 ? String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, "\u202f") : zahl(n);
+function losgeflogen(j) {
+  const jahr = new Date().getFullYear() - j;
+  if (j > 3e5) return "Damals gab es noch keine Menschen wie uns";
+  if (j > 1e4) return "Damals lebten die Menschen in der Steinzeit";
+  if (jahr < -500) return "Damals gab es noch keine Ritter und keine Römer";
+  if (jahr < 500) return "Losgeflogen zur Zeit der Römer";
+  if (jahr < 1500) return "Losgeflogen im Mittelalter, zur Zeit der Ritter";
+  return `Losgeflogen etwa im Jahr ${j < 60 ? Math.round(jahr) : Math.round(jahr / 10) * 10}`;
+}
+function weit() {
+  const w = a.weit; if (!w) return "";
+  const [von, bis, e, wer] = w, m = Math.sqrt(von * bis) * SEK[e], ende = Math.log(6e6 * SEK.J), pro = s => Math.max(2, Math.min(98, Math.log(Math.max(s, 1)) / ende * 92 + 3));
+  const n = von === bis ? gross(von) : von >= 1e6 ? zahl(von / 1e6) + " bis " + gross(bis) : gross(von) + " bis " + gross(bis), eins = von === bis && von === 1;
+  const text = n + " " + ({ s: "Lichtsekunde", min: "Lichtminute", h: "Lichtstunde", J: "Lichtjahr" })[e] + (eins ? "" : e === "J" ? "e" : "n");
+  const satz = e === "J" ? losgeflogen(Math.sqrt(von * bis)) : "So lange ist das Licht zu uns unterwegs";
+  const hier = pro(m), nah = ZIELE.map(([t, s]) => [t, pro(s)]), vor = nah.filter(x => x[1] < hier - 4).at(-1), nach = nah.find(x => x[1] > hier + 4);
+  return `<section class="artv-info"><h4>${wer ? "So weit weg: " + esc(wer) : "So weit weg"}</h4>
+    <div class="artv-weit" role="img" aria-label="${esc(text)}"><b>${nah.map(x => `<i class="${x[1] <= hier ? "an" : ""}" style="left:${x[1].toFixed(1)}%" data-tip="${x[0]}"></i>`).join("")}<u style="width:${hier.toFixed(1)}%"></u><s style="left:${hier.toFixed(1)}%"></s></b>
+      <span>${vor ? `<em>${vor[0]}</em>` : "<em>Erde</em>"}${nach ? `<em>${nach[0]}</em>` : ""}</span></div>
+    <p>${esc(text)}<span>${satz}</span></p></section>`;
+}
+/* So groß: Himmelskörper neben der Erde, beide im gleichen Maßstab */
+function neben() {
+  if (!a.dm) return "";
+  const q = a.dm / 12756, mal = x => (x < 3 ? zahl(x) : Math.round(x)) + "-mal", H = 46, erde = a.name === "Erde";
+  const satz = erde ? "Unser Maß für andere Himmelskörper" : q > 1.1 ? `${mal(q)} so breit wie die Erde` : q > .9 ? "Fast so groß wie die Erde" : q > .02 ? `Die Erde ist ${mal(1 / q)} so breit` : "Winzig neben der Erde";
+  const max = Math.max(q, 1), R = q > 20 ? .6 * q : 21, rS = R * q / max, rE = R / max;
+  /* die Sonne passt nicht ins Bild: nur ihr Rand */
+  const xS = q > 20 ? 62 - rS : Math.max(rS, .7) + 2, xE = erde ? 23 : q > 20 ? 82 : xS + Math.max(rS, .7) + 10 + rE, bildVon = x => { const b = x?.bilder[0]; return b?.frei && b.b && Math.abs(b.b / b.h - 1) < .08 && kleinBild(b.src); }, erdBild = bildVon(o.d.arten.find(x => x.name === "Erde")), meins = bildVon(a),
+    kreis = (x, r, k, b) => b && r > 1 && r < 30 ? `<image href="${esc(b)}" x="${(x - r).toFixed(1)}" y="${(H / 2 - r).toFixed(1)}" width="${(2 * r).toFixed(1)}" height="${(2 * r).toFixed(1)}"/>` : `<circle class="${k}" cx="${x.toFixed(1)}" cy="${H / 2}" r="${Math.max(r, .7).toFixed(1)}"/>`;
+  return `<section class="artv-info"><h4>So groß</h4>
+    <svg class="artv-neben" viewBox="0 0 200 ${H}" aria-hidden="true">${erde ? "" : kreis(xS, rS, "selbst", meins)}${kreis(xE, rE, "erde", erdBild)}<text x="${(xE + Math.max(rE, 1) + 6).toFixed(1)}" y="${H / 2 + 4}">Erde</text></svg>
+    <p>${gross(a.dm)} km<span>${satz}</span></p></section>`;
+}
 function kasten(t, art = a.kasten, dazu = "") {
   if (!t) return dazu;
   const k = KASTEN[art] ? art : "wichtig";
@@ -128,6 +168,7 @@ function zeichne() {
   const gr = groesse(), zf = zeitVon(a).feld;
   if (a.haerte) for (const k of ["Härte", "Strichfarbe"]) { const i = fd.findIndex(f => f[0] === k); if (i >= 0) fd.splice(i, 1); }
   const ohne = new Set([gr && "Größe", a.monate && zf].filter(Boolean).filter(k => { const v = fd.find(f => f[0] === k)?.[1] || ""; return k === "Größe" ? GROESSE.test(v) : /^(das ganze Jahr|(von |im )?[A-ZÄ]\S+( bis [A-ZÄ]\S+)?)$/.test(v); }));
+  if (a.dm) { const i = fd.findIndex(f => f[0] === "Größe" && (f[1].length < 45 || /^[\d\s,]+(Millionen )?km/.test(f[1]))); if (i >= 0) fd.splice(i, 1); }
   const lr = grund(a);
   el.dataset.lr = lr; el.dataset.zk = "artd:" + a.id; el.dataset.zkName = "Steckbrief " + a.name; el.setAttribute("aria-label", "Steckbrief " + a.name);
   const seite = a.seiten ? `<a class="artv-seite" href="#" data-buch="${esc(a.werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="Im Buch aufschlagen">${esc(a.kurz)}, S. ${esc(a.seiten)}</a>` : "";
@@ -135,7 +176,7 @@ function zeichne() {
       <div class="artv-marken">${a.giftig ? `<span class="giftig">${GIFT}${esc(a.giftig)}</span>` : ""}${a.lr.map(k => `<span class="lr-${k}">${Artenbrowser.lrSym(k)}${esc(Artenbrowser.lrName(k))}</span>`).join("")}${STEIN[a.gruppe] ? `<span class="nur">${esc(a.gruppe)}</span>` : ""}</div>
       <h2>${a.art ? `<small>${esc(String(a.art).toLowerCase())}</small> ` : ""}${esc(Artenbrowser.mitArtikel(a))}</h2>
       <p class="artv-latein">${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<span>auch: ${esc(a.alias.join(", "))}</span>` : ""}</p></header>
-    <div class="artv-infos">${gr}${monatsleiste()}${haerte()}${strich()}</div>
+    <div class="artv-infos">${gr}${neben()}${weit()}${monatsleiste()}${haerte()}${strich()}</div>
     <dl class="artv-felder">${fd.filter(([k]) => !ohne.has(k)).map(([k, v]) => feld(k, v)).join("")}</dl>
     ${kasten(vorsicht, a.kasten2)}${kasten(wus)}
     ${(a.fibel || []).map(f => `<details class="artv-mehr" ${a.nurFibel ? "open" : ""}><summary>${a.nurFibel ? "" : "Mehr Wissen: "}${esc(f.beleg || f.werkKurz)}</summary>${a.nurFibel ? "" : `<dl class="artv-felder">${f.felder.map(([k, v]) => feld(k, v)).join("")}</dl>`}${f.text ? `<p>${esc(f.text)}</p>` : ""}</details>`).join("")}
@@ -191,5 +232,5 @@ function weg(still) {
   if (!still) { r.zu(); if (vorher?.isConnected) vorher.focus({ preventScroll: true }); }
 }
 addEventListener("hashchange", () => weg(true));
-return { auf, weg, offen: () => !!el, inMonat, zeitVon, GIFT, freigestellt, grund, stein: x => !!STEIN[x?.gruppe] };
+return { auf, weg, offen: () => !!el, inMonat, zeitVon, GIFT, freigestellt, grund, stein: x => !!STEIN[x?.gruppe], himmel: x => ["no", "ra"].includes(STEIN[x?.gruppe]) };
 })();

@@ -123,11 +123,14 @@ const WERKE = { tpw: "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023", w
   wgv: "H. Haag, Welcher Gartenvogel ist das?, Kosmos 2024", kda: "B. Oftring, Was krabbelt denn da?, Kosmos 2022",
   tpf: "A. van Saan, H. Haag, B. Oftring, Tier- und Pflanzenführer, Kosmos 2022",
   wbl: "U. Stichmann-Marny, Was blüht denn da?, Kosmos 2022", wba: "H. Haag, Welcher Baum ist das?, Kosmos 2022", wes: "K. Hecker, Welche essbare Pflanze ist das?, Kosmos 2024",
-  wpi: "B. Oftring, Welcher Pilz ist das?, Kosmos 2022", wst: "R. Hochleitner, Welcher Stein ist das?, Kosmos 2023" };
+  wpi: "B. Oftring, Welcher Pilz ist das?, Kosmos 2022", wst: "R. Hochleitner, Welcher Stein ist das?, Kosmos 2023",
+  wsr: "S. und T. Dambeck, Welcher Stern ist das?, Kosmos 2022" };
 const FELD_REIHE = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Alltag", "Herkunft", "Achtung"];
-const FELD_REIHE_BUCH = ["Größe", "Härte", "Strichfarbe", "Aussehen", "Besteht aus", "Zeit", "Geruch", "Stimme", "Lebt", "Lebensweise", "Wächst", "Entsteht", "Fundorte", "Nest", "Frisst", "Nachwuchs", "Blätter", "Blüte", "Blüht", "Früchte", "Sammelzeit", "Verwenden", "Alltag", "Zu sehen", "Unterwegs", "Zu finden", "Partner", "Heute", "Verwendung", "Schutz", "Speisepilz", "Herkunft", "Achtung", "Vorsicht"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
+const FELD_REIHE_BUCH = ["Was ist das", "Hellster Stern", "Größe", "Härte", "Strichfarbe", "Aussehen", "Besteht aus", "Zeit", "Geruch", "Stimme", "Lebt", "Lebensweise", "Wächst", "Entsteht", "Fundorte", "Nest", "Frisst", "Nachwuchs", "Blätter", "Blüte", "Blüht", "Früchte", "Sammelzeit", "Verwenden", "Alltag", "Zu sehen", "Unterwegs", "Zu finden", "Partner", "Heute", "Verwendung", "Schutz", "Speisepilz", "Herkunft", "Achtung", "Vorsicht"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
 const FELD_STD = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Blätter", "Früchte", "Blüht", "Sammelzeit", "Verwenden", "Vorsicht", "Härte", "Besteht aus", "Zeit", "Lebensweise", "Entsteht", "Verwendung", "Speisepilz"];
 const FELD_STD_GROSS = ["Alltag", "Stimme", "Nest", "Nachwuchs", "Zu sehen", "Unterwegs", "Strichfarbe", "Fundorte", "Heute", "Geruch", "Partner", "Zu finden", "Schutz"];   // in Büchern zusätzlich, wenn eine Karte die Seite füllt (Alltag auch bei zwei)
+/* Sterne und Weltraum: jede Karte hat eigene Felder, deshalb alle; nur bei vier Karten auf der Seite die wichtigsten */
+const FELD_HIMMEL_4 = ["Was ist das", "Hellster Stern", "Größe", "Aussehen", "Zu sehen", "So findest du es", "Ein Jahr dauert"];
 const istZeichnung = f => /^Zeichnung/.test(f?.foto || ""), stehtFrei = f => f?.frei || istZeichnung(f);   // freigestellt: ohne grauen Kasten
 const WUSST = "Wusstest du";
 let KID = 0;
@@ -153,7 +156,7 @@ function kModell(s, d, ps) {
 /* Was soll im Malrahmen („Ohne Foto“) stehen? Freie Steckbriefe kennen ihre Gruppe nur als Wort (z. B. „Laubbäume“, „Landtechnik“). */
 function kMotiv(s) {
   if (s.gruppe === "Pflanzen") return "Male die Pflanze.";
-  if (/^(Pilze|Mineralien|Edelsteine|Gesteine|Fossilien)$/.test(s.gruppe)) return "Male ein Bild dazu.";
+  if (/^(Pilze|Mineralien|Edelsteine|Gesteine|Fossilien|Sternbilder|Sonnensystem|Sterne und Galaxien|Raumfahrt)$/.test(s.gruppe)) return "Male ein Bild dazu.";
   if (s.werk) return "Male das Tier.";
   const g = s.gruppe || "";
   if (/lebensmittel|getränk|süß|eiweiß|technik|pilz/i.test(g)) return "Male ein Bild dazu.";
@@ -168,7 +171,7 @@ function kFeldKeys(l) {
 }
 /* Buch-Steckbriefe: feste Standardfelder; freie Steckbriefe (Fibeln) haben eigene Feldnamen – dort alle Felder (jede Karte zeigt nur ihre eigenen) */
 const kStdFelder = (ps, l) => {
-  const k = kFeldKeys(l), buch = l.every(s => s.werk), std = k.filter(x => FELD_STD.includes(x) || (ps !== 4 && x === "Alltag") || (buch && ps === 1 && FELD_STD_GROSS.includes(x)));
+  const k = kFeldKeys(l), buch = l.every(s => s.werk), std = l.length && l.every(s => s.werk === "wsr") ? k.filter(x => ps !== 4 || FELD_HIMMEL_4.includes(x)) : k.filter(x => FELD_STD.includes(x) || (ps !== 4 && x === "Alltag") || (buch && ps === 1 && FELD_STD_GROSS.includes(x)));
   const basis = std.length >= 2 || l.every(s => s.werk) ? std : k;
   return [...basis, ...(ps === 4 || !l.some(s => s.text || (s.felder || []).some(f => f[0] === WUSST && f[1])) ? [] : [WUSST])];
 };

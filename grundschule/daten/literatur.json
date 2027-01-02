@@ -71240,6 +71240,29 @@
     }
   },
   {
+    "id": "wsr",
+    "kurz": "Welcher Stern ist das?",
+    "titel": "Welcher Stern ist das? (Kindernaturführer)",
+    "autoren": "Dambeck, Susanne; Dambeck, Thorsten",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2022",
+    "isbn": "978-3-440-50679-0",
+    "fach": "sachunterricht",
+    "seiten": 117,
+    "versatz": 2,
+    "drive": "",
+    "pdf": "buecher/dambeck-2022-welcher-stern-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Dambeck, S.",
+        "Dambeck, T."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
     "id": "klxgest",
     "kurz": "Klexikon: Gestein",
     "titel": "Gestein",
@@ -71455,6 +71478,326 @@
     "apa": {
       "org": "Klexikon",
       "url": "https://klexikon.zum.de/wiki/Diamant",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxster",
+    "kurz": "Klexikon: Stern",
+    "titel": "Stern",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Stern",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Stern",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxsbild",
+    "kurz": "Klexikon: Sternbild",
+    "titel": "Sternbild",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Sternbild",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Sternbild",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxmilch",
+    "kurz": "Klexikon: Milchstraße",
+    "titel": "Milchstraße",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Milchstra%C3%9Fe",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Milchstra%C3%9Fe",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxpol",
+    "kurz": "Klexikon: Polarstern",
+    "titel": "Polarstern",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Polarstern",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Polarstern",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxlicht",
+    "kurz": "Klexikon: Licht",
+    "titel": "Licht",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Licht",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Licht",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxgal",
+    "kurz": "Klexikon: Galaxie",
+    "titel": "Galaxie",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Galaxie",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Galaxie",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxkom",
+    "kurz": "Klexikon: Komet",
+    "titel": "Komet",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Komet",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Komet",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxmet",
+    "kurz": "Klexikon: Meteorit",
+    "titel": "Meteorit",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Meteorit",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Meteorit",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxaster",
+    "kurz": "Klexikon: Asteroid",
+    "titel": "Asteroid",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Asteroid",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Asteroid",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxloch",
+    "kurz": "Klexikon: Schwarzes Loch",
+    "titel": "Schwarzes Loch",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Schwarzes_Loch",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Schwarzes_Loch",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxtele",
+    "kurz": "Klexikon: Teleskop",
+    "titel": "Teleskop",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Teleskop",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Teleskop",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxraum",
+    "kurz": "Klexikon: Raumfahrt",
+    "titel": "Raumfahrt",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Raumfahrt",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Raumfahrt",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxastro",
+    "kurz": "Klexikon: Astronaut",
+    "titel": "Astronaut",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Astronaut",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Astronaut",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxiss",
+    "kurz": "Klexikon: Internationale Raumstation",
+    "titel": "Internationale Raumstation",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Internationale_Raumstation",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Internationale_Raumstation",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxsat",
+    "kurz": "Klexikon: Satellit",
+    "titel": "Satellit",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Satellit",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Satellit",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "klxrak",
+    "kurz": "Klexikon: Rakete",
+    "titel": "Rakete",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Rakete",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Rakete",
       "ohneJahr": true
     },
     "web": true

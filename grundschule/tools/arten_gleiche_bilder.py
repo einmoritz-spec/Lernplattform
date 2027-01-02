@@ -15,7 +15,7 @@ merk = {}
 
 def bild(src):
     if src not in merk:
-        i = Image.open(G / src).convert("RGBA"); rand = i.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox()
+        i = Image.open(G / src if (G / src).exists() else Path(__file__).resolve().parent.parent / src).convert("RGBA"); rand = i.getchannel("A").point(lambda v: 255 if v > 40 else 0).getbbox()
         i = i.crop(rand) if rand else i
         w = Image.new("RGBA", i.size, "white"); w.alpha_composite(i); g = w.convert("L").resize((24, 24), Image.LANCZOS)
         x = [np.asarray(y, float).ravel() for y in (g, ImageOps.mirror(g))]
@@ -28,7 +28,7 @@ for n, (w, arten) in enumerate(ARTEN):
     for v, andere in ARTEN[n + 1:]:
         nach = {}
         for b in andere:
-            for k in [kurz(b["latein"]), *[x.lower() for x in [b["name"], *b["alias"]]]]: nach.setdefault(k, b)
+            for k in [kurz(b["latein"]), *[x.lower() for x in [b["name"], *b["alias"]]]]: k and nach.setdefault(k, b)   # Steine und Sterne haben keinen lateinischen Namen
         for a in arten:
             b = nach.get(kurz(a["latein"])) or nach.get(a["name"].lower())
             for p in a["bilder"] if b else []:
