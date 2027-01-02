@@ -11,6 +11,7 @@ Deshalb gibt es je Themenseite **einen** Abschnitt „Mediathek“ (`js/mediathe
 - Geladen wird erst, was zu sehen ist. Beim Wechsel hört ein laufender Ton auf. Der gewählte Knopf bleibt je Thema gemerkt, bis der Tab geschlossen wird.
 - Alte Links wie `?abschnitt=klexikon` öffnen die passende Sammlung.
 - **Eine Ansicht je Tier, Pflanze und Pilz** (Wunsch von Moritz, 02.01.2027: „nicht 8 verschiedene Browser“): Karte, Sammlung, Klexikon-Artikel, Steckbrief und Suche öffnen dieselbe Ansicht. Links Bilder („Buch“, „Fotos“, „Spuren“), rechts Abspielknöpfe beim Namen und die Seiten Steckbrief, Stimmen, Klexikon, Entwicklung, Im Unterricht. `js/artenverbund.js` sammelt (lateinischer Name zuerst, `Artenbrowser.finde` passt auf gleichnamige Arten auf), `js/steckbriefschau.js` zeigt. Themen, Stunden und Blätter zu einer Art: `daten/arten/themen.json`, schreibt `tools/arten_themen.py` beim Bauen.
+  Dazu kommen die Bilder der Themen, deren Titel die Art nennt (bei „Mehr Bilder“ oder „Spuren“, Liste `p` in `daten/arten/themen.json`, Regeln in `tools/arten_themen.py`), und auf verbundenen Geräten die eigenen Fotos der Art als Satz „Meine“.
 - Die ältere Großansicht in `js/artenstimmen.js` bleibt für das Fenster zum Aussuchen (Tafeltool, Arbeitsblatt) und für feste Sammlungen (Wolken, Verkehrszeichen, Instrumente, Früher und heute).
 
 ## Neue Sammlung mit Fotos oder Tönen

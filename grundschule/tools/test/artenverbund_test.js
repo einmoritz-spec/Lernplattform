@@ -7,9 +7,13 @@ const BILD = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQV
 const speicher = http.createServer((q, r) => {
   const k = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "Authorization, X-Verbindung" };
   if (q.method !== "GET") { q.resume(); r.writeHead(200, k); return r.end(JSON.stringify({ schluessel: "s" })); }
+  const u = new URL(q.url, "http://x").pathname;   // die eigene Foto-Website, nachgestellt
+  if (u === "/grundschule/meinefotos") { r.writeHead(200, { ...k, "Content-Type": "application/json" }); return r.end(JSON.stringify({ kat: [], fotos: [eigen("p1", "Eichhörnchen", "Sciurus vulgaris"), eigen("p2", "Amsel", "Turdus merula"), eigen("p3", "Grauhörnchen", "Sciurus carolinensis")] })); }
+  if (u.startsWith("/grundschule/meinefotos/bild/")) { r.writeHead(200, { ...k, "Content-Type": "image/png" }); return r.end(BILD); }
   const f = path.join(H, decodeURIComponent(new URL(q.url, "http://x").pathname)); if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404, k); return r.end(); }
   r.writeHead(200, { ...k, "Content-Type": TYP[f.split(".").pop()] || "application/octet-stream" }); fs.createReadStream(f).pipe(r);
 }).listen(8766);
+const eigen = (id, name, lat) => ({ id, name, lat, auch: "", bereich: "Säugetiere", gruppe: "Nagetiere", ort: "Erfurt", zeit: "2025-05-03", kat: [], klein: "k.jpg", gross: "m.jpg" });
 (async () => {
   const b = await chromium.launch(), c = await b.newContext({ viewport: { width: 1280, height: 800 } }), p = await c.newPage(); p.on("pageerror", e => pruefe("kein Skriptfehler: " + e.message, false));
   await c.route(u => u.protocol === "https:", r => { const u = new URL(r.request().url()), k = { "Access-Control-Allow-Origin": "*" };
@@ -32,5 +36,18 @@ const speicher = http.createServer((q, r) => {
   await auf([{ name: "Schwan", latein: "Cygnus olor" }]); pruefe("Schwan ist der Vogel, kein Falter und kein Sternbild", !/Falter|Sternbild/.test((await stand()).text)); await zu();
   await auf([{ name: "Fliegenpilz", latein: "Amanita muscaria" }], 0, { reiter: "klexikon" }); pruefe("Pilz: giftig und der Hinweis stehen auf jeder Seite", await p.isVisible(".artv-marken .giftig") && /Nicht zum Bestimmen von Speisepilzen/.test((await stand()).text)); await zu();
   await auf([{ name: "Gibtsnicht", latein: "Nix nix" }]); pruefe("unbekannte Art: ruhige Meldung statt leerer Fläche", /noch nicht/.test((await stand()).text) && await p.isVisible(".artv-leer")); await zu();
+  /* Bilder aus den Themen stehen bei den Fotos, eigene Fotos als eigener Satz */
+  await auf([wer], 0, { satz: "fotos" }); const titel = () => p.locator(".artv-daumen button").evaluateAll(l => l.map(x => x.getAttribute("aria-label")));
+  const quellen = []; for (let i = 0, n = (await titel()).length; i < n; i++) { await p.click(`.artv-daumen [data-bild="${i}"]`); quellen.push(await p.textContent(".artv-unter")); }
+  pruefe("Themenbilder bei den Fotos, mit Quelle", quellen.filter(q => /Waldfibel|Gartenfibel/.test(q)).length >= 1 && (await stand()).bilder.join() === "buch,fotos,spuren");
+  await p.click('.artv [data-nimm]'); await p.waitForFunction(() => window.ABSpeicher?.aktuell()?.bs.some(b => b.typ === "bild"));
+  pruefe("Themenbild liegt mit seinem Pfad auf dem Blatt", await p.evaluate(() => ABSpeicher.aktuell().bs.find(b => b.typ === "bild").src.startsWith("bilder/"))); await zu();
+  await auf([{ name: "Biber", latein: "Castor fiber" }], 0, { satz: "spuren" }); pruefe("Bild, das schon im Buch steht, kommt nicht doppelt", await p.evaluate(async () => { const d = await Artenbrowser.alle(), a = Artenbrowser.finde(d, { name: "Biber", latein: "Castor fiber" }); await Artenbrowser.vervollstaendige(a); const x = await Artenverbund.sammle(a), l = [...a.bilder, ...x.fotos, ...x.spuren].map(b => b.src); return new Set(l).size === l.length; })); await zu();
+  await auf([{ name: "Wilde Möhre", latein: "Daucus carota" }], 0, { satz: "fotos" }); pruefe("Wilde Möhre bekommt keine Bilder der Gemüse-Möhre", !(await titel()).some(t => /: Möhre$|Möhren/.test(t))); await zu();
+  await p.evaluate(() => localStorage.setItem("lernplattform:meinefotos", JSON.stringify({ v: "a".repeat(64), b: "b".repeat(64) })));
+  await auf([wer], 0, { satz: "meine" }); s = await stand();
+  pruefe("verbunden: eigene Fotos der Art als „Meine“, fremde Art nicht", s.bilder.join() === "buch,fotos,spuren,meine" && (await p.textContent('.artv [data-satz="meine"] small')) === "1" && /Eigenes Foto/.test(await p.textContent(".artv-unter")));
+  await p.click('.artv [data-nimm]'); await p.waitForFunction(() => ABSpeicher.aktuell().bs.some(b => b.typ === "bild" && b.src.startsWith("data:image/")));
+  pruefe("eigenes Foto eingebettet auf dem Blatt, ohne Zugang darin", await p.evaluate(() => !JSON.stringify(ABSpeicher.aktuell()).includes("b".repeat(64)))); await zu();
   await b.close(); speicher.close(); console.log(fehler ? fehler + " Fehler" : "alles in Ordnung"); process.exit(fehler ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });
