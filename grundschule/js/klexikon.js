@@ -61,7 +61,7 @@ const THEMEN = {
   "sachunterricht/muell": "Abfall|Recycling|Kunststoff|PET-Flasche|Papier|Glas|Umweltverschmutzung|Umweltschutz|Kläranlage",
   "sachunterricht/lebensmittel-wertschaetzen": "Ernährung|Brot|Landwirtschaft|Kühlschrank|Schimmel|Hunger|Supermarkt|Fairer Handel|Abfall",
   "sachunterricht/schmetterlinge": "Schmetterlinge|Raupe|Zitronenfalter|Insekten|Brennnessel",
-  "sachunterricht/tierspuren": "Reh|Hasen|Eichhörnchen|Fuchs|Dachse|Igel|Biber|Wolf|Wildschwein|Spechte|Eulen|Maulwurf|Winterschlaf",
+  "sachunterricht/tierspuren": "Reh|Hasen|Eichhörnchen|Rotfuchs|Dachse|Igel|Biber|Wolf|Wildschwein|Spechte|Eulen|Maulwürfe|Winterschlaf",
   "sachunterricht/sternenhimmel": "Stern|Sternbild|Polarstern|Milchstraße|Galaxie|Weltall|Komet|Meteorit|Asteroid|Schwarzes Loch|Teleskop|Raumfahrt|Astronaut|Internationale Raumstation|Rakete|Satellit",
   "sachunterricht/sonnensystem": "Sonnensystem|Sonne|Mond|Planet|Erde|Merkur|Venus|Mars|Jupiter|Saturn|Uranus|Neptun|Stern|Sternbild|Komet|Tag und Nacht|Astronaut|Mondfinsternis|Sonnenfinsternis|Rakete",
   "sachunterricht/feuer": "Feuer|Feuerwehr|Rauch|Feuerzeug|Asche|Waldbrand|Holzkohle|Sauerstoff|Notruf|Feuerstein",
