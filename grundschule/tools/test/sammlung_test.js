@@ -65,6 +65,6 @@ const QUELLE = () => addEventListener("DOMContentLoaded", () => {
     await p.evaluate(() => GSD.setzeDunkel(true)); await p.waitForTimeout(300); await bild("dunkel"); await c.close();
   }));
   /* ohne Quelle kein Eintrag im Menü */
-  const c = await b.newContext({ serviceWorkers: "block" }), p = await c.newPage(); await p.goto(B + "#/mathe"); await p.waitForSelector("#haupt h2, #haupt h1"); ok("Eintrag nur, wenn es etwas zu sammeln gibt", await p.evaluate(() => document.querySelector("#kSammlung").hidden === !(window.SzVoegel || window.SzPflanzen)));
+  const c = await b.newContext({ serviceWorkers: "block" }), p = await c.newPage(); await p.goto(B + "#/mathe"); await p.waitForSelector("#haupt h2, #haupt h1"); ok("Eintrag steht im Menü, obwohl die Landschaft nicht geladen ist", await p.evaluate(() => !document.querySelector("#kSammlung").hidden && !window.SzVoegel && !window.Nah));
   await b.close(); console.log(schlecht ? schlecht + " Fehler" : "alles in Ordnung"); process.exit(schlecht ? 1 : 0);
 })();

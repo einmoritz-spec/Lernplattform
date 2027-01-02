@@ -59,10 +59,18 @@
   const doc = async x => { const b = await Beispielstunden.holen(x.von), y = b.blaetter.find(z => z.id === x.id); return { b, y, d: Beispielstunden.blattDoc(y) }; };
   /* erste Seite als Bild in den Knopf (der Arbeitsblatt-Kern muss geladen sein) */
   async function bild(el, x) {
-    const { d } = await doc(x); await AB.sprachenBereit?.(d);
-    const s = Beispielstunden.seiten(d, "tb" + x.key.replace(/\W/g, "_")); if (!s.length) return;
-    el.innerHTML = s[0] + (s.length > 1 ? `<span class="tb-n">${s.length} Seiten</span>` : "");
+    let h = gesetzt.get(x.key);
+    if (!h) {
+      const { d } = await doc(x); await AB.sprachenBereit?.(d);
+      const s = Beispielstunden.seiten(d, "tb" + x.key.replace(/\W/g, "_")); if (!s.length) return;
+      h = s[0] + (s.length > 1 ? `<span class="tb-n">${s.length} Seiten</span>` : "");
+    }
+    gesetzt.delete(x.key); gesetzt.set(x.key, h); if (gesetzt.size > 60) gesetzt.delete(gesetzt.keys().next().value);
+    el.innerHTML = h;
   }
+  /* Ein Blatt zu setzen dauert am Handy bis zu einer Viertelsekunde. Die letzten 60 bleiben deshalb gemerkt, für Zurück, Filter und Rollen.
+     Im Editor lassen sich Dinge umstellen, die auch hier gelten: danach neu setzen */
+  const gesetzt = new Map(); addEventListener("hashchange", () => { if (/^#\/arbeitsblatt/.test(location.hash)) gesetzt.clear(); });
   /* Blatt groß zeigen; die Kopie zum Bearbeiten kommt in einen Ordner mit dem Namen des Themas */
   async function oeffne(x) {
     const { b, y, d } = await doc(x), thema = b.thema || x.von.replace(/^ab:/, "");

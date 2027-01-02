@@ -2,7 +2,7 @@
 // Mathe und Grundschule: erst Netz, sonst Zwischenspeicher. Den Vorrat dafür legt gemeinsam/offline.js an
 // (Caches „lp-off-…“: Grundlagen automatisch, Bilder und Bücher auf Wunsch).
 // Englisch: wird beim ersten Besuch komplett gespeichert (Liste: englisch/data/dateien.json),
-// danach kommt alles sofort aus dem Speicher und wird im Hintergrund aktualisiert.
+// danach kommt alles sofort aus dem Speicher. Im Hintergrund wird nur geholt, was sich geändert hat.
 const CACHE = 'lernplattform-v1';
 const CACHE_EN = 'lernplattform-englisch';
 const BLEIBT = (x) => x === CACHE || x === CACHE_EN || x.startsWith('lp-off-') || x.startsWith('lp-hefte');
@@ -25,12 +25,35 @@ async function umhaengen() {
   }
 }
 
-async function englischVorladen() {
+/* Englisch vollständig halten: Die Liste nennt je Datei eine Prüfsumme (sha) und für alles zusammen eine Fassung (version).
+   Ist die Fassung schon vollständig da (EN_STAND), bleibt es bei der Liste. Sonst kommt nur, was fehlt oder anders ist, sechs Dateien auf einmal und mit niedrigem Rang. */
+const EN_STAND = new URL('__englisch/stand', self.registration.scope).href;
+const kurzSha = async (buf) => [...new Uint8Array(await crypto.subtle.digest('SHA-1', buf))].slice(0, 4).map((b) => b.toString(16).padStart(2, '0')).join('');
+let englischLauf = null, enStand = null; // enStand: { seit, p: Promise<Last-Modified der Seite> }
+const englischVorladen = () => englischLauf ||= englischHolen().finally(() => { englischLauf = null; });
+async function englischHolen() {
   const liste = await fetch('englisch/data/dateien.json', { cache: 'no-store' }).then((r) => r.json());
-  const cache = await caches.open(CACHE_EN);
-  const urls = [...GEMEINSAM, 'englisch/', ...liste.app.map((f) => 'englisch/' + f), ...liste.files.map((f) => 'englisch/data/' + f), 'englisch/data/dateien.json'];
-  // einzeln laden, damit eine fehlende Datei nicht alles verhindert
-  await Promise.all(urls.map((u) => cache.add(new Request(u, { cache: 'reload' })).catch(() => {})));
+  const cache = await caches.open(CACHE_EN), sha = liste.sha || {};
+  const fertig = await cache.match(EN_STAND).then((r) => r && r.text());
+  // die gemeinsamen Dateien gehören nicht zur Fassung von Englisch, unverändert kosten sie nur eine kurze Rückfrage
+  const offen = GEMEINSAM.map((u) => [u]);
+  if (!liste.sha || fertig !== liste.version) offen.push(['englisch/', sha['index.html']], ...liste.app.map((f) => ['englisch/' + f, sha[f]]), ...liste.files.map((f) => ['englisch/data/' + f, sha['data/' + f]]), ['englisch/data/dateien.json']);
+  let alles = true;
+  const arbeiter = async () => {
+    for (let x; (x = offen.shift());) {
+      const [u, soll] = x;
+      try { // einzeln laden, damit eine fehlende Datei nicht alles verhindert
+        const da = soll && await cache.match(u);
+        if (da && await kurzSha(await da.arrayBuffer()) === soll) continue;
+        const r = await fetch(u, { cache: soll ? 'reload' : 'no-cache', priority: 'low' });
+        if (!r.ok) throw new Error(u);
+        const k = r.clone(); await cache.put(u, r);
+        if (soll && await kurzSha(await k.arrayBuffer()) !== soll) alles = false; // der Server hat noch den alten Stand: beim nächsten Öffnen wieder nachsehen
+      } catch { alles = false; }
+    }
+  };
+  await Promise.all(Array.from({ length: 6 }, arbeiter));
+  if (alles && liste.sha) await cache.put(EN_STAND, new Response(liste.version));
 }
 self.addEventListener('message', (e) => {
   if (e.data === 'hefte-neu') hefteDaten = null;
@@ -206,9 +229,13 @@ self.addEventListener('fetch', (e) => {
     e.respondWith((async () => {
       const cache = await caches.open(CACHE_EN);
       const treffer = await cache.match(req, { ignoreSearch: true });
-      const frisch = fetch(req).then((r) => { if (r.ok) cache.put(req, r.clone()); return r; });
-      if (treffer) { e.waitUntil(frisch.catch(() => {})); return treffer; }
-      return frisch;
+      const holen = () => fetch(req).then((r) => { if (r.ok) cache.put(req, r.clone()); return r; });
+      if (!treffer) return holen();
+      // Die Seite selbst kommt im Hintergrund immer frisch und verrät den Stand (wie bei vomStand). Was dieselbe Zeit trägt, ist aktuell und braucht keine Rückfrage
+      if (req.mode === 'navigate') { const p = holen(); enStand = { seit: Date.now(), p: p.then(zeitVon).catch(() => '') }; e.waitUntil(enStand.p); return treffer; }
+      const s = enStand && Date.now() - enStand.seit < STAND_GILT ? enStand.p : null;
+      e.waitUntil((async () => { if (!s || !gleicherStand(zeitVon(treffer), await s)) await holen(); })().catch(() => {}));
+      return treffer;
     })());
     return;
   }

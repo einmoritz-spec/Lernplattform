@@ -338,3 +338,5 @@ addEventListener('hashchange', zeige); addEventListener('storage', (e) => { if (
 window.KrimiApp = { FAELLE, danach, stand: () => stand };
 zeige();
 })();
+/* Der gemeinsame Service Worker hält die Seite im Speicher: ab dem zweiten Öffnen kommt nichts Unverändertes mehr aus dem Netz, und sie geht ohne Netz auf */
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) addEventListener('load', () => navigator.serviceWorker.register('../sw.js', { scope: '../' }).catch(() => {}));

@@ -25,10 +25,13 @@ function ebene() {
   const s = $(".st-seite"); tief = st.held ? Math.round(Math.max(hoch, Math.min(sicht, s ? s.getBoundingClientRect().bottom + scrollY : 0))) : 0;
   ti.style.height = tief + "px"; masse(ti, tief ? breit * dpr : 1, tief ? tief * dpr : 1); tx.setTransform(dpr, 0, 0, dpr, 0, 0);
 }
+let wartetLand = false;
 function zeichne() {
   if (!aktiv) return; baue(); const d = jetzt(); dpr = Math.min(2, devicePixelRatio || 1);
   st = SzGrund.stell(d, E, window.SzFeste ? SzFeste.heute(d).filter(f => E.feste && !E.aus.includes(f)) : []); ({ breit, hoch, sicht, dunkel } = st); document.body.classList.toggle("sz-ruhe", !bewegt()); document.body.classList.toggle("sz-wald", !!(st.wald || st.schilf || st.alpen)); document.body.classList.toggle("sz-fluss", !!st.fluss);
   window.SzRaketen?.stell(st); if (st.bunt) return buntstift();
+  /* Die Landschaft selbst lädt erst, wenn sie gebraucht wird (js/nachher.js). Bis dahin stehen ihre Flächen */
+  if (!st.schlicht && window.Landschaft && !Landschaft.da) { runde++; document.body.classList.toggle("sz-wartet", !el.classList.contains("da")); if (!el.classList.contains("da")) SzGrund.flaechen(st, dpr); Landschaft.holen().then(() => { if (!wartetLand) { wartetLand = true; setTimeout(() => { wartetLand = false; zeichne(); }); } }); return; }
   runde++; document.body.classList.toggle("sz-wartet", !st.schlicht && !el.classList.contains("da"));
   if (!st.meer) window.SzKueste?.weg(); if (!st.wald) window.SzWald?.weg(); if (!st.fluss) window.SzFluss?.weg(); if (!st.schilf) window.SzSchilf?.weg(); if (st.ort !== "see") window.SzTal?.weg(); if (!st.alpen) window.SzAlpen?.weg(); else if (window.SzAlpen && st.jahr) st.tl = SzAlpen.tierlicht(st); if (st.fluss && window.SzFluss && st.jahr) st.tl = SzFluss.ton(st);   // dasselbe Licht wie auf Ufer und Pflanzen
   if (!el.classList.contains("da")) SzGrund.flaechen(st, dpr);   // Flächen zuerst, die gezeichnete Landschaft blendet darüber ein
@@ -74,7 +77,7 @@ async function oeffne() {
   /* je Runde ein Bild: Es sagt, welche Tiere da sind, holt ihre Bilder und taucht sie ins Licht. Fertig ist es, wenn zwei Bilder nacheinander nichts mehr fehlt */
   while (ruhe < 2 && nr === runde && performance.now() < ende) { const n = bilder; start(true); await new Promise(r => { requestAnimationFrame(r); setTimeout(r, 250); }); await warte(ruhe ? 0 : 20); ruhe = bilder > n && (window.SzTiere?.geladen() ?? true) && (window.SzVoegel?.geladen() ?? true) && (window.SzPflanzen?.geladen?.() ?? true) ? ruhe + 1 : 0; }
   await window.StartVorab?.bereit(); if (nr !== runde || !st) return;
-  requestAnimationFrame(() => { if (nr !== runde || !st) return; el.classList.add("da"); document.body.classList.remove("sz-wartet"); window.StartVorab?.auf(); start(); setTimeout(() => { if (!el.classList.contains("da")) return; el.classList.add("fertig"); flachLegen(); }, 1200); });
+  requestAnimationFrame(() => { if (nr !== runde || !st) return; el.classList.add("da"); document.body.classList.remove("sz-wartet"); window.StartVorab?.auf(); start(); setTimeout(() => window.Landschaft?.alles(), 1200); setTimeout(() => { if (!el.classList.contains("da")) return; el.classList.add("fertig"); flachLegen(); }, 1200); });
 }
 let bereit = false, gemalt = null;
 let rr = 0; addEventListener("scroll", () => { if (st?.held && !rr) rr = requestAnimationFrame(() => { rr = 0; if (st) rand(); }); }, { passive: true });
@@ -506,3 +509,4 @@ SzGrund.geladen();
 const decke = e => { const k = kappen.find(k => k.el === e); if (!k || k.jahr !== "winter") return null; const h = i => k.h[klemm(i, 0, k.n - 1)]; return { h: k.h.map((_, i) => (h(i - 2) + 3 * h(i - 1) + 4 * h(i) + 3 * h(i + 1) + h(i + 2)) / 12), ton: schneeTon() }; };
 return { E, viel, land: () => la, decke, ruht, versatz: () => versatz, ebenen: () => ebenen, rausch, fbm, kante, rege: () => { if (st) { start(); vorholen(); } }, an, aus, fallen, ORTE, ortAm, schnee: () => kappen.map(k => [...k.h]),  nachziehen, leeren, zeichne, zustand, sonne, stelle: d => { uhr = d; }, jetzt, wuerfel, mix, css, rgb, klemm, weich, leinwand, fichte, form, teilchen: l => teilchen.push(...l), bewegt, FARBEN, JAHR, himmelBei };
 })();
+if (window.StartVorab?.lebendig()) window.Landschaft?.holen();   // die Seite startet mit der lebendigen Landschaft: ihre Dateien sofort

@@ -42,6 +42,29 @@
 <script src="js/frueh-kopf.js"></script>
 <script src="js/szene-grund.js"></script>
 <script src="js/szene-bunt.js"></script>
+<!-- Lebendige Landschaft und ihre Tiere: kommt nur, wenn sie zu sehen ist oder die Sammlung aufgeht (js/nachher.js, Landschaft). Reihenfolge wichtig.
+     Steht vor start-vorab.js, das sie sofort herunterlädt, wenn die Seite mit ihr startet -->
+<script type="text/landschaft" src="js/szene-kueste.js"></script>
+<script type="text/landschaft" src="js/szene-tal.js"></script>
+<script type="text/landschaft" src="js/szene-hoehle.js"></script>
+<script type="text/landschaft" src="js/szene-wald.js"></script>
+<script type="text/landschaft" src="js/szene-fluss.js"></script>
+<script type="text/landschaft" src="js/fluss-orte.js"></script>
+<script type="text/landschaft" src="js/szene-fluss-orte.js"></script>
+<script type="text/landschaft" src="js/szene-fluss-voegel.js"></script>
+<script type="text/landschaft" src="js/szene-schilf.js"></script>
+<script type="text/landschaft" src="js/szene-schilf-voegel.js"></script>
+<script type="text/landschaft" src="js/szene-schilf-klein.js"></script>
+<script type="text/landschaft" src="js/szene-alpen.js"></script>
+<script type="text/landschaft" src="js/szene-pflanzen-arten.js"></script>
+<script type="text/landschaft" src="js/szene-pflanzen.js"></script>
+<script type="text/landschaft" src="js/szene-voegel-daten.js"></script>
+<script type="text/landschaft" src="js/szene-begegnung.js"></script>
+<script type="text/landschaft" src="js/szene-kueken.js"></script>
+<script type="text/landschaft" src="js/szene-voegel.js"></script>
+<script type="text/landschaft" src="js/szene-schwimmer.js"></script>
+<script type="text/landschaft" src="js/szene-tiere-orte.js"></script>
+<script type="text/landschaft" src="js/szene-tiere.js"></script>
 <script src="js/start-vorab.js"></script>
 <!-- Braucht die Startseite nicht: kommt erst, wenn sie steht (js/nachher.js). Neues, das nur andere Seiten brauchen, bitte hier eintragen -->
 <script type="text/nachher" src="js/szene-horizont.js"></script>
@@ -52,11 +75,6 @@
 <script type="text/nachher" src="js/bildbrowser.js"></script>
 <script type="text/nachher" src="js/apa.js"></script>
 <script type="text/nachher" src="js/din.js"></script>
-<script type="text/nachher" src="js/nah-bild.js"></script>
-<script type="text/nachher" src="js/nah-vogel3d.js"></script>
-<script type="text/nachher" src="js/nah-saeuger3d.js"></script>
-<script type="text/nachher" src="js/nah-pflanze3d.js"></script>
-<script type="text/nachher" src="js/nah.js"></script>
 <script type="text/nachher" src="js/thema-hefte.js"></script>
 <script type="text/nachher" src="js/druckmaterial.js"></script>
 <script type="text/nachher" src="js/pdfleser.js"></script>
@@ -76,6 +94,12 @@
 <script type="text/nachher" src="js/filme.js"></script>
 <script type="text/nachher" src="js/modelle.js"></script>
 <script type="text/nachher" src="js/meinefotos.js"></script>
+<!-- Heranzoomen auf Tiere und Pflanzen: nach der Landschaft -->
+<script type="text/landschaft-nah" src="js/nah-bild.js"></script>
+<script type="text/landschaft-nah" src="js/nah-vogel3d.js"></script>
+<script type="text/landschaft-nah" src="js/nah-saeuger3d.js"></script>
+<script type="text/landschaft-nah" src="js/nah-pflanze3d.js"></script>
+<script type="text/landschaft-nah" src="js/nah.js"></script>
 </head>
 <body>
 <script src="js/frueh-seite.js"></script>
@@ -178,27 +202,6 @@
 <script src="js/sammlung.js"></script>
 <script src="js/szene.js"></script>
 <script src="js/szene-feste.js"></script>
-<script src="js/szene-kueste.js"></script>
-<script src="js/szene-tal.js"></script>
-<script src="js/szene-hoehle.js"></script>
-<script src="js/szene-wald.js"></script>
-<script src="js/szene-fluss.js"></script>
-<script src="js/fluss-orte.js"></script>
-<script src="js/szene-fluss-orte.js"></script>
-<script src="js/szene-fluss-voegel.js"></script>
-<script src="js/szene-schilf.js"></script>
-<script src="js/szene-schilf-voegel.js"></script>
-<script src="js/szene-schilf-klein.js"></script>
-<script src="js/szene-alpen.js"></script>
-<script src="js/szene-pflanzen-arten.js"></script>
-<script src="js/szene-pflanzen.js"></script>
-<script src="js/szene-voegel-daten.js"></script>
-<script src="js/szene-begegnung.js"></script>
-<script src="js/szene-kueken.js"></script>
-<script src="js/szene-voegel.js"></script>
-<script src="js/szene-schwimmer.js"></script>
-<script src="js/szene-tiere-orte.js"></script>
-<script src="js/szene-tiere.js"></script>
 <script src="js/szene-start.js"></script>
 <script src="js/wortbrowser.js"></script>
 <script src="js/suche.js"></script>

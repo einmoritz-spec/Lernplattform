@@ -27,8 +27,8 @@ window.Sammlung = (() => {
     schreib(x); return neu;
   }
   function menue() {
-    const k = $("#kSammlung"); if (!k) return; const x = lies(); k.hidden = !Object.keys(Q).length;
-    $("#sammZahl").hidden = !Object.keys(x).some(s => { const [a, id] = s.split(":"); return x[s]?.e && !x[s].g && Q[a]?.ART[id]; });
+    const k = $("#kSammlung"); if (!k) return; const x = lies(); k.hidden = !Object.keys(Q).length && !window.Landschaft;   // die Arten kommen erst mit der Landschaft (js/nachher.js)
+    $("#sammZahl").hidden = !Object.keys(x).some(s => { const [a, id] = s.split(":"); return x[s]?.e && !x[s].g && (Q[a] ? Q[a].ART[id] : !window.Landschaft?.da && ARTEN[a]); });
   }
   addEventListener("storage", e => { if (e.key === LS) menue(); });
   function quelle(art, q) { if (!ARTEN[art] || !q?.ART) return; Q[art] = q; menue(); }
@@ -57,7 +57,7 @@ window.Sammlung = (() => {
     if (!a.t) { if (!e.target.closest?.("#smSchild")) weg(); return; }
     schluck = performance.now(); weg(true); const { art, id, f } = a.t, A = Q[art].ART[id];
     /* Erst hinfahren und raten lassen, entdeckt ist die Art beim Aufdecken. Kann das Gerät es nicht, kommt gleich das Namensschild */
-    if (!window.Nah) { await window.Nachher?.holen(); if (!daheim()) return; }   // gleich nach dem Laden angetippt
+    if (!window.Nah) { await (window.Landschaft || window.Nachher)?.[window.Landschaft ? "alles" : "holen"](); if (!daheim()) return; }   // gleich nach dem Laden angetippt
     if (window.Nah?.auf(a.t, { A, kleid: kleid(A, f), frage: FRAGE[art] || "Was ist das?", ziel: `#/sammlung/${art}/${id}`, aufgedeckt: () => merke(art, id, f) })) return;
     Q[art].getippt?.(id); schild(a.t, merke(art, id, f));
   }, true);

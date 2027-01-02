@@ -32,8 +32,13 @@ window.StartVorab = (() => {
   const feste = E => { const v = lies(LS)?.fest; return E.feste && v?.tag === heute(new Date()) && Array.isArray(v.liste) ? v.liste : []; };
   const eigener = () => { const h = lies(LS)?.hg?.[modus()], bg = lies("gsp.hg")?.[modus()]?.bg; return h && h.bg === bg && !["ohne", "nichts", undefined].includes(bg) ? h : null; };
 
+  /* Startet die Seite mit der gerechneten Landschaft (js/nachher.js, Landschaft)? */
+  function lebendig() { const E = an && landschaft(); return !!E && !window.SzBunt?.an(E); }
   function kopf() {
-    if (!zurStartseite()) return; an = true; const E = landschaft(); if (!E || !E.zeit) return;
+    if (!zurStartseite()) return; an = true; const E = landschaft();
+    /* Gerechnete Landschaft: ihre Dateien schon herunterladen, ausgeführt werden sie nach szene.js */
+    if (lebendig()) for (const s of $$('script[type="text/landschaft"]')) { const l = document.createElement("link"); l.rel = "preload"; l.as = "script"; l.href = s.getAttribute("src"); document.head.append(l); }
+    if (!E || !E.zeit) return;
     const f = window.SzBunt?.an(E) ? SzBunt.himmel(new Date(), dunkel()) : SzGrund.licht(new Date(), E.jahr ? SzGrund.JAHR[new Date().getMonth()] : null).farben.map(c => dunkel() ? SzGrund.mix(c, [24, 32, 48], .7) : c);
     document.documentElement.style.backgroundImage = `linear-gradient(${SzGrund.css(f[0])},${SzGrund.css(f[1])} 48vh,${SzGrund.css(f[2])} 88vh)`;
   }
@@ -140,5 +145,5 @@ window.StartVorab = (() => {
   /* danach: erfüllt, wenn die Startseite aufgeblendet ist oder es woandershin geht. Bis dahin lädt nichts, was sie nicht braucht.
      mit("voegel"): Zeigt die Startseite, die gerade lädt, eine Landschaft mit Vögeln? Dann holt szene-voegel.js sein Verzeichnis sofort */
   const mit = was => an && !bunt() && !!landschaft()?.[was];
-  return { danach, mit, bereit, auf, anfang, seite, fertig, weg, html, symbol, symbole, hoehe, merken, laeuft: () => an };
+  return { danach, mit, lebendig, bereit, auf, anfang, seite, fertig, weg, html, symbol, symbole, hoehe, merken, laeuft: () => an };
 })();
