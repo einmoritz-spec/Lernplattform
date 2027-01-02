@@ -43,6 +43,8 @@ const FIBEL_EIGEN = { Blaufelchen: ["Fische", "Lachse und Forellen", ["S"]], See
 const WUSST = "Wusstest du";
 const FIBEL_ZU = { Forelle: "tpw-bachforelle" };
 
+/* Flügelfarben der Schmetterlinge, in der Reihenfolge des Buchs */
+const FLUEGEL = [["weiß", "#f6f3ea"], ["orange", "#ee8a2b"], ["gelb", "#f2cb35"], ["grün", "#5f9f58"], ["blau", "#5b7fd6"], ["grau", "#9a9a94"], ["braun", "#8a5a36"], ["rot", "#cf3f3a"], ["bunt", "conic-gradient(#e2574c,#f2b632,#5f9f58,#4f86d6,#a45bbf,#e2574c)"]];
 /* ---------- Daten ---------- */
 const REIHE = ["Säugetiere", "Vögel", "Reptilien und Amphibien", "Fische", "Insekten", "Spinnen, Asseln, Tausendfüßer", "Schnecken und Würmer", "Wirbellose", "Blumen und Kräuter", "Essbare Wildpflanzen", "Bäume und Sträucher", "Farne und Moose", "Pflanzen", "Pilze", "Mineralien", "Edelsteine", "Gesteine", "Fossilien", "Sternbilder", "Sonnensystem", "Sterne und Galaxien", "Raumfahrt"];
 const rang = g => (REIHE.indexOf(g) + 1) || 99;
@@ -67,7 +69,7 @@ function ergaenze(z, a, d) {
   if (z.lr.some(x => "TSBF".includes(x))) z.lr = z.lr.filter(x => x !== "A");   // „See und Fluss“ nicht neben Teich, See, Bach, Fluss
   if (a.stichwort) z.stichwort = [...z.stichwort || [], ...a.stichwort];
   for (const n of [a.name, ...a.alias]) if (norm(n) !== norm(z.name) && !z.alias.some(x => norm(x) === norm(n))) z.alias.push(n);
-  for (const k of ["monate", "cm", "giftig", "familie", "bluete", "untergruppe", "latein"]) if (!z[k] && a[k]) z[k] = a[k];
+  for (const k of ["monate", "cm", "giftig", "familie", "bluete", "fluegel", "untergruppe", "latein"]) if (!z[k] && a[k]) z[k] = a[k];
   z.kern ||= a.kern; z.ids.push(a.id);
   const warn = a.kasten2 && (a.felder.find(f => f[0] === "Vorsicht") || [])[1];   // zweiter Kasten (Warnung) zuerst
   if (warn) z.weitere.push({ werk: d.werk, kurz: d.kurz, seiten: a.seiten, kasten: a.kasten2, text: warn });
@@ -93,6 +95,7 @@ function laden(werke, thema = "") {
       if (z) { ergaenze(z, a, q); continue; }
       const n = { ...a, werk: q.werk, kurz: q.kurz, ids: [a.id], alias: [...a.alias], lr: [...a.lr], bilder: [...a.bilder], felder: [...a.felder], weitere: [] };
       const g = q !== alle[0] && alle[0].werk === "tpw" && GRUPPE_TPW[n.gruppe]; if (g) { n.untergruppe = n.gruppe; n.gruppe = g; }
+      if (q.werk === "wsm" && q !== alle[0]) n.untergruppe = "Schmetterlinge";   // neben Käfern und Libellen eine gemeinsame Gruppe
       d.arten.push(n); V.rein(n);
     }
     for (const q of alle) for (const [th, l] of Object.entries(q?.fibel || {})) for (const f of l) {
@@ -140,7 +143,8 @@ function bildHtml(a, gross) {
   if (a.frei && bl[0]?.foto) return `<span class="arb-bild foto">${einBild(bl[0], 4 / 3)}</span>`;
   if (a.frei) return bl.length ? `<span class="arb-bild zeichnung">${bl.slice(0, 1).map(b => `<img src="${esc(kleinBild(b.src))}" alt="" loading="lazy">`).join("")}</span>` : `<span class="arb-bild leer"></span>`;
   if (!bl.length) { const f = a.fibel?.[0]?.bilder?.[0]; return f ? `<span class="arb-bild zeichnung"><img src="${esc(kleinBild("bilder/" + f))}" alt="" loading="lazy"></span>` : `<span class="arb-bild leer"></span>`; }
-  if (Steckbriefschau.freigestellt(bl[0])) return `<span class="arb-bild frei" data-lr="${esc(Steckbriefschau.grund(a))}"><img src="${esc(kleinBild(bl[0].src))}" alt="" loading="lazy"></span>`;   // freigestellt auf ruhigem Grund
+  const spur = a.werk === "wtp" && bl.find(b => /^(Trittsiegel|Gewölle|Laich)/.test(b.titel) && Steckbriefschau.freigestellt(b));   // Tierspuren: der Abdruck klein daneben
+  if (Steckbriefschau.freigestellt(bl[0])) return `<span class="arb-bild frei${spur ? " mit-spur" : ""}" data-lr="${esc(Steckbriefschau.grund(a))}"><img src="${esc(kleinBild(bl[0].src))}" alt="" loading="lazy">${spur ? `<img class="arb-spur" src="${esc(kleinBild(spur.src))}" alt="" loading="lazy">` : ""}</span>`;   // freigestellt auf ruhigem Grund
   if (Steckbriefschau.himmel(a)) return `<span class="arb-bild"><img src="${esc(kleinBild(bl[0].src))}" alt="" loading="lazy"></span>`;   // Himmelsfotos dürfen den Rahmen füllen
   const q = b => b.b && b.h ? b.b / b.h : RAHMEN;
   if (bl.length >= 2 && q(bl[0]) < 1.25 && q(bl[1]) < 1.25)
@@ -176,7 +180,7 @@ function init(el) {
   Promise.all([frei ? freiD : laden(werk, thema), window.Artenstimmen?.bereit()]).then(([d]) => {
     /* Filter der Seite: gruppe=Vögel (mehrere mit |), lebensraum=W,O, arten=Igel,Eichhörnchen (Name oder id ohne Buchkürzel); dazu=O zeigt außer der Gruppe auch alles aus diesem Lebensraum */
     const nur = basis.arten && new Set(basis.arten.split(",").map(norm));
-    const basisListe = d.arten.filter(a => a.hier || basis.dazu && basis.dazu.split(",").some(x => a.lr.includes(x)) || (!basis.gruppe || basis.gruppe.split("|").includes(a.gruppe)) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))) && (!nur || [a.name, ...a.alias].some(n => nur.has(norm(n))) || a.ids?.some(i => nur.has(i.slice(i.indexOf("-") + 1)))));
+    const basisListe = d.arten.filter(a => a.hier || basis.dazu && basis.dazu.split(",").some(x => a.lr.includes(x)) || (!basis.gruppe || basis.gruppe.split("|").includes(a.gruppe)) && (!basis.untergruppe || basis.untergruppe.split("|").includes(a.untergruppe)) && (!basis.lebensraum || basis.lebensraum.split(",").some(x => a.lr.includes(x))) && (!nur || [a.name, ...a.alias].some(n => nur.has(norm(n))) || a.ids?.some(i => nur.has(i.slice(i.indexOf("-") + 1)))));
     const gruppen = d.gruppen.filter(g => basisListe.some(a => a.gruppe === g));
     const eineGruppe = gruppen.length === 1;
     const unterVon = g => [...new Set(basisListe.filter(a => !g || a.gruppe === g).map(a => a.untergruppe).filter(Boolean))];
@@ -184,7 +188,7 @@ function init(el) {
       const w = norm(Zs.q).split(/\s+/).filter(Boolean);
       return basisListe.filter(a => (!Zs.gruppe || a.gruppe === Zs.gruppe) && (!Zs.unter || a.untergruppe === Zs.unter)
         && (!Zs.lr.size || [...Zs.lr].some(x => a.lr.includes(x))) && (!Zs.kern || a.kern) && (!Zs.jetzt || a.monate && Steckbriefschau.inMonat(new Date().getMonth() + 1, a.monate))
-        && (!Zs.farbe.size || Zs.farbe.has(a.bluete)) && w.every(x => a.such.includes(x)))
+        && (!Zs.farbe.size || Zs.farbe.has(a.bluete || a.fluegel)) && w.every(x => a.such.includes(x)))
         .sort((x, y) => (y.kern - x.kern) || x.i - y.i);
     };
     const zeit = window.Steckbriefschau?.zeitVon(basisListe[0]) || {};   // Worte der Monatsleiste je Buch
@@ -228,6 +232,7 @@ function init(el) {
       if (basisListe.some(a => a.monate && !(a.monate[0] === 1 && a.monate[1] === 12))) h += `<button class="arb-chip ${Zs.jetzt ? "an" : ""}" data-jetzt="1" data-tip="${zeit.tip}">${IC.jetzt}${zeit.jetzt}</button>`;
       const l = basisListe.filter(a => (!Zs.gruppe || a.gruppe === Zs.gruppe));
       if ((Zs.gruppe === "Pflanzen" || l.every(a => a.gruppe === "Pflanzen")) && l.some(a => a.bluete)) h += `<span class="arb-trenn"></span>` + BLUETE.map(([k, n, f]) => `<button class="arb-chip farbe ${Zs.farbe.has(k) ? "an" : ""}" data-farbe="${k}" data-tip="Blütenfarbe ${n}"><i style="background:${f}"></i></button>`).join("");
+      else if (l.length && l.every(a => a.fluegel)) h += `<span class="arb-trenn"></span>` + FLUEGEL.map(([n, f]) => `<button class="arb-chip farbe ${Zs.farbe.has(n) ? "an" : ""}" data-farbe="${n}" data-tip="Flügelfarbe ${n}" aria-label="Flügelfarbe ${n}"><i style="background:${f}"></i></button>`).join("");
       chips.innerHTML = h;
     }
     let liste = [];
@@ -454,7 +459,7 @@ new MutationObserver(m => {
 }).observe(document.body, { childList: true, subtree: true });
 
 /* Für die Suche: alle Arten eines Werks mit Ziel-Thema */
-const SUCH_BUECHER = { wpi: "wald", wst: "steine", wsr: "sternenhimmel", wfd: "voegel", wgv: "voegel", kda: "insekten-bienen", wbl: "wiese", wba: "baeume", wes: "schulgarten/kraeuter-wildpflanzen" };   // Buch: Thema mit seinem Arten-Browser (ohne Fach: Sachunterricht)
+const SUCH_BUECHER = { wpi: "wald", wst: "steine", wsr: "sternenhimmel", wsm: "schmetterlinge", wtp: "tierspuren", wfd: "voegel", wgv: "voegel", kda: "insekten-bienen", wbl: "wiese", wba: "baeume", wes: "schulgarten/kraeuter-wildpflanzen" };   // Buch: Thema mit seinem Arten-Browser (ohne Fach: Sachunterricht)
 /* tpf reicht über viele Themen: nach Gruppe, sonst nach Lebensraum. Arten, die schon ein anderes Buch hat, stehen dort. */
 const SUCH_GRUPPE = { "Vögel": "voegel", "Insekten": "insekten-bienen", "Bäume und Sträucher": "baeume", "Reptilien und Amphibien": "amphibien" };
 const themaVon = a => SUCH_GRUPPE[a.gruppe] || (a.lr[0] === "A" ? "teich-see" : a.lr.includes("W") && a.lr[0] !== "O" ? "wald" : a.lr.includes("O") ? "wiese" : "teich-see");
@@ -462,7 +467,10 @@ async function suchListe() {
   const leer = () => ({ arten: [] });
   const [w, t, ...b] = await Promise.all([laden("tpw"), laden("tpf").catch(leer), ...Object.keys(SUCH_BUECHER).map(k => laden(k).catch(leer))]);
   const eintrag = (a, thema) => ({ a, thema, text: a.felder.map(f => f[1]).join(" ") });
-  const buecher = Object.values(SUCH_BUECHER).flatMap((thema, i) => b[i].arten.filter(a => !a.nurFibel && a.felder.some(f => f[0] !== WUSST)).map(a => eintrag(a, thema)));
+  let buecher = Object.values(SUCH_BUECHER).flatMap((thema, i) => b[i].arten.filter(a => !a.nurFibel && a.felder.some(f => f[0] !== WUSST)).map(a => eintrag(a, thema)));
+  /* dieselbe Art nur einmal: Falter beim Schmetterlingsbuch, Tiere aus dem Spurenbuch nur, wenn sie sonst nirgends stehen */
+  const falter = verzeichnis(buecher.filter(x => x.thema === "schmetterlinge").map(x => x.a)), rest = verzeichnis([...w.arten, ...t.arten, ...buecher.filter(x => x.thema !== "tierspuren").map(x => x.a)]);
+  buecher = buecher.filter(({ a, thema }) => thema === "insekten-bienen" ? !falter.latein(a.latein) : thema !== "tierspuren" || !rest.latein(a.latein) && !rest.name(a.name));
   const V = verzeichnis([...w.arten, ...buecher.map(x => x.a)]);
   return [...wasserListe(w), ...buecher, ...t.arten.filter(a => !a.nurFibel && !V.latein(a.latein) && !V.name(a.name)).map(a => eintrag(a, themaVon(a)))];
 }

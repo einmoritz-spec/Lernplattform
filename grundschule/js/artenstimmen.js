@@ -42,7 +42,7 @@ const SAMMLUNG = {
     "sachunterricht/voegel": "", "sachunterricht/tiere-winter": "garten", "sachunterricht/wald": "wald", "sachunterricht/wiese": "feld",
     "sachunterricht/wasservoegel": "wasser", "sachunterricht/teich-see": "wasser", "sachunterricht/bach-fluss": "wasser", "sachunterricht/meer-kueste": "wasser" } },
   tiere: { reiter: "Tiere", zeichen: ZEICHEN.tier, ton: true, paar: ["spuren"], hin: "Tier ansehen", knopf: "Tierfotos und Tierstimmen", kurz: "Tierfotos", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
-    "sachunterricht/tiere-winter": "winter", "sachunterricht/haustiere": "haustiere", "sachunterricht/wiese": "wiese", "sachunterricht/insekten-bienen": "insekten,entwicklung",
+    "sachunterricht/tiere-winter": "winter", "sachunterricht/haustiere": "haustiere", "sachunterricht/wiese": "wiese", "sachunterricht/insekten-bienen": "insekten,entwicklung", "sachunterricht/schmetterlinge": "entwicklung,insekten",
     "sachunterricht/wald": "wald", "sachunterricht/gewaesser": "wasser", "sachunterricht/teich-see": "wasser", "sachunterricht/bach-fluss": "wasser", "sachunterricht/gewaesser-erkunden": "wasser",
     "sachunterricht/meer-kueste": "meer,muscheln,krebse,quallen", "sachunterricht/saeugetiere-am-wasser": "wassersaeuger", "sachunterricht/amphibien": "amphibien,entwicklung", "sachunterricht/kleintiere-im-wasser": "wasserklein",
     "sachunterricht/nahrungskette": "", "sachunterricht/landwirtschaft": "hof", "sachunterricht/milch": "hof",
@@ -51,7 +51,7 @@ const SAMMLUNG = {
     hinweis: "Nicht zum Bestimmen von Speisepilzen. Fehlt der Hinweis „giftig“, heißt das nicht, dass ein Pilz essbar ist.", themen: {
     "sachunterricht/wald": "", "schulgarten/boden-kompost": "zersetzer" } },
   spuren: { reiter: "Spuren", teil: "Spur", zeichen: ZEICHEN.spur, ton: false, paar: ["tiere", "voegel"], hin: "Spuren ansehen", knopf: "Tierspuren", kurz: "Tierspuren", ic: "foto", live: false, tier: "Tier", tiere: "Tiere", themen: {
-    "sachunterricht/tiere-winter": "schnee", "sachunterricht/wald": "wald", "sachunterricht/wiese": "wiese", "sachunterricht/voegel": "vogel",
+    "sachunterricht/tierspuren": "", "sachunterricht/tiere-winter": "schnee", "sachunterricht/wald": "wald", "sachunterricht/wiese": "wiese", "sachunterricht/voegel": "vogel",
     "sachunterricht/saeugetiere-am-wasser": "wasser", "schulgarten/lebensraeume-biotope": "garten" } },
   /* Feste Sammlungen mit eigenen Texten (tools/bildsammlungen.py), fuss = Fußzeile, zeichnung = Bilder ganz zeigen statt beschneiden */
   wolken: { reiter: "Wolken", teil: "Foto", zeichen: ZEICHEN.wolke, ton: false, knopf: "Wolken", kurz: "Wolken", ic: "foto", live: false, tier: "Wolke", tiere: "Wolken", themen: { "sachunterricht/wetter": "" },

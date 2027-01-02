@@ -30,6 +30,7 @@ const ZEITEN = {
 };
 /* tpf enthält Tiere, Pflanzen und Pilze: dort entscheidet die Gruppe */
 const ZEIT_GRUPPE = { "Blumen und Kräuter": BLUEHT, "Bäume und Sträucher": BLUEHT, "Pilze": ZEITEN.wpi, "Insekten": ZEITEN.kda, "Schnecken und Würmer": ZEITEN.kda };
+ZEITEN.wsm = ZEITEN.wtp = ZEITEN.kda;
 const zeitVon = x => { const w = String(x?.id || "").split("-")[0]; return (w === "tpf" ? ZEIT_GRUPPE[x.gruppe] : ZEITEN[w]) || ZEIT; };
 /* Größenvergleich: bekannte Arten als Maß, Länge in cm aus deren eigenem Steckbrief */
 const MASS = { "Vögel": [["Haussperling", "Spatz", "ein Spatz"], ["Amsel", "Amsel", "eine Amsel"], ["Elster", "Elster", "eine Elster"], ["Graugans", "Graugans", "eine Graugans"]],

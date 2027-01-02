@@ -71863,5 +71863,282 @@
       "zusatz": "abgerufen am 01.01.2027"
     },
     "web": true
+  },
+  {
+    "id": "wsm",
+    "kurz": "Welcher Schmetterling ist das?",
+    "titel": "Welcher Schmetterling ist das? (Kindernaturführer)",
+    "autoren": "Poschadel, Jens",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2023",
+    "isbn": "978-3-440-50827-5",
+    "fach": "sachunterricht",
+    "seiten": 116,
+    "versatz": 4,
+    "drive": "",
+    "pdf": "buecher/poschadel-2023-welcher-schmetterling-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Poschadel, J."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
+    "id": "wtp",
+    "kurz": "Welche Tierspur ist das?",
+    "titel": "Welche Tierspur ist das? (Kindernaturführer)",
+    "autoren": "Linstadt, Anna",
+    "verlag": "Franckh-Kosmos, Stuttgart",
+    "jahr": "2020",
+    "isbn": "978-3-440-50145-0",
+    "fach": "sachunterricht",
+    "seiten": 118,
+    "versatz": 6,
+    "drive": "",
+    "pdf": "buecher/linstadt-2020-welche-tierspur-ist-das.pdf",
+    "reihe": "eigene",
+    "gruppe": "Sachunterricht",
+    "apa": {
+      "autoren": [
+        "Linstadt, A."
+      ],
+      "verlag": "Franckh-Kosmos"
+    }
+  },
+  {
+    "id": "klxschm",
+    "kurz": "Klexikon: Schmetterlinge",
+    "titel": "Schmetterlinge",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Schmetterlinge",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Schmetterlinge",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 02.01.2027"
+    },
+    "web": true
+  },
+  {
+    "id": "klxraup",
+    "kurz": "Klexikon: Raupe",
+    "titel": "Raupe",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Raupe",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Raupe",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 02.01.2027"
+    },
+    "web": true
+  },
+  {
+    "id": "klxzitf",
+    "kurz": "Klexikon: Zitronenfalter",
+    "titel": "Zitronenfalter",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Zitronenfalter",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Zitronenfalter",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 02.01.2027"
+    },
+    "web": true
+  },
+  {
+    "id": "klxmott",
+    "kurz": "Klexikon: Motten",
+    "titel": "Motten",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Motten",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Motten",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 02.01.2027"
+    },
+    "web": true
+  },
+  {
+    "id": "klxpfo",
+    "kurz": "Klexikon: Pfote",
+    "titel": "Pfote",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Pfote",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Pfote",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 02.01.2027"
+    },
+    "web": true
+  },
+  {
+    "id": "klxeul",
+    "kurz": "Klexikon: Eulen",
+    "titel": "Eulen",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Eulen",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Eulen",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 02.01.2027"
+    },
+    "web": true
+  },
+  {
+    "id": "klxdach",
+    "kurz": "Klexikon: Dachse",
+    "titel": "Dachse",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Dachse",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Dachse",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 02.01.2027"
+    },
+    "web": true
+  },
+  {
+    "id": "klxhase",
+    "kurz": "Klexikon: Hasen",
+    "titel": "Hasen",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Hasen",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Hasen",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 02.01.2027"
+    },
+    "web": true
+  },
+  {
+    "id": "klxeich",
+    "kurz": "Klexikon: Eichhörnchen",
+    "titel": "Eichhörnchen",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Eichh%C3%B6rnchen",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Eichh%C3%B6rnchen",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 02.01.2027"
+    },
+    "web": true
+  },
+  {
+    "id": "klxhir",
+    "kurz": "Klexikon: Hirsche",
+    "titel": "Hirsche",
+    "autoren": "",
+    "verlag": "Klexikon",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://klexikon.zum.de/wiki/Hirsche",
+    "apa": {
+      "org": "Klexikon",
+      "url": "https://klexikon.zum.de/wiki/Hirsche",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 02.01.2027"
+    },
+    "web": true
+  },
+  {
+    "id": "nabuwer",
+    "kurz": "NABU: Wer war denn das?",
+    "titel": "Heimischen Wildtieren auf der Spur",
+    "autoren": "Bosch, Stefan",
+    "verlag": "NABU (Naturschutzbund Deutschland)",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.nabu.de/natur-erleben/naturtipps/wer-war-denn-das",
+    "apa": {
+      "autoren": [
+        "Bosch, S."
+      ],
+      "url": "https://www.nabu.de/natur-erleben/naturtipps/wer-war-denn-das",
+      "ohneJahr": true,
+      "zusatz": "abgerufen am 02.01.2027"
+    },
+    "web": true
   }
 ]

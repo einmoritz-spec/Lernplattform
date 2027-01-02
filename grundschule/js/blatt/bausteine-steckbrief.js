@@ -124,11 +124,12 @@ const WERKE = { tpw: "Th. Gretler, Tiere und Pflanzen am Wasser, Kosmos 2023", w
   tpf: "A. van Saan, H. Haag, B. Oftring, Tier- und Pflanzenführer, Kosmos 2022",
   wbl: "U. Stichmann-Marny, Was blüht denn da?, Kosmos 2022", wba: "H. Haag, Welcher Baum ist das?, Kosmos 2022", wes: "K. Hecker, Welche essbare Pflanze ist das?, Kosmos 2024",
   wpi: "B. Oftring, Welcher Pilz ist das?, Kosmos 2022", wst: "R. Hochleitner, Welcher Stein ist das?, Kosmos 2023",
-  wsr: "S. und T. Dambeck, Welcher Stern ist das?, Kosmos 2022" };
+  wsr: "S. und T. Dambeck, Welcher Stern ist das?, Kosmos 2022",
+  wsm: "J. Poschadel, Welcher Schmetterling ist das?, Kosmos 2023", wtp: "A. Linstadt, Welche Tierspur ist das?, Kosmos 2020" };
 const FELD_REIHE = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Alltag", "Herkunft", "Achtung"];
-const FELD_REIHE_BUCH = ["Was ist das", "Hellster Stern", "Größe", "Härte", "Strichfarbe", "Aussehen", "Besteht aus", "Zeit", "Geruch", "Stimme", "Lebt", "Lebensweise", "Wächst", "Entsteht", "Fundorte", "Nest", "Frisst", "Nachwuchs", "Blätter", "Blüte", "Blüht", "Früchte", "Sammelzeit", "Verwenden", "Alltag", "Zu sehen", "Unterwegs", "Zu finden", "Partner", "Heute", "Verwendung", "Schutz", "Speisepilz", "Herkunft", "Achtung", "Vorsicht"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
-const FELD_STD = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Blüte", "Blätter", "Früchte", "Blüht", "Sammelzeit", "Verwenden", "Vorsicht", "Härte", "Besteht aus", "Zeit", "Lebensweise", "Entsteht", "Verwendung", "Speisepilz"];
-const FELD_STD_GROSS = ["Alltag", "Stimme", "Nest", "Nachwuchs", "Zu sehen", "Unterwegs", "Strichfarbe", "Fundorte", "Heute", "Geruch", "Partner", "Zu finden", "Schutz"];   // in Büchern zusätzlich, wenn eine Karte die Seite füllt (Alltag auch bei zwei)
+const FELD_REIHE_BUCH = ["Was ist das", "Hellster Stern", "Größe", "Härte", "Strichfarbe", "Aussehen", "Besteht aus", "Zeit", "Geruch", "Stimme", "Lebt", "Lebensweise", "Wächst", "Entsteht", "Fundorte", "Bau", "Nest", "Netz", "Frisst", "Nachwuchs", "Eier", "Trittsiegel", "Losung", "Gewölle", "Fraßspuren", "Nutzen", "Blätter", "Blüte", "Blüht", "Früchte", "Sammelzeit", "Verwenden", "Alltag", "Zu sehen", "Unterwegs", "Zu finden", "Partner", "Heute", "Verwendung", "Schutz", "Speisepilz", "Herkunft", "Achtung", "Vorsicht"];   // freie Steckbriefe behalten ihre eigene Reihenfolge
+const FELD_STD = ["Größe", "Aussehen", "Lebt", "Wächst", "Frisst", "Trittsiegel", "Losung", "Gewölle", "Fraßspuren", "Blüte", "Blätter", "Früchte", "Blüht", "Sammelzeit", "Verwenden", "Vorsicht", "Härte", "Besteht aus", "Zeit", "Lebensweise", "Entsteht", "Verwendung", "Speisepilz"];
+const FELD_STD_GROSS = ["Alltag", "Stimme", "Nest", "Bau", "Netz", "Eier", "Nachwuchs", "Zu sehen", "Unterwegs", "Strichfarbe", "Fundorte", "Heute", "Geruch", "Partner", "Zu finden", "Schutz"];   // in Büchern zusätzlich, wenn eine Karte die Seite füllt (Alltag auch bei zwei)
 /* Sterne und Weltraum: jede Karte hat eigene Felder, deshalb alle; nur bei vier Karten auf der Seite die wichtigsten */
 const FELD_HIMMEL_4 = ["Was ist das", "Hellster Stern", "Größe", "Aussehen", "Zu sehen", "So findest du es", "Ein Jahr dauert"];
 const istZeichnung = f => /^Zeichnung/.test(f?.foto || ""), stehtFrei = f => f?.frei || istZeichnung(f);   // freigestellt: ohne grauen Kasten

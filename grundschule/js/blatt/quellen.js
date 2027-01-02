@@ -130,6 +130,14 @@ AB.quelle({ id: "wsr", cover: "Welcher Stern ist das?", fach: "sachunterricht", 
   autoren: "Susanne und Thorsten Dambeck", verlag: "Kosmos", jahr: "2022",
   text: "Kindernaturführer mit Sternbildern, Planeten, Galaxien und Raumfahrt. Die 75 Steckbriefe mit Zeichnungen und Fotos stehen im Baustein „Steckbrief“.",
   steckbriefe: ["Welcher Stern ist das?"] });
+AB.quelle({ id: "wsm", cover: "Welcher Schmetterling ist das?", fach: "sachunterricht", farbe: "#c4622d", kurz: "Welcher Schmetterling ist das?", titel: "Welcher Schmetterling ist das?",
+  autoren: "Jens Poschadel", verlag: "Kosmos", jahr: "2023",
+  text: "Kindernaturführer mit Tagfaltern und Nachtfaltern, nach Flügelfarben geordnet. Die 84 Steckbriefe mit Fotos von Faltern, Raupen und Puppen stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Welcher Schmetterling ist das?"] });
+AB.quelle({ id: "wtp", cover: "Welche Tierspur ist das?", fach: "sachunterricht", farbe: "#7a5a35", kurz: "Welche Tierspur ist das?", titel: "Welche Tierspur ist das?",
+  autoren: "Anna Linstadt", verlag: "Kosmos", jahr: "2020",
+  text: "Kindernaturführer mit Trittsiegeln, Losung, Fraßspuren, Nestern und Netzen. Die 54 Steckbriefe zeigen jedes Tier mit seinen Spuren und stehen im Baustein „Steckbrief“.",
+  steckbriefe: ["Welche Tierspur ist das?"] });
 
 AB.quelle({ id: "kintsch", cover: "Schall – was ist das?", fach: "sachunterricht", farbe: "#3b6ea8", kurz: "KiNT-Box „Schall – was ist das?“", titel: "Die KiNT-Boxen, Paket 3: Schall – was ist das?",
   autoren: "Angela Jonen, Inka Nachtigäller, Stefanie Baumann, Kornelia Möller", verlag: "Spectra-Verlag", jahr: "2008",

@@ -11,6 +11,7 @@ P = Path(sys.argv[1]); G = P / "dateien" / "grundschule"
 ARTEN = [(p.stem, json.loads(p.read_text(encoding="utf-8"))["arten"]) for p in sorted((G / "daten" / "arten").glob("*.json")) if p.stem != "tpw"]
 kurz = lambda s: " ".join(s.lower().replace("×", "").split()[:2])
 merk = {}
+STRENG = {"wsm", "wtp"}   # eigene Fotos und Zeichnungen: ähnliche Falter in gleicher Haltung sind hier nicht dasselbe Bild
 
 
 def bild(src):
@@ -36,6 +37,7 @@ for n, (w, arten) in enumerate(ARTEN):
                     (s, r), (t, u) = bild(p["src"]), bild(q["src"]); wert = max(float(s[0] @ t[0]), float(s[0] @ t[1]))
                     if not .85 < r / u < 1.15: continue
                     if .5 < wert < .8: knapp.append((round(wert, 2), p["src"], q["src"]))
+                    if wert < .8 and {w, v} & STRENG: continue
                     if wert < (.52 if p["src"].split("/")[-1] == q["src"].split("/")[-1] else .64): continue
                     da = [g for g in gruppen if p["src"] in g or q["src"] in g]; neu = {p["src"], q["src"]}.union(*da)
                     gruppen = [g for g in gruppen if g not in da] + [neu]

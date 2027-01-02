@@ -174,7 +174,7 @@ def main():
         # Gegenprobe: kein geschützter Satz (8 Wörter am Stück) in der öffentlichen Fassung
         if ENTFERNT:
             offen = set().union(*(trenner.folgen(p.read_text(encoding="utf-8")) for p in [*(oeff / "daten").rglob("*.json"), *(oeff / r for r in ERZEUGT_JS)] if p.name not in ("lehrplaene.json", "bilder.json")))
-            treffer = [f"{d}: „… {f} …“" for d, l in ENTFERNT.items() for s in l for f in list(trenner.folgen(s) & offen)[:1]]
+            treffer = [f"{d}: „… {f} …“" for d, l in ENTFERNT.items() for s in l for f in list(trenner.folgen(re.sub(r"(?m)^fotos: .*$", "", s)) & offen)[:1]]   # Fotonachweise sind nur Namen
             if treffer: sys.exit("Geschützter Text steht auch in der öffentlichen Fassung – [[privat]] ergänzen oder umformulieren:\n  " + "\n  ".join(treffer[:20]))
             print(f"   {sum(map(len, ENTFERNT.values()))} geschützte Stücke aus {len(ENTFERNT)} Dateien herausgenommen")
         rel = lambda g: {p.relative_to(g).as_posix() for p in (g / "daten").rglob("*") if p.is_file()} | set(ERZEUGT_JS) | set(PRIV_JS)
