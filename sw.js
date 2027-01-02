@@ -1,5 +1,5 @@
 // Offline für alle Fächer.
-// Mathe und Grundschule: erst Netz, sonst Zwischenspeicher. Den Vorrat dafür legt gemeinsam/offline.js an
+// Mathe und Grundschule: erst Netz, sonst Zwischenspeicher; Unverändertes ohne Rückfrage (vomStand, ausBaum). Den Vorrat dafür legt gemeinsam/offline.js an
 // (Caches „lp-off-…“: Grundlagen automatisch, Bilder und Bücher auf Wunsch).
 // Englisch: wird beim ersten Besuch komplett gespeichert (Liste: englisch/data/dateien.json),
 // danach kommt alles sofort aus dem Speicher. Im Hintergrund wird nur geholt, was sich geändert hat.
@@ -72,7 +72,7 @@ async function genau(req) {
 /* ---------- Unveränderte Dateien ohne Rückfrage ----------
    GitHub Pages gibt allen Dateien einer Veröffentlichung fast dieselbe Zeit (Last-Modified). Die Seite selbst kommt immer frisch aus dem Netz
    und verrät damit den aktuellen Stand. Was im Vorrat dieselbe Zeit trägt (gleicherStand), ist genau dieser Stand und kommt sofort, statt für jede der
-   rund hundert Dateien einzeln beim Server nachzufragen. Nach einer Veröffentlichung passt die Zeit nicht mehr, dann kommt alles aus dem Netz. */
+   rund hundert Dateien einzeln beim Server nachzufragen. Nach einer Veröffentlichung passt die Zeit nicht mehr, dann entscheidet die Prüfsumme (ausBaum). */
 const STAND_GILT = 10 * 60 * 1000;
 let stand = null; // { zeit: Last-Modified, seit }
 /* Die großen Bilder der Startseite liegen in der Schwesterseite „Lernplattform-Dateien“ (Ordner docs/, siehe grundschule/js/szene-grund.js). Sie wird für sich
@@ -94,6 +94,56 @@ async function vomStand(req) {
   for (const name of fremd ? [CACHE, 'lp-off-kern', 'lp-off-bilder'] : [CACHE, 'lp-off-kern']) {
     const r = await caches.match(url.href, { cacheName: name });
     if (r && gleicherStand(zeitVon(r), fremd ? await Promise.race([s.p, new Promise((ok) => setTimeout(() => ok(''), 3000))]) : s.zeit)) return r;
+  }
+  return null;
+}
+
+/* ---------- Nach einer Veröffentlichung nur Geändertes laden ----------
+   GitHub Pages gibt dann allen Dateien eine neue Zeit, auch den unveränderten. Ob eine Datei im Vorrat noch stimmt, sagt ihre Git-Prüfsumme: Die Verzeichnisse
+   von main liefert die GitHub-API, je Ordner eine kleine Liste. Gefragt wird erst, wenn die Seite ihre neue Zeit genannt hat. Was veröffentlicht ist, war vorher
+   auf main, die Liste ist also nie älter als die Seite. Steht dort etwas Neueres, als schon veröffentlicht ist, passt die Prüfsumme nicht und es gilt das Netz.
+   Die Datei selbst lädt gleichzeitig los und wird abgebrochen, sobald der Vorrat bestätigt ist: So dauert es nie länger als ohne Liste, auch wenn die API
+   nicht antwortet oder nichts mehr hergibt (60 Anfragen je Stunde und Anschluss). Nur auf der echten Seite, nicht beim Entwickeln. */
+const BAUM = location.hostname.endsWith('.github.io') ? `https://api.github.com/repos/${location.hostname.split('.')[0]}/${new URL(self.registration.scope).pathname.split('/')[1]}/git/trees/main` : '';
+let baum = null, baumPause = 0; // { zeit: Last-Modified der Seite, listen: Map(Ordner → Promise<{ Name: sha }>) }
+function liste(zeit, ordner) {
+  if (!baum || baum.zeit !== zeit) baum = { zeit, listen: new Map() };
+  let p = baum.listen.get(ordner); if (p) return p;
+  p = (async () => {
+    if (Date.now() < baumPause) throw new Error('Pause');
+    const flach = !ordner || ordner === 'grundschule' || ordner === 'grundschule/daten'; // „daten“ hat fast 2000 Dateien, gebraucht werden beim Start die obersten
+    const r = await fetch(BAUM + (ordner && ':' + ordner) + (flach ? '' : '?recursive=1'), { cache: 'no-store' });
+    if (!r.ok) { baumPause = Date.now() + STAND_GILT; throw new Error(String(r.status)); }
+    const d = await r.json(); if (d.truncated) throw new Error('zu lang');
+    return Object.fromEntries(d.tree.map((x) => [x.path, x.sha]));
+  })();
+  p.catch(() => {}); baum.listen.set(ordner, p); return p;
+}
+/* Ordner mit eigener Liste und Name darin. Englisch und die Bilder haben eigene Wege */
+function imBaum(pfad) {
+  const t = pfad.split('/');
+  if (/^(englisch|grundschule\/(bilder|tools))\//.test(pfad)) return null;
+  const n = t[0] === 'grundschule' ? Math.min(2, t.length - 1) : Math.min(1, t.length - 1);
+  return [t.slice(0, n).join('/'), t.slice(n).join('/')];
+}
+const gitSha = async (buf) => {
+  const kopf = new TextEncoder().encode(`blob ${buf.byteLength}\0`), alles = new Uint8Array(kopf.length + buf.byteLength);
+  alles.set(kopf); alles.set(new Uint8Array(buf), kopf.length);
+  return [...new Uint8Array(await crypto.subtle.digest('SHA-1', alles))].map((b) => b.toString(16).padStart(2, '0')).join('');
+};
+async function ausBaum(e) {
+  const req = e.request, url = new URL(req.url), s = stand;
+  if (req.cache === 'no-cache') return null; // ausdrücklich frisch gewünscht, so auch von gemeinsam/offline.js, das selbst nur Geändertes holt
+  if (!BAUM || !s || Date.now() - s.seit > STAND_GILT || url.search || url.origin !== location.origin || !url.pathname.startsWith(BASIS_PFAD) || req.headers.has('range') || req.cache === 'reload' || req.cache === 'no-store') return null;
+  const ort = imBaum(decodeURIComponent(pfadVon(url))); if (!ort) return null;
+  for (const name of [CACHE, 'lp-off-kern']) {
+    const r = await caches.match(url.href, { cacheName: name }); if (!r) continue;
+    const soll = (await liste(s.zeit, ort[0]))[ort[1]]; if (!soll) return null;
+    const buf = await r.arrayBuffer(); if (await gitSha(buf) !== soll) continue;
+    // mit der Zeit der neuen Veröffentlichung zurücklegen, dann reicht beim nächsten Mal vomStand()
+    const kopf = new Headers(r.headers); kopf.set('last-modified', s.zeit); for (const k of ['etag', 'content-encoding', 'content-length']) kopf.delete(k);
+    const neu = new Response(buf, { headers: kopf }), k = neu.clone();
+    return { neu, ablegen: () => caches.open(name).then((c) => c.put(url.href, k)) };
   }
   return null;
 }
@@ -145,7 +195,8 @@ async function ablegen(req, r) {
 async function netzZuerst(e) {
   const req = e.request, seite = req.mode === 'navigate';
   if (!seite) { const da = await vomStand(req).catch(() => null); if (da) return da; }
-  const netz = fetch(req, { cache: 'no-cache' }).then((r) => {
+  const halt = new AbortController();
+  const netz = fetch(req, { cache: 'no-cache', signal: halt.signal }).then((r) => {
     if (r.ok) e.waitUntil(ablegen(req, r.clone()).catch(() => {}));
     if (seite) stand = r.ok && zeitVon(r) ? { zeit: zeitVon(r), seit: Date.now() } : null;
     return r;
@@ -156,7 +207,9 @@ async function netzZuerst(e) {
   }
   // langsames Netz: nach 7 s den Vorrat nehmen, falls vorhanden
   const warten = new Promise((ok) => setTimeout(() => ok('zeit'), 7000));
-  const erstes = await Promise.race([netz.catch(() => 'fehler'), warten]);
+  const gleich = seite ? null : ausBaum(e).catch(() => null).then((x) => x || new Promise(() => {})); // meldet sich nur, wenn der Vorrat noch stimmt
+  const erstes = await Promise.race([netz.catch(() => 'fehler'), warten, ...(gleich ? [gleich] : [])]);
+  if (erstes.neu) { halt.abort(); netz.catch(() => {}); e.waitUntil(erstes.ablegen().catch(() => {})); return erstes.neu; }
   if (erstes instanceof Response) return erstes;
   const v = await ausVorrat(req);
   if (v) { netz.catch(() => {}); return v; }
