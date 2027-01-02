@@ -114,8 +114,8 @@ html.gs-dunkel table.nb td.nb-x{background:#3a3f46}
 html.gs-dunkel .blatt-chip:hover{filter:brightness(1.15)}
 /* Arten-Browser: Das dunkle Grün des Kopfes ist als Schrift auf dunkler Karte nicht zu lesen */
 html.gs-dunkel .arb-rahmen{--arb-t:#7cc7a1}
-html.gs-dunkel .arb-chip,html.gs-dunkel .arb-k b,html.gs-dunkel .arb-detail,html.gs-dunkel .arb-dfuss button{background:var(--karte)}
-html.gs-dunkel .arb-bild,html.gs-dunkel .arb-hoch{background:#30343a}
+html.gs-dunkel .arb-chip,html.gs-dunkel .arb-k b{background:var(--karte)}
+html.gs-dunkel .arb-bild{background:#30343a}
 html.gs-dunkel .arb-bild.zeichnung{background:#d9dde2}
 /* Fach-Auswahl (gemeinsam) */
 html.gs-dunkel .fw-menue{background:var(--karte);border-color:var(--linie);box-shadow:0 14px 44px rgba(0,0,0,.5)}
@@ -133,7 +133,7 @@ html.gs-dunkel .rb,html.gs-dunkel .rb-chips button,html.gs-dunkel #rbSuche{backg
 html.gs-dunkel .rb-chips button.an{background:var(--deutsch);color:#fff}
 html.gs-dunkel .rb-notiz{color:var(--tinte)}
 html.gs-dunkel .rb-ab{border-color:var(--linie)}
-html.gs-dunkel .schlank .arb-k,html.gs-dunkel .schlank .arb-bild.zeichnung,html.gs-dunkel .arb-zeich{background:#d9dde2}
+html.gs-dunkel .schlank .arb-k,html.gs-dunkel .schlank .arb-bild.zeichnung{background:#d9dde2}
 html.gs-dunkel .schlank .arb-k b{background:var(--karte)}
 
 /* ---------- Wechsel hell/dunkel: nur das Symbol – Sonne und Mond drehen ineinander (js/darstellung.js) ---------- */

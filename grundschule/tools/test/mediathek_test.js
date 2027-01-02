@@ -18,6 +18,7 @@ const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output">
   const N = "#medPlatz ", arten = async p => (await p.locator(N + "[data-med]").allTextContents()).join(), offen = p => p.locator(N + ".med-flaeche:not([hidden])").evaluateAll(l => l.map(x => x.id).join()), ruhe = p => p.waitForTimeout(400);
   const hin = async p => { await p.locator(N).scrollIntoViewIfNeeded(); await p.waitForSelector(".med-k"); };
   const sucht = async (p, q) => { await p.fill(".med-suche input", q); await p.press(".med-suche input", "Enter"); await p.waitForSelector("#med-alles .med-k, #med-alles .pfo-leer"); await ruhe(p); };
+  const wer = async p => { await p.waitForSelector(".artv .artv-reiter button"); return (await p.textContent(".artv h2")).trim().replace(/^(der|die|das) /, ""); };   // die eine Ansicht (js/steckbriefschau.js)
   const karte = (p, t) => p.locator(".med-k", { has: p.locator(`b:text-is("${t}")`) });
   const teil1 = (async () => {
     const p = await seite("sachunterricht/wald");
@@ -32,10 +33,11 @@ const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output">
     { const kn = karte(p, "Waldameise").locator(".bild-kn"), sicht = () => kn.evaluate(k => getComputedStyle(k).opacity); await p.mouse.move(1, 1); await p.waitForTimeout(300); const vorher = await sicht();
       await karte(p, "Waldameise").locator(".pfo-bild").hover(); await p.waitForTimeout(300); pruefe("mit der Maus erscheinen Tafel und Blatt erst über dem Bild", vorher === "0" && await sicht() === "1"); }
     pruefe("Tafel und Blatt sitzen oben rechts auf dem Bild", await karte(p, "Waldameise").evaluate(k => { const b = k.querySelector(".pfo-bild").getBoundingClientRect(), l = [...k.querySelectorAll(".bild-kn button")].map(x => x.getBoundingClientRect()); return l.length === 2 && l.every(r => r.top - b.top === 8 && r.left > b.left && r.bottom < b.bottom) && b.right - l[1].right === 8; }));
-    await karte(p, "Reh").locator(".pfo-k").click(); await p.waitForSelector("#med-tiere .ast-ton"); pruefe("Karte öffnet das Tier, Ton hört auf", await p.textContent("#med-tiere h3") === "Reh" && await p.locator(".med-ton.an, .ast-ton.an").count() === 0);
-    await p.waitForSelector("[data-lex]"); await p.click("[data-lex]"); await p.waitForSelector(".ast-lex .kx-artikel h3"); pruefe("Klexikon-Artikel klappt unter dem Foto auf", await p.textContent(".ast-lex .kx-artikel h3") === "Reh" && await p.isVisible("#med-tiere .pfo-buehne"));
-    await p.click(".ast-lex .kx-text a"); await p.waitForFunction(() => document.querySelector(".ast-lex .kx-artikel h3")?.textContent === "Tiere"); await p.keyboard.press("Escape"); await p.waitForFunction(() => document.querySelector(".ast-lex .kx-artikel h3")?.textContent === "Reh");
-    pruefe("Verweis im Artikel, Esc führt zurück zum ersten", true); await p.keyboard.press("Escape"); pruefe("Esc klappt zu, das Tier bleibt", await p.locator(".ast-lex .kx-artikel").count() === 0 && await p.isVisible("#med-tiere .pfo-gross"));
+    await karte(p, "Reh").locator(".pfo-k").click(); pruefe("Karte öffnet die eine Ansicht bei den Fotos, Ton hört auf", await wer(p) === "Reh" && await p.textContent(".artv [data-satz].an") === "Fotos" + await p.locator(".artv-daumen button").count() && await p.locator(".med-ton.an, .artv .an[data-ton]").count() === 0 && await offen(p) === "med-alles");
+    const reiter = await p.locator(".artv-reiter button").allTextContents(); pruefe("Stimmen, Klexikon und Unterricht stehen in derselben Ansicht, Spuren links: " + reiter, ["Stimmen", "Klexikon", "Im Unterricht"].every(x => reiter.includes(x)) && await p.locator('.artv [data-satz="spuren"]').count() === 1);
+    await p.click('.artv [data-reiter="klexikon"]'); await p.waitForSelector(".artv .kx-text"); pruefe("Klexikon-Artikel steht neben dem Foto", await p.textContent(".artv .kx-artikel h3") === "Reh" && await p.isVisible(".artv-buehne figure img") && await p.locator(".overlay:not([hidden])").count() === 0);
+    await p.click(".artv .kx-text a"); await p.waitForFunction(() => document.querySelector(".artv .kx-artikel h3")?.textContent === "Tiere"); await p.click(".artv [data-zurueck]"); await p.waitForFunction(() => document.querySelector(".artv .kx-artikel h3")?.textContent === "Reh");
+    pruefe("Verweis im Artikel und zurück", true); await p.keyboard.press("Escape"); await p.waitForSelector(".artv", { state: "detached" }); pruefe("Esc schließt, die Mediathek steht wie vorher", await offen(p) === "med-alles" && await karte(p, "Reh").isVisible());
   })();
   const teil7 = (async () => {
     const p = await seite("sachunterricht/wald"); await hin(p); await p.click("#med-alles .pfo-mehr"); await karte(p, "Reh").locator("[data-tafel]").click(); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
@@ -54,14 +56,13 @@ const artikel = t => ({ parse: { title: t, text: `<div class="mw-parser-output">
   })();
   const teil3 = (async () => {
     const p = await seite("sachunterricht/tiere-winter"); pruefe("Spuren bei Tiere im Winter vorn", /^Alles,Spuren,Tiere/.test(await arten(p)));
-    await hin(p); await p.click('[data-med="spuren"]'); await p.waitForSelector("#med-spuren .pfo-k"); await p.locator("#med-spuren .pfo-k").first().click(); await p.waitForSelector("#med-spuren .ast-foto b");
-    pruefe("Foto sagt, was es zeigt; kein leerer Tonteil", (await p.textContent("#med-spuren .ast-foto b")).length > 3 && await p.locator("#med-spuren .ast-ton").count() === 0);
-    await p.waitForSelector('#med-spuren [data-paar="tiere"]'); const name = await p.textContent("#med-spuren h3"); await p.click('#med-spuren [data-paar="tiere"]'); await p.waitForSelector("#med-tiere .pfo-gkopf h3"); pruefe("von der Spur zum Tier", await offen(p) === "med-tiere" && await p.textContent("#med-tiere .pfo-gkopf h3") === name);
-    await p.waitForSelector('#med-tiere [data-paar="spuren"]'); pruefe("und zurück: Knopf ist da", true);
+    await hin(p); await p.click('[data-med="spuren"]'); await p.waitForSelector("#med-spuren .pfo-k"); const name = await p.textContent("#med-spuren .pfo-k b"); await p.locator("#med-spuren .pfo-k").first().click();
+    pruefe("Spur öffnet dasselbe Tier bei den Spuren: " + name, await wer(p) === name && /^Spuren/.test(await p.textContent(".artv [data-satz].an")) && (await p.textContent(".artv-unter b")).length > 3);
+    await p.click('.artv [data-satz="fotos"]'); await p.waitForSelector(".artv-buehne figure img:not([data-netz])"); pruefe("von der Spur zum Tier mit einem Tipp", /^Fotos/.test(await p.textContent(".artv [data-satz].an")) && await p.isVisible(".artv-buehne figure img"));
   })();
   const teil4 = (async () => {
     const p = await seite("sachunterricht/wald?abschnitt=klexikon"); await p.waitForSelector("#med-klexikon .kx-k"); pruefe("Link auf einen früheren Abschnitt öffnet ihn in der Mediathek", await offen(p) === "med-klexikon");
-    await p.waitForTimeout(600); await p.click("#med-klexikon .kx-k >> text=Reh"); await p.waitForSelector("#med-klexikon .kx-tiere button"); await p.click("#med-klexikon .kx-tiere button"); await p.waitForSelector("#med-tiere .pfo-gkopf h3"); pruefe("vom Artikel zu Fotos und Stimmen", await p.textContent("#med-tiere .pfo-gkopf h3") === "Reh");
+    await p.waitForTimeout(600); await p.click("#med-klexikon .kx-k >> text=Reh"); await p.waitForSelector("#med-klexikon .kx-tiere button"); await p.click("#med-klexikon .kx-tiere button"); await p.waitForSelector(".artv-buehne figure img"); pruefe("vom Artikel zu Fotos und Stimmen", await wer(p) === "Reh" && await p.locator(".artv :is(.artv-ruf, .artv-ton)").count() > 0);
   })();
   const teil5 = (async () => {
     for (const [name, groesse] of [["Handy", { width: 390, height: 844 }], ["Tablet", { width: 820, height: 1180 }]]) {

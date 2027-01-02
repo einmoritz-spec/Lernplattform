@@ -23,28 +23,28 @@ const BILD = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQV
     const fremd = await p.evaluate(async l => { const n = []; for (const s of ["tiere", "voegel"]) n.push(...(await (await fetch(`daten/arten/${s}.json`)).json()).arten); return l.filter(a => n.some(x => x.name === a.name && x.latein !== a.latein)).map(a => a.name); }, d.arten); pruefe("gleiches Tier, gleicher lateinischer Name " + fremd, !fremd.length);
     pruefe("Winter: nur Spuren im Schnee auf den Kacheln", (await p.locator(S + ".was").allTextContents()).every(t => /Schnee|Kot|See|Baum/.test(t)) && await p.getAttribute(S + '[data-g="schnee"]', "aria-pressed") === "true");
     await p.click(S + '[data-g="federn"]'); pruefe("Gruppe Federn zeigt Federn", (await p.locator(S + ".was").allTextContents()).every(t => /[Ff]eder/.test(t)));
-    await p.locator(S + ".pfo-k", { hasText: "Buntspecht" }).click(); pruefe("und die Großansicht beginnt damit", await p.textContent(S + ".ast-foto b") === "Feder");
-    await p.click(S + ".pfo-zurueck"); await p.fill(".med-suche input", "gewölle"); await p.waitForTimeout(900);
+    await p.locator(S + ".pfo-k", { hasText: "Buntspecht" }).click(); await p.waitForSelector(".artv-reiter button", { state: "attached" }); await p.waitForSelector(".artv-unter b"); pruefe("und die Ansicht beginnt damit", await p.textContent(".artv-unter b") === "Feder");
+    await p.keyboard.press("Escape"); await p.waitForSelector(".artv", { state: "detached" }); await p.fill(".med-suche input", "gewölle"); await p.waitForTimeout(900);
     pruefe("Suche findet, was zu sehen ist", await p.locator(S + ".ast-k").count() === 3 && (await p.locator(S + ".was").allTextContents()).every(t => /Gewölle/.test(t)));
     await p.fill(".med-suche input", ""); await p.waitForTimeout(900); await p.click(S + '[data-g=""]'); const bk = p.locator(S + ".ast-k", { hasText: "Biber" }); await bk.locator("[data-nimm]").click(); await p.waitForSelector(S + ".pfo-plus.an");
     const l = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(x => x.typ === "bild")); pruefe("Kachel aufs Blatt, mit Quelle", l.length === 1 && l[0].src.startsWith("data:image/") && l[0].bq.u.includes("inaturalist") && !!l[0].bq.w && /^CC/.test(l[0].bq.l));
-    await bk.locator(".pfo-k").click(); await p.click(S + ".pfo-buehne [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
+    await bk.locator(".pfo-k").click(); await p.waitForSelector(".artv figure [data-tafel]", { state: "attached" }); await p.hover(".artv figure"); await p.click(".artv figure [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
     pruefe("an die Tafel: Tier, Spur und Nachweis", /^Biber: ./.test(await p.textContent(".kw-bi-titel")) && /CC.*inaturalist\.org/.test(await p.textContent(".kw-bi-nachweis")));
     await p.click('[data-t="wahl"]'); await p.click('.kw-bi-quellen [data-fremd="artenstimmen-spuren"]'); await p.waitForSelector(F + ".ast-k");
     await p.locator(F + ".pfo-k", { hasText: "Dachs" }).first().click(); await p.click(F + ".pfo-haupt"); await p.waitForFunction(() => /^Dachs: /.test(document.querySelector(".kw-bi-titel")?.textContent)); pruefe("im Tafeltool ausgesucht", await p.isHidden("#artenstimmen"));
   })();
   const teil4 = (async () => {
     const p = await seite("sachunterricht/voegel"); await p.locator("#medPlatz").scrollIntoViewIfNeeded(); await p.waitForSelector(".med-k"); await p.fill(".med-suche input", "gewölle"); const k = p.locator(".med-k", { has: p.locator('b:text-is("Waldkauz")') });
-    await k.locator("[data-teil]", { hasText: "Spur" }).first().click(); await p.waitForSelector(S + ".ast-foto b"); pruefe("Suche in „Alles“ führt zum passenden Foto", /Gewölle/.test(await p.textContent(S + ".ast-foto b")));
+    await k.locator("[data-teil]", { hasText: "Spur" }).first().click(); await p.waitForSelector('.artv [data-satz="spuren"].an'); pruefe("Suche in „Alles“ führt zum passenden Foto", /Gewölle/.test(await p.textContent(".artv-unter b")));
   })();
   const teil2 = (async () => {
-    const p = await seite("sachunterricht/voegel"); await hin(p); await p.locator(S + ".pfo-k", { hasText: "Eichelhäher" }).click(); await p.click(S + '[data-paar="voegel"]'); await p.waitForSelector("#med-voegel .pfo-gkopf h3");
-    pruefe("von der Feder zum Vogel", await p.textContent("#med-voegel .pfo-gkopf h3") === "Eichelhäher"); await p.click('#med-voegel [data-paar="spuren"]'); await p.waitForFunction(() => document.querySelector("#med-spuren .pfo-gkopf h3")?.textContent === "Eichelhäher"); pruefe("und zurück", true);
+    const p = await seite("sachunterricht/voegel"); await hin(p); await p.locator(S + ".pfo-k", { hasText: "Eichelhäher" }).click(); await p.waitForSelector('.artv [data-satz="spuren"].an');
+    await p.click('.artv [data-satz="fotos"]'); await p.waitForSelector(".artv :is(.artv-ruf, .artv-ton)"); pruefe("von der Feder zum Vogel, mit Stimmen", /Eichelhäher/.test(await p.textContent(".artv h2")) && await p.locator(".artv :is(.artv-ruf, .artv-ton)").count() > 0); await p.click('.artv [data-satz="spuren"]'); pruefe("und zurück", await p.isVisible(".artv-unter b"));
   })();
   const teil3 = (async () => {
     for (const [name, g] of [["Handy", { width: 390, height: 844 }], ["Tablet", { width: 820, height: 1180 }]]) {
-      const p = await seite("sachunterricht/saeugetiere-am-wasser", g); await hin(p); await p.locator(S + ".pfo-k", { hasText: "Nutria" }).click(); await p.click(S + '[data-b="2"]').catch(() => {}); await p.waitForSelector(S + ".ast-foto b");
-      pruefe(name + ": nichts ragt aus dem Kasten", await p.evaluate(() => { const w = document.querySelector("#med-spuren .pfo.ein"), r = w.getBoundingClientRect().right; return r <= innerWidth && [...w.querySelectorAll(".pfo-buehne, .pfo-tun .knopf, .ast-foto, .ast-foto button")].every(x => x.getBoundingClientRect().right <= r + 1); }));
+      const p = await seite("sachunterricht/saeugetiere-am-wasser", g); await hin(p); await p.locator(S + ".pfo-k", { hasText: "Nutria" }).click(); await p.waitForSelector(".artv-unter b"); await p.locator('.artv [data-bild="2"]').click({ timeout: 1500 }).catch(() => {});
+      pruefe(name + ": nichts ragt aus dem Kasten", await p.evaluate(() => { const w = document.querySelector(".artv"); return document.documentElement.scrollWidth <= innerWidth && [...w.querySelectorAll("figure, .artv-saetze, .artv-unter, .artv-tun button")].every(x => x.getBoundingClientRect().right <= innerWidth); }));
     }
   })();
   await Promise.all([teil1, teil2, teil3, teil4]); await b.close();

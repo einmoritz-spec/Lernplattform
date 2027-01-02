@@ -2080,6 +2080,37 @@ def schattenstab():
     return o
 
 
+@bild("sachunterricht/schmetterlinge")
+def schmetterlinge():
+    o = schatten(150, 184, 70, 6)
+    hinten = "M4 10 C26 4 66 14 84 40 C96 62 80 84 58 84 C34 84 14 50 4 10 Z"
+    vorne = "M4 6 C18 -30 62 -74 104 -78 C118 -76 116 -60 114 -46 C112 -20 98 6 66 14 C40 20 14 16 4 6 Z"
+    def seite():
+        f = clip(hinten, P(hinten, "#c2512f", None) + C(66, 56, 17, "#f1ddb0", None) + C(67, 57, 12, "#2c2230", None) + C(68, 57, 7, "#5b86e0", None)) + P(hinten, "none", INK, 2.4)
+        return f + clip(vorne, P(vorne, "#e0623a", None) + P("M44 -44 L62 -60 L58 -36 Z", "#2c2230", None) + P("M64 -61 L80 -71 L78 -46 L66 -42 Z", "#f6c445", None) + C(96, -54, 16, "#f6d98a", None) + C(97, -54, 11, "#b5402a", None) + C(99, -55, 6.5, "#5b86e0", None) + C(50, -14, 6, "#2c2230", None) + C(66, -2, 5, "#2c2230", None)) + P(vorne, "none", INK, 2.6)
+    o += G(seite(), 150, 96) + f'<g transform="translate(300 0) scale(-1 1)">{G(seite(), 150, 96)}</g>'
+    o += P("M147 74 C142 54 134 42 124 34 M153 74 C158 54 166 42 176 34", "none", INK, 2.6) + C(123, 33, 3.4, INK, None) + C(177, 33, 3.4, INK, None)
+    o += form("M143 84 C141 110 144 140 150 152 C156 140 159 110 157 84 C156 74 144 74 143 84 Z", "#6b4636", "#50332a", dx=-2, dy=0, sw=2.2) + kreis(150, 76, 7, "#6b4636", sw=2.2, hl=False)
+    return o
+
+
+@bild("sachunterricht/tierspuren")
+def tierspuren():
+    def pfote(x, y, s, w, f="#8a5a36"):
+        p = P("M0 2 C12 2 20 14 17 24 C12 31 6 25 0 25 C-6 25 -12 31 -17 24 C-20 14 -12 2 0 2 Z", f, None)
+        for a, b, r in ((-20, -3, -20), (20, -3, 20), (-9, -23, -6), (9, -23, 6)):
+            p += f'<ellipse cx="{a}" cy="{b}" rx="7" ry="11" fill="{f}" transform="rotate({r} {a} {b})"/>'
+        for a, b, t in ((-24, -16, -3), (24, -16, 3), (-10, -36, -1), (10, -36, 1)):
+            p += P(f"M{a - 2.5} {b} L{a + t} {b - 10} L{a + 2.5} {b} Z", f, None)
+        return f'<g transform="translate({x} {y}) rotate({w}) scale({s})">{p}</g>'
+    o = form("M14 176 C40 128 120 116 168 92 C200 76 214 48 246 24 L286 40 C270 78 250 112 214 132 C170 156 120 150 96 184 Z", "#ecd2ac", "#dcbb8c", dx=-3, dy=-3, sw=2.4)
+    o += pfote(52, 164, .5, 46) + pfote(206, 98, .46, 44) + pfote(224, 70, .42, 30) + pfote(256, 48, .38, 36)
+    o += L(176, 156, 222, 184, INK, 17) + L(176, 156, 222, 184, "#e2513b", 11.5)
+    o += kreis(132, 122, 52, "#64748b", sw=2.8, hl=False) + C(132, 122, 43, "#f6e3c4", INK, 2.2) + pfote(132, 126, 1.05, 20, "#6e4426")
+    o += P("M98 112 C102 96 114 88 128 86", "none", "#ffffff", 5)
+    return o
+
+
 if __name__ == "__main__":
     import bilder_v2 as _m
     import bilder_v2_mathe  # noqa: F401  (registriert die Mathe-Bilder)

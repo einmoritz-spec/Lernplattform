@@ -67,7 +67,7 @@ const ANTWORT = {
     pruefe("ohne Freischaltung: Link zu Botanikus mit Suchwort", /searchterm%5D=Galanthus\+nivalis/.test(await p.getAttribute(".pfo-leer a", "href")));
   })();
   const teil3 = (async () => {
-    const p = await seite(true, "schulgarten/obst-beeren?art="); await p.locator(".arb-k", { hasText: "Himbeere" }).first().click(); await p.click("[data-fotos]"); await p.waitForSelector(FEN + ".pfo-was");
+    const p = await seite(true, "schulgarten/obst-beeren?art="); await p.locator(".arb-k", { hasText: "Himbeere" }).first().click(); await p.click(".artv [data-fotos]"); await p.waitForSelector(FEN + ".pfo-was");
     pruefe("Steckbrief zeigt die ausgesuchten Fotos zuerst", !anfragen.includes("Rubus idaeus") && await p.inputValue(FEN + ".pfo-suche input") === "Himbeere" && await p.textContent(FEN + "h3") === "Himbeere");
     await p.click(FEN + ".pfo-mehrbot"); await p.waitForSelector(FEN + ".pfo-leer"); pruefe("Mehr bei Botanikus sucht den botanischen Namen", anfragen.includes("Rubus idaeus"));
     await p.keyboard.press("Escape"); pruefe("Esc schließt das Fenster, Thema bleibt", await p.isHidden("#pflanzenfotos") && /obst-beeren/.test(p.url()));

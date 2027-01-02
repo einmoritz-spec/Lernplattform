@@ -906,7 +906,6 @@ h4 .quelle+.quelle{margin-left:5px}
 .artenbrowser{margin:4px 0 8px}
 .arb-rahmen{--arb-g:#145a3e;--arb-t:var(--arb-g);--arb-h:clamp(500px,76vh,720px);display:grid;grid-template-columns:186px minmax(0,1fr);height:var(--arb-h);background:var(--karte);border-radius:var(--rad);box-shadow:var(--schatten);overflow:hidden;position:relative}
 .arb-rahmen.lade{display:block;background:var(--flaeche)}
-.arb-rahmen.mit-detail{grid-template-columns:186px minmax(0,1fr) 420px}
 .arb-nav{border-right:1px solid var(--linie);padding:10px 0 12px;overflow:auto;scrollbar-width:thin;font-size:14px}
 .arb-nav button{display:flex;width:100%;justify-content:space-between;align-items:baseline;gap:8px;border:0;background:none;font:inherit;text-align:left;cursor:pointer;color:var(--grau);padding:6px 14px 6px 16px;font-weight:700;line-height:1.25}
 .arb-nav button small{color:var(--hell);font-weight:600;font-size:11.5px}
@@ -964,15 +963,7 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-seg button.an{background:rgba(255,255,255,.16);opacity:1;font-weight:800}
 .arb-wahl .arb-los{background:var(--akzent);border-color:var(--akzent);font-weight:800}
 .arb-wahl .arb-weg{border:0;padding:5px}
-.arb-detail{border-left:1px solid var(--linie);display:flex;flex-direction:column;min-height:0;background:#fff}
-.arb-dkopf{background:var(--arb-g);color:#fff;padding:13px 14px 12px 18px;display:flex;gap:10px;align-items:flex-start}
-.arb-dname{flex:1;min-width:0}
-.arb-dname h3{font-family:Serif4,Georgia,serif;font-weight:400;font-size:28px;line-height:1.08;margin:0}
 .arb-art{display:block;font-family:Serif4,Georgia,serif;font-size:15px;opacity:.85;margin-bottom:-1px}
-.arb-dname i{display:block;font-family:Serif4,Georgia,serif;font-size:13.5px;opacity:.85;margin-top:3px}
-.arb-dname small{display:block;font-size:12px;opacity:.75;margin-top:2px}
-.arb-dknopf{display:flex;align-items:center;gap:6px}
-.arb-dknopf .quelle{background:rgba(255,255,255,.16);color:#fff}
 .arb-fotos-knopf{display:flex;align-items:center;gap:5px;height:28px;padding:0 9px;border-radius:8px;background:rgba(255,255,255,.16);color:inherit;font-size:13px;font-weight:700;white-space:nowrap}
 .arb-fotos-knopf:hover{background:rgba(255,255,255,.28)}
 .arb-fotos-knopf svg{width:16px;height:16px}
@@ -980,17 +971,6 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-zu{border:0;background:none;color:#fff;opacity:.8;cursor:pointer;padding:3px;display:grid}
 .arb-zu:hover{opacity:1}
 .arb-zu svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2}
-.arb-dinhalt{flex:1;overflow:auto;padding:0 18px 16px;scrollbar-width:thin}
-.arb-fotos{margin:0 -18px 10px}
-.arb-fotos figure{margin:0;cursor:zoom-in}
-.arb-fotos img{display:block;width:100%}
-.arb-fotos.paar{display:grid;grid-template-columns:1fr 1fr;gap:2px}
-.arb-fotos figcaption{font-size:10.5px;color:var(--hell);text-align:right;padding:2px 8px 0;min-height:14px}
-.arb-fotos.paar figcaption{padding:2px 6px 0}
-.arb-daumen{display:flex;gap:4px;padding:4px 18px 0}
-.arb-daumen button{border:0;padding:0;background:none;cursor:pointer;width:60px;border-radius:4px;overflow:hidden;opacity:.55;outline:2px solid transparent}
-.arb-daumen button.an{opacity:1;outline-color:var(--arb-t)}
-.arb-daumen img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .arb-marken{display:flex;gap:5px;flex-wrap:wrap;margin:2px 0 8px}
 .arb-marken span{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;border-radius:12px;padding:2px 9px 2px 6px;color:#c4c8cd;background:none}
 .arb-marken span.an{background:var(--akzent-hell);color:var(--arb-t)}
@@ -1015,20 +995,11 @@ h4 .quelle+.quelle{margin-left:5px}
 .arb-fibel dl{margin:0 10px}
 .arb-fibel .arb-f{font-size:13px;grid-template-columns:80px 1fr}
 .arb-fibel p{margin:6px 10px 8px}
-.arb-dfuss{display:flex;align-items:center;gap:6px;padding:9px 12px 9px 18px;border-top:1px solid var(--linie)}
-.arb-dfuss button{border:1px solid var(--linie);background:#fff;border-radius:8px;padding:6px 10px;font:inherit;font-size:13px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;color:var(--tinte)}
-.arb-dfuss svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
-.arb-dfuss .arb-blatt{background:var(--akzent);border-color:var(--akzent);color:#fff}
-.arb-dfuss .arb-blatt.an{background:var(--akzent-hell);color:var(--arb-t)}
 .arb-pos{margin-left:auto;font-size:12px;color:var(--hell);font-weight:700}
 .arb-vor,.arb-nach{padding:5px!important}
-.arb-hoch{display:block;position:relative;height:290px;overflow:hidden;background:#e9e6df}
-.arb-hoch .hg{position:absolute;inset:-15%;width:130%!important;height:130%;object-fit:cover;filter:blur(14px) saturate(.85) brightness(1.05);opacity:.85}
-.arb-hoch .vg{position:relative;height:100%!important;width:100%!important;object-fit:contain}
 /* Schlanker Mini-Browser für freie Steckbriefe (Fibeln): keine Seitenleiste, Gruppen als Chips, Zeichnungen auf Weiß */
 .arb-rahmen.schlank{--arb-h:clamp(420px,62vh,600px);grid-template-columns:minmax(0,1fr);height:auto}
-.schlank .arb-mitte,.schlank .arb-detail{max-height:var(--arb-h)}
-.arb-rahmen.schlank.mit-detail{grid-template-columns:minmax(0,1fr) 380px}
+.schlank .arb-mitte{max-height:var(--arb-h)}
 .schlank .arb-leiste{padding:8px 10px;gap:4px 6px;flex-wrap:nowrap;align-items:flex-start}
 .schlank .arb-zahl{display:none}
 .schlank .arb-suche{order:0;flex:none;min-width:0;max-width:none;padding:4px 7px;border-color:transparent;cursor:pointer;color:var(--grau)}
@@ -1046,21 +1017,10 @@ h4 .quelle+.quelle{margin-left:5px}
 .schlank:has(.arb-wahl:not([hidden])) .arb-raster{padding-bottom:64px}
 .schlank .arb-k{background:#fff;border-radius:9px}
 .schlank .arb-bild.foto,.schlank .arb-bild.leer{aspect-ratio:4/3}
-.schlank .arb-fotos{margin:0 -16px 8px}
-.schlank .arb-hoch{height:240px}
-.arb-fotos figcaption a{color:inherit}
 .schlank .arb-bild.zeichnung{aspect-ratio:4/3;background:#fff}
 .schlank .arb-bild.zeichnung img{padding:9px 9px 2px}
 .schlank .arb-k b{font-size:12.5px;font-weight:700;padding:4px 8px 7px;min-height:0;text-align:center}
 .schlank .arb-k b small{display:block;font-size:10.5px;font-weight:600;color:var(--hell)}
-.schlank .arb-dkopf{padding:12px 12px 11px 16px}
-.schlank .arb-dname h3{font-size:25px}
-.schlank .arb-dknopf{flex-wrap:wrap;justify-content:flex-end}
-.schlank .arb-dinhalt{padding:0 16px 14px}
-.arb-zeich{display:flex;gap:10px;justify-content:center;align-items:flex-end;margin:0 -16px 10px;padding:14px 16px 6px;background:#fff;border-bottom:1px solid var(--linie)}
-.arb-zeich figure{margin:0;cursor:zoom-in;flex:var(--r) 1 0;min-width:0;max-width:100%}
-.arb-zeich img{display:block;width:100%;max-height:210px;object-fit:contain;margin:0 auto}
-.arb-zeich.paar img{max-height:180px}
 .arb-text{margin:10px 0 0;font-size:13.5px;line-height:1.45;color:var(--grau)}
 .schlank .arb-f{grid-template-columns:96px 1fr}
 .arb-quellen{margin:12px 0 0;padding-top:7px;border-top:1px solid var(--linie);font-size:11px;line-height:1.4;color:var(--hell)}

@@ -9,7 +9,7 @@ const kontrast = p => p.evaluate(() => {
   const rgb = f => { c.clearRect(0, 0, 1, 1); c.fillStyle = f; c.fillRect(0, 0, 1, 1); return [...c.getImageData(0, 0, 1, 1).data]; };
   const hell = f => { const [r, g, b] = f.map(x => (x /= 255) <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4); return .2126 * r + .7152 * g + .0722 * b; };
   const grund = e => { for (; e; e = e.parentElement) { const f = rgb(getComputedStyle(e).backgroundColor); if (f[3] === 255) return f.slice(0, 3); } return [255, 255, 255]; };
-  return [...document.querySelectorAll(".arb-f dt, .arb-f dd, .arb-chip.an, .arb-marken .an, .arb-wuss b, .arb-text, .arb-k b")].map(e => {
+  return [...document.querySelectorAll(".artv-felder dt, .artv-felder dd, .arb-chip.an, .artv-reiter button, .artv-satz, .artv .arb-quellen a, .arb-k b")].map(e => {
     const a = hell(rgb(getComputedStyle(e).color).slice(0, 3)), b = hell(grund(e));
     return [(Math.max(a, b) + .05) / (Math.min(a, b) + .05), e.className || e.tagName, e.textContent.trim().slice(0, 30)];
   }).sort((x, y) => x[0] - y[0])[0];
@@ -34,15 +34,15 @@ const kontrast = p => p.evaluate(() => {
     await p.locator(".arb-k", { hasText: "Grünspecht" }).scrollIntoViewIfNeeded(); await p.waitForTimeout(400);
     if (ZIEL) await p.screenshot({ path: ZIEL + "/uebersicht.png" });
     for (const [n, w] of [["Stieglitz", "Alexis Tinker-Tsavalas"], ["Neuntöter", "Dietmar K. L. Moser"], ["Grünspecht", "nbasargin"]]) {
-      await p.locator(".arb-k", { hasText: n }).click(); await p.waitForFunction(() => document.querySelector(".arb-fotos img")?.naturalWidth > 0);
-      const t = await p.textContent(".arb-quellen");
-      pruefe(n + ": Foto mit Urheber und Lizenz", t.includes(w) && t.includes("CC BY 4.0") && /inaturalist\.org\/observations/.test(await p.getAttribute(".arb-quellen a[href^=http]", "href")));
+      await p.locator(".arb-k", { hasText: n }).click(); await p.waitForFunction(() => document.querySelector(".artv figure img")?.naturalWidth > 0);
+      const t = await p.textContent(".artv-unter");
+      pruefe(n + ": Foto mit Urheber und Lizenz", t.includes(w) && t.includes("CC BY 4.0") && /inaturalist\.org\/observations/.test(await p.getAttribute(".artv-unter a", "href")));
       const k = await kontrast(p); pruefe(`${n}: Schrift im dunklen Design, kleinster Kontrast ${k[0].toFixed(1)} (${k[2]})`, k[0] >= 4.5);
       if (ZIEL) await p.screenshot({ path: `${ZIEL}/${n === "Stieglitz" ? "stieglitz" : n === "Neuntöter" ? "neuntoeter" : "gruenspecht"}.png` });
-      await p.click(".arb-zu");
+      await p.keyboard.press("Escape"); await p.waitForSelector(".artv", { state: "detached" });
     }
-    for (const n of ["Stieglitz", "Neuntöter"]) { await p.locator(".arb-k", { hasText: n }).click(); await p.click(".arb-blatt"); await p.click(".arb-zu"); }
-    await p.click(".arb-los"); await p.click(".arb-oeffnen"); await p.waitForFunction(() => document.querySelector("svg image[href*='stieglitz']"), null, { timeout: 30000 });
+    for (const n of ["Stieglitz", "Neuntöter"]) { await p.locator(".arb-k", { hasText: n }).click(); await p.click(".artv-waehl"); await p.keyboard.press("Escape"); await p.waitForSelector(".artv", { state: "detached" }); }
+    await p.click(".arb-wahl .arb-los"); await p.click(".arb-oeffnen"); await p.waitForFunction(() => document.querySelector("svg image[href*='stieglitz']"), null, { timeout: 30000 });
     const s = await p.evaluate(() => [...document.querySelectorAll("svg")].map(x => x.textContent).join(" "));
     pruefe("Arbeitsblatt nennt beide Urheber", s.includes("Alexis Tinker-Tsavalas") && s.includes("Dietmar K. L. Moser"));
     if (ZIEL) { await p.setViewportSize({ width: 1280, height: 1100 }); await p.waitForTimeout(1200); await p.screenshot({ path: ZIEL + "/blatt.png" }); }
@@ -59,10 +59,10 @@ const kontrast = p => p.evaluate(() => {
     const alle = await p.evaluate(async () => {   // jede Karte öffnen und Bild und Quellen lesen
       const aus = [];
       for (const k of [...document.querySelectorAll(".arb-k")]) {
-        k.click(); const d = document.querySelector(".arb-dkopf").parentElement, i = d.querySelector(".arb-fotos img:last-child, .arb-zeich img");
-        const foto = !!d.querySelector(".arb-fotos"), q = [...d.querySelectorAll(".arb-quellen li")].map(x => x.textContent);
-        await i?.decode().catch(() => {}); aus.push({ name: d.querySelector("h3").textContent, bild: i?.naturalWidth > 0, foto, q });
-        d.querySelector(".arb-zu").click();
+        k.click(); const d = document.querySelector(".artv"), i = d.querySelector(".artv-buehne figure img");
+        const unter = d.querySelector(".artv-unter small")?.textContent || "", foto = /^Foto/.test(unter), q = [...d.querySelectorAll(".arb-quellen li")].map(x => x.textContent); if (foto) q.push(unter);
+        await i?.decode().catch(() => {}); aus.push({ name: d.querySelector("h2").textContent, bild: i?.naturalWidth > 0, foto, q });
+        d.querySelector(".artv-zu").click(); while (document.querySelector(".artv")) await new Promise(r => setTimeout(r, 20));
       }
       return aus;
     });
@@ -72,10 +72,10 @@ const kontrast = p => p.evaluate(() => {
     pruefe("Lebensmittel: kein Name doppelt", new Set(namen).size === karten);
     const karte = n => p.locator(".arb-k").filter({ has: p.getByText(n, { exact: true }) });
     await karte("Kichererbse").click();
-    const t = await p.textContent(".arb-quellen li:last-child"); pruefe("Kichererbse: Foto mit Urheber und Lizenz: " + t, /^Foto: .+(CC|gemeinfrei)/i.test(t) && await p.locator(".arb-quellen li").count() > 1);
+    const t = await p.textContent(".artv-unter small"); pruefe("Kichererbse: Foto mit Urheber und Lizenz: " + t, /^Foto: .+(CC|gemeinfrei)/i.test(t) && await p.locator(".arb-quellen li").count() > 1);
     if (ZIEL) await p.screenshot({ path: ZIEL + "/lebensmittel.png" });
     await p.click("[data-quellen]"); pruefe("Quellen ausgeblendet", !await p.locator(".arb-quellen li").count());
-    await p.click(".arb-zu"); await karte("Tofu").click(); pruefe("bleiben beim nächsten Steckbrief ausgeblendet", !await p.locator(".arb-quellen li").count());
+    await p.keyboard.press("Escape"); await p.waitForSelector(".artv", { state: "detached" }); await karte("Tofu").click(); pruefe("bleiben beim nächsten Steckbrief ausgeblendet", !await p.locator(".arb-quellen li").count());
     await p.click("[data-quellen]"); pruefe("und kommen zurück", await p.locator(".arb-quellen li").count() > 1);
   };
   await Promise.all([lebensmittel(), voegel(), andere("sachunterricht/voegel", false), andere("sachunterricht/gewaesser", true), andere("sachunterricht/baeume", true)]);

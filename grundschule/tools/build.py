@@ -31,7 +31,7 @@ TITEL_ZU_KEY = {v.lower(): k for k, v in ABSCHNITTE.items()}
 TITEL_ZU_KEY.update({"typische fehlvorstellungen": "fehler", "experimente": "versuche"})
 
 FEHLER = []
-ARTEN_WERKE = ("tpw", "wfd", "wgv", "kda", "tpf", "wbl", "wba", "wes", "wpi", "wst", "wsr")  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
+ARTEN_WERKE = ("tpw", "wfd", "wgv", "kda", "tpf", "wbl", "wba", "wes", "wpi", "wst", "wsr", "wsm", "wtp")  # Werke mit Artdateien unter inhalte/arten/<werk>/*.md
 ARTEN_BROWSER = []      # Werk des Arten-Browsers im gerade gebauten Abschnitt
 ARTEN_FIBEL = {}        # werk -> thema -> Steckbriefe aus Broschüren, die im Browser mit erscheinen
 REZEPTE = []          # alle :::rezept-Blöcke des Portals (für die Rezeptübersicht)
@@ -47,7 +47,7 @@ REIHE = {
     "schulgarten": "gartenarten schulgarten-gestalten gartengeraete gaertnern-ohne-garten blumen-zierpflanzen kletterpflanzen boden-kompost aussaat-keimung gemueseanbau kraeuter-wildpflanzen obst-beeren faerbe-faser-oelpflanzen ernte-verwertung saatgut-vermehrung nuetzlinge bienenfreundlich lebensraeume-biotope garten-sinne forschen-im-garten gartenjahr-klima",
     "mathe": "zahlen-bis-20 zahlzerlegung einspluseins zahlenraum-100 rechnen-bis-100 einmaleins division rechengesetze zahlenraum-1000 halbschriftlich schriftliche-addition schriftliche-subtraktion roemische-zahlen zahlenraum-million schriftliche-multiplikation schriftliche-division teilbarkeit sachaufgaben orientierung-raum ebene-figuren koerper symmetrie wuerfelgebaeude koerpernetze geodreieck-zirkel umfang-flaeche vergroessern-parkette geld zeit-uhr laengen gewichte hohlmasse brueche-komma muster-folgen zahlenmauern zuordnungen programmieren daten-diagramme kombinatorik zufall",
     "deutsch": "gespraechsregeln erzaehlen zuhoeren szenisches-spiel vortragen anlaute handschrift schreibprozess erzaehlung-schreiben beschreiben brief kreatives-schreiben digital-schreiben rechtschreibstrategien grossschreibung doppelkonsonant-dehnung woerterbuch satzzeichen s-laute lesen-lernen vorlesen lesestrategien literarisches-lernen literarisches-gespraech handlungs-produktionsorientiert bilderbuch erstleseliteratur kinderbuch realistische-kinderliteratur maerchen fabeln-sagen gedichte comics sachtexte medien nomen satzarten verben adjektive wortfamilien pronomen kleine-wortarten satzglieder satzgefuege sprachvielfalt",
-    "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haustiere wiese insekten-bienen wald gewaesser teich-see bach-fluss meer-kueste gewaesser-erkunden saeugetiere-am-wasser wasservoegel amphibien fische kleintiere-im-wasser wasserpflanzen nahrungskette landwirtschaft nutzpflanzen koerper-sinne zaehne ernaehrung trinken obst-gemuese saison-region getreide-brot milch kochen mein-koerper erste-hilfe skelett-bewegung pubertaet experimentieren steine wetter wasser luft schwimmen-sinken magnetismus stoffe schall licht-schatten muell lebensmittel-wertschaetzen sonnensystem sternenhimmel feuer strom energie hebel schulweg plaene-karten fahrrad kompass deutschland bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen bionik klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung nachhaltigkeit vielfalt demokratie medien-nutzung internet",
+    "sachunterricht": "pflanzen-wachstum fotosynthese fruehblueher baeume tiere-winter voegel haustiere wiese insekten-bienen schmetterlinge wald tierspuren gewaesser teich-see bach-fluss meer-kueste gewaesser-erkunden saeugetiere-am-wasser wasservoegel amphibien fische kleintiere-im-wasser wasserpflanzen nahrungskette landwirtschaft nutzpflanzen koerper-sinne zaehne ernaehrung trinken obst-gemuese saison-region getreide-brot milch kochen mein-koerper erste-hilfe skelett-bewegung pubertaet experimentieren steine wetter wasser luft schwimmen-sinken magnetismus stoffe schall licht-schatten muell lebensmittel-wertschaetzen sonnensystem sternenhimmel feuer strom energie hebel schulweg plaene-karten fahrrad kompass deutschland bundesland-he bundesland-th bundesland-lsa zeit-kalender lebensgeschichte frueher-heute ortsgeschichte erfindungen bionik klassengemeinschaft kinderrechte berufe hilfe-institutionen konsum-werbung nachhaltigkeit vielfalt demokratie medien-nutzung internet",
 }
 
 
@@ -836,7 +836,7 @@ def webp_groesse(pfad):
 
 
 ARTEN_META = ("id", "art", "alias", "stichwort", "latein", "gruppe", "untergruppe", "lebensraum", "kern", "bild", "fotos", "bildtitel",
-              "familie", "bluete", "stand", "monate", "cm", "kasten", "kasten2", "giftig", "frei", "haerte", "weit", "dm")   # weit: 8.2-8.5 min Regulus (Laufzeit des Lichts in s, min, h oder J, dahinter wovon), dm: 12756 (Durchmesser in km), frei: 1,3 (Nummern der freigestellten Fotos), haerte: 2.5-3 (Mohs, statt Lebensraum bei Steinen), monate: 3-10 (zu sehen von März bis Oktober), cm: 14-16 (Größe), kasten: Art des Merkkastens, giftig: ja oder eigener Text wie „Sehr giftig“, stichwort: nur für die Suche (Oberbegriffe, Teile), alias wird als „auch: …“ gezeigt
+              "familie", "bluete", "stand", "monate", "cm", "kasten", "kasten2", "giftig", "frei", "haerte", "weit", "dm", "fluegel")   # fluegel: orange (Flügelfarbe bei Schmetterlingen), weit: 8.2-8.5 min Regulus (Laufzeit des Lichts in s, min, h oder J, dahinter wovon), dm: 12756 (Durchmesser in km), frei: 1,3 (Nummern der freigestellten Fotos), haerte: 2.5-3 (Mohs, statt Lebensraum bei Steinen), monate: 3-10 (zu sehen von März bis Oktober), cm: 14-16 (Größe), kasten: Art des Merkkastens, giftig: ja oder eigener Text wie „Sehr giftig“, stichwort: nur für die Suche (Oberbegriffe, Teile), alias wird als „auch: …“ gezeigt
 
 
 STEIN_GRUPPEN = ("Mineralien", "Edelsteine", "Gesteine", "Fossilien", "Sternbilder", "Sonnensystem", "Sterne und Galaxien", "Raumfahrt")   # ohne Lebensraum
@@ -893,6 +893,7 @@ def baue_arten(werk, still=False):
                     m = re.match(r"^([\d.]+)(?:-([\d.]+))? (s|min|h|J)(?: (.+))?$", mt["weit"])
                     if m: a["weit"] = [float(m[1]), float(m[2] or m[1]), m[3], m[4] or ""]
                     else: FEHLER.append(f"{p.name}: {a['name']}: weit unverständlich „{mt['weit']}“")
+                if mt.get("fluegel"): a["fluegel"] = mt["fluegel"]
                 if mt.get("dm"): a["dm"] = float(mt["dm"])
                 for k in ("kasten", "kasten2"):
                     if mt.get(k): a[k] = mt[k]

@@ -91,6 +91,8 @@ Z = {
 "haustiere": "lsa-s12-tiere lsa-s34-vielfalt he-s-natur th26-s-2 th15-s-4",
 "wiese": "lsa-s34-vielfalt he-s-natur th26-s-2 th15-s-6",
 "insekten-bienen": "lsa-s34-vielfalt he-s-natur th26-s-2 th15-s-4 th15-s-6",
+"schmetterlinge": "lsa-s34-vielfalt he-s-natur th26-s-2 th15-s-4 th15-s-6",
+"tierspuren": "lsa-s12-tiere lsa-s34-vielfalt he-s-natur he-s-erkunden th26-s-2 th15-s-4 th15-s-5",
 "wald": "lsa-s34-vielfalt he-s-natur th26-s-3 th15-s-5 th15-s-6",
 "gewaesser": "lsa-s34-vielfalt he-s-natur th26-s-4 th15-s-6",
 "nahrungskette": "lsa-s34-vielfalt he-s-natur th26-s-3 th26-s-4 th15-s-6",
@@ -177,6 +179,14 @@ PR = {
 "pr-nawi-tb5"
 ],
 "insekten-bienen": [
+"pr-nawi-tb4",
+"pr-nawi-tb5"
+],
+"schmetterlinge": [
+"pr-nawi-tb4",
+"pr-nawi-tb5"
+],
+"tierspuren": [
 "pr-nawi-tb4",
 "pr-nawi-tb5"
 ],

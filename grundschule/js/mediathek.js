@@ -96,6 +96,18 @@ function mische(paare, mitKlexikon) {
 }
 
 /* ---------- Oberfläche ---------- */
+const NATUR = new Set(["tiere", "voegel", "spuren", "pilze"]), SACHE = /^(sachunterricht|schulgarten)\//;
+/* Karten, hinter denen ein Tier, eine Pflanze, ein Pilz … steckt, öffnen die eine große Ansicht (js/artenverbund.js). Steht die Art in einem Buch, bekommt die Karte „Steckbrief“ dazu */
+async function arten(l, thema) {
+  if (!SACHE.test(thema) || !window.Artenbrowser) return false;
+  const d = await window.Artenbrowser.alle(); let neu = false;
+  for (const k of l) {
+    if (k.natur !== undefined) continue;
+    const t = k.teile.find(x => NATUR.has(x.id)), wer = { name: k.titel, latein: t?.o.latein || "" }, buch = window.Artenbrowser.finde(d, wer); k.natur = null;
+    if (t || buch) { k.natur = { ...wer, sammlung: t?.id, klein: k.bild || "" }; if (buch) k.teile = [...k.teile, { id: "steckbrief", art: "Steckbrief", o: {} }]; neu = true; }
+  }
+  return neu;
+}
 const ERST = 15, MEHR = 20;
 const merker = thema => "gsp.mediathek." + thema;
 const gemerkt = thema => { try { return sessionStorage.getItem(merker(thema)); } catch { return null; } };
@@ -114,19 +126,29 @@ function einbau(el, thema, t) {
   let art = "alles", q = "", lauf = 0, karten = [], zahl = ERST, sicht = false;
 
   /* ---------- „Alles“ und Treffer ---------- */
+  const teileHtml = k => k.teile.map((x, j) => `<button type="button" data-teil="${j}">${esc(x.art)}</button>`).join("");
+  /* Seite der großen Ansicht, auf die ein Wort unter der Karte führt */
+  const SEITE = { spuren: { satz: "spuren" }, klexikon: { reiter: "klexikon" }, steckbrief: { reiter: "steckbrief" } };
+  async function teil(k, nr, wort) {
+    const x = k.teile[nr]; if (k.natur === undefined) await arten(karten, thema).catch(() => { });
+    if (!k.natur || ["bilder", "wortschatz", "filme", "modelle"].includes(x.id) && (wort || k.id === x.id)) return oeffne(x.id, x.o);
+    window.Artenstimmen.still(); const l = karten.slice(0, zahl).filter(y => y.natur);
+    window.Artenverbund.auf(l.map(y => y.natur), l.indexOf(k), { ...SEITE[x.id] || { satz: "fotos" }, foto: x.o.foto });
+  }
   const karteHtml = (k, i) => {
     const f = k.fremd?.();
     return `<div class="med-k" data-i="${i}">
       <button type="button" class="pfo-k" data-teil="0" aria-label="${esc(k.titel)}"><span class="pfo-bild${k.bild ? "" : " text"}${k.ganz ? " ganz" : ""}${k.dunkel ? " dunkel" : ""}">${k.bild ? `<img src="${esc(k.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span>${esc(k.text || k.titel)}</span>`}${k.film ? `<span class="med-film">${IC.spiel}</span><small>${esc(k.film)}</small>` : ""}</span></button>
       ${f ? `<span class="bild-kn">${Fremdbild.knoepfe(k.titel, { tafel: "data-tafel", blatt: "data-blatt", an: istDrauf(f), text: f.video ? "QR-Code aufs Blatt" : undefined })}</span>` : ""}
       ${k.ton ? `<button type="button" class="med-ton" data-ton aria-label="${esc(k.titel)}: ${esc(k.ton.art)} abspielen">${IC.spiel}</button>` : ""}
-      <span class="med-teile">${k.teile.map((x, j) => `<button type="button" data-teil="${j}">${esc(x.art)}</button>`).join("")}</span>
+      <span class="med-teile">${teileHtml(k)}</span>
       <button type="button" class="med-titel" data-teil="0" tabindex="-1"><b>${k.vor ? `<i>${esc(k.vor)}</i> ` : ""}${esc(k.titel)}</b></button></div>`;
   };
   const raster = () => {
     box.innerHTML = karten.length ? `<div class="pfo-raster">${karten.slice(0, zahl).map(karteHtml).join("")}</div>${karten.length > zahl ? `<button type="button" class="knopf pfo-mehr">Mehr zeigen</button>` : ""}`
       : `<div class="pfo-leer">${IC.suche}<b>Nichts zu „${esc(q)}“ gefunden</b><p>Versuch es mit einem anderen oder kürzeren Wort.</p></div>`;
-    malen();
+    malen(); const jetzt = karten; arten(karten, thema).then(neu => { if (!neu || karten !== jetzt || !box.isConnected) return;
+      box.querySelectorAll(".med-k").forEach(x => { const k = karten[x.dataset.i]; if (k.natur) x.querySelector(".med-teile").innerHTML = teileHtml(k); }); }).catch(() => { });
   };
   async function alles(nur) {
     const nr = ++lauf, quellen = nur ? [nur] : l, fertig = new Map(); zahl = ERST;
@@ -183,7 +205,7 @@ function einbau(el, thema, t) {
   box.addEventListener("click", e => {
     if (e.target.closest(".pfo-mehr")) { const ab = zahl; zahl += MEHR; raster(); box.querySelector(`.med-k[data-i="${ab}"] .pfo-k`)?.focus({ preventScroll: true }); return; }
     const k = karten[e.target.closest(".med-k")?.dataset.i], b = e.target.closest("button"); if (!k || !b) return;
-    if ("teil" in b.dataset) { const x = k.teile[b.dataset.teil]; oeffne(x.id, x.o); }
+    if ("teil" in b.dataset) teil(k, +b.dataset.teil, !!b.closest(".med-teile"));
     else if ("ton" in b.dataset) window.Artenstimmen.spiele(k.ton);
     else if ("blatt" in b.dataset) {
       const f = k.fremd(); if (istDrauf(f)) { location.hash = "#/arbeitsblatt"; return; }

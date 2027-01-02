@@ -10,7 +10,8 @@ Deshalb gibt es je Themenseite **einen** Abschnitt „Mediathek“ (`js/mediathe
 - Hat ein Thema nur eine Sammlung, steht sie ohne Knöpfe unter ihrem eigenen Namen.
 - Geladen wird erst, was zu sehen ist. Beim Wechsel hört ein laufender Ton auf. Der gewählte Knopf bleibt je Thema gemerkt, bis der Tab geschlossen wird.
 - Alte Links wie `?abschnitt=klexikon` öffnen die passende Sammlung.
-- Großansicht eines Tiers: Der Klexikon-Artikel klappt darunter auf. Im Artikel stehen umgekehrt „Fotos und Stimmen“.
+- **Eine Ansicht je Tier, Pflanze und Pilz** (Wunsch von Moritz, 02.01.2027: „nicht 8 verschiedene Browser“): Karte, Sammlung, Klexikon-Artikel, Steckbrief und Suche öffnen dieselbe Ansicht. Links Bilder („Buch“, „Fotos“, „Spuren“), rechts Abspielknöpfe beim Namen und die Seiten Steckbrief, Stimmen, Klexikon, Entwicklung, Im Unterricht. `js/artenverbund.js` sammelt (lateinischer Name zuerst, `Artenbrowser.finde` passt auf gleichnamige Arten auf), `js/steckbriefschau.js` zeigt. Themen, Stunden und Blätter zu einer Art: `daten/arten/themen.json`, schreibt `tools/arten_themen.py` beim Bauen.
+- Die ältere Großansicht in `js/artenstimmen.js` bleibt für das Fenster zum Aussuchen (Tafeltool, Arbeitsblatt) und für feste Sammlungen (Wolken, Verkehrszeichen, Instrumente, Früher und heute).
 
 ## Neue Sammlung mit Fotos oder Tönen
 
@@ -93,5 +94,5 @@ Stehen unter „Pflanzen“ und sind fest ausgesucht: `daten/arten/pflanzen.json
 
 ## Tests
 
-`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `bildsammlungen_test.js` (Wolken, Verkehrszeichen), `artenstimmen_test.js`, `instrumente_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pilze_entwicklung_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`, `frueher_test.js`.
+`tools/test/mediathek_test.js` (prüft auch jede Themenseite), dazu `artenverbund_test.js` (eine Ansicht, mit Code), `bildsammlungen_test.js` (Wolken, Verkehrszeichen), `artenstimmen_test.js`, `instrumente_test.js`, `tierfotos_test.js`, `spuren_test.js`, `pilze_entwicklung_test.js`, `pflanzenfotos_test.js`, `klexikon_test.js`, `weltraum_test.js`, `frueher_test.js`.
 - 3D-Modelle hängen genauso darin, siehe `MODELLE.md` (`js/modelle.js`).

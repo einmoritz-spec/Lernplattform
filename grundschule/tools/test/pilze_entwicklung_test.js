@@ -37,9 +37,9 @@ pruefe("nirgends steht „essbar“", !/essbar|speisepilz/i.test(JSON.stringify(
     await p.fill("#medPlatz .med-suche input", "Knollenblätter"); await p.waitForSelector("#med-alles .med-k:has-text(\"Grüner Knollen\")"); pruefe("gemeinsame Suche findet den Pilz und warnt", /Foto, tödlich giftig/.test(await p.locator("#med-alles .med-k", { hasText: "Grüner Knollen" }).first().textContent())); await p.fill("#medPlatz .med-suche input", ""); await p.waitForTimeout(500); await hin(p, "pilze");
     pruefe("Hinweis zu Speisepilzen steht da", /Nicht zum Bestimmen/.test(await p.textContent(P + ".ast-hinweis")) && await p.isVisible(P + ".ast-hinweis"));
     const k = p.locator(P + ".ast-k", { hasText: "Fliegenpilz" }); pruefe("Kachel warnt", await k.locator(".ast-gift").textContent() === "giftig");
-    await k.locator(".pfo-k").click(); await p.waitForSelector(P + ".pfo-gkopf .ast-gift"); pruefe("Großansicht warnt, Hinweis bleibt", await p.isVisible(P + ".pfo-gkopf .ast-gift") && await p.isVisible(P + ".ast-hinweis"));
-    await p.click(P + ".pfo-buehne [data-nimm]"); await p.waitForSelector(P + ".pfo-buehne .an"); pruefe("Pilz aufs Blatt, mit Quelle", await p.evaluate(() => { const l = ABSpeicher.aktuell().bs; return l.length === 1 && /inaturalist/.test(l[0].bq.u); }));
-    await p.click(P + ".pfo-buehne [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']"); pruefe("Pilz an die Tafel", await p.textContent(".kw-bi-titel") === "Fliegenpilz" && /CC.*inaturalist/.test(await p.textContent(".kw-bi-nachweis")));
+    await k.locator(".pfo-k").click(); await p.waitForSelector(".artv-marken .giftig"); pruefe("die Ansicht warnt, Hinweis zu Speisepilzen steht dabei", await p.isVisible(".artv-marken .giftig") && /Nicht zum Bestimmen/.test(await p.textContent(".artv")));
+    await p.hover(".artv figure"); await p.click(".artv figure [data-nimm]"); await p.waitForSelector(".artv figure .pfo-plus.an"); pruefe("Pilz aufs Blatt, mit Quelle", await p.evaluate(() => { const l = ABSpeicher.aktuell().bs; return l.length === 1 && /inaturalist/.test(l[0].bq.u); }));
+    await p.click(".artv figure [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']"); pruefe("Pilz an die Tafel", await p.textContent(".kw-bi-titel") === "Fliegenpilz" && /CC.*inaturalist/.test(await p.textContent(".kw-bi-nachweis")));
     await p.click('[data-t="wahl"]'); pruefe("Pilze stehen im Tafeltool zur Wahl", await p.locator('.kw-bi-quellen [data-fremd="artenstimmen-pilze"]').count() === 1);
     const q = await seite("schulgarten/boden-kompost"); await hin(q, "pilze"); pruefe("Boden und Kompost: Zersetzer sind offen", await q.getAttribute(P + '[data-g="zersetzer"]', "aria-pressed") === "true");
   })();
@@ -47,23 +47,23 @@ pruefe("nirgends steht „essbar“", !/essbar|speisepilz/i.test(JSON.stringify(
     const p = await seite("sachunterricht/insekten-bienen"); await hin(p, "tiere");
     pruefe("Insekten: Entwicklung steht gleich dahinter", (await chips(p, T)).slice(0, 3).join() === ",insekten,entwicklung");
     await p.click(T + '[data-g="entwicklung"]'); pruefe("Kachel nennt die Stadien", await p.locator(T + ".ast-k", { hasText: "Tagpfauenauge" }).locator(".ast-stadien").textContent() === "Eier, Raupe, Puppe, Falter");
-    await p.locator(T + ".pfo-k", { hasText: "Tagpfauenauge" }).click(); await p.waitForSelector(T + ".ast-folge");
-    await p.locator(T + ".ast-folge button").nth(1).click(); pruefe("Stadium antippen zeigt das Foto", await p.textContent(T + ".ast-foto b") === "Raupe" && await p.locator(T + ".ast-folge button.an").count() === 1);
-    await p.click(T + '[data-reihe="blatt"]'); await p.waitForSelector(T + ".ast-reihe .pfo-drauf");
+    await p.locator(T + ".pfo-k", { hasText: "Tagpfauenauge" }).click(); await p.click('.artv [data-reiter="folge"]');
+    await p.locator(".artv-folge button").nth(1).click(); pruefe("Stadium antippen zeigt das Foto", await p.textContent(".artv-unter b") === "Raupe");
+    await p.click('.artv [data-reihe="blatt"]'); await p.waitForSelector('.artv-knoepfe a[href="#/arbeitsblatt"]');
     const x = await p.evaluate(() => { const [b, ...rest] = ABSpeicher.aktuell().bs; return { rest: rest.length, typ: b.typ, modus: b.modus, ws: b.wortspeicher, n: b.anzahl, reihe: b.reihe, q: b.bilder.map(f => f.bq?.u || "") }; });
     pruefe("Reihe aufs Blatt: ein Baustein zum Ordnen, jedes Bild mit eigener Quelle", !x.rest && x.typ === "bildergeschichte" && x.modus === "ordnen" && x.n === 4 && x.ws === "Eier, Falter, Puppe, Raupe" && new Set(x.q).size === 4 && x.q.every(u => /inaturalist/.test(u)));
-    await p.click(T + '[data-reihe="tafel"]'); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']"); const titel = [await p.textContent(".kw-bi-titel")];
+    await p.click('.artv [data-reihe="tafel"]'); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']"); const titel = [await p.textContent(".kw-bi-titel")];
     for (let i = 0; i < 3; i++) { await p.click('[data-t="vor"]'); await p.waitForFunction(t => document.querySelector(".kw-bi-titel")?.textContent !== t, titel.at(-1)); titel.push(await p.textContent(".kw-bi-titel")); }
     pruefe("Reihe an die Tafel: Pfeile führen vom Ei zum Falter", titel.join() === "Eier,Raupe,Puppe,Falter".split(",").map(s => "Tagpfauenauge: " + s).join());
-    const q = await seite("sachunterricht/amphibien"); await hin(q, "tiere"); await q.click(T + '[data-g="entwicklung"]'); await q.locator(T + ".pfo-k", { hasText: "Bergmolch" }).click(); await q.waitForSelector(T + ".ast-folge");
-    pruefe("fehlendes Stadium wird benannt, nicht verschwiegen", /kein freies Foto\s*Eier/.test(await q.textContent(T + ".ast-folge")));
+    const q = await seite("sachunterricht/amphibien"); await hin(q, "tiere"); await q.click(T + '[data-g="entwicklung"]'); await q.locator(T + ".pfo-k", { hasText: "Bergmolch" }).click(); await q.click('.artv [data-reiter="folge"]');
+    pruefe("fehlendes Stadium wird benannt, nicht verschwiegen", /kein freies Foto\s*Eier/.test(await q.textContent(".artv-folge")));
   })();
   const teil3 = (async () => {
     const p = await seite("sachunterricht/meer-kueste"); await hin(p, "tiere"); pruefe("Meer: Muscheln, Krebse und Quallen stehen vorn", (await chips(p, T)).slice(0, 5).join() === ",meer,muscheln,krebse,quallen");
     await p.click(T + '[data-g="muscheln"]'); pruefe("Muscheln und Schnecken", await p.locator(T + ".ast-k", { hasText: "Miesmuschel" }).count() === 1);
     for (const [name, g] of [["Handy", { width: 390, height: 844 }], ["Tablet", { width: 820, height: 1180 }]]) {
-      const q = await seite("sachunterricht/insekten-bienen", g); await hin(q, "tiere"); await q.click(T + '[data-g="entwicklung"]'); await q.locator(T + ".pfo-k", { hasText: "Marienkäfer" }).click(); await q.waitForSelector(T + ".ast-folge");
-      pruefe(name + ": Reihe und Knöpfe passen", await q.evaluate(() => { const w = document.querySelector("#med-tiere .pfo.ein"), r = w.getBoundingClientRect().right; return r <= innerWidth && [...w.querySelectorAll(".ast-folge li, .ast-reihe .knopf, .ast-folge b")].every(x => x.getBoundingClientRect().right <= r && x.scrollWidth <= x.clientWidth + 1); }));
+      const q = await seite("sachunterricht/insekten-bienen", g); await hin(q, "tiere"); await q.click(T + '[data-g="entwicklung"]'); await q.locator(T + ".pfo-k", { hasText: "Marienkäfer" }).click(); await q.click('.artv [data-reiter="folge"]');
+      pruefe(name + ": Reihe und Knöpfe passen", await q.evaluate(() => { const w = document.querySelector(".artv"); return document.documentElement.scrollWidth <= innerWidth && [...w.querySelectorAll(".artv-folge li, .artv-knoepfe .knopf, .artv-folge b")].every(x => x.getBoundingClientRect().right <= innerWidth && x.scrollWidth <= x.clientWidth + 1); }));
     }
   })();
   await Promise.all([teil1, teil2, teil3]); await b.close();

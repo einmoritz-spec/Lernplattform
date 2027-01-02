@@ -148,6 +148,12 @@ function ausSorte(l, id, teil) {
   const vorn = t => Math.max(0, t.bilder.findIndex(b => b.t === Object.keys(SORTEN[id].teile)[0])), eigen = t => t.g[0] === id ? 0 : 1;
   return l.filter(t => t.g.includes(id)).map(t => ({ ...t, j: teil ? t.bilder.findIndex(b => b.t === teil) : vorn(t) })).filter(t => t.j >= 0).sort((a, b) => eigen(a) - eigen(b));
 }
+/* ausgesuchte Fotos zu einem Steckbrief (js/artenverbund.js) → { fotos, kx } oder null */
+async function zu(a) {
+  const w = suchwort(a) || (a.latein || "").split(/\s+/).slice(0, 2).join(" "); if (!w.includes(" ")) return null;
+  const t = (await feste()).find(t => t.latein.split(/\s+/).slice(0, 2).join(" ") === w); if (!t) return null;
+  return { kx: t.kx, fotos: t.bilder.map(b => ({ src: b.gross, klein: b.klein, titel: b.was || b.teil || "", foto: b.w ? `${b.w}, ${b.l}` : "Uwe Lochstampfer, botanikus.de", url: b.w ? b.o : b.gross, fremd: () => alsFremd(t, b) })) };
+}
 /* Treffer unter den ausgesuchten, genaue Namen zuerst; botanische Namen vom Anfang an */
 async function festeSuche(q) {
   const w = glatt(q); if (w.length < 3) return [];
@@ -477,5 +483,5 @@ async function live(q) {
 }
 const PFLANZE_IC = '<svg viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 13c0-4.2-2.8-6.6-7.5-6.8C4.5 10.6 7.2 13 12 13z"/><path d="M12 10.5c0-3.6 2.5-6.2 7.5-6.5 0 4.6-2.7 6.9-7.5 6.5z"/></svg>';
 window.Mediathek.anmelden({ id: "pflanzen", fotos, live, mehr: { id: "pflanzenfotos", text: "Bei Botanikus suchen" }, name: "Pflanzen", titel: "Pflanzenfotos", ic: PFLANZE_IC, da: thema => thema in THEMEN, einbau, karten, zeige: (el, o, thema) => platz.start({ ...o, thema }) });
-return { auf, waehlen, einbau, karten, frei, suchwort, vorschlaege, THEMEN, mitStrich, namen };
+return { auf, waehlen, einbau, karten, frei, zu, suchwort, vorschlaege, THEMEN, mitStrich, namen };
 })();
