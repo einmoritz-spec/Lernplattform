@@ -53,7 +53,8 @@ const list = (dir, filter = () => true) => {
 };
 const files = list('data', n => n !== 'dateien.json').map(f => f.slice(5));
 const app = ['index.html', 'manifest.webmanifest', ...list('css'), ...list('js'), ...list('assets', n => !/LICENSE|\.txt$/.test(n))];
-const hash = crypto.createHash('sha1');
-[...app, ...files.map(f => 'data/' + f)].forEach(f => hash.update(f).update(fs.readFileSync(path.join(ROOT, f))));
-write('dateien.json', { version: hash.digest('hex').slice(0, 10), app, files });
+// sha: je Datei die ersten acht Zeichen der SHA-1, daran erkennt ../sw.js, was neu zu laden ist
+const hash = crypto.createHash('sha1'), sha = {};
+[...app, ...files.map(f => 'data/' + f)].forEach(f => { const b = fs.readFileSync(path.join(ROOT, f)); hash.update(f).update(b); sha[f] = crypto.createHash('sha1').update(b).digest('hex').slice(0, 8); });
+write('dateien.json', { version: hash.digest('hex').slice(0, 10), app, files, sha });
 console.log(`✓ ${docs.length} Einträge gezählt, Suchindex und Dateiliste (${app.length + files.length} Dateien) geschrieben.`);

@@ -2230,7 +2230,8 @@ async function vorladen(h) {
     if (["planung", "jahr", "beobachtungen"].includes(p[1])) await planungLaden();
     else if (p[1] === "didaktik") await didaktikLaden();
     else await Promise.all([klassenleben(), p[2] && klassenlebenVorbereiten()]);
-  } else if (p[0] === "referendariat") await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]);
+  } else if (p[0] === "sammlung") await Landschaft.alles();
+  else if (p[0] === "referendariat") await Promise.all([ladeSkript("js/referendariat.js"), cssLaden("css/referendariat.css")]);
 }
 /* Überblendet wird zwischen den Seiten des Portals. Tafel und Arbeitsblatt haben ihre eigene Vollbild-Anzeige,
    Klassenleben-Karten und Zeitschriften wechseln innerhalb ihrer Seite selbst. */
@@ -2321,7 +2322,7 @@ async function routeZeigen(p) {
   else if (p[0] === "thema") await zeigeThema(p[1], p[2]);
   else if (p[0] === "lehrplan") await zeigeLehrplan(p[1], p[2], p[3]);
   else if (p[0] === "merkliste") zeigeMerkliste();
-  else if (p[0] === "sammlung") { kopf(""); unterleiste(""); Sammlung.seite(haupt(), p[1], p[2]); }
+  else if (p[0] === "sammlung") { kopf(""); unterleiste(""); const da = nochDa(); await Landschaft.alles(); if (da()) Sammlung.seite(haupt(), p[1], p[2]); }
   else if (p[0] === "zettel") { kopf(""); unterleiste(""); window.Zettel?.seite(haupt()); }
   else if (p[0] === "arbeitsblatt") await zeigeBlatt(p.slice(1));
   else if (p[0] === "blaetter") await zeigeBlaetter(p.slice(1));
