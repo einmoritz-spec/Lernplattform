@@ -86,12 +86,20 @@ const GRUPPE_TPW = { Insekten: "Wirbellose", "Schnecken und Würmer": "Wirbellos
 /* Gruppen der freien Steckbriefe → Gruppe im Buch, damit zwischen Säugetieren und Pilzen nicht noch „Tiere des Waldes“ steht */
 const GRUPPE_ZU = { ...Object.fromEntries(["Blumen des Waldes", "Wiesenblumen", "Mit Zwiebel", "Mit Knolle oder Wurzelstock"].map(g => [g, "Blumen und Kräuter"])), ...Object.fromEntries(["Beeren des Waldes", "Laubbäume", "Nadelbäume", "Sträucher"].map(g => [g, "Bäume und Sträucher"])),
   "Tiere des Waldes": "Säugetiere", Winterschlaf: "Säugetiere", Winterstarre: "Schnecken und Würmer", "Pilze des Waldes": "Pilze", "Ureinwohner des Waldes": "Farne und Moose", ...Object.fromEntries(["Bienen, Wespen und Ameisen", "Käfer und Wanzen", "Schmetterlinge", "Heuschrecken und Grillen", "Weitere Insekten"].map(g => [g, "Insekten"])) };
+/* Gleicher Name heißt nur dann gleiche Sache, wenn die lateinischen Namen passen (Gattung oder Artname) oder der Name genau gleich ist und beides Lebewesen sind:
+   Das Sternbild Schwan ist weder Vogel noch Falter, die Schnake keine Stechmücke. */
+function selbe(z, a) {
+  if (!z) return null;
+  const art = x => window.Steckbriefschau?.stein(x) ? x.gruppe : "", [p, q] = [z, a].map(x => latKurz(x.latein).split(" "));
+  if (art(z) !== art(a)) return null;
+  return p[0] && q[0] && (p[0] === q[0] || p[1] && p[1] === q[1]) || norm(z.name) === norm(a.name) || !p[0] && !q[0] ? z : null;
+}
 /* werke: „wfd“ oder mehrere Bücher „wfd+tpf“, das erste führt. Geschützte Bücher sind ohne Code leer. */
 function laden(werke, thema = "") {
   return cache[werke + "|" + thema] ||= Promise.all(werke.split("+").map((w, i) => i ? rohLaden(w).catch(() => null) : rohLaden(w))).then(alle => {
     const d = { ...alle[0], werk: werke, arten: [] }, V = verzeichnis([]);
     for (const q of alle) for (const a of q?.arten || []) {
-      const z = q !== alle[0] && (V.latein(a.latein) || V.name(a.name));
+      const z = q !== alle[0] && (V.latein(a.latein) || selbe(V.name(a.name), a));
       if (z) { ergaenze(z, a, q); continue; }
       const n = { ...a, werk: q.werk, kurz: q.kurz, ids: [a.id], alias: [...a.alias], lr: [...a.lr], bilder: [...a.bilder], felder: [...a.felder], weitere: [] };
       const g = q !== alle[0] && alle[0].werk === "tpw" && GRUPPE_TPW[n.gruppe]; if (g) { n.untergruppe = n.gruppe; n.gruppe = g; }
@@ -120,6 +128,31 @@ function laden(werke, thema = "") {
   });
 }
 
+/* Alle Bücher zusammen, jede Art einmal: für die große Ansicht außerhalb einer Themenseite (js/artenverbund.js) */
+const ALLE = "wfd+tpf+wbl+wba+kda+wsm+wtp+wgv+wes+wpi+wst+wsr+tpw";
+const alleArten = () => window.Hefte?.frei?.() ? laden(ALLE) : laden("tpw");
+/* { name, latein } → Art aus alleArten() oder null */
+function finde(d, { name, latein }) {
+  const V = d.V ||= verzeichnis(d.arten), l = latKurz(latein), z = l.includes(" ") && V.latein(latein); if (z) return z;
+  const n = V.name(name); return n && [n.name, ...n.alias].some(x => norm(x) === norm(name)) && !(l && window.Steckbriefschau.stein(n)) ? (!l || !n.latein || latKurz(n.latein).split(" ")[0] === l.split(" ")[0] || latKurz(n.latein).split(" ")[1] === l.split(" ")[1] ? n : null) : null;
+}
+/* Steckbrief einer Themenseite um die Bücher ergänzen, die dort nicht stehen. Gruppe und Lebensräume der Seite bleiben. → true, wenn etwas dazukam */
+async function vervollstaendige(a) {
+  if (a.voll) return false; a.voll = true;
+  const d = await alleArten(), g = d.arten.find(x => x.ids.includes(a.id)) || finde(d, a); if (!g) return false;
+  if (a.frei) {   // freier Steckbrief: Bilder und Angaben der Bücher stehen darunter
+    a.bilder = [...a.bilder, ...g.bilder]; a.alias = g.alias; a.lr = [...g.lr]; for (const k of ["cm", "monate", "giftig"]) a[k] ??= g[k];
+    a.buch = { felder: g.felder, seiten: g.seiten, werk: g.werk, kurz: g.kurz, weitere: g.weitere }; return true;
+  }
+  const { gruppe, untergruppe } = a, lr = [...a.lr]; let neu = false;
+  for (const id of g.ids) if (!a.ids.includes(id)) {
+    const q = await rohLaden(id.split("-")[0]).catch(() => null), r = q?.arten.find(x => x.id === id); if (!r) continue;
+    ergaenze(a, r, q); if (lr.length) a.lr = lr; neu = true;
+  }
+  for (const f of g.fibel || []) if (!(a.fibel ||= []).some(x => x.id === f.id)) { a.fibel.push(f); neu = true; }
+  Object.assign(a, { gruppe, untergruppe }); return neu;
+}
+
 /* Freie Steckbriefe einer Themenseite (Fibeln, Broschüren): Daten stehen als JSON im Platzhalter (tools/build.py, flush_steck).
    Felder und Text sind schon fertiges HTML (Links, Hervorhebungen). */
 const QUELLEN_KEY = "gsp.steckbriefQuellen";
@@ -133,6 +166,18 @@ function freiDaten(el) {
     frei: true, i, such: norm([s.name, s.art, s.latein, s.gruppe, ...(s.felder || []).map(f => ohneTags(f[1]))].join(" ")) }));
   return { arten, gruppen: [...new Set(arten.map(a => a.gruppe).filter(Boolean))], kurz: "" };
 }
+
+/* Quellen eines freien Steckbriefs als kleine Zeile unter dem Text, ausblendbar (die Wahl gilt für alle Steckbriefe) */
+function quellenHtml(a) {
+  const t = document.createElement("template"); t.innerHTML = a.beleg;
+  const l = [...t.content.querySelectorAll("a.quelle")].map(q => {
+    const name = (q.dataset.tip || "").split("\n")[0], seite = q.classList.contains("web") ? "" : q.textContent.trim();
+    return `<a href="#" data-buch="${esc(q.dataset.buch)}" data-tip="${esc(q.dataset.tip || "")}">${esc(name.includes(seite) ? name : name + ", " + seite)}</a>`; });
+  if (!l.length) return "";
+  const aus = quellenAus();
+  return `<div class="arb-quellen"><button type="button" data-quellen aria-expanded="${!aus}">${aus ? "Quellen anzeigen" : "Quellen ausblenden"}</button>${aus ? "" : `<ul>${l.map(x => `<li>${x}</li>`).join("")}</ul>`}</div>`;
+}
+const quellenUm = () => { try { localStorage.setItem(QUELLEN_KEY, quellenAus() ? "" : "aus"); } catch { } };
 
 /* ---------- Bild ohne unschönes Beschneiden ----------
    Rahmen 16:9. Passt das Foto bis auf wenige Prozent, füllt es den Rahmen; sonst wird es ganz gezeigt
@@ -158,15 +203,14 @@ function einBild(b, rahmen) {
 }
 
 /* Pflanzen: Knopf zur Foto-Datenbank (js/pflanzenfotos.js) */
-const fotoKnopf = a => { const q = window.Pflanzenfotos?.suchwort(a); return q ? `<button class="arb-fotos-knopf" data-fotos="${esc(q)}" data-tip="Fotos bei botanikus.de">${IC.foto}Fotos</button>` : stimmenKnopf(a); };
-/* Tiere: Knopf zu Fotos und Stimmen (js/artenstimmen.js) */
-const stimmenKnopf = a => { const q = window.Artenstimmen?.suchwort(a); return !q ? "" : `<button class="arb-fotos-knopf" data-stimmen="${esc(q.latein)}" data-sammlung="${q.sammlung}" data-tip="${q.sammlung === "voegel" ? "Fotos und Vogelstimmen" : "Tierfotos"}">${q.sammlung === "voegel" ? IC.ton + "Stimmen" : IC.foto + "Fotos"}</button>`; };
+const fotoKnopf = a => { const q = window.Pflanzenfotos?.suchwort(a); return q ? `<button class="arb-fotos-knopf" data-fotos="${esc(q)}" data-tip="Fotos bei botanikus.de">${IC.foto}Mehr Fotos</button>` : ""; };
+/* kleiner Steckbrief in der Seitenspalte: Knopf zur großen Ansicht mit Fotos, Stimmen, Spuren und Klexikon (js/artenverbund.js) */
+
 
 /* Name hinter dem Artikel: „der“ + „Großer Abendsegler“ → „Große Abendsegler“, „das Kleines …“ → „Kleine …“ */
 const mitArtikel = a => /^der$/i.test(a.art) ? a.name.replace(/^([A-ZÄÖÜ][a-zäöüß]+e)r (?=[A-ZÄÖÜ])/, "$1 ") : /^das$/i.test(a.art) ? a.name.replace(/^([A-ZÄÖÜ][a-zäöüß]+e)s (?=[A-ZÄÖÜ])/, "$1 ") : a.name;
 
 /* Bildnachweis: „Zeichnung: …“ steht schon ausgeschrieben da, Fotos nennen nur den Namen */
-const nachweisText = b => !b.foto ? "" : /^Zeichnung/.test(b.foto) ? b.foto : "Foto: " + b.foto;
 
 /* ---------- Browser ---------- */
 const offen = new Set();
@@ -174,7 +218,7 @@ function init(el) {
   if (el.dataset.an) return; el.dataset.an = "1";
   const werk = el.dataset.werk, basis = JSON.parse(el.dataset.filter || "{}"), thema = el.dataset.thema;
   const Zs = { gruppe: "", unter: "", q: "", lr: new Set(), kern: false, jetzt: false, farbe: new Set(), akt: null, wahl: new Set(), modus: "voll", ps: 2, bild: 0 };
-  const schau = werk !== "frei" && werk.split("+")[0] !== "tpw" && window.Steckbriefschau;   // Bücher mit großer Ansicht statt Seitenspalte
+  const schau = window.Steckbriefschau;   // jeder Steckbrief öffnet die große Ansicht
   const frei = werk === "frei", freiD = frei ? freiDaten(el) : null;
   el.innerHTML = `<div class="arb-rahmen lade${frei ? " schlank" : ""}"></div>`;
   Promise.all([frei ? freiD : laden(werk, thema), window.Artenstimmen?.bereit()]).then(([d]) => {
@@ -194,17 +238,16 @@ function init(el) {
     const zeit = window.Steckbriefschau?.zeitVon(basisListe[0]) || {};   // Worte der Monatsleiste je Buch
     const stein = !frei && window.Steckbriefschau?.stein(basisListe[0]), himmel = stein && Steckbriefschau.himmel(basisListe[0]);   // Steine und Sterne sind keine Arten
     const wort = n => frei || stein ? (n === 1 ? "1 Steckbrief" : n + " Steckbriefe") : (n === 1 ? "1 Art" : n + " Arten");
-    el.innerHTML = `<div class="arb-rahmen${frei ? " schlank" : schau ? " gross" : ""}">
+    el.innerHTML = `<div class="arb-rahmen${frei ? " schlank" : " gross"}">
       ${frei ? "" : `<nav class="arb-nav"></nav>`}
       <div class="arb-mitte">
         <div class="arb-leiste"><label class="arb-suche"${frei ? ` data-tip="Suchen"` : ""}>${IC.suche}<input type="search" placeholder="${frei ? "Suchen" : himmel ? "Suchen" : stein ? "Stein suchen" : "Art suchen"}" aria-label="Suchen"></label><div class="arb-chips"></div><span class="arb-zahl"></span></div>
         <div class="arb-raster" tabindex="-1"></div>
         <div class="arb-wahl" hidden></div>
       </div>
-      <aside class="arb-detail" hidden></aside>
     </div>`;
     const $ = s => el.querySelector(s);
-    const nav = $(".arb-nav"), raster = $(".arb-raster"), detail = $(".arb-detail"), chips = $(".arb-chips"), wahl = $(".arb-wahl");
+    const nav = $(".arb-nav"), raster = $(".arb-raster"), chips = $(".arb-chips"), wahl = $(".arb-wahl");
 
     function zeichneNav() {
       if (frei) return;
@@ -259,82 +302,14 @@ function init(el) {
         <button class="arb-los">${IC.blatt}Aufs Arbeitsblatt</button><button class="arb-weg" data-tip="Auswahl aufheben">${IC.zu}</button>`;
     }
     function feld(k, v, roh) { return `<div class="arb-f"><dt>${esc(k)}</dt><dd>${roh ? v : esc(v)}</dd></div>`; }
-    /* Quellen eines freien Steckbriefs als kleine Zeile unter dem Text, ausblendbar (die Wahl gilt für alle Steckbriefe) */
-    function quellenHtml(a, nachweis) {
-      const t = document.createElement("template"); t.innerHTML = a.beleg;
-      const l = [...t.content.querySelectorAll("a.quelle")].map(q => {
-        const name = (q.dataset.tip || "").split("\n")[0], seite = q.classList.contains("web") ? "" : q.textContent.trim();
-        return `<a href="#" data-buch="${esc(q.dataset.buch)}" data-tip="${esc(q.dataset.tip || "")}">${esc(name.includes(seite) ? name : name + ", " + seite)}</a>`; });
-      if (nachweis) l.push(nachweis);
-      if (!l.length) return "";
-      const aus = quellenAus();
-      return `<div class="arb-quellen"><button type="button" data-quellen aria-expanded="${!aus}">${aus ? "Quellen anzeigen" : "Quellen ausblenden"}</button>${aus ? "" : `<ul>${l.map(x => `<li>${x}</li>`).join("")}</ul>`}</div>`;
-    }
-    /* freier Steckbrief: Zeichnung(en) ganz auf Weiß, Text und Felder als fertiges HTML */
-    function freiDetail(a) {
-      const bl = a.bilder || [];
-      const nachweis = b => `Foto: ${b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.foto)}</a>` : esc(b.foto)}`;
-      const fotos = bl[0]?.foto ? `<div class="arb-fotos"><figure data-lupe="0">${bl[0].b / bl[0].h < 1.25   // hohe Fotos ganz zeigen, ohne die Felder weit nach unten zu schieben
-        ? `<span class="arb-hoch"><img class="hg" src="${esc(kleinBild(bl[0].src))}" alt=""><img class="vg" src="${esc(bl[0].src)}" alt="${esc(bl[0].titel || a.name)}"></span>`
-        : `<img src="${esc(bl[0].src)}" alt="${esc(bl[0].titel || a.name)}">`}</figure></div>`
-        : bl.length ? `<div class="arb-zeich${bl.length > 1 ? " paar" : ""}">${bl.slice(0, 2).map((x, i) => `<figure data-lupe="${i}" style="--r:${x.b && x.h ? (x.b / x.h).toFixed(3) : 1}"><img src="${esc(x.src)}" alt="${esc(x.titel || a.name)}"></figure>`).join("")}</div>` : "";
-      return `<div class="arb-dkopf">
-          <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(mitArtikel(a))}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}</div>
-          <div class="arb-dknopf">${fotoKnopf(a)}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
-        <div class="arb-dinhalt">${fotos}
-          ${a.felder.length ? `<dl class="arb-felder">${a.felder.map(([k, v]) => feld(k, v, true)).join("")}</dl>` : ""}
-          ${a.text ? `<p class="arb-text">${a.text}</p>` : ""}
-          ${quellenHtml(a, bl[0]?.foto ? nachweis(bl[0]) : "")}
-        </div>`;
-    }
     function zeichneDetail() {
       const a = Zs.akt;
-      if (schau) {
-        if (a) schau.auf(a, { liste, d, werk, knopf: fotoKnopf, wahl: Zs.wahl, wechsel: n => zeige(n), zu: () => zeige(null), blatt: (ids, leiste) => aufsBlatt(ids, "voll", d, leiste, 1),
-          waehlen: x => { Zs.wahl.has(x.id) ? Zs.wahl.delete(x.id) : Zs.wahl.add(x.id); zeichneRaster(true); zeichneWahl(); } });
-        else schau.weg(true);
-        return;
-      }
-      detail.hidden = !a; el.querySelector(".arb-rahmen").classList.toggle("mit-detail", !!a);
-      if (!a) return;
-      detail.dataset.zk = "artd:" + a.id; detail.dataset.zkName = "Steckbrief " + a.name;   // Zettel hängen an dieser Art (gemeinsam/zettel.js)
-      if (a.frei) {
-        detail.innerHTML = freiDetail(a) + `<div class="arb-dfuss"><button class="arb-blatt ${Zs.wahl.has(a.id) ? "an" : ""}">${Zs.wahl.has(a.id) ? IC.haken + "Ausgewählt" : IC.blatt + "Auswählen"}</button>
-          <span class="arb-pos">${liste.indexOf(a) + 1} / ${liste.length}</span>
-          <button class="arb-vor" data-tip="Vorige (←)">${IC.links}</button><button class="arb-nach" data-tip="Nächste (→)">${IC.rechts}</button></div>`;
-        detail.querySelector(".arb-dinhalt").scrollTop = 0; return;
-      }
-      const bl = a.bilder, paar = bl.length >= 2 && bl.every(b => b.b / b.h < 1.25);
-      const b = bl[Math.min(Zs.bild, bl.length - 1)];
-      const unter = x => [x.titel, nachweisText(x)].filter(Boolean).join(" · ");
-      const fotos = !bl.length ? "" : paar
-        ? `<div class="arb-fotos paar">${bl.map((x, i) => `<figure data-lupe="${i}"><img src="${esc(x.src)}" alt="${esc(a.name)}"><figcaption>${esc(unter(x))}</figcaption></figure>`).join("")}</div>`
-        : `<div class="arb-fotos"><figure data-lupe="${Zs.bild}" class="${b.b / b.h < 1.25 ? "hoch" : ""}">${b.b / b.h < 1.25 ? `<span class="arb-hoch"><img class="hg" src="${esc(kleinBild(b.src))}" alt=""><img class="vg" src="${esc(b.src)}" alt="${esc(a.name)}"></span>` : `<img src="${esc(b.src)}" alt="${esc(a.name)}">`}<figcaption>${esc(unter(b))}</figcaption></figure>
-          ${bl.length > 1 ? `<div class="arb-daumen">${bl.map((x, i) => `<button data-bild="${i}" class="${i === Zs.bild ? "an" : ""}"><img src="${esc(kleinBild(x.src))}" alt=""></button>`).join("")}</div>` : ""}</div>`;
-      const fd = a.felder.filter(([k]) => k !== "Wusstest du"), wus = (a.felder.find(([k]) => k === "Wusstest du") || [])[1];
-      const fib = (a.fibel || []).map(f => `<details class="arb-fibel" ${a.nurFibel ? "open" : ""}><summary>${f.bilder?.[0] ? `<img src="${esc(kleinBild("bilder/" + f.bilder[0]))}" alt="">` : ""}<span>${esc(f.werkKurz)}</span><small>${esc((f.beleg || "").replace(/^.* S\. /, "S. "))}</small></summary>
-          <dl>${f.felder.map(([k, v]) => feld(k, v)).join("")}</dl>${f.text ? `<p>${esc(f.text)}</p>` : ""}</details>`).join("");
-      const seite = a.seiten ? `<a class="quelle" href="#" data-buch="${esc(a.werk)}|${esc(a.seiten.split(/[–-]/)[0])}" data-tip="${esc(a.kurz)}">S. ${esc(a.seiten)}</a>` : "";
-      const weitere = (a.weitere || []).map(w => `<div class="arb-wuss">${IC.idee}${w.text ? `<b>Wusstest du?</b> ${esc(w.text)} ` : ""}<a class="quelle" href="#" data-buch="${esc(w.werk)}|${esc(w.seiten.split(/[–-]/)[0])}" data-tip="${esc(w.kurz)}">${esc(w.kurz)}, S. ${esc(w.seiten)}</a></div>`).join("");
-      detail.innerHTML = `<div class="arb-dkopf">
-          <div class="arb-dname">${a.art ? `<span class="arb-art">${esc(a.art)}</span>` : ""}<h3>${esc(mitArtikel(a))}</h3>${a.latein ? `<i>${esc(a.latein)}</i>` : ""}${a.alias.length ? `<small>auch: ${esc(a.alias.join(", "))}</small>` : ""}</div>
-          <div class="arb-dknopf">${fotoKnopf(a)}${seite}<button class="arb-zu" data-tip="Schließen (Esc)">${IC.zu}</button></div></div>
-        <div class="arb-dinhalt">${fotos}
-          <div class="arb-marken">${a.lr.map(k => `<span class="lr-${k} an">${IC[LR[k][1]]}${LR[k][0]}</span>`).join("")}${a.familie ? `<span class="fam">${esc(a.familie)}</span>` : ""}</div>
-          ${fd.length ? `<dl class="arb-felder">${fd.map(([k, v]) => feld(k, v)).join("")}</dl>` : ""}
-          ${wus ? `<div class="arb-wuss">${IC.idee}<b>Wusstest du?</b> ${esc(wus)}</div>` : ""}
-          ${weitere}
-          ${a.erkennen.length ? `<div class="arb-erk"><b>Kennzeichen</b><ul>${a.erkennen.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
-          ${a.mehr ? `<div class="arb-mehr"><b>Für die Lehrkraft</b><p>${esc(a.mehr)}</p></div>` : ""}
-          ${fib}
-        </div>
-        <div class="arb-dfuss"><button class="arb-blatt ${Zs.wahl.has(a.id) ? "an" : ""}">${Zs.wahl.has(a.id) ? IC.haken + "Ausgewählt" : IC.blatt + "Auswählen"}</button>
-          <span class="arb-pos">${liste.indexOf(a) + 1} / ${liste.length}</span>
-          <button class="arb-vor" data-tip="Vorige (←)">${IC.links}</button><button class="arb-nach" data-tip="Nächste (→)">${IC.rechts}</button></div>`;
-      detail.querySelector(".arb-dinhalt").scrollTop = 0;
+      if (a) schau.auf(a, { liste, d, werk, wahl: Zs.wahl, wechsel: n => zeige(n), zu: () => zeige(null), blatt: (ids, leiste) => aufsBlatt(ids, "voll", d, leiste, 1),
+        waehlen: x => { Zs.wahl.has(x.id) ? Zs.wahl.delete(x.id) : Zs.wahl.add(x.id); zeichneRaster(true); zeichneWahl(); } });
+      else schau.weg(true);
     }
     function zeige(a, scroll) {
-      Zs.akt = a; Zs.bild = 0;
+      Zs.akt = a;
       if (a) offen.add(el); else offen.delete(el);
       zeichneDetail();
       raster.querySelectorAll(".arb-k.akt").forEach(k => k.classList.remove("akt"));
@@ -353,7 +328,7 @@ function init(el) {
     el._blaettern = blaettern; el._zu = () => zeige(null);
     el._oeffne = id => { const a = basisListe.find(x => x.ids?.includes(id) || x.id === id); if (!a) return false;
       Zs.gruppe = eineGruppe ? "" : a.gruppe; Zs.unter = ""; Zs.q = ""; Zs.lr.clear(); Zs.kern = Zs.jetzt = false; Zs.farbe.clear(); such.value = ""; such.parentElement.classList.remove("voll");
-      alles(); if (schau) el.scrollIntoView({ block: "start" }); zeige(a); if (!schau) el.scrollIntoView({ block: "start", behavior: "smooth" }); return true; };
+      alles(); el.scrollIntoView({ block: "start" }); zeige(a); return true; };
     function alles() { zeichneNav(); zeichneChips(); zeichneRaster(); zeichneWahl(); if (Zs.akt && !liste.includes(Zs.akt)) zeige(null); else zeichneDetail(); }
     alles();
 
@@ -381,20 +356,6 @@ function init(el) {
         }
         zeige(Zs.akt === a ? null : a, false); return;
       }
-      if (t.closest("[data-quellen]")) {
-        try { localStorage.setItem(QUELLEN_KEY, quellenAus() ? "" : "aus"); } catch { }
-        const oben = detail.querySelector(".arb-dinhalt").scrollTop; zeichneDetail(); detail.querySelector(".arb-dinhalt").scrollTop = oben;
-        detail.querySelector("[data-quellen]")?.focus({ preventScroll: true }); return;
-      }
-      const fo = t.closest("[data-fotos]"); if (fo) { Pflanzenfotos.auf({ thema: (/^#\/thema\/([^/?]+\/[^/?]+)/.exec(location.hash) || [])[1], q: fo.dataset.fotos, name: Zs.akt?.name }); return; }
-      const st = t.closest("[data-stimmen]"); if (st) { Artenstimmen.auf({ sammlung: st.dataset.sammlung, latein: st.dataset.stimmen, name: Zs.akt?.name }); return; }
-      if (t.closest(".arb-zu")) { zeige(null); return; }
-      if (t.closest(".arb-vor")) { blaettern(-1); return; }
-      if (t.closest(".arb-nach")) { blaettern(1); return; }
-      const bb = t.closest("[data-bild]"); if (bb) { Zs.bild = +bb.dataset.bild; zeichneDetail(); return; }
-      const lu = t.closest("[data-lupe]");
-      if (lu && !t.closest("a") && Zs.akt && window.Portal) { const x = Zs.akt.bilder[+lu.dataset.lupe]; Portal.lupe(x.src, (Zs.akt.frei ? [x.titel || Zs.akt.name, x.foto && "Foto: " + x.foto] : [Zs.akt.name, x.titel, nachweisText(x)]).filter(Boolean).join(" · ")); return; }
-      if (t.closest(".arb-blatt")) { const a = Zs.akt; Zs.wahl.has(a.id) ? Zs.wahl.delete(a.id) : Zs.wahl.add(a.id); zeichneRaster(true); zeichneWahl(); zeichneDetail(); return; }
       const mo = t.closest("[data-modus]"); if (mo) { Zs.modus = mo.dataset.modus; zeichneWahl(); return; }
       const pe = t.closest("[data-ps]"); if (pe) { Zs.ps = +pe.dataset.ps; zeichneWahl(); return; }
       if (t.closest(".arb-weg")) { Zs.wahl.clear(); zeichneRaster(true); zeichneWahl(); if (Zs.akt) zeichneDetail(); return; }
@@ -477,5 +438,5 @@ async function suchListe() {
 function wasserListe(d) {
   return d.arten.filter(a => !a.nurFibel).map(a => ({ a, thema: a.lr.length === 1 && a.lr[0] === "M" ? "meer-kueste" : "gewaesser" }));
 }
-return { init, laden, suchListe, bildHtml, mitArtikel, lrName: k => LR[k]?.[0] || "", lrSym: k => IC[LR[k]?.[1]] || "" };
+return { init, laden, alle: alleArten, finde, vervollstaendige, aufsBlatt: (ids, modus, d, leiste, ps) => aufsBlatt(ids, modus, d, leiste, ps), fotoKnopf, quellenHtml, quellenUm, suchListe, bildHtml, mitArtikel, lrName: k => LR[k]?.[0] || "", lrSym: k => IC[LR[k]?.[1]] || "" };
 })();

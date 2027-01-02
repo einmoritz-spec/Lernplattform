@@ -314,6 +314,12 @@ const suche = gemerkt(async q => {
   }).catch(() => { });
   return [...l.values()].sort((a, b) => rang(a.titel) - rang(b.titel));
 });
+/* genauer Artikel zu einem der Namen, sonst "" */
+async function titelZu(namen) {
+  const d = await vorschau("").catch(() => ({}));
+  for (const n of namen) for (const e of ["", "e", "n", "en"]) if (Object.hasOwn(d, n + e)) return n + e;
+  return "";
+}
 async function kacheln(namen) {
   const d = await vorschau("").catch(() => ({}));
   return namen.map(titel => ({ titel, satz: d[titel]?.[0] || "", bild: kachelbild(d[titel]?.[1]) }));
@@ -452,7 +458,7 @@ function einbau(el, key, nur) {
   async function tiere(a) {
     const l = await window.Artenstimmen?.zuArtikel(a.titel).catch(() => []), k = $(".kx-tiere"); if (akt !== a || !k || !l?.length) return;
     k.innerHTML = `<b>Fotos und Stimmen</b>${l.map((x, i) => `<button type="button" data-tier="${i}"><img src="${esc(x.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">${esc(x.name)}</button>`).join("")}`; k.hidden = false;
-    k.onclick = e => { const x = l[e.target.closest("[data-tier]")?.dataset.tier]; if (x && !window.Mediathek?.oeffne(x.sammlung, x)) Artenstimmen.auf(x); };
+    k.onclick = e => { const x = l[e.target.closest("[data-tier]")?.dataset.tier]; if (x) Artenverbund.auf(l.map(y => ({ ...y, klein: y.bild })), l.indexOf(x)); };
   }
   function zurueck() { if (wahl) { wahl = null; return leiste(); } if (weg.length) return zeige(weg.pop(), true); const t = akt?.titel; uebersicht(t || " "); }
 
@@ -532,5 +538,5 @@ async function live(q) {
   }))).flat();
 }
 window.Mediathek.anmelden({ id: "klexikon", live, name: "Klexikon", titel: "Klexikon", ic: IC.buch, da: thema => thema in THEMEN, karten, einbau: (el, thema) => einbau(el, thema), zeige: (el, o, thema, f) => f.zeige(o.titel) });
-return { THEMEN, artikelZu, artikel, nachweise, alsFremd, suche, kacheln, seiten, lesen, einbau, anDieTafel, bildFehler, LIZENZ, IC, css };
+return { THEMEN, artikelZu, artikel, nachweise, alsFremd, suche, kacheln, titelZu, seiten, lesen, einbau, anDieTafel, bildFehler, LIZENZ, IC, css };
 })();

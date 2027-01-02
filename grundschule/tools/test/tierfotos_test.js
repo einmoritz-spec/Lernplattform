@@ -28,33 +28,33 @@ TON.writeUInt32LE(8000, 24); TON.writeUInt32LE(8000, 28); TON.writeUInt16LE(1, 3
     pruefe("Daten: jedes Foto und jeder Ton mit Urheber, Lizenz und Original " + schlecht, !schlecht.length);
     const leer = await p.evaluate(d => Object.entries(Artenstimmen.SAMMLUNG.tiere.themen).filter(([, l]) => l && !l.split(",").every(g => d.arten.some(a => a.g.includes(g)))).map(x => x[0]), d); pruefe("jedes Thema öffnet eine gefüllte Gruppe " + leer, !leer.length);
     pruefe("Haustiere: Gruppe ist gewählt, nur Haus- und Hoftiere", await p.getAttribute(E + '[data-g="haustiere"]', "aria-pressed") === "true" && await p.locator(E + ".pfo-chips button").nth(1).getAttribute("data-g") === "haustiere" && await p.locator(E + ".ast-k").count() === d.arten.filter(a => a.g.includes("haustiere")).length);
-    await p.locator(E + ".pfo-k", { hasText: "Meerschweinchen" }).click(); await p.waitForSelector(E + ".pfo-buehne img");
-    pruefe("Tier ohne Aufnahme: nur Fotos, kein leerer Tonteil", await p.locator(E + ".ast-ton").count() === 0 && !/Keine passende/.test(await p.textContent(E + ".pfo-gross")));
+    await p.locator(E + ".pfo-k", { hasText: "Meerschweinchen" }).click(); await p.waitForSelector(".artv-reiter button", { state: "attached" }); await p.waitForSelector(".artv figure img");
+    pruefe("Tier ohne Aufnahme: kein leerer Tonteil", await p.locator('.artv-ruf, .artv [data-reiter="stimmen"]').count() === 0); await p.keyboard.press("Escape"); await p.waitForSelector(".artv", { state: "detached" });
     await p.fill(".med-suche input", "Elefant"); await p.press(".med-suche input", "Enter"); await p.waitForSelector(E + ".pfo-leer");
     pruefe("nicht in der Sammlung: Hinweis, keine Suche im Netz", /Elefant/.test(await p.textContent(E + ".pfo-leer")) && gbif === 0);
     await p.click(E + ".pfo-leer [data-g]"); pruefe("von dort zu allen Tieren", await p.locator(E + ".ast-k").count() >= 12);
   })();
   const teil2 = (async () => {
     const p = await seite("sachunterricht/amphibien"); await hin(p);
-    await p.locator(E + ".pfo-k", { hasText: "Laubfrosch" }).click(); await p.waitForSelector(E + ".ast-ton");
-    pruefe("Quelle der Aufnahme heißt iNaturalist", /iNaturalist/.test(await p.getAttribute(E + ".ast-wer a", "data-tip")) && !/xeno-canto/.test(await p.innerHTML(E + ".pfo")));
-    await p.locator(E + ".ast-ton [data-ton]").first().click(); await p.waitForFunction(() => /^0:0[1-4] \//.test(document.querySelector(".ast-ton.an .ast-zeit")?.textContent), null, { timeout: 6000 }); pruefe("Aufnahme spielt", true);
-    await p.click(E + ".pfo-buehne [data-nimm]"); await p.waitForSelector(E + ".pfo-buehne .an"); const l = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild"));
+    await p.locator(E + ".pfo-k", { hasText: "Laubfrosch" }).click(); await p.click('.artv [data-reiter="stimmen"]');
+    pruefe("Aufnahme mit Link zum Original bei iNaturalist", /inaturalist\.org/.test(await p.getAttribute(".artv-ton small a", "href")));
+    await p.locator(".artv-ton [data-ton]").first().click(); await p.waitForFunction(() => /^0:0[1-4] \//.test(document.querySelector(".artv-ton.an .artv-zeit")?.textContent), null, { timeout: 6000 }); pruefe("Aufnahme spielt", true);
+    await p.hover(".artv figure"); await p.click(".artv figure [data-nimm]"); await p.waitForSelector(".artv figure .pfo-plus.an"); const l = await p.evaluate(() => ABSpeicher.aktuell().bs.filter(b => b.typ === "bild"));
     pruefe("aufs Blatt, mit Quelle", l.length === 1 && l[0].src.startsWith("data:image/") && l[0].bq.a === "netz" && !!l[0].bq.w && /^CC/.test(l[0].bq.l) && l[0].bq.u.includes("inaturalist"));
-    await p.click(E + ".pfo-buehne [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
+    await p.click(".artv figure [data-tafel]"); await p.waitForSelector(".kw-bi-rahmen img[src^='data:image/']");
     pruefe("an die Tafel: Foto, Name, Nachweis, Aufnahme", await p.textContent(".kw-bi-titel") === "Laubfrosch" && /CC.*inaturalist\.org/.test(await p.textContent(".kw-bi-nachweis")) && /CC.*inaturalist\.org/.test(await p.getAttribute('[data-t="ton"]', "data-tip")));
     await p.click('[data-t="wahl"]'); await p.click('.kw-bi-quellen [data-fremd="artenstimmen-tiere"]'); await p.waitForSelector(F + ".ast-k");
     await p.locator(F + ".pfo-k", { hasText: "Igel" }).first().click(); await p.click(F + ".pfo-haupt"); await p.waitForFunction(() => document.querySelector(".kw-bi-titel")?.textContent === "Igel"); pruefe("im Tafeltool ausgesucht", await p.isHidden("#artenstimmen"));
   })();
   const teil3 = (async () => {
-    const p = await seite("sachunterricht/amphibien"); await p.locator(".arb-k", { hasText: "Grasfrosch" }).first().click(); await p.click('.arb-fotos-knopf[data-sammlung="tiere"]'); await p.waitForSelector(F + ".pfo-gkopf h3");
-    pruefe("Steckbrief öffnet das Tier", await p.textContent(F + ".pfo-gkopf h3") === "Grasfrosch");
+    const p = await seite("sachunterricht/amphibien"); await p.locator(".arb-k", { hasText: "Grasfrosch" }).first().click(); await p.waitForSelector('.artv [data-satz="fotos"]');
+    pruefe("Steckbrief hat Fotos und Stimmen dabei", /Grasfrosch/.test(await p.textContent(".artv h2")) && await p.locator(".artv-ruf").count() > 0);
     const q = await seite("sachunterricht/magnetismus"); pruefe("nichts bei Magnetismus", await q.locator("#medPlatz [data-med=tiere]").count() === 0);
   })();
   const teil4 = (async () => {
     for (const [name, g] of [["Handy", { width: 390, height: 844 }], ["Tablet", { width: 820, height: 1180 }]]) {
-      const p = await seite("sachunterricht/wald", g); await hin(p); await p.locator(E + ".pfo-k").first().click(); await p.waitForSelector(E + ".pfo-buehne img");
-      pruefe(name + ": nichts ragt aus dem Kasten", await p.evaluate(() => { const w = document.querySelector('#med-tiere .pfo.ein'), r = w.getBoundingClientRect().right; return r <= innerWidth && [...w.querySelectorAll(".ast-ton, .pfo-buehne, .pfo-tun .knopf, .ast-foto")].every(x => x.getBoundingClientRect().right <= r + 1); }));
+      const p = await seite("sachunterricht/wald", g); await hin(p); await p.locator(E + ".pfo-k").first().click(); await p.waitForSelector(".artv-buehne figure img");
+      pruefe(name + ": nichts ragt aus dem Kasten", await p.evaluate(() => { const w = document.querySelector(".artv"); return document.documentElement.scrollWidth <= innerWidth && [...w.querySelectorAll("figure, .artv-saetze, .artv-tun button, .artv-rufe")].every(x => x.getBoundingClientRect().right <= innerWidth); }));
     }
   })();
   await Promise.all([teil1, teil2, teil3, teil4]); await b.close();

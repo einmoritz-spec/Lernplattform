@@ -57,6 +57,7 @@ html.artv-auf{overflow:hidden}
 .artv-text{overflow:auto;scrollbar-width:thin;padding:clamp(18px,2.6vh,40px) clamp(22px,3vw,64px) 26px}
 .artv-text>*{max-width:46em}
 .artv-marken{display:flex;gap:6px;flex-wrap:wrap;padding-right:190px;min-height:28px}
+.artv-marken:empty{min-height:8px}
 .artv-marken span{display:inline-flex;align-items:center;gap:5px;font-size:.8em;font-weight:700;border-radius:20px;padding:3px 11px 3px 8px;background:var(--flaeche)}
 .artv h2{font-family:Serif4,Georgia,serif;font-weight:400;font-size:2.75em;line-height:1.06;margin:.22em 0 0;color:var(--gr);text-wrap:balance}
 .artv h2 small{font-size:.55em;color:var(--hell)}
@@ -121,7 +122,99 @@ html.artv-auf{overflow:hidden}
 .artv-hinweis{margin:.9em 0 0;font-size:.84em;color:var(--grau)}
 .artv-seite.klein{margin:0;max-width:100%;text-align:left}
 .artv-seite:hover{color:var(--tinte)}
+/* Bilder links: Buch, Fotos, Spuren */
+.artv-saetze{position:absolute;top:14px;left:16px;z-index:2;display:flex;gap:3px;padding:3px;border-radius:21px;background:rgba(255,255,255,.72);box-shadow:0 0 0 1px rgba(30,50,40,.1)}
+.artv-saetze button{display:flex;align-items:center;gap:6px;height:34px;padding:0 13px;border-radius:17px;font-size:14px;font-weight:700;color:#3b4740}
+.artv-saetze small{font-size:12px;opacity:.7}
+.artv-saetze button:hover{background:rgba(255,255,255,.8)}
+.artv-saetze button.an{background:#145a3e;color:#fff}
+.artv-saetze+figure{margin-top:36px}
+.artv-buehne figure{position:relative}
+.artv-buehne .foto img{cursor:zoom-in}
+.artv-buehne figure.frei img{cursor:auto}
+.artv-buehne img[data-netz]{opacity:0}
+.artv-buehne .foto.fehlt img{visibility:hidden}
+.artv-buehne .foto.fehlt:after{content:"Dieses Foto lässt sich gerade nicht laden";grid-area:1/1;font-weight:700}
+.artv-leer{margin:auto;font-weight:700;opacity:.7}
+.artv-daumen.viele{justify-content:flex-start;overflow-x:auto;scrollbar-width:none;position:relative;padding:8px 4px 4px}
+.artv-daumen.viele button{flex:0 0 60px;height:48px}
+.artv-daumen .fehlt img{visibility:hidden}
+/* Stimmen: je Lautart ein Knopf beim Namen */
+.artv svg.voll{fill:currentColor;stroke:none}
+.artv-rufe{display:flex;flex-wrap:wrap;gap:8px;margin-top:.8em}
+.artv-rufe:empty{display:none}
+.artv-ruf{position:relative;display:inline-flex;align-items:center;gap:9px;height:44px;padding:0 18px 0 5px;border-radius:22px;font-size:.92em;font-weight:800;color:var(--gr);background:linear-gradient(90deg,color-mix(in srgb,var(--gr) 26%,var(--karte)) var(--p,0%),color-mix(in srgb,var(--gr) 10%,var(--karte)) var(--p,0%))}
+.artv :is(.artv-ruf,.artv-ton) i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gr);color:var(--karte)}
+.artv :is(.artv-ruf,.artv-ton) i svg{width:20px;height:20px}
+.artv-ruf:hover i,.artv-ton button:hover i{filter:brightness(1.15)}
+.artv .wartet i svg{animation:artv-puls .6s ease-in-out infinite alternate}
+@keyframes artv-puls{to{opacity:.35}}
+.artv-ruf.fehlt{opacity:.5}
+.artv-toene{margin-top:1.1em}
+.artv-toene h4{margin-bottom:.3em}
+.artv-ton{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:0 14px;padding:9px 12px 9px 8px;border-radius:14px}
+.artv-ton:not(.an)+.artv-ton:not(.an){border-radius:0 0 14px 14px;box-shadow:0 -1px 0 var(--linie)}
+.artv-ton.an{background:color-mix(in srgb,var(--gr) 9%,var(--karte));box-shadow:none}
+.artv-ton button{grid-row:1/3;border-radius:50%}
+.artv-ton i{width:44px!important;height:44px!important}
+.artv-ton small{grid-column:2/4;font-size:.78em;color:var(--grau);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.artv-ton small a{color:inherit}
+.artv-zeit{font-size:.82em;font-variant-numeric:tabular-nums;color:var(--grau)}
+.artv-ton input{width:100%;height:22px;margin:0;appearance:none;background:none;cursor:pointer}
+.artv-ton input:disabled{cursor:default}
+.artv-ton input::-webkit-slider-runnable-track{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--gr) var(--p,0%),var(--linie) var(--p,0%))}
+.artv-ton input::-moz-range-track{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--gr) var(--p,0%),var(--linie) var(--p,0%))}
+.artv-ton input::-webkit-slider-thumb{appearance:none;width:15px;height:15px;margin-top:-5px;border-radius:50%;background:var(--gr)}
+.artv-ton input::-moz-range-thumb{width:15px;height:15px;border:0;border-radius:50%;background:var(--gr)}
+.artv-ton input:disabled::-webkit-slider-thumb{opacity:0}
+.artv-ton input:disabled::-moz-range-thumb{opacity:0}
+/* Seiten rechts: Steckbrief, Stimmen, Klexikon … Die Leiste bleibt beim Lesen oben stehen */
+.artv-reiter{position:sticky;top:calc(-1*clamp(18px,2.6vh,40px));z-index:2;display:flex;gap:4px;margin:1em 0 0;background:var(--karte);border-bottom:1px solid var(--linie);overflow-x:auto;scrollbar-width:none}
+.artv-reiter::-webkit-scrollbar{display:none}
+.artv-reiter[hidden]{display:none}
+.artv-reiter button{position:relative;flex:none;height:46px;padding:0 13px;font-size:.92em;font-weight:700;color:var(--grau)}
+.artv-reiter button:first-child{padding-left:2px}
+.artv-reiter button:hover{color:var(--tinte)}
+.artv-reiter button.an{color:var(--gr)}
+.artv-reiter button.an:after{content:"";position:absolute;left:13px;right:13px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:var(--gr)}
+.artv-reiter button:first-child.an:after{left:2px}
+.artv :is(button,a,input):focus-visible{outline:2.5px solid var(--gr);outline-offset:2px}
+.artv-reiter button:focus-visible{outline-offset:-3px}
+.artv-satz{margin:1em 0 0}
+.artv-erk ul{margin:.3em 0 0;padding-left:1.1em}
+.artv-erk{margin:.6em 0 1em}
+/* Klexikon in der Ansicht: nur der Artikel, in der Schrift des Steckbriefs */
+.artv .kx.pfo.ein{width:auto;height:auto;margin:0;background:none;box-shadow:none;border-radius:0;animation:none;overflow:visible}
+.artv .kx.pfo.ein .pfo-inhalt{padding:0;overflow:visible}
+.artv .kx :is(.kx-artikel,.kx-oben){padding-left:0;padding-right:0;margin-left:0;margin-right:0;max-width:none}
+.artv .kx.pfo.ein .pfo-fuss{padding:12px 0 0;margin-top:14px}
+.artv .kx-artikel h3{display:none}
+.artv .kx-oben+.kx-artikel h3{display:block;font-size:1.5em}
+.artv .kx-artikel h4{font-size:1.12em;letter-spacing:0;text-transform:none;color:var(--tinte)}
+.artv .kx-text{font-size:1em;line-height:1.55}
+.artv .kx-artikel section{grid-template-columns:minmax(0,1fr) min(210px,34%);gap:0 24px;padding:10px 0 4px}
+.artv .kx-artikel .kx-leiste{margin:16px 0 4px}
+.artv .kx .knopf{height:40px;padding:0 14px;font-size:14px}
+.artv .kx .waehlt .kx-leiste{top:38px}
+/* Entwicklungsreihe */
+.artv-folge{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px 22px;margin:1.2em 0 0;padding:0;list-style:none}
+.artv-folge li{position:relative;text-align:center}
+.artv-folge li+li:before{content:"";position:absolute;left:-17px;top:calc(50% - 20px);width:9px;height:9px;border:solid var(--hell);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.artv-folge :is(button,span){display:grid;place-items:center;width:100%;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--flaeche);color:var(--grau);font-size:.8em}
+.artv-folge img{width:100%;height:100%;object-fit:cover;display:block}
+.artv-folge b{display:block;margin-top:.4em}
+.artv-knoepfe{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.3em}
+.artv-knoepfe .knopf{height:42px;padding:0 15px;font-size:14.5px;text-decoration:none}
+/* Themen, Stunden, Blätter */
+.artv-wo{margin-top:1.2em}
+.artv-wo a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 12px;padding:.6em 2px;border-bottom:1px solid var(--linie);color:inherit;text-decoration:none}
+.artv-wo a:hover b{color:var(--gr)}
+.artv-wo small{grid-row:2;color:var(--grau);font-size:.82em}
+.artv-wo a svg{grid-area:1/2/3/3;width:18px;height:18px;color:var(--hell)}
 /* Fuß */
+.artv-fuss[hidden]{display:none}
+.artv-fuss.eins :is(.artv-vor,.artv-nach,.artv-pos){display:none}
+.artv-fuss.eins .artv-streifen{visibility:hidden}
 .artv-fuss{display:flex;align-items:center;gap:10px;padding:8px 14px;border-top:1px solid var(--linie);background:var(--karte);font-size:14px}
 .artv-vor,.artv-nach{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--flaeche);flex:none}
 .artv-vor svg,.artv-nach svg{width:22px;height:22px;stroke-width:2.2}
@@ -147,6 +240,13 @@ html.artv-auf{overflow:hidden}
   .artv-blatt{display:block;overflow:hidden auto}
   .artv-buehne{height:min(52vh,118vw);padding:58px 18px 12px}
   .artv-text{overflow:visible;padding:16px 18px 24px}
+  .artv-reiter{top:0;margin-left:-18px;margin-right:-18px;padding:0 18px}
+  .artv-saetze{top:12px;left:12px;right:64px;width:max-content;max-width:calc(100% - 76px);box-sizing:border-box}
+  .artv-saetze button{height:36px;padding:0 11px}
+  .artv-saetze+figure{margin-top:0}
+  .artv .kx .waehlt .kx-leiste{top:54px}
+  .artv .kx-leiste{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-18px!important;margin-right:-18px!important;padding:2px 18px}
+  .artv .kx-leiste .knopf{flex:none}
   .artv-text>*{max-width:none}
   .artv-marken{padding-right:0}
   .artv h2{font-size:2.2em}
@@ -160,6 +260,9 @@ html.artv-auf{overflow:hidden}
 @media (max-width:520px){
   .artv-infos{grid-template-columns:minmax(0,1fr)}
   .artv-felder{columns:1}
+  .artv .kx-artikel section{display:block}
+  .artv-folge{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .artv-folge li:nth-child(odd):before{display:none}
   .artv-fuss{gap:6px;padding-left:10px;padding-right:10px}
   .artv-pos{min-width:3.2em;font-size:12.5px;white-space:nowrap}
   .artv-vor,.artv-nach{width:42px;height:42px}
@@ -191,3 +294,8 @@ figure.bild img[src*="/sach-"][src*="himmel.webp"]{width:100%;max-width:1100px;h
 /* Übersicht der Trittsiegel und Suchbild: viele Einzelheiten, brauchen Platz */
 figure.bild img:is([src*="/sach-trittsiegel"],[src*="/sach-suchbild"]){height:400px}
 @media (max-width:1100px){figure.bild:has(img[src*="/wtp/sach-"]){max-width:100%}figure.bild img:is([src*="/sach-trittsiegel"],[src*="/sach-suchbild"]){height:auto;width:100%;max-width:640px}}
+/* Freie Steckbriefe */
+.artv .arb-quellen{font-size:.8em;color:var(--grau);margin-top:1.1em}
+.artv .arb-quellen button{color:var(--grau)}
+.artv-buch{margin-top:1.8em}
+.artv-buch .artv-felder{margin-top:.6em}

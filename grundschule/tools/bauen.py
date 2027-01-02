@@ -163,6 +163,7 @@ def main():
         vorschau = stand(voll, "--bilder" in sys.argv)
         if "--bilder" in sys.argv: lauf(voll, "tools/build.py")   # Galerie mit den neuen Bildern
         print("Öffentliche Fassung"); f2 = lauf(oeff, "tools/build.py")
+        for g in (voll, oeff): lauf(g, "tools/arten_themen.py")   # wo eine Art sonst noch vorkommt
         for g, ohne in ((voll, False), (oeff, True)):
             (g / "daten" / "vorschau.js").write_text(vorschau(ohne), encoding="utf-8")
         # „S.“ aus eigener Literatur ist ohne Code nur eine Angabe: Hinweis „öffnet das PDF …“ weglassen

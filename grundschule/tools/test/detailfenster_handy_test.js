@@ -16,7 +16,7 @@ const server = http.createServer((q, a) => {
 const FENSTER = [
   ["Ritual", "#/gestalten/klassenleben/ruhe/ruecken-spueren", "", ".kl-pop.da", ".kl-box", true],
   ["Spiel aus der Liste", "#/gestalten/klassenleben/spiele", "a.kl-k", ".kl-pop.da", ".kl-box", true],
-  ["Tierart", "#/thema/sachunterricht/voegel", ".arb-k", ".arb-detail", ".arb-detail", true],
+  ["Tierart", "#/thema/sachunterricht/voegel", ".arb-k", ".artv", ".artv", true],
   ["Zeitschriftenbeitrag", "#/zeitschriften/pg-2025-4", '[data-zs^="pg-2025-4|"]', "#zsDetail", "#zsInhalt", false],
   ["Spiel zum Thema", "#/thema/sachunterricht/wald", ".spiel-raster > .spiel", "#spielDetail", "#spielInhalt", false],
   ["Druckfenster", "#/gestalten/ausdrucken", ".dm-karte", ".dm-pop", ".dm-box", true],

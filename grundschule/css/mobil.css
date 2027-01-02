@@ -84,7 +84,6 @@
   .lp-zwei>.lp-b[data-st]::before{content:attr(data-st);display:block;font-size:11px;font-weight:800;color:var(--akzent);letter-spacing:.04em;text-transform:uppercase;padding-bottom:4px;border-bottom:2px solid var(--akzent-hell);margin-bottom:6px}
   .lp-raster.n3{grid-template-columns:repeat(2,minmax(0,1fr))}
   .lp-blatt{padding:4px 24px 8px}
-  .arb-rahmen.mit-detail{grid-template-columns:150px minmax(0,1fr) 340px}
   .arb-rahmen{grid-template-columns:150px minmax(0,1fr)}
 }
 
@@ -229,7 +228,7 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   .nb-pop-k{max-width:none;border-radius:20px 20px 0 0;max-height:88dvh}
 
   /* Arten-Browser */
-  .arb-rahmen,.arb-rahmen.mit-detail{display:flex;flex-direction:column;height:auto;max-height:none}
+  .arb-rahmen{display:flex;flex-direction:column;height:auto;max-height:none}
   .arb-nav{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-right:0;border-bottom:1px solid var(--linie);overflow:visible}
   .arb-nav button{width:auto;padding:6px 12px;border-radius:99px;background:var(--flaeche);gap:6px}
   .arb-nav button.an{box-shadow:none;background:var(--akzent-hell)}
@@ -238,10 +237,7 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   .arb-mitte{min-height:0}
   .arb-raster{overflow:visible;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 12px 80px}
   .arb-suche{max-width:none}
-  .arb-detail,.schlank .arb-detail{position:fixed;inset:0;max-height:none;z-index:150;border-left:0;padding-bottom:env(safe-area-inset-bottom)}
-  .arb-dname h3{font-size:24px}
   .schlank .arb-raster{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .schlank .arb-zeich img{max-height:240px}
   .schlank .arb-mitte{max-height:none}
   .arb-wahl{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom));max-width:calc(100vw - 20px);white-space:normal;flex-wrap:wrap;justify-content:center}
 

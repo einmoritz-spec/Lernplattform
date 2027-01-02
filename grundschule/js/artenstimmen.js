@@ -138,12 +138,17 @@ async function fremde(q, S) {
   return aus.sort((a, b) => (norm(b.name) === w) - (norm(a.name) === w) || a.name.length - b.name.length).slice(0, 12);
 }
 
+/* Fotos, Aufnahmen und Entwicklungsreihe einer Art für die große Ansicht (js/artenverbund.js) */
+const paket = (id, a) => ({ toene: a.toene, fotos: a.fotos.map(f => ({ src: bildUrl(f, "large"), klein: bildUrl(f, "small"), titel: f.was || "", foto: `${f.w}, ${f.l}`, url: web(f.o), fremd: () => alsFremd(a, f, a.toene.includes(zuletzt) ? zuletzt : a.toene[0]) })),
+  folge: a.folge ? { titel: SAMMLUNG[id].reihe?.titel || "Entwicklung", anw: SAMMLUNG[id].reihe?.anw, l: a.folge } : null });
 /* ---------- Abspielen: ein Ton für alles ---------- */
 const ton = new Audio(); ton.preload = "none";
 const extra = [];   // js/mediathek.js zeichnet seine Abspielknöpfe mit
 const flaechen = () => [fenster, ...plaetze, ...extra].filter(Boolean), malen = () => flaechen().forEach(f => f.malen());
 let laeuft = null;   // die Aufnahme, die gerade geladen ist
+let zuletzt = null;   // zuletzt gehörte Aufnahme, sie geht mit dem Foto an die Tafel
 function spiele(t) {
+  zuletzt = t;
   if (laeuft === t && !ton.paused) { ton.pause(); return; }
   if (laeuft !== t) { laeuft = t; t.fehlt = false; ton.src = t.u; }
   ton.play().catch(e => { if (e.name !== "AbortError" && laeuft === t) { t.fehlt = true; malen(); } });
@@ -210,9 +215,9 @@ async function start(o) {
   $(".pfo-chips").innerHTML = [["", "Alle"], ...[...d.gruppen].sort((a, b) => rang(a) - rang(b))].map(([k, n]) => `<button type="button" data-g="${esc(k)}">${esc(n)}</button>`).join("");
   gruppe(Zs.g);
   if (o.latein) {
-    const a = d.arten.find(x => x.latein === o.latein); if (a) return gross(a, o.foto);
+    const a = d.arten.find(x => x.latein === o.latein); if (a) return ein && VERBUND.has(S.id) ? verbund(a, o.foto) : gross(a, o.foto);
     ein0.value = o.name || o.latein; lade();
-    try { const m = await holeJson(GBIF + "species/match?" + new URLSearchParams({ kingdom: "Animalia", name: o.latein })); if (nr !== lauf) return; if (!m.usageKey) throw 0; chips(null); const a = { name: o.name || o.latein, latein: o.latein, key: m.acceptedUsageKey || m.usageKey, g: [] }; zeigeListe([a]); gross(a); }
+    try { const m = await holeJson(GBIF + "species/match?" + new URLSearchParams({ kingdom: "Animalia", name: o.latein })); if (nr !== lauf) return; if (!m.usageKey) throw 0; chips(null); const a = { name: o.name || o.latein, latein: o.latein, key: m.acceptedUsageKey || m.usageKey, g: [] }; zeigeListe([a]); ein ? verbund(a) : gross(a); }
     catch { if (nr === lauf) fehler(o.name || o.latein); }
   }
 }
@@ -236,16 +241,23 @@ const nehmText = () => nimmt ? "Einfügen" : "Aufs Arbeitsblatt";
 function gruppe(g) { lauf++; zurueck(false); still(); Zs.g = g; Zs.q = ""; $(".pfo-suche input").value = ""; chips(g); zeigeListe(g ? Zs.alle.filter(a => a.g.includes(g)) : Zs.alle); }
 async function suche(q) {
   zurueck(false); still(); chips(null); const nr = ++lauf, l = eigene(q);
-  if (l.length) { zeigeListe(l); if (l.length === 1) gross(l[0]); return; }
+  if (l.length) { zeigeListe(l); if (l.length === 1 && !(ein && VERBUND.has(S.id))) gross(l[0]); return; }
   if (!S.live) { $(".pfo-inhalt").innerHTML = hinweis(`„${esc(q)}“ ist nicht in der Sammlung`, `Die Sammlung enthält ${Zs.alle.length} ausgesuchte ${esc(S.tiere)}. Versuch es mit einem Teil des Namens.`, `<button type="button" class="knopf" data-g="">Alle ${esc(S.tiere)} zeigen</button>`); return; }
   lade();
   try {
     const f = await fremde(q, S); if (nr !== lauf) return;
     if (!f.length) { $(".pfo-inhalt").innerHTML = hinweis(`Kein ${esc(S.tier)} mit dem Namen „${esc(q)}“ gefunden`, "Versuch es mit einem Teil des Namens oder mit dem lateinischen Namen."); return; }
-    zeigeListe(f); if (f.length === 1) gross(f[0]);
+    zeigeListe(f); if (f.length === 1 && !(ein && VERBUND.has(S.id))) gross(f[0]);
   } catch { if (nr === lauf) fehler(q); }
 }
 
+/* Auf der Themenseite öffnet jedes Tier die eine große Ansicht mit Steckbrief, Stimmen und Klexikon (js/artenverbund.js).
+   Die Großansicht hier unten bleibt für das Fenster zum Aussuchen und für die festen Sammlungen (Wolken, Verkehrszeichen …) */
+const VERBUND = new Set(["tiere", "voegel", "spuren", "pilze"]);
+function verbund(a, foto) {
+  const l = Zs.liste.includes(a) ? Zs.liste : [a], i = l.indexOf(a); still();
+  window.Artenverbund.auf(l.map(e => ({ name: e.name, latein: e.latein, sammlung: S.id, e, klein: e.fotos?.[0] ? bildUrl(e.fotos[vorn(e)], "small") : "" })), i, { satz: S.id === "spuren" ? "spuren" : Zs.g === "entwicklung" && a.folge ? undefined : "fotos", reiter: Zs.g === "entwicklung" && a.folge ? "folge" : undefined, foto: foto ?? (a.fotos ? vorn(a) : 0) });
+}
 /* ---------- Großansicht ---------- */
 async function gross(a, nr) {
   if (Zs.art !== a) still();
@@ -365,7 +377,7 @@ function klick(e) {
   else if (b(".pfo-mehr")) { Zs.ganz = true; zeigeListe(Zs.liste); $(`.pfo-k[data-i="${ERST}"]`)?.focus({ preventScroll: true }); }
   else if (ein && b(".pfo-buehne img")) window.Portal.lupe(bildUrl(Zs.art.fotos[Zs.bild], "large"), Zs.art.name);
   else if (k = b("[data-g]")) gruppe(k.dataset.g);
-  else if (k = b(".pfo-k[data-i]")) gross(Zs.liste[+k.dataset.i]);
+  else if (k = b(".pfo-k[data-i]")) ein && VERBUND.has(S.id) ? verbund(Zs.liste[+k.dataset.i]) : gross(Zs.liste[+k.dataset.i]);
   else if (b(".pfo-zurueck")) Zs.liste.length > 1 ? zurueck() : gruppe(Zs.g);
   else if (k = b("[data-s]")) blaettern(+k.dataset.s);
   else if (k = b("[data-b]")) { Zs.bild = +k.dataset.b; zeigeBild(); }
@@ -457,5 +469,6 @@ for (const [id, S] of Object.entries(SAMMLUNG)) {
   S.id = id; window.Mediathek.anmelden({ id, fotos: () => fotos(S), mehr: { id: "artenstimmen-" + id, text: S.live ? "Andere " + S.tiere + " suchen" : "" }, name: S.reiter, titel: S.knopf, ic: S.zeichen, da: thema => thema in S.themen, karten: (thema, q) => karten(S, thema, q), still, zeige: (el, o, thema) => zeige(el, { ...o, thema }),
     einbau: (el, thema) => { el.dataset.sammlung = id; einbau(el, thema); } }); window.Fremdbild.anmelden({ id: "artenstimmen-" + id, name: S.knopf, ic: IC[S.ic], da: () => true, waehlen: () => waehlen(id) }); }
 const spielt = () => laeuft && !ton.paused && !laeuft.fehlt ? laeuft : null;
-return { auf, waehlen, zuArtikel, still, spiele, spielt, beiTon: malen => extra.push({ malen }), suchwort, bereit, SAMMLUNG };
+const stelle = t => laeuft === t ? { zeit: ton.currentTime, dauer: ton.duration || t.s || 0, an: !ton.paused && !t.fehlt, wartet: !ton.paused && ton.readyState < 3 } : null, springe = (t, x) => { if (laeuft === t && ton.duration) ton.currentTime = x * ton.duration; };
+return { daten, nachladen, paket, woher, stelle, springe, auf, waehlen, zuArtikel, still, spiele, spielt, beiTon: malen => extra.push({ malen }), suchwort, bereit, SAMMLUNG };
 })();
