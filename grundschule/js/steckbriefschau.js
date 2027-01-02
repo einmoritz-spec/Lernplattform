@@ -58,7 +58,7 @@ const STRICH = { blau: "#3f74b5", rot: "#a63d2b", "gelb bis braun": "#b98a35", "
 let el = null, a = null, o = null, bild = 0, vorher = null;
 let X = null, satz = "buch", reiter = "steckbrief", artikel = null;   // X = alles aus Artenverbund.sammle, satz = Bilder links, reiter = Seite rechts
 const SPIEL = '<svg viewBox="0 0 24 24" class="voll" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>', PAUSE = '<svg viewBox="0 0 24 24" class="voll" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>';
-const SAETZE = [["buch", "Buch"], ["fotos", "Fotos"], ["spuren", "Spuren"]], REITER = [["steckbrief", "Steckbrief"], ["stimmen", "Stimmen"], ["klexikon", "Klexikon"], ["folge", "Entwicklung"], ["wo", "Im Unterricht"]];
+const SAETZE = [["buch", "Buch"], ["fotos", "Fotos"], ["spuren", "Spuren"], ["meine", "Meine"]], REITER = [["steckbrief", "Steckbrief"], ["stimmen", "Stimmen"], ["klexikon", "Klexikon"], ["folge", "Entwicklung"], ["wo", "Im Unterricht"]];
 const zeit = s => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
 const bilderVon = s => s === "buch" ? a.bilder : X?.[s] || [];
 
@@ -155,14 +155,14 @@ const feld = (k, v) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`;
 function buehne() {
   const da = SAETZE.filter(([s]) => bilderVon(s).length); if (!da.some(([s]) => s === satz)) { satz = da[0]?.[0] || "buch"; bild = 0; }
   const bl = bilderVon(satz), b = bl[bild = Math.min(bild, Math.max(0, bl.length - 1))], frei = b && !b.fremd && freigestellt(b), f = b?.fremd?.();
-  const nachweis = b && (b.foto ? (/^Zeichnung/.test(b.foto) ? esc(b.foto) : "Foto: " + (b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.foto)}</a>` : esc(b.foto))) : "");
-  el.querySelector(".artv-buehne").innerHTML = `${da.length > 1 ? `<div class="artv-saetze" role="group" aria-label="Bilder">${da.map(([s, n]) => `<button data-satz="${s}" class="${s === satz ? "an" : ""}" aria-pressed="${s === satz}">${s === "buch" && a.frei ? "Bilder" : n}<small>${bilderVon(s).length}</small></button>`).join("")}</div>` : ""}` + (b ? `<figure class="${frei ? "frei" : "foto"}"><img src="${esc(b.src)}" alt="${esc(b.titel || a.name)}" referrerpolicy="no-referrer" style="--b:${b.b || 1200};--h:${b.h || 900}"${b.fremd ? ' data-netz' : ""}>${f ? `<span class="bild-kn">${Fremdbild.knoepfe(b.titel || a.name, { tafel: "data-tafel", blatt: "data-nimm", an: Fremdbild.istDrauf(f) })}</span>` : ""}</figure>
+  const nachweis = b && (b.nach != null ? esc(b.nach) : b.foto ? (/^Zeichnung/.test(b.foto) ? esc(b.foto) : "Foto: " + (b.url ? `<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.foto)}</a>` : esc(b.foto))) : "");
+  el.querySelector(".artv-buehne").innerHTML = `${da.length > 1 ? `<div class="artv-saetze" role="group" aria-label="Bilder">${da.map(([s, n]) => `<button data-satz="${s}" class="${s === satz ? "an" : ""}" aria-pressed="${s === satz}">${s === "buch" && a.frei ? "Bilder" : s === "fotos" && bilderVon(s).some(x => x.app) ? "Mehr Bilder" : n}<small>${bilderVon(s).length}</small></button>`).join("")}</div>` : ""}` + (b ? `<figure class="${frei ? "frei" : "foto"}"><img src="${esc(b.src)}" alt="${esc(b.titel || a.name)}" referrerpolicy="no-referrer" style="--b:${b.b || 1200};--h:${b.h || 900}"${b.fremd ? ' data-netz' : ""}>${f ? `<span class="bild-kn">${Fremdbild.knoepfe(b.titel || a.name, { tafel: "data-tafel", blatt: "data-nimm", an: drauf(f) })}</span>` : ""}</figure>
     <div class="artv-unter">${b.titel ? `<b>${esc(b.titel)}</b>` : ""}${nachweis ? `<small>${nachweis}</small>` : ""}</div>
     ${bl.length > 1 ? `<div class="artv-daumen${bl.length > 7 ? " viele" : ""}">${bl.map((x, i) => `<button data-bild="${i}" class="${i === bild ? "an" : ""} ${!x.fremd && freigestellt(x) ? "frei" : ""}" aria-label="Bild ${i + 1}${x.titel ? ": " + esc(x.titel) : ""}"><img src="${esc(x.klein || kleinBild(x.src))}" alt="" referrerpolicy="no-referrer"></button>`).join("")}</div>` : ""}` : X ? `<p class="artv-leer">Dazu gibt es noch kein Bild</p>` : "");
   const i = el.querySelector("figure img"); if (i && b.fremd) {   // Fotos aus dem Netz: Seitenverhältnis erst nach dem Laden bekannt
     const mass = () => { b.b = i.naturalWidth; b.h = i.naturalHeight; i.style.setProperty("--b", b.b); i.style.setProperty("--h", b.h); i.removeAttribute("data-netz"); };
     i.complete && i.naturalWidth ? mass() : i.onload = mass; i.onerror = () => { i.parentNode.classList.add("fehlt"); i.onerror = null; };
-    Fremdbild.anBild(i, i.parentNode.querySelector(".bild-kn"));
+    if (!b.app) Fremdbild.anBild(i, i.parentNode.querySelector(".bild-kn"));
   }
   const k = el.querySelector(".artv-daumen .an"); if (k) k.parentNode.scrollLeft = k.offsetLeft - k.parentNode.clientWidth / 2 + k.offsetWidth / 2;
 }
@@ -311,10 +311,13 @@ const s = t.closest("[data-satz]"); if (s) { satz = s.dataset.satz; bild = 0; bu
   bu.addEventListener("touchend", e => { if (x0 == null) return; const t = e.changedTouches[0], dx = t.clientX - x0; x0 = null; if (Math.abs(dx) > 50 && Math.abs(dx) > 1.6 * Math.abs(t.clientY - y0)) geh(dx < 0 ? 1 : -1); }, { passive: true });
   document.body.append(el); document.documentElement.classList.add("artv-auf"); window.addEventListener("keydown", taste, true);
 }
+/* Bilder der App bleiben mit ihrem Pfad auf dem Blatt (Quelle kommt von dort), fremde und eigene Fotos werden eingebettet */
+const drauf = f => f.eigen ? window.Mediathek.istDrauf(f) : Fremdbild.istDrauf(f);
 /* Foto aufs Arbeitsblatt oder an die Tafel, mit Quelle */
 function nimm(k) {
   const f = bilderVon(satz)[bild].fremd();
-  if (k.matches("[data-nimm]")) { if (Fremdbild.istDrauf(f)) { location.hash = "#/arbeitsblatt"; return; } return Fremdbild.knopfTut(k, async () => { await Fremdbild.aufsBlatt(f); if (k.isConnected) Fremdbild.knopfDrauf(k); }); }
+  if (k.matches("[data-nimm]")) { if (drauf(f)) { location.hash = "#/arbeitsblatt"; return; } return Fremdbild.knopfTut(k, async () => { await (f.eigen ? window.Mediathek.aufsBlatt(f) : Fremdbild.aufsBlatt(f)); if (k.isConnected) Fremdbild.knopfDrauf(k); }); }
+  if (f.eigen) { const quelle = location.hash; weg(); return window.TafelBild.senden({ src: f.eigen, titel: f.titel, quelle }); }
   Fremdbild.knopfTut(k, async () => { const b = await Fremdbild.fuerTafel(f); if (!k.isConnected) return; const quelle = location.hash; weg(); window.TafelBild.senden({ ...b, quelle }); });
 }
 async function nimmReihe(k) {

@@ -23,7 +23,7 @@ const SIEB = [{ id: "bereich", name: "Bereich", sort: nach(BEREICHE) }, { id: "g
 const datum = z => { const [j, m, t] = z.split("-"); return m ? (t ? +t + ". " : "") + MONATE[m - 1] + " " + j : j || ""; };
 function alsBild(f, kat, b) {
   const adresse = d => Hefte.adresse(`${PFAD}/bild/${f.id}/${d}`) + "?b=" + b, fest = `${SEITE}/bild/${f.id}/${f.gross}`, [jahr, m] = f.zeit.split("-"), monat = m ? MONATE[m - 1] : "", kats = f.kat.map(i => kat[i]).filter(Boolean);
-  return { titel: f.name, kopf: f.name, kurz: [f.ort, datum(f.zeit)].filter(Boolean).join(", "), auch: [f.lat, f.auch, f.bereich, f.gruppe, ...kats, monat].join(" "), src: fest, klein: adresse(f.klein), gross: adresse(f.gross), zeit: f.zeit,
+  return { titel: f.name, kopf: f.name, lat: f.lat, kurz: [f.ort, datum(f.zeit)].filter(Boolean).join(", "), auch: [f.lat, f.auch, f.bereich, f.gruppe, ...kats, monat].join(" "), src: fest, klein: adresse(f.klein), gross: adresse(f.gross), zeit: f.zeit,
     f: { bereich: f.bereich, gruppe: f.gruppe, kat: kats, ort: f.ort || [], jahr: jahr || [], monat: monat || [] },
     fremd: () => ({ id: fest, titel: f.name, bq: { a: "eigen" }, hole: async () => { const r = await fetch(adresse(f.gross)); if (!r.ok) throw new Error(r.status); return r.blob(); } }) };
 }
@@ -92,5 +92,5 @@ async function waehlen() {
 
 window.Fremdbild.anmelden({ id: "meine", get name() { return verbunden() ? "Meine Fotos" : "Meine Fotos verbinden"; }, ic: IC, da: frei, drin: () => verbunden() && !fehlt, waehlen });
 window.Mediathek.anmelden({ id: "meine", name: "Meine Fotos", titel: "Meine Fotos", ic: IC, da: () => false, eigen: true, fotos, trennen });
-return { verbunden, waehlen, trennen };
+return { verbunden, waehlen, trennen, fotos };
 })();
